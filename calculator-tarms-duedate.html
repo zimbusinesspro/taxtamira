@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>TaRMS Return Due-Date Calculator | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Find the next ZIMRA filing deadline by tax type and period — PAYE, VAT, IMTT, QPDs, ITF12C, ITF1, ITF16, CGT and more." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/calculator-tarms-duedate.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <link href="css/account-nav.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="TaRMS Return Due-Date Calculator | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/calculator-tarms-duedate.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Find the next ZIMRA filing deadline by tax type and period — PAYE, VAT, IMTT, QPDs, ITF12C, ITF1, ITF16, CGT and more." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">TaRMS Return Due-Date Calculator</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown current"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="calc-hero">
+      <div class="auto-container">
+        <span class="crumb"><a href="calculators.html">Zimbabwe Tax Calculators</a> &middot; TaRMS Return Due-Date</span>
+        <h1>TaRMS Return Due-Date Calculator</h1>
+        <p class="lede">Pick a tax type and a period; get the next ZIMRA filing deadline. Useful for planning the month ahead and spotting which returns are about to bite.</p>
+      </div>
+    </section>
+    <section class="calc-section">
+      <div class="auto-container">
+        <div class="calc-grid">
+          <div>
+            <div class="calc-card">
+              <h2>Tax type and period</h2>
+              <div class="calc-field">
+                <label for="dueType">Tax type</label>
+                <select id="dueType">
+                  <option value="paye">PAYE (P2)</option>
+                  <option value="vat-monthly">VAT Category C (monthly)</option>
+                  <option value="vat-bimonthly">VAT Category A or B (bi-monthly)</option>
+                  <option value="imtt">IMTT</option>
+                  <option value="wht-contracts">Withholding Tax on contracts</option>
+                  <option value="wht-tenders">Withholding Tax on tenders</option>
+                  <option value="wht-divs">WHT on dividends</option>
+                  <option value="wht-fees">Non-resident WHT (fees / royalties)</option>
+                  <option value="presumptive">Presumptive Tax (monthly, REV 5A)</option>
+                  <option value="qpd">Corporate QPD</option>
+                  <option value="itf12c">ITF12C (corporate annual)</option>
+                  <option value="itf16">ITF 16 (PAYE annual reconciliation)</option>
+                  <option value="itf1">ITF 1 (individual annual)</option>
+                  <option value="cgt">CGT 1 (capital gains)</option>
+                  <option value="royalty">Mining royalties (monthly)</option>
+                </select>
+              </div>
+              <div class="calc-row">
+                <div class="calc-field" id="periodMonthWrap">
+                  <label for="periodMonth">Period month</label>
+                  <select id="periodMonth">
+                    <option value="1">January</option><option value="2">February</option>
+                    <option value="3">March</option><option value="4">April</option>
+                    <option value="5">May</option><option value="6">June</option>
+                    <option value="7">July</option><option value="8">August</option>
+                    <option value="9">September</option><option value="10">October</option>
+                    <option value="11">November</option><option value="12">December</option>
+                  </select>
+                </div>
+                <div class="calc-field">
+                  <label for="periodYear">Year</label>
+                  <input type="number" id="periodYear" min="2024" max="2030" value="2026" />
+                </div>
+              </div>
+              <div class="calc-field" id="dayWrap" style="display:none;">
+                <label for="periodDay">Day of the month of disposal / distribution / payment (leave blank for month-end)</label>
+                <input type="number" id="periodDay" min="1" max="31" step="1" placeholder="e.g. 12" />
+              </div>
+              <div class="calc-field" id="yearEndWrap" style="display:none;">
+                <label for="periodYearEnd">Company year-end month (for QPD / ITF12C)</label>
+                <select id="periodYearEnd">
+                  <option value="12" selected>December</option><option value="1">January</option>
+                  <option value="2">February</option><option value="3">March</option>
+                  <option value="4">April</option><option value="5">May</option>
+                  <option value="6">June</option><option value="7">July</option>
+                  <option value="8">August</option><option value="9">September</option>
+                  <option value="10">October</option><option value="11">November</option>
+                </select>
+              </div>
+              <div style="margin-top:8px;">
+                <button class="calc-btn" id="dueBtn" type="button">Calculate due date</button>
+                <button class="calc-btn secondary" id="dueReset" type="button" style="margin-left:8px;">Reset</button>
+              </div>
+            </div>
+            <div class="calc-card" id="dueResults" style="display:none;">
+              <h2>Filing deadline</h2>
+              <p class="subtitle" id="dueSub"></p>
+              <div class="calc-result">
+                <p class="label">Submit and pay by</p>
+                <p class="value" id="dueValue">&mdash;</p>
+                <div class="breakdown" id="dueBreak"></div>
+              </div>
+              <p class="calc-disclaimer">Under SI 81 of 2025 the return is often due BEFORE the payment (monthly returns by the 5th, payment by the 10th; VAT return by the 10th, payment by the 15th) &mdash; the date shown is the payment deadline; file the return by the earlier date in the rule. Late submission attracts s.46 penalties (up to 100%) plus statutory interest &mdash; see the <a href="calculator-penalty.html" style="color:#2c724f;">Penalty &amp; Interest calculator</a>.</p>
+            </div>
+          </div>
+          <div>
+            <div class="calc-card">
+              <h2>Headline rules</h2>
+              <table class="calc-rates-table">
+                <thead><tr><th>Tax</th><th class="r">Deadline</th></tr></thead>
+                <tbody>
+                  <tr><td>PAYE (P2)</td><td class="r">Return 5th, pay 10th of following month</td></tr>
+                  <tr><td>VAT Cat. C (monthly)</td><td class="r">Return 10th, pay 15th of following month</td></tr>
+                  <tr><td>VAT Cat. A/B (bi-monthly)</td><td class="r">Return 10th, pay 15th of month after period end</td></tr>
+                  <tr><td>IMTT</td><td class="r">10th of following month</td></tr>
+                  <tr><td>WHT (contracts/tenders)</td><td class="r">Return 5th, remit 10th of following month</td></tr>
+                  <tr><td>WHT on dividends</td><td class="r">Within 10 days of distribution</td></tr>
+                  <tr><td>NR WHT (fees/royalties)</td><td class="r">Within 10 days of payment</td></tr>
+                  <tr><td>Presumptive Tax</td><td class="r">Return 5th, pay 10th of following month</td></tr>
+                  <tr><td>Corporate QPD</td><td class="r">25 Mar / 25 Jun / 25 Sep / 20 Dec</td></tr>
+                  <tr><td>ITF12C (annual)</td><td class="r">4 months after year-end</td></tr>
+                  <tr><td>ITF 16</td><td class="r">30 January following tax year</td></tr>
+                  <tr><td>ITF 1 (individual)</td><td class="r">30 April following tax year</td></tr>
+                  <tr><td>CGT 1</td><td class="r">30 days from accrual or formal transfer of title (s.26)</td></tr>
+                  <tr><td>Mining royalties</td><td class="r">Return 5th, pay 10th of following month</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="calc-card">
+              <h2>Step-by-step</h2>
+              <div class="calc-step"><span class="step-num">1</span><div class="step-body"><h3>Identify the tax type</h3><p>Each tax type has its own statutory due-date rhythm; this calculator captures the standard ones.</p></div></div>
+              <div class="calc-step"><span class="step-num">2</span><div class="step-body"><h3>Identify the period</h3><p>Monthly tax: pick the month being paid. Quarterly: pick any month within the quarter. Annual: pick the year-end.</p></div></div>
+              <div class="calc-step"><span class="step-num">3</span><div class="step-body"><h3>Add a buffer</h3><p>TaRMS payment confirmations sometimes lag 24&ndash;48 hours. Treat the deadline as 2 working days earlier internally.</p></div></div>
+            </div>
+            <div class="calc-card">
+              <h2>Statutory anchors</h2>
+              <ul class="calc-link-list">
+                <li>Income Tax Act [Chapter 23:06] &mdash; ss.71, 72, 80</li>
+                <li>VAT Act [Chapter 23:12] &mdash; s.28 &amp; SI 81/2025 (return/payment dates)</li>
+                <li>Capital Gains Tax Act [Chapter 23:01]</li>
+                <li>SI 81 of 2025 &amp; ZIMRA Public Notices 01, 11, 20 &amp; 22 of 2026 &mdash; current due dates</li>
+              </ul>
+              <h3 style="color:#1a5038; font-size:15px; margin:18px 0 8px;">Related TaxTami lessons</h3>
+              <ul class="calc-link-list">
+                <li><a href="tarmsreturnsubmission.html">TaRMS Tax Return Management</a></li>
+                <li><a href="tarmssingleaccount.html">TaRMS Payments</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="calc-section" id="practice-questions">
+      <div class="auto-container">
+        <div class="calc-card">
+          <h2>Practice questions</h2>
+          <p class="subtitle">Test yourself on this calculator&rsquo;s rates and rules. Each answer is graded straight away, with the working and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+          <div id="mcq-widget" data-lesson="calculator-tarms-duedate"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+
+  <script>
+
+(function(){
+  const $=id=>document.getElementById(id);
+  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fmtDate(d){return d.getDate()+' '+months[d.getMonth()]+' '+d.getFullYear();}
+  function nextMonth(y,m){if(m===12)return [y+1,1];return [y,m+1];}
+
+  $('dueType').addEventListener('change',()=>{
+    const t=$('dueType').value;
+    $('yearEndWrap').style.display=(t==='qpd'||t==='itf12c')?'':'none';
+    $('dayWrap').style.display=(t==='cgt'||t==='wht-divs'||t==='wht-fees')?'':'none';
+  });
+
+  $('dueBtn').addEventListener('click',()=>{
+    const t=$('dueType').value;
+    const m=parseInt($('periodMonth').value,10);
+    const y=parseInt($('periodYear').value,10);
+    const ye=parseInt($('periodYearEnd').value,10);
+    const dayIn=parseInt($('periodDay').value,10);
+    const lastDay=new Date(y,m,0).getDate();
+    const day=(dayIn>=1&&dayIn<=lastDay)?dayIn:lastDay;
+    const dayNote=(dayIn>=1&&dayIn<=lastDay)?' (from '+day+' '+months[m-1]+' '+y+')':' (assumes month-end, '+day+' '+months[m-1]+' '+y+')';
+    let due, label, rule;
+
+    if (t==='paye'||t==='wht-contracts'||t==='wht-tenders'||t==='royalty'||t==='presumptive') {
+      const [ny,nm]=nextMonth(y,m); due=new Date(ny,nm-1,10); rule='Return by 5th, pay by 10th of following month (SI 81/2025)';
+    } else if (t==='imtt') {
+      const [ny,nm]=nextMonth(y,m); due=new Date(ny,nm-1,10); rule='10th of following month (REV 5B)';
+    } else if (t==='wht-divs') {
+      due=new Date(y,m-1,day+10); rule='Within 10 days of distribution (15th Sched)'+dayNote;
+    } else if (t==='wht-fees') {
+      due=new Date(y,m-1,day+10); rule='Within 10 days of payment (17th–19th Sched)'+dayNote;
+    } else if (t==='vat-monthly') {
+      const [ny,nm]=nextMonth(y,m); due=new Date(ny,nm-1,15); rule='Return by 10th, pay by 15th of following month (SI 81/2025)';
+    } else if (t==='vat-bimonthly') {
+      // assume the entered month is the SECOND of the two-month period
+      const [ny,nm]=nextMonth(y,m); due=new Date(ny,nm-1,15); rule='Return by 10th, pay by 15th of month after period end (SI 81/2025)';
+    } else if (t==='qpd') {
+      // Map any month in the quarter to the QPD due date
+      const map=[3,3,3,6,6,6,9,9,9,12,12,12];
+      const dueMonth=map[m-1];
+      const dueDay=dueMonth===12?20:25;
+      due=new Date(y,dueMonth-1,dueDay);
+      rule='25 Mar / 25 Jun / 25 Sep / 20 Dec (s.72)';
+    } else if (t==='itf12c') {
+      // 4 months after year-end: year-end is a month-end, so the due date is the last day of the 4th month after (31 Dec -> 30 Apr)
+      let dm=ye+4;let dy=y;
+      if(dm>12){dm-=12;dy+=1;}
+      due=new Date(dy,dm,0);
+      rule='4 months after year-end';
+    } else if (t==='itf16') {
+      due=new Date(y+1,0,30); rule='30 January following tax year';
+    } else if (t==='itf1') {
+      due=new Date(y+1,3,30); rule='30 April following tax year';
+    } else if (t==='cgt') {
+      due=new Date(y,m-1,day+30); rule='30 days from accrual or formal transfer of title (s.26)'+dayNote;
+    }
+
+    label=t.replace('-',' ').toUpperCase();
+    const today=new Date();
+    const diff=Math.ceil((due-today)/(1000*60*60*24));
+    let urg='', col='#2c724f';
+    if(diff<0){urg='Overdue by '+Math.abs(diff)+' day(s)'; col='#9a3a3a';}
+    else if(diff===0){urg='DUE TODAY'; col='#9a3a3a';}
+    else if(diff<=7){urg=diff+' day(s) remaining'; col='#c97a37';}
+    else{urg=diff+' day(s) remaining';}
+
+    $('dueResults').style.display='';
+    $('dueSub').textContent=label+' &middot; '+rule;
+    $('dueValue').textContent=fmtDate(due);
+    $('dueBreak').innerHTML=`
+      <div class="breakdown-row"><span>Period</span><strong>${months[m-1]} ${y}</strong></div>
+      <div class="breakdown-row"><span>Statutory rule</span><strong>${rule}</strong></div>
+      <div class="breakdown-row total"><span>Submit by</span><strong>${fmtDate(due)}</strong></div>
+      <div class="breakdown-row"><span style="color:${col}; font-weight:700;">${urg}</span></div>`;
+    $('dueResults').scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  $('dueReset').addEventListener('click',()=>{
+    $('dueType').value='paye';$('periodMonth').value='1';$('periodYear').value='2026';
+    $('periodYearEnd').value='12';$('yearEndWrap').style.display='none';$('periodDay').value='';$('dayWrap').style.display='none';$('dueResults').style.display='none';
+  });
+})();
+
+  </script>
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+<script src="js/mcq-widget.js?v=4"></script>
+</body>
+</html>

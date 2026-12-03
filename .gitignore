@@ -1,46 +1,42 @@
-# AI tool directories (Claude, Cursor, Gemini, GitHub Copilot agent)
+# TaxTami site-only repo. Drafted 2026-12-03.
+# Keep secrets and working files out of git and out of any auto-deploy.
+
+# --- files holding real passwords or keys (live only on the server, set in hPanel File Manager)
+config.local.php
+config.php
+mcq-backend/config.php
+dbtest.php
+google-oauth-config.php
+.env
+*.env
+
+# --- tools and notes that are not part of the website
+.agents/
 .claude/
-.cursor/
-.gemini/
-.agent/
-.github/
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# OS files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Editor/IDE
 .vscode/
-*.code-workspace
-
-# PHP config / mail
-mail.php
-default.php
-
-# One-off migration / fix scripts (not part of live site)
+claude-obsidian/
+_html-build/
+_legal/
+scripts/
+skills/
+deploy/
+*.md
+*.py
 *.ps1
-fix_*.py
-update_*.py
-inject.py
-populate_*.py
-populate_recovery*.ps1
-populate_final*.ps1
-process_cgt*.ps1
-fix_export.ps1
-fix_import.ps1
-update_sidebars*.ps1
-assess_approach.ps1
+*.docm
+*.sql
+*.csv
+*.log
+deploy-extract.php
+_delete_image_stubs.php
+cleanup-image-stubs.php
 
-# Keep readability_enhancer.py (it's a useful ongoing tool)
-!readability_enhancer.py
+# --- stray archives, backups and logs
+ziaxHqFe
+*.bak*
+*.zip
+skills-lock.json
+update_log.txt
 
-# Internal / backup files
-*_backup.html
-*_old_format.html
-2022_notes_memory_bank.html
+# --- Windows reserved names git cannot read on this PC (upload by hand)
+js/legislation/CON.json

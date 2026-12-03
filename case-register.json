@@ -1,0 +1,140 @@
+{
+  "_meta": {
+    "feature": "TaxTami Tax Case Law Register",
+    "schema_version": "1.1",
+    "note": "Index driving caselaw.html. 'lessons' are the published TaxTami case-law teaching lessons and are what the landing tiles display. 'cases' holds per-case detail records (case.html?id=<slug>); the two sample entries there are ILLUSTRATIVE TEMPLATES with fictional parties, kept only to demonstrate the per-case schema and NOT shown on the landing.",
+    "disclaimer": "Educational case-law lessons and summaries. Not legal advice. Always read the full judgment and consult a professional.",
+    "courts": {
+      "SC": "Supreme Court of Zimbabwe",
+      "HC": "High Court of Zimbabwe",
+      "FAC": "Fiscal Appeal Court / Special Court for Income Tax Appeals",
+      "CG": "Commissioner-General (objection stage)"
+    },
+    "categories": [
+      "Gross income & source", "Deductions & prohibited deductions", "Capital vs revenue",
+      "Exemptions", "Employment / PAYE & fringe benefits", "VAT", "Capital gains",
+      "Customs & excise", "Withholding & DTAs", "Transfer pricing", "Mining fiscal regime",
+      "Presumptive & informal", "Penalties, additional tax & interest",
+      "Tax avoidance / GAAR", "Procedure & administration", "Constitutional & administrative"
+    ]
+  },
+  "lessons": [
+    {
+      "slug": "recent-tax-cases",
+      "kind": "lesson",
+      "href": "caselawrecent.html",
+      "title": "Recent Zimbabwe Tax Cases",
+      "course": "Case Law",
+      "lesson_label": "Case Law Collection · 26 judgments",
+      "topic": "Recent judgments",
+      "blurb": "26 Zimbabwean tax judgments against ZIMRA — High Court, Supreme Court and Constitutional Court decisions, most handed down since 2020 — each with its own case page.",
+      "tags": [
+        "Case law",
+        "Recent judgments",
+        "ZIMRA disputes"
+      ]
+    },
+    {
+      "slug": "leading-income-tax-cases",
+      "kind": "lesson",
+      "href": "leadingcaselaw.html",
+      "title": "Leading Zimbabwean Income Tax Cases",
+      "course": "Case Law",
+      "lesson_label": "Case Law Collection · 101 cases",
+      "topic": "Leading cases",
+      "blurb": "101 leading income tax authorities — Rhodesian and Zimbabwean judgments, South African (SATC) decisions and UK House of Lords rulings — each with its own case page.",
+      "tags": [
+        "Case law",
+        "Leading cases",
+        "Income Tax"
+      ]
+    },
+    {
+      "slug": "cgt-case-law",
+      "kind": "lesson",
+      "href": "cgtcaselaw.html",
+      "title": "Case Law on Capital Gains Tax",
+      "course": "Capital Gains Tax",
+      "lesson_label": "Capital Gains Tax · Lesson 17",
+      "topic": "Capital Gains Tax",
+      "blurb": "A teaching pack on the leading Zimbabwean capital gains judgments — how the courts draw the capital-versus-revenue line, value specified assets and treat deemed disposals.",
+      "tags": ["Capital Gains Tax", "Capital vs revenue", "Teaching pack"]
+    },
+    {
+      "slug": "debt-case-studies",
+      "kind": "lesson",
+      "href": "debtcasestudies.html",
+      "title": "Practical Debt Management Case Studies",
+      "course": "Debt Management",
+      "lesson_label": "Debt Management · Lesson 23",
+      "topic": "Debt & recovery",
+      "blurb": "How ZIMRA tax debts arise, escalate and are enforced — garnishee orders, attachment, civil recovery and write-offs — worked through decided cases and practical scenarios.",
+      "tags": ["Debt Management", "Recovery & enforcement", "Case studies"]
+    },
+    {
+      "slug": "tarms-case-management",
+      "kind": "lesson",
+      "href": "tarmscase.html",
+      "title": "Case Management — Objections, Appeals & Schemes",
+      "course": "TaRMS Essentials",
+      "lesson_label": "TaRMS Essentials · Lesson 9.5",
+      "topic": "Objections & appeals",
+      "blurb": "Running a dispute end to end on TaRMS — lodging objections, appealing to the Fiscal Appeal Court, and handling payment schemes under the 'pay now, argue later' rule.",
+      "tags": ["Objections & appeals", "Procedure", "TaRMS"]
+    }
+  ],
+  "cases": [
+    {
+      "slug": "sample-capital-vs-revenue",
+      "sample": true,
+      "name": "Sample Traders (Pvt) Ltd v Commissioner-General, ZIMRA",
+      "citation": "[SAMPLE — not a real citation]",
+      "court": "FAC",
+      "year": 2024,
+      "tax_type": ["Income tax"],
+      "category": "Capital vs revenue",
+      "sector": "Property / trading",
+      "outcome": "taxpayer",
+      "good_law": true,
+      "onus": "Taxpayer (s63 ITA)",
+      "provisions": ["ITA s8(1)", "ITA s15", "ITA s16", "ITA s63"],
+      "issue": "Whether a gain on the sale of land held by the company was of a capital nature (excluded from gross income) or revenue (taxable trading profit).",
+      "one_line_holding": "The gain was capital: the land was a long-held investment, not trading stock, so it fell outside gross income.",
+      "takeaways": [
+        "Intention at acquisition and the manner of holding decide capital vs revenue.",
+        "Contemporaneous documents (board minutes, financing, use) carry the argument.",
+        "The onus to prove the receipt is capital rests on the taxpayer."
+      ],
+      "difficulty": "intermediate",
+      "read_minutes": 8,
+      "related_lessons": ["itcgrossincome.html", "calculationofcapitalgains.html"],
+      "related_cases": ["sample-late-objection-condonation"]
+    },
+    {
+      "slug": "sample-late-objection-condonation",
+      "sample": true,
+      "name": "Sample Individual v Commissioner-General, ZIMRA",
+      "citation": "[SAMPLE — not a real citation]",
+      "court": "FAC",
+      "year": 2023,
+      "tax_type": ["Income tax", "Procedure"],
+      "category": "Procedure & administration",
+      "sector": "Individual / employment",
+      "outcome": "ZIMRA",
+      "good_law": true,
+      "onus": "Taxpayer (to show good cause for condonation)",
+      "provisions": ["ITA s62", "Fiscal Appeal Court Act [23:05]"],
+      "issue": "Whether a taxpayer who filed an objection outside the statutory window could have the delay condoned and the objection heard.",
+      "one_line_holding": "Objection dismissed as out of time: the taxpayer showed no reasonable explanation for the delay, and 'pay-now-argue-later' still applied.",
+      "takeaways": [
+        "Diarise the objection deadline from the date of assessment — it is strict.",
+        "Condonation requires a full, honest explanation for every day of delay plus prospects of success.",
+        "Objecting does not suspend the obligation to pay unless a suspension is granted."
+      ],
+      "difficulty": "beginner",
+      "read_minutes": 6,
+      "related_lessons": ["dispute-audits-triggers.html", "debtdisputes.html"],
+      "related_cases": ["sample-capital-vs-revenue"]
+    }
+  ]
+}

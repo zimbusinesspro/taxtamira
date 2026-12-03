@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TaxTami — MCQ Admin Dashboard</title>
+<style>
+:root{--bg:#0f1722;--card:#16202e;--line:#243244;--ink:#e8eef5;--muted:#8aa0b6;--green:#2c724f;--green2:#3a9568;--gold:#c97a37;--ok:#1fae5f;--bad:#e05a4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif}
+.top{display:flex;align-items:center;gap:12px;padding:16px 22px;border-bottom:1px solid var(--line);background:#111a26}
+.top .logo{width:38px;height:38px;border-radius:9px;background:linear-gradient(135deg,var(--green),var(--green2));display:flex;align-items:center;justify-content:center;font-weight:800}
+.top h1{font-size:17px;margin:0}.top .who{margin-left:auto;color:var(--muted);font-size:13px}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 18px 60px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.kpi .n{font-size:30px;font-weight:800;color:#fff}.kpi .l{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px;margin-top:4px}
+h2{font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin:26px 0 10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px}
+tr:last-child td{border-bottom:0}td.num,th.num{text-align:right}
+.pill{padding:2px 9px;border-radius:20px;font-size:11px;font-weight:700}.pill.g{background:#15351f;color:#5fd58c}.pill.o{background:#3a2a14;color:#e0a157}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--muted)}
+.msg a{color:var(--gold)}
+</style>  <link href="https://www.taxtami.com/mcq-dashboard.html" rel="canonical"/>
+</head><body>
+<div class="top"><div class="logo">TT</div><h1>MCQ Admin Dashboard</h1><span class="who" id="who"></span></div>
+<div class="wrap" id="wrap"><div class="msg">Loading analytics…</div></div>
+<script>
+fetch('/mcq-api.php?action=analytics',{credentials:'same-origin'}).then(function(r){return r.json().then(function(j){return {s:r.status,j:j}})})
+.then(function(o){
+  var w=document.getElementById('wrap');
+  if(o.s===401){w.innerHTML='<div class="msg">Please <a href="/login.php">sign in</a> as an admin to view the dashboard.</div>';return;}
+  if(o.s===403){w.innerHTML='<div class="msg">Your account is signed in but not an admin/author. Ask for access.</div>';return;}
+  var d=o.j,t=d.totals||{};
+  document.getElementById('who').textContent='Admin analytics';
+  var h='<div class="cards">'
+    +card(t.lessons,'Lessons')+card(t.questions,'Questions')+card(t.attempts,'Quiz attempts')+card((t.avg_score==null?'–':t.avg_score+'%'),'Avg score')+'</div>';
+  h+='<h2>By lesson</h2><table><tr><th>Module</th><th>Lesson</th><th class="num">Questions</th><th class="num">Attempts</th><th class="num">Avg score</th></tr>';
+  (d.by_lesson||[]).forEach(function(l){h+='<tr><td>'+esc(l.module)+'</td><td>'+esc(l.title)+'</td><td class="num">'+l.question_count+'</td><td class="num">'+(l.attempts||0)+'</td><td class="num">'+(l.avg_score==null?'–':l.avg_score+'%')+'</td></tr>'});
+  h+='</table>';
+  h+='<h2>Recent attempts</h2><table><tr><th>When</th><th>User</th><th>Lesson</th><th>Difficulty</th><th class="num">Score</th></tr>';
+  (d.recent||[]).forEach(function(a){h+='<tr><td>'+esc(a.finished_at||'')+'</td><td>'+esc(a.display_name||a.email||'anonymous')+'</td><td>'+esc(a.lesson_slug)+'</td><td>'+esc(a.difficulty)+'</td><td class="num">'+a.correct+'/'+a.total+' ('+a.score_pct+'%)</td></tr>'});
+  if(!(d.recent||[]).length)h+='<tr><td colspan="5" style="color:#8aa0b6">No attempts yet.</td></tr>';
+  h+='</table>';
+  w.innerHTML=h;
+}).catch(function(){document.getElementById('wrap').innerHTML='<div class="msg">Could not load analytics (is the API live?).</div>'});
+function card(n,l){return '<div class="kpi"><div class="n">'+(n==null?'–':n)+'</div><div class="l">'+l+'</div></div>'}
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+</script></body></html>

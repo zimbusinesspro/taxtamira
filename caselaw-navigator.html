@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Objection &amp; Appeal Navigator – TaxTami</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="A step-by-step guide to objecting to a ZIMRA assessment and appealing through the Fiscal Appeal Court and beyond." name="description"/>
+<link href="https://www.taxtami.com/caselaw-navigator.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/themify-icons.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="css/hub-theme.css" rel="stylesheet"/>
+<script>
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" }).then(function (r) { return r.json(); }).then(function (data) {
+      var user = data && data.user ? data.user : null;
+      var link = document.getElementById("ttAccountLink"), label = document.getElementById("ttAccountLabel");
+      if (!link || !label) return;
+      if (user) { link.href = "dashboard.html"; label.textContent = "Hi, " + (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0]; }
+      else { link.href = "sign-in.html"; label.textContent = "Sign In"; }
+    }).catch(function () {});
+  })();
+</script>
+<style>
+  :root{--green:#1a5038;--green2:#2c724f;--amber:#c97a37;--red:#CE1126;--yellow:#FDD116;--ink:#262626;--muted:#6b7280;--line:#e5e7eb;--bg:#f8fdf9;}
+  .cl-body{font-family:'Work Sans',sans-serif;color:var(--ink);}
+  .wrap{max-width:960px;margin:0 auto;padding:8px 22px 60px;}
+  .step{border:1px solid var(--line);border-radius:0;margin-bottom:16px;overflow:hidden;}
+  .step>summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;color:var(--green);font-size:1.1rem;background:#fbfefb;display:flex;justify-content:space-between;gap:12px;}
+  .step>summary::-webkit-details-marker{display:none;} .step>summary .q{flex:1;} .step>summary::after{content:'+';color:var(--amber);font-weight:800;}
+  .step[open]>summary::after{content:'–';}
+  .step .b{padding:4px 22px 22px;color:#374151;line-height:1.7;}
+  .step .b ol{padding-left:20px;} .step .b li{margin:7px 0;}
+  .dl{display:inline-block;font-size:.78rem;font-weight:700;color:var(--red);background:rgba(206,17,38,.06);border-radius:0;padding:3px 12px;margin:2px 0;}
+  .lnks{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;} .lnks a{text-decoration:none;border:1px solid var(--line);border-radius:0;padding:9px 14px;color:var(--green);font-weight:600;font-size:.85rem;}
+  .disc{font-size:.82rem;color:var(--muted);background:#fffdf5;border:1px solid #f0e6c8;border-radius:0;padding:12px 16px;margin-top:22px;}
+  .banner-section .content-column .title,.banner-section .content-column h1,.banner-section .content-column .text,.banner-section .content-column .slide-stats,.banner-section .btn-box{opacity:1;transform:none;}
+  .cl-hero-slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.93) 45%,rgba(255,255,255,.55) 72%,rgba(255,255,255,.12) 100%);z-index:0;}
+  .cl-hero-slide .content-column{z-index:1;}
+  .cl-hero-slide .title{color:#666;} .cl-hero-slide h1{color:#111;font-weight:300;}
+</style>
+</head>
+<body data-hub="caselaw">
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top"><div class="auto-container"><div class="inner-container clearfix">
+<div class="top-left"><ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226 466</a></li>
+<li class="lang-toggle-li"><div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button><span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button><span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button></div>
+<div id="google_translate_element" style="display:none;"></div></li>
+</ul></div>
+<div class="top-right pull-right"><ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul></div>
+</div></div></div>
+<div class="header-upper"><div class="auto-container"><div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png" title=""/></a></div></div>
+<div class="nav-outer pull-left clearfix"><nav class="main-menu navbar-expand-md">
+<div class="navbar-header"><button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button></div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent"><ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="current dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav></div>
+<div class="outer-box">
+<div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+<div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+</div>
+</div></div></div>
+<div class="mobile-menu"><div class="menu-backdrop"></div><div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+<nav class="menu-box"><div class="nav-logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png" title=""/></a></div><div class="menu-outer"></div></nav></div>
+</header>
+
+<div class="cl-body">
+<!-- Hub-style intro hero -->
+<div class="banner-section">
+<div class="slide active cl-hero-slide" data-bg-image="images/main-slider/dombo1.svg">
+<div class="auto-container w-100">
+<div class="row clearfix">
+<div class="content-column col-lg-8 col-md-12 col-sm-12">
+<div class="inner-column">
+<div class="title">Case Law · Objection &amp; Appeal</div>
+<h1>Not sure what to do about a <span>ZIMRA assessment?</span></h1>
+<div class="text">Pick where you are below. Each step explains the process, the deadline that applies, the right forum, and the cases and lessons most relevant to you. This is general guidance, not legal advice.</div>
+<div class="slide-stats"><div class="stat-chip"><strong>4</strong>steps to the top</div><div class="stat-chip"><strong>Strict</strong>deadlines</div><div class="stat-chip"><strong>Onus</strong>on the taxpayer</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="wrap">
+
+<details class="step" open><summary><span class="q">1 · I've just received an assessment I disagree with</span></summary><div class="b">
+<p>Your first move is an <strong>objection to the Commissioner-General</strong> — in writing, stating the <strong>full grounds</strong> of your disagreement and the amounts in dispute.</p>
+<ol>
+<li>Note the <strong>date of the assessment</strong> — your objection deadline runs from it.</li>
+<li>Set out every ground clearly; you are largely held to these grounds later.</li>
+<li>Attach your supporting evidence (documents, computations, valuations).</li>
+<li>Remember <strong>"pay now, argue later"</strong>: the tax is still due while you object — apply for a suspension or payment plan if cash-flow is an issue.</li>
+</ol>
+<span class="dl">⏱ Object within the statutory window — diarise it immediately</span>
+<div class="lnks"><a href="dispute-audits-triggers.html">Lesson: Audits &amp; Disputes →</a><a href="case.html?id=sample-late-objection-condonation">Case: why deadlines govern →</a></div>
+</div></details>
+
+<details class="step"><summary><span class="q">2 · My objection was disallowed</span></summary><div class="b">
+<p>You can <strong>appeal to the Fiscal Appeal Court</strong> (the Special Court for Income Tax Appeals) within the statutory period. The appeal is a fresh hearing of the dispute on the grounds you raised.</p>
+<ol>
+<li>File the notice of appeal on time and in the correct form.</li>
+<li>The <strong>onus of proof is on you</strong> (s63) — prepare your evidence and witnesses.</li>
+<li>Keep to the grounds stated in your objection.</li>
+<li>The debt still stands pending the appeal unless suspended.</li>
+</ol>
+<span class="dl">⏱ Appeal on time — the onus stays with you</span>
+<div class="lnks"><a href="case.html?id=sample-capital-vs-revenue">Case: winning on the evidence →</a><a href="debtdisputes.html">Lesson: ZIMRA Debt Disputes →</a></div>
+</div></details>
+
+<details class="step"><summary><span class="q">3 · I want to take a point of law further</span></summary><div class="b">
+<p>From the Fiscal Appeal Court, matters can proceed to the <strong>High Court</strong> and ultimately the <strong>Supreme Court</strong> on points of law. Supreme Court decisions bind everyone below.</p>
+<ol>
+<li>Higher appeals focus on <strong>legal error</strong>, not re-arguing the facts.</li>
+<li>Get professional representation — the stakes and formality rise.</li>
+<li>Study how similar points were decided before you commit.</li>
+</ol>
+<div class="lnks"><a href="caselaw.html">Browse decided cases →</a></div>
+</div></details>
+
+<details class="step"><summary><span class="q">4 · It's a customs or VAT dispute</span></summary><div class="b">
+<p>Customs &amp; excise and VAT disputes follow their own objection-then-appeal routes under the Customs &amp; Excise Act and the VAT Act, with appeals to the Fiscal Appeal Court. The same discipline applies: full grounds, strict deadlines, onus on you, and the debt payable meanwhile.</p>
+<div class="lnks"><a href="customsmenu.html">Customs course →</a><a href="vatmenu.html">VAT course →</a></div>
+</div></details>
+
+<div class="disc"><strong>Please note:</strong> this Navigator gives general educational guidance based on Zimbabwe's tax-dispute framework. It is not legal advice, and time limits and procedures can change — confirm the current position and consider professional representation before acting.</div>
+</div>
+</div>
+
+<footer class="tt-footer"><div class="tt-footer-inner"><div class="tt-footer-top">
+<div class="tt-footer-brand"><div class="tt-footer-logo-row"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a><span>TaxTami</span></div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul></div>
+<div class="tt-footer-links-grid">
+<div><h3 class="tt-footer-col-heading">Courses</h3><ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li><li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li><li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li></ul></div>
+<div><h3 class="tt-footer-col-heading">Library</h3><ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li><li><a href="caselaw.html">Case Law Register</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li></ul></div>
+<div><h3 class="tt-footer-col-heading">Account</h3><ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="certificate.html">Certificate</a></li></ul></div>
+<div><h3 class="tt-footer-col-heading">Company</h3><ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li><li><a href="ai-use-policy.html">AI Use Policy</a></li></ul></div>
+</div></div>
+<div class="tt-footer-bottom"><p class="tt-footer-copyright">© <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.</p>
+<ul class="tt-footer-legal"><li><a href="ai-use-policy.html">AI Use Policy</a></li></ul></div>
+</div></footer>
+</div><!--End pagewrapper-->
+
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+<script src="js/vendor/jquery-3.6.0.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<script src="js/script.js"></script>
+<script>document.querySelectorAll('[data-bg-image]').forEach(function(el){el.style.backgroundImage='url("'+el.getAttribute('data-bg-image')+'")';});</script>
+</body>
+</html>

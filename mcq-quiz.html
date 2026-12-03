@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TaxTami — Practice Questions</title>
+<style>
+body{margin:0;background:#f4f7f5;color:#1f2a25;font-family:'Segoe UI',Arial,sans-serif}
+.top{display:flex;align-items:center;gap:12px;padding:16px 22px;background:#1a5038;color:#fff}
+.top .logo{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-weight:800}
+.top h1{font-size:17px;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:22px 16px 64px}
+.pick{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #e6ebe8;border-radius:12px;padding:12px 14px;margin-bottom:16px}
+.pick select{flex:1;padding:9px 11px;border:1px solid #e6ebe8;border-radius:8px;font-size:15px}
+.pick label{font-weight:700;color:#6b7670;font-size:12px;text-transform:uppercase}
+</style></head><body>
+<div class="top"><div class="logo">TT</div><h1>TaxTami — Practice Questions</h1></div>
+<div class="wrap">
+<div class="pick"><label>Lesson</label><select id="pick"></select></div>
+<div id="mcq-widget" data-lesson=""></div>
+</div>
+<script>
+var params=new URLSearchParams(location.search), cur=params.get('lesson')||'';
+fetch('/mcq-api.php?action=lessons',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
+  var sel=document.getElementById('pick'),ls=(d.lessons||[]);
+  if(!cur && ls.length) cur=ls[0].slug;
+  ls.forEach(function(l){var o=document.createElement('option');o.value=l.slug;o.textContent=l.module+' — '+l.title+' ('+l.question_count+')';if(l.slug===cur)o.selected=true;sel.appendChild(o)});
+  sel.onchange=function(){location.search='?lesson='+encodeURIComponent(this.value)};
+  document.getElementById('mcq-widget').setAttribute('data-lesson',cur);
+  var s=document.createElement('script');s.src='js/mcq-widget.js';document.body.appendChild(s);
+});
+</script></body></html>

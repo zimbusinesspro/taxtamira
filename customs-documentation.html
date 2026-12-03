@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Documentation &amp; Bills of Entry | TaxTami - Tax Training Zimbabwe</title>
+<meta content="Documentation &amp; Bills of Entry — Zimbabwean customs course lesson written for taxpayers, importers, exporters and clearing agents." name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.taxtami.com/customs-documentation.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/legal-ref.css"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<style>.customs-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; }
+ @media (max-width: 991px) {.customs-layout-row { grid-template-columns: 1fr; } }.customs-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.customs-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.customs-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.customs-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.customs-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.customs-sidebar-header a:hover { color: #1a5038; }.customs-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.customs-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.customs-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.customs-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.customs-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.customs-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.customs-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.customs-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.customs-sidebar-item.active.icon { color: #ffffff; }.customs-sidebar-item.lesson-text { flex: 1; }.customs-sidebar::-webkit-scrollbar { width: 6px; }.customs-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- customs-main-css-injected -->
+<style>.customs-main { min-width: 0; }.customs-main.auto-container,.customs-main.container,.customs-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main section { padding-left: 0 !important; padding-right: 0 !important; }.customs-main.row { margin-left: 0 !important; margin-right: 0 !important; }.customs-main.content-side,.customs-main [class*="col-lg-9"],.customs-main [class*="col-lg-12"],.customs-main [class*="col-md-12"],.customs-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main img { max-width: 100%; height: auto; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs pages too) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- customs-spacing-v3.7 -->
+<style>
+ /* Customs spacing parity with ITC (v3.7) */.customs-main-wrapper >.lower-content,
+ body section.lower-content {
+ padding-top: 65px !important;
+ padding-bottom: 60px !important;
+ }.customs-layout-row {
+ margin-top: 18px !important;
+ }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1 — sized to match body, deeper green) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Documentation and Bills of Entry — Form 21 and the Six Core Documents</h1>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="top-left">
+<ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul>
+</div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="header-upper">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a></div></div>
+<div class="nav-outer pull-left clearfix">
+<nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- /.row -->
+<section class="lower-content" style="padding:65px 0 60px; background:#f8faf9;">
+<div class="auto-container" style="max-width:1280px;">
+<div class="customs-layout-row">
+<div class="customs-main">
+<div class="lesson-page-header">
+<span class="lesson-number">Customs Course · Lesson 1.5</span>
+<span class="lesson-name">Documentation and Bills of Entry — Form 21 and the Six Core Documents</span>
+<span class="lesson-excerpt">Nothing moves into the economy until it has been declared on paper.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>Master the six core customs documents — Form 21 bill of entry, commercial invoice, packing list, bill of lading, certificate of origin and import permit — and when each is required.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p><span class="leg-ref" data-act="CUST">Customs and Excise Act</span> <span class="leg-ref" data-act="CUST">[Chapter 23:02]</span> — <span class="leg-ref" data-act="CUST">Part VI</span> (entry of goods), particularly <span class="leg-ref" data-act="CUST">Section 34</span> (general entry obligation) and <span class="leg-ref" data-act="CUST">Section 35</span> (form and content of entry).</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>The six core documents Document Issued by Purpose Critical fields ZIMRA checks Commercial invoice Supplier abroad Primary value evidence Quantity, unit price, total, currency, terms (FOB/CIF), date Packing list Supplier…</p>
+</div>
+</div>
+</section>
+
+</div><!-- /.inner-box -->
+</div><!-- /.service-detail.lesson-container -->
+</div><!-- /.content-side -->
+</div>
+<nav class="lesson-nav" data-navlabel="Customs Lesson 1.5, Documentation and Bills of Entry — Section Navigation" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+<a href="#a-lesson-context-why-the-bill-of-entry-is-the-legal-centre-of-gravity-of-a-clearance">A. Lesson context</a>
+<a href="#b-legislative-and-regulatory-framework-the-law-that-governs-declaration-and-documentation">B. Legislative and regulatory framework</a>
+<a href="#c-detailed-conceptual-explanation-the-anatomy-of-an-entry-document-by-document">C. Detailed conceptual explanation</a>
+<a href="#d-procedural-walkthrough-lodging-assessing-and-releasing-a-bill-of-entry-in-asycuda-world">D. Procedural walkthrough</a>
+<a href="#e-worked-computations-how-the-declared-documents-drive-the-amount-payable">E. Worked computations</a>
+<a href="#f-real-world-applicability-documentation-across-the-four-taxpayer-groups">F. Real-world applicability</a>
+<a href="#g-case-law-integration-how-the-courts-treat-the-declaration-and-its-documents">G. Case law integration</a>
+<a href="#h-common-pitfalls-where-documentation-goes-wrong">H. Common pitfalls</a>
+<a href="#i-knowledge-check">I. Practice Questions</a>
+<a href="#j-key-takeaways">J. Key takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">Nothing moves into the economy until it has been declared on paper.</p></div>
+</summary>
+<div class="section-content">
+<p>Every consignment that crosses Zimbabwe's frontier must, before it can lawfully move into the economy, be <strong>declared</strong> to the <span class="def-ref">Zimbabwe Revenue Authority</span> (ZIMRA) on a <span class="def-ref">prescribed</span> <strong>bill of entry</strong>, supported by a defined set of commercial and transport documents, and either pay or secure the duty that attaches. This lesson teaches that act of declaration — the <strong>documentation</strong> of a clearance — from first principles. Having mastered <strong>Customs Registration and Licensing</strong> in the previous module, where we established <em>who</em> may lawfully import, clear for gain, warehouse, manufacture and communicate with ZIMRA's electronic system, we now turn to <em>how</em> those registered persons actually present a consignment for clearance: the forms they lodge, the <span class="tt-key">supporting documents</span> they attach, the declarations they subscribe to, and the legal consequences of getting any of it wrong.</p>
+<p>The governing statute is the <strong>Customs and Excise Act [Chapter 23:02]</strong> (the principal source for this lesson), read with the <strong>Customs and Excise (General) Regulations, 2001 (SI 154 of 2001, as amended)</strong> (the project copy is a later consolidation; the title is unchanged), which prescribe the forms, fees and documentary particulars, and cross-referenced into the <strong>Value Added Tax Act [Chapter 23:12]</strong> for VAT on importation. The Act defines a <strong>bill of entry</strong> as "a prescribed form on which an entry is made", and defines <strong>entry</strong> itself as the presentation of a correctly completed and signed declaration on a bill of entry — and, where direct trader input facilities exist, the recording of the required information on the Customs computer system — <strong>together with</strong> the bills of lading, invoices, price lists and other documents showing the purchase value of the <span class="def-ref">goods</span> plus freight, <span class="def-ref">insurance</span> and other charges. The load-bearing idea, fixed by that definition, is that <strong>an entry is never a single piece of paper: it is a declaration plus its supporting documentary universe.</strong> Documentation is therefore not clerical housekeeping; it is the legal substance of the clearance.</p>
+<p>The architecture runs in three stages. First comes <strong>reporting on arrival</strong>: before any importer can enter goods, the carrier must account for them to ZIMRA — train manifests under <strong><span class="leg-ref" data-act="CUST">Section 24</span></strong>, postal manifests under <strong><span class="leg-ref" data-act="CUST">Section 25</span></strong>, road manifests transmitted at least <strong>three hours before arrival</strong> under <strong><span class="leg-ref" data-act="CUST">Section 26</span></strong>, persons reporting goods in their possession under <strong><span class="leg-ref" data-act="CUST">Section 27</span></strong>, aircraft under <strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>, ships under <strong><span class="leg-ref" data-act="CUST">Section 29</span></strong>, pipelines under <strong><span class="leg-ref" data-act="CUST">Section 31</span></strong>. Second comes <strong>entry</strong> by the importer: <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> forbids any importation without entry and payment or securing of duty; <strong><span class="leg-ref" data-act="CUST">Section 39</span></strong> fixes the time for entry (at importation, or within <strong>ten days</strong> for goods removed to an appointed inland place) and the harsh default — uncustomed goods go to a <strong>State warehouse</strong> and, if not entered within <strong>sixty days</strong>, may be sold by public auction; <strong><span class="leg-ref" data-act="CUST">Section 40</span></strong> sets out the mechanics of an import entry (deliver the <strong>bill of entry — Form 21</strong>, subscribe a declaration of correctness and of any relationship to the <span class="def-ref">supplier</span>, <strong>pay duty on the date of entry or within seven days</strong>, and produce every supporting document); and <strong><span class="leg-ref" data-act="CUST">Section 44</span></strong> declares an entry <strong>invalid</strong> unless its particulars correspond with the carrier's report, the goods are properly described, the <strong>value for duty purposes (VDP)</strong>, the <strong>free on board (FOB)</strong> value and the <strong>cost-insurance-freight (CIF)</strong> value are all declared, and the supporting <span class="def-ref">invoice</span> and freight/insurance documents are produced. Third comes <strong><span class="def-ref">assessment</span>, payment and release</strong>, after the <strong>ASYCUDA World</strong> system applies risk targeting and routes the declaration to a <strong>Green, Yellow or Red</strong> lane.</p>
+<p>Two recurring documentary instruments deserve emphasis up front. The <strong>declarations and certificates under <span class="leg-ref" data-act="CUST">Section 42</span></strong> — a <span class="tt-key">declaration of value</span> by the importer, a declaration of particulars relating to value for duty purposes, and a <strong>certificate of origin</strong> from the supplier or manufacturer — are how ZIMRA tests the two figures that drive the whole duty cascade: <strong>how much</strong> the goods are worth (valuation) and <strong>where they come from</strong> (origin and preference). And the <strong><span class="tt-key">amend</span>ment and correction regime</strong> — the <strong><span class="leg-ref" data-act="CUST">Section 40(1a)</span></strong> release-on-deposit where a document is incomplete, the duty under <strong><span class="leg-ref" data-act="CUST">Section 44(4)</span></strong> to <em>forthwith</em> report and correct any untrue particular, the query/amendment <strong>Form 45</strong>, the correction <strong>Form 46</strong>, and the <strong><span class="leg-ref" data-act="CUST">Section 231</span></strong> accounting fee for correcting an accepted bill of entry — is the safety valve that keeps an honest but mistaken declaration from becoming a false-entry offence.</p>
+<p>A point of <span class="def-ref">currency</span> and accuracy: the current <strong>Customs and Excise (General) Regulations, 2001 (SI 154 of 2001, as amended)</strong> prescribe a <strong>single universal bill of entry, Form 21</strong>, used for imports, warehousing, removal in bond and exports alike, with the <em>purpose</em> of the declaration carried by its <strong><span class="tt-key">Customs Procedure Code</span> (CPC)</strong> rather than by a separate form number. Older training materials and the legacy ASYCUDA vocabulary speak of distinct "Form 22" (export) and "Form 23" bills of entry; those numbers are <strong>not</strong> in the current First Schedule, and this lesson grounds itself on the prescribed Form 21 while noting the legacy usage. Travellers and small non-merchandise consignments are handled differently — by <strong>Form 49</strong> (the receipt for which a bill of entry is not required) and the <strong><span class="leg-ref" data-act="CUST">Section 40(2)</span></strong> dispensation — and are taught here in outline and in full in the Travellers and Returning Residents module.</p>
+<p>Because documentation is the operational heart of customs, this lesson links forward continuously: the <strong>bill of entry</strong> lodged here is classified in the <strong>Tariff Classification</strong> module, valued in the <strong>Customs Valuation</strong> module, tested for preference in the <strong>Rules of Origin</strong> module, and computed in the <strong>Duty Computation</strong> module; its electronic life is the subject of the <strong>ASYCUDA World</strong> module; and a defective declaration is the seed of the <strong>Offences</strong>, <strong>Post-Clearance Audit</strong> and <strong>Appeals</strong> modules. We begin, as always, from first principles.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-why-the-bill-of-entry-is-the-legal-centre-of-gravity-of-a-clearance">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context: why the bill of entry is the legal centre of gravity of a clearance</h2><p class="lesson-section-desc">A clearance is a declaration, and a declaration is a legal act with consequences.</p></div>
+</summary>
+<div class="section-content">
+<h4>First principles — a clearance is a declaration, and a declaration is a legal act</h4>
+<p>Customs administration cannot physically inspect every box that crosses the border; it would strangle <span class="def-ref">trade</span>. Instead it runs on a bargain: the trader makes a <strong>formal, signed declaration</strong> of what the <span class="def-ref">goods</span> are, what they are worth, where they come from and what is to be done with them, and the State accepts that declaration <em>provisionally</em> — assessing duty on its face and releasing the goods — while reserving the right to <strong>verify</strong> it at the border or for years afterward by audit. The <strong>bill of entry</strong> is the document that carries that declaration. When an importer or <span class="def-ref">clearing agent</span> lodges a bill of entry, they are not filling in a form; they are making a <strong>solemn legal statement</strong> on which a tax <span class="def-ref">assessment</span> is raised and on the strength of which goods worth real <span class="def-ref">money</span> are released. That is why the Act surrounds the bill of entry with a declaration of correctness (<strong><span class="leg-ref" data-act="CUST">Section 40(1)(b)</span></strong>), a duty to correct (<strong><span class="leg-ref" data-act="CUST">Section 44(4)</span></strong>), and a battery of offences for falsity (<strong><span class="leg-ref" data-act="CUST">Sections 174 and 175</span></strong>). Understanding documentation means understanding that <strong>the paper is the <span class="tt-key">legal event</span>.</strong></p>
+<h4>Defining the core terms before we use them</h4>
+<ul>
+<li><strong>Bill of entry</strong> — defined in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> of the Act as "a <span class="def-ref">prescribed</span> form on which an entry is made". In the current General Regulations this is <strong>Form 21</strong>. It is the formal customs declaration of a consignment.</li>
+<li><strong>Entry</strong> — defined in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> as the presentation of a correctly completed and signed declaration on a bill of entry in writing (and, where direct trader input exists, the recording of the required information on the Customs computer system), <strong>together with</strong> the bills of lading, invoices, price lists and other documents showing purchase value plus freight, <span class="def-ref">insurance</span> and other charges. <em>Entry = declaration + supporting documents.</em></li>
+<li><strong>Importer</strong> — defined in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> to include any owner of, or <span class="def-ref">person</span> possessed of or beneficially interested in, goods at any time <strong>before</strong> entry has been made and the requirements of the Act fulfilled. The definition is deliberately wide so that responsibility cannot be dodged.</li>
+<li><strong>Direct Trader Input (DTI)</strong> — the facility by which a registered user lodges the bill of entry electronically on ZIMRA's computer system (today <strong>ASYCUDA World</strong>) rather than over the counter. Referenced throughout <strong><span class="leg-ref" data-act="CUST">Section 40</span></strong> and the General Regulations.</li>
+<li><strong>Customs Procedure Code (CPC)</strong> — the coded statement on the bill of entry of the <em>purpose</em> of the declaration (home consumption, warehousing, removal in bond, transit, temporary import, re-export, rebate, drawback). The CPC drives the duty treatment and the obligations that follow. We met the CPC in the Registration module and use it constantly here.</li>
+<li><strong>FOB (Free On Board)</strong>, <strong>CIF (Cost, Insurance, Freight)</strong> and <strong>VDP (Value for Duty Purposes / Customs Value)</strong> — the value building blocks the bill of entry must declare. They are defined in section B and computed in section E.</li>
+</ul>
+<h4>Where documentation sits in the customs chain, and why it sits here</h4>
+<p>Documentation is the <strong>second substantive module</strong> of the customs course, and deliberately so. Registration told us <em>who</em> may act. Documentation tells us <em>how</em> they act on a specific consignment. Everything downstream is an elaboration of a box on the bill of entry: the <strong>tariff heading</strong> box is the Classification module; the <strong>customs value</strong> box is the Valuation module; the <strong>country of origin</strong> and <strong>preference</strong> boxes are the Origin module; the <strong>duty, surtax, excise and VAT</strong> boxes are the Duty Computation module; the <strong>CPC</strong> box is the gateway to Warehousing, Transit, Rebates and Drawback. A student who truly understands the bill of entry already holds the skeleton of the entire chapter.</p>
+<h4>Where ZIMRA enforcement interest is highest</h4>
+<p>ZIMRA concentrates enforcement on documentation because it is where revenue leaks cheapest and fastest. The recurring themes are: <strong><span class="tt-key">under-declaration</span> of value</strong> (understating the <span class="def-ref">invoice</span> price, or omitting freight and insurance so that CIF is understated); <strong>mis-description and mis-classification</strong> (declaring goods under a heading that bears a lower rate); <strong>false origin claims</strong> (claiming SADC or COMESA preference without a valid certificate of origin); <strong>fragmentation</strong> of one consignment into several low-value entries to slip under thresholds; <strong>missing or mismatched supporting documents</strong> (an invoice that does not match the manifest, no freight or insurance evidence); <strong>wrong CPCs</strong> (entering for home consumption goods that should have been warehoused, or vice versa); and <strong>failure to lodge timely amendments</strong> when an invoice is later corrected. Each of these is, at root, a documentation failure, and each is traced in section H.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework-the-law-that-governs-declaration-and-documentation">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and regulatory framework: the law that governs declaration and documentation</h2><p class="lesson-section-desc">The Act as the spine, with the regulations filling in the form.</p></div>
+</summary>
+<div class="section-content">
+<h4>The Customs and Excise Act [Chapter 23:02] — the spine</h4>
+<p>The Act governs documentation in <strong>Part III (importation and entry, sections 14 to 49C) and Part V (exportation, sections 54 to 61)</strong>, supported by the definitions in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> and the offence and fee provisions later in the Act. The provisions that matter, in operational order:</p>
+<p><strong>Reporting on arrival (the carrier's documentary duty, <span class="leg-ref" data-act="CUST">Sections 24 to 32</span>).</strong> Before an importer can enter goods, the <strong>carrier</strong> must account for them so that the importer's entry can be checked against an independent record:</p>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 24</span> — train manifests.</strong> On arrival of a train carrying uncustomed goods, the responsible <span class="def-ref">person</span> must submit a <strong>train manifest</strong> detailing the goods in each container, plus copies of all invoices, waybills or other documents relating to the goods. Contravention is an offence.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 25</span> — postal goods.</strong> The Postmaster-General must report, by manifest or other approved manner, all goods or parcels arriving by post and produce them to an officer for examination.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 26</span> — road vehicles.</strong> The person in charge of an <strong>omnibus</strong> (net mass exceeding 2 300 kg with seating for eight or more) or a <strong>goods vehicle</strong> must transmit to ZIMRA at the destined port of entry <strong>manifests of passengers, crew and goods at least three hours before arrival</strong> (or such shorter time as the <span class="def-ref">Commissioner</span> allows), and on arrival proceed immediately to the customs house and make a full report before unloading.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 27</span> — persons in possession of goods.</strong> Any person arriving in Zimbabwe must proceed directly to the customs house or post and, if called upon, unreservedly declare all goods in their possession (the duty to declare; the deemed declaration by route choice is in regulation 16, proviso, and regulation 17(2)).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 28</span> — aircraft</strong> and <strong><span class="leg-ref" data-act="CUST">Section 29</span> — ships</strong> require the pilot or master to report the aircraft or ship and its cargo.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 30</span> — dispensation.</strong> The Commissioner may dispense with report or production of documents in <span class="def-ref">prescribed</span> circumstances.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 31</span> — pipelines</strong> and <strong><span class="leg-ref" data-act="CUST">Section 32</span> — amendment of a report</strong> complete the scheme.</li>
+</ul>
+<p>The manifest matters to documentation because <strong><span class="leg-ref" data-act="CUST">Section 44(1)(a)</span></strong> makes an entry invalid unless its particulars <strong>correspond</strong> with the goods as reported under <span class="leg-ref" data-act="CUST">Sections 24, 26, 28, 29 or 31</span>. The carrier's report and the importer's entry must reconcile.</p>
+<p><strong>The prohibition and the time for entry (<span class="leg-ref" data-act="CUST">Sections 37 to 39</span>).</strong></p>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> fixes the <strong>time of importation</strong> (and, for postal goods, deems it the time the goods arrive at the post office where duty is assessed).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 38</span> — no importation without entry.</strong> No goods may be imported without entry being made <strong>and</strong> the duty being paid or secured. Uncustomed goods may not be removed from a customs area, transit shed, ship, aircraft, vehicle or pipeline without an officer's <strong>written <span class="def-ref">authority</span></strong>. Critically, <strong>"duty" here includes the import tax payable under the VAT Act [Chapter 23:12]</strong> — so VAT on importation is part of what must be paid or secured before release.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 39</span> — entry to be made.</strong> Every importer must enter goods <strong>at the time of importation</strong>, or, for goods removed to a place appointed under <span class="leg-ref" data-act="CUST">Sections 18 or 19</span>, <strong>within ten days</strong> of importation, subject to the Commissioner's power to extend. In default, the proper officer removes the goods to a <strong>State warehouse</strong>; if entry is not made <strong>within sixty days</strong> together with payment of duty and charges, the Commissioner may sell the goods by <strong>public auction</strong> (on at least a month's notice in the Gazette), applying the proceeds first to duty and <span class="def-ref">sale</span> expenses, then to carrier charges, then to warehouse rent, with any balance paid to the importer.</li>
+</ul>
+<p><strong>The mechanics of an import entry (<span class="leg-ref" data-act="CUST">Section 40</span>).</strong> The person making entry of imported goods must:</p>
+<ul>
+<li><strong>(a)</strong> deliver to the proper officer a <strong>bill of entry</strong> (with the prescribed copies) setting out the full particulars required by the form, and, where DTI facilities exist, <strong>record the required information on the Customs computer system</strong>;</li>
+<li><strong>(b)</strong> make and subscribe a <strong>declaration</strong> in the prescribed form as to (i) the correctness of the particulars and (ii) whether the importer is <strong>related to the <span class="def-ref">supplier</span></strong> within the meaning of <strong><span class="leg-ref" data-act="CUST">Section 104(3)</span></strong> (because relationship can affect the acceptability of the transaction value — see the Valuation module);</li>
+<li><strong>(c)</strong> unless the goods are entered to be warehoused or removed in bond, <strong>pay the duty on the date of entry or, on prescribed conditions, no later than seven days from the date of entry</strong> (this seven-day facility was substituted by <strong>Act 3 of 2009</strong>, easing the older pay-on-the-spot rule);</li>
+<li><strong>(d)</strong> <strong>produce all bills of lading, invoices or other documents</strong> relating to the goods or their value, including the <span class="leg-ref" data-act="CUST">Section 42</span> declarations and certificates, and answer all questions;</li>
+<li><strong>(e)</strong> if required, produce a <strong>true copy of any <span class="def-ref">invoice</span></strong> for retention by the officer; and</li>
+<li><strong>(f)</strong> for <strong>motor vehicles</strong>, pay the prescribed registration fee (linking to <span class="leg-ref" data-act="CUST">Sections 49A to 49C</span> met in the Registration module).</li>
+</ul>
+<p><strong><span class="leg-ref" data-act="CUST">Sections 40(1a) and 40(1b)</span></strong> are the documentary safety valve: if a bill of entry or document is <strong>incomplete or incorrect</strong> as to nature, quantity, value or origin, the officer may <strong>release the goods against a deposit</strong> as security for production of a complete or corrected document <strong>within three months</strong>; if the corrected document is not produced, the deposit is <strong>forfeited</strong> unless the Commissioner directs otherwise. <strong><span class="leg-ref" data-act="CUST">Section 40(2)</span></strong> allows the bill of entry to be <strong>dispensed with</strong> for temporary imports, passenger baggage that is not merchandise, non-merchandise goods, and merchandise valued at not more than a <span class="def-ref">prescribed amount</span> — the statutory root of the Form 49 and simplified-entry routes.</p>
+<p><strong>Examination, declarations and "entry after sight" (<span class="leg-ref" data-act="CUST">Sections 41 to 43</span>).</strong></p>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 41</span> — embargo and examination.</strong> For the purpose of entry, the importer must, at their own risk and expense and in the presence of an officer, unload, open, unpack, repack and close up containers for examination; embargoed goods may not be moved or have seals broken without permission.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 42</span> — declarations and certificates.</strong> To ascertain <strong>value and origin</strong>, the Commissioner may require the importer to produce <strong>(a)</strong> a declaration of value by the importer, <strong>(b)</strong> a declaration of particulars relating to the value of the goods for duty purposes, and <strong>(c)</strong> a <strong>certificate of origin</strong> completed by the supplier or manufacturer. These are the documentary engines of valuation and preference.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 43</span> — entry after sight.</strong> If an importer declares they cannot make entry for want of full information, the officer may have the goods brought to a place for examination so the importer can inspect them and then enter them within <strong>ten days</strong>.</li>
+</ul>
+<p><strong>Validity of the entry (<span class="leg-ref" data-act="CUST">Section 44</span>) — the heart of documentation law.</strong> No entry under <span class="leg-ref" data-act="CUST">Section 40</span> is valid unless:</p>
+<ul>
+<li><strong>(a)</strong> the particulars <strong>correspond</strong> with the goods as reported (the manifest) and with any authorising certificate;</li>
+<li><strong>(b)</strong> the goods are <strong>properly described</strong> by denomination, characters, circumstances and <strong>origin</strong>;</li>
+<li><strong>(c)</strong> the <strong>value for duty purposes</strong> under Part X is declared;</li>
+<li><strong>(d)</strong> the <strong>FOB value</strong> is declared;</li>
+<li><strong>(e)</strong> the <strong>CIF value</strong> is declared; and</li>
+<li><strong>(f)</strong> the supporting documents are produced — <strong>(i)</strong> a sufficient invoice, <strong>(ii)</strong> freight and <span class="def-ref">insurance</span> documents, <strong>(iii)</strong> the <span class="leg-ref" data-act="CUST">Section 42</span> declarations and certificate, and <strong>(iv)</strong> any other required document.</li>
+</ul>
+<p>A proviso lets the officer take a <strong>deposit in lieu</strong> of a missing document, and dispense with an invoice for non-merchandise goods. Goods taken on an <strong>invalid</strong> entry are deemed landed without entry — an <strong>offence</strong>; delivering or tampering with goods before authority is an offence punishable by a fine up to <strong>level twelve or three times the duty-paid value, or up to five years' imprisonment</strong> (<strong><span class="leg-ref" data-act="CUST">Section 44(3a)</span></strong>). And <strong><span class="leg-ref" data-act="CUST">Section 44(4)</span></strong> imposes the <strong>continuing duty</strong>: if any particular or <span class="def-ref">amount</span> on a supporting document is not true and correct — because of a <span class="def-ref">credit</span>, debit or any change — the importer must <strong>forthwith report</strong> the matter and produce an amended document.</p>
+<p><strong>Postal and air-freight entry (<span class="leg-ref" data-act="CUST">Sections 45 and 46</span>).</strong> For <strong>postal</strong> imports, the <strong>form or label</strong> affixed to the parcel, with its statement of value, nature, quantity and origin, <strong>takes the place of</strong> the bill of entry and the importer's declaration — though the officer may still call for a full <span class="leg-ref" data-act="CUST">Section 40</span> entry, and goods for warehousing, removal in bond, rebate, or under a tariff condition <strong>must</strong> be entered on a full bill of entry. Mis-declaration on the label exposes the importer to forfeiture and the same penalties as a false <span class="leg-ref" data-act="CUST">Section 40</span> entry. <strong><span class="leg-ref" data-act="CUST">Section 46</span></strong> applies the postal scheme <em>mutatis mutandis</em> to goods imported as <strong>freight in aircraft</strong>, where the Commissioner licenses the carrier under bond.</p>
+<p><strong>Exportation (<span class="leg-ref" data-act="CUST">Section 54</span>).</strong> Every exporter must, <strong>before exportation</strong>, deliver a <strong>bill of entry</strong> or other prescribed documents showing full details and destination, and (where DTI exists) record the information on the system; a <strong>separate bill of entry per consignment</strong> is required; in default the goods may go to a State warehouse and ultimately be sold. The export declaration is the documentary basis for export controls, drawback claims and the VAT zero-rating of exports (a domestic-VAT matter handled in the VAT modules).</p>
+<p><strong>Excise documentation and correction fees (<span class="leg-ref" data-act="CUST">Sections 144 and 231</span>).</strong> <strong><span class="leg-ref" data-act="CUST">Section 144</span></strong> requires a person paying <strong>excise duty or surtax</strong> (other than surtax on cigarettes) to present a <strong>bill of entry</strong> in the prescribed form on payment. <strong><span class="leg-ref" data-act="CUST">Section 231</span></strong> empowers the Commissioner to charge a prescribed <strong>accounting fee</strong> for the <strong>correction of any bill of entry</strong> already accepted — the statutory hook for the amendment fees discussed in section D.</p>
+<h4>The Customs and Excise (General) Regulations, 2001 (SI 154 of 2001, as amended) — the forms and the fine print</h4>
+<p>The General Regulations turn the Act's principles into operating instructions:</p>
+<ul>
+<li><strong>Regulation 3 — prescribed forms.</strong> Any person transacting with ZIMRA must provide the relevant forms at their own expense, <strong>except</strong> forms numbered 31, 38, 47, 48, <strong>49</strong>, 50 and 51 (these ZIMRA-issued forms include the traveller's receipt). Only the Authority or the Government Printer may print <strong>Form 49</strong>. Importantly, <strong>goods entered on Form 49 or Form 50 are "deemed to have been entered by bill of entry"</strong> for the purposes of <span class="leg-ref" data-act="CUST">Section 231</span> — so even the simplified traveller routes are, in law, entries.</li>
+<li><strong>Regulation 4 and 5 — particulars and legibility.</strong> Every form must state all the specified particulars and the description, quantities and values of the goods, plus the particulars needed for reliable <strong><span class="def-ref">trade</span> statistics</strong>; forms must be completed indelibly and legibly, and an officer may refuse an illegible or improperly completed form.</li>
+<li><strong>Regulation 5A — pre-clearance.</strong> An importer or <span class="def-ref">agent</span> may lodge the <strong>pre-clearance documents</strong> with the Commissioner <strong>on or before</strong> the arrival of goods dispatched by rail, road or air — the regulatory basis for lodging a bill of entry in advance so that release is faster on arrival.</li>
+<li><strong>Regulation 18 — entry of goods on importation.</strong> This is the master regulation. For <strong>merchandise entered for consumption</strong> it requires the completion and submission of a <strong>bill of entry in Form 21</strong> (plus DTI registration where available), payment of any duty, and payment of the <strong>clearance fee</strong> prescribed in <span class="leg-ref" data-act="CUST">Section 175</span> of the regulations. It then sets out the documentary route for <strong>non-merchandise goods</strong> (<span class="leg-ref" data-act="CUST">Section 112</span> of the Act), <strong>rebate</strong> goods, <strong>warehousing or removal in bond</strong> (with security under <span class="leg-ref" data-act="CUST">Section 83</span>), <strong>removal in transit</strong> to COMESA member states (using <strong>Form 30A</strong>), <strong>travellers' samples, tourist effects and tourist vehicles</strong> imported temporarily under security, and the <strong>customs credit facility</strong> (regulation 27A, secured by a Credit Facility Bond in Form No. 142 under regulation 27A(2)(a)). Regulation <strong>18(2)</strong> provides a <strong>simplified entry</strong> for merchandise valued at <strong>not more than US$1 000</strong> — entry by submitting evidence of nature, quantity, origin, value, insurance and freight and paying the duty and clearance fee. Regulation <strong>18(3)</strong> imposes a <strong>surcharge</strong> under regulation 176 for late payment of duty. Regulation <strong>18(4)</strong> requires the bill of entry to be accompanied by the documents the officer requires, including a <strong>declaration of particulars relating to customs value</strong> and a <strong>certificate of origin</strong>. Regulation <strong>18(5)</strong> allows a <strong>monetary deposit</strong> pending production of a missing document. Regulation <strong>18(6)</strong> allows correction of an incorrect entry by <strong>Form 45 or Form 46</strong>, and <strong>18(7)</strong> makes the importer pay an <strong>accounting fee</strong> for an incorrect entry.</li>
+</ul>
+<h4>The prescribed forms (First Schedule to the General Regulations)</h4>
+<p>The First Schedule lists the documentary instruments. The ones a documentation student must know:</p>
+<ul>
+<li><strong>Form 21 — Bill of entry</strong> (the universal customs declaration: imports, warehousing, removal in bond, transit and exports, differentiated by CPC).</li>
+<li><strong>Form 21A — Customs delivery order</strong> (authorises release of goods from customs control).</li>
+<li><strong>Form 30A — Road Transit Customs Declaration</strong> (transit, and COMESA removals).</li>
+<li><strong>Form 31 — voucher for official correction</strong> of an entry for a petty consignment, baggage or postal parcel.</li>
+<li><strong>Form 45 — bill of entry query notification / request to amend.</strong></li>
+<li><strong>Form 46 — refund combined payment voucher and voucher for official correction</strong> of a bill of entry in Form 21.</li>
+<li><strong>Form 47 — Customs declaration</strong> and <strong>Form 48 — general registration certificate.</strong></li>
+<li><strong>Form 49 — receipt for which a bill of entry is not required</strong> (the traveller's clearance) and <strong>Form 49A — <span class="def-ref">assessment</span> notice</strong> of duty/tax on travellers' effects.</li>
+<li><strong>Form 50 — <span class="def-ref">return</span> of duty-free consignments</strong> for which a bill of entry is not required.</li>
+<li><strong>Form 52A / 53A / 54B — declarations of particulars relating to customs value</strong> (transaction value method; other methods; value ruling).</li>
+<li><strong>Forms 60, 61 and 65 — certificates of origin</strong> (for various trade-agreement contexts); <strong>Form 64 — application to be licensed as a <span class="def-ref">clearing agent</span></strong> (met in the Registration module).</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-the-anatomy-of-an-entry-document-by-document">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation: the anatomy of an entry, document by document</h2><p class="lesson-section-desc">The documentary universe of a clearance, dissected.</p></div>
+</summary>
+<div class="section-content">
+<p>We now dissect the documentary universe of a clearance. The organising idea, from the <span class="leg-ref" data-act="CUST">Section 2</span> definition of <strong>entry</strong>, is that a clearance has <strong>three documentary layers</strong>: the <strong>declaration</strong> (the bill of entry itself), the <strong>supporting commercial and transport documents</strong>, and the <strong>regulatory and value/origin documents</strong>. We take each layer in turn, then the four sub-concepts that hold them together: correspondence, the value figures, the CPC, and the declaration of correctness.</p>
+<h4>C.1 Layer one — the bill of entry (Form 21) itself</h4>
+<p>The <strong>bill of entry</strong> is the trader's formal declaration. On ASYCUDA World it is captured as the <strong>Single Administrative Document (SAD)</strong>, a structured electronic form whose numbered boxes capture: the <strong>declarant and importer</strong> (by Business Partner Number), the <strong>CPC</strong>, the <strong>country of origin</strong> and <strong>country of consignment</strong>, the <strong>tariff heading</strong> for each item, the <strong>statistical quantity and mass</strong>, the <strong><span class="def-ref">invoice</span> value, freight and <span class="def-ref">insurance</span></strong>, the <strong>customs value (VDP)</strong>, and the computed <strong>duty, surtax, excise and VAT</strong>. The bill of entry is thus a self-contained <span class="def-ref">assessment</span>: it states the facts, applies the law (classification and valuation), and produces a number — the <span class="def-ref">amount</span> payable to ZIMRA. Because <strong>Form 21</strong> serves every regime, the <strong>CPC</strong> is what tells ASYCUDA whether this is a home-consumption entry, a warehousing entry, a removal in bond, a transit, or an export. One form; many procedures; the code does the work.</p>
+<p>A crucial conceptual point flows from <strong><span class="leg-ref" data-act="CUST">Section 2</span>'s</strong> definition of entry as a declaration "in writing" that, where DTI exists, <strong>includes</strong> the electronic recording. The law treats the electronic SAD and the paper bill of entry as the <strong>same legal act</strong>. The registered user who keys the SAD is making the <span class="leg-ref" data-act="CUST">Section 40(1)(b)</span> declaration of correctness just as surely as a clerk signing a paper form, which is why the digital-signature rules met in the Registration module (<span class="leg-ref" data-act="CUST">Sections 98E and 98F</span>) matter: the electronic declaration is <strong>attributable</strong> to a licensed, accountable <span class="def-ref">person</span>.</p>
+<h4>C.2 Layer two — the supporting commercial and transport documents</h4>
+<p>The <span class="leg-ref" data-act="CUST">Section 2</span> definition expressly requires the bill of entry to be accompanied by "bills of lading, invoices, price lists and other documents showing the purchase value of the <span class="def-ref">goods</span> together with the freight, insurance and other charges". <span class="leg-ref" data-act="CUST">Section 40(1)(d)</span> repeats the duty to <strong>produce all bills of lading, invoices or other documents</strong>. The standard documentary set is:</p>
+<ul>
+<li><strong>Commercial invoice.</strong> The <span class="def-ref">supplier</span>'s invoice to the importer is the primary evidence of the <strong>transaction value</strong> — the price actually paid or payable — which is the starting point of valuation (the First Schedule / WTO Valuation Agreement, taught fully in the Valuation module). It must show the parties, the goods, the price, the <span class="def-ref">currency</span>, and the terms of delivery (the <strong>Incoterm</strong> — EXW, FOB, CIF, DAP, etc.), because the Incoterm tells the officer which costs are already in the price and which must be added to reach CIF.</li>
+<li><strong>Packing list.</strong> Itemises the contents, quantities, and packing of each package so that the description and quantity on the bill of entry can be verified and an examination targeted.</li>
+<li><strong>Bill of Lading (BL)</strong> for sea/inland-waterway carriage, or <strong>Air Waybill (AWB)</strong> for air carriage, or the <strong>road consignment note (CMR-type)</strong> / <strong>rail advice note</strong> for road and rail. These transport documents evidence the contract of carriage, the route, and the <strong>freight</strong> charge, and they tie the consignment to the carrier's <strong>manifest</strong> for the <span class="leg-ref" data-act="CUST">Section 44(1)(a)</span> correspondence test.</li>
+<li><strong>Freight and insurance documents.</strong> Separate evidence of the <strong>freight</strong> paid to bring the goods to the place of importation in Zimbabwe and the <strong>insurance</strong> premium, because <strong><span class="leg-ref" data-act="CUST">Section 44(1)(e)</span></strong> requires the <strong>CIF</strong> value to be declared and CIF = FOB + insurance + freight. Where freight or insurance is not separately evidenced, ZIMRA applies <span class="def-ref">prescribed</span> or estimated amounts — a frequent dispute.</li>
+</ul>
+<p>Because Zimbabwe is <strong>landlocked</strong>, "freight to the place of importation" is conceptually important. The imported FOB price is struck at the foreign port or factory; the <strong>freight</strong> that must be added runs all the way to the Zimbabwean place of importation (Beitbridge, Forbes, Chirundu, Plumtree, or the airports), including the ocean leg to Durban or Beira <strong>and</strong> the inland leg into Zimbabwe, plus loading, unloading, handling and storage charges incurred before arrival. The <span class="leg-ref" data-act="CUST">Section 2</span> definitions of <strong>freight</strong> and <strong>insurance</strong> make this explicit.</p>
+<h4>C.3 Layer three — the regulatory, value and origin documents</h4>
+<p>On top of the commercial set sit documents demanded by the law of the particular goods or the particular claim:</p>
+<ul>
+<li><strong>Declaration of particulars relating to customs value (Form 52A or 53A).</strong> Required under <strong><span class="leg-ref" data-act="CUST">Section 42(b)</span></strong> and regulation 18(4); it sets out, in structured form, how the declared customs value was built up (price, additions, deductions) so the officer can test it against the First Schedule.</li>
+<li><strong>Certificate of origin</strong> (Form 60/61/65, or the trade-agreement-specific certificate). Required under <strong><span class="leg-ref" data-act="CUST">Section 42(c)</span></strong> to establish <strong>origin</strong> and to support any <strong>preferential</strong> duty claim under SADC, COMESA or AfCFTA (Origin module). Without a valid certificate, the goods bear the <strong>general (MFN) rate</strong>; with one, they may bear a reduced or zero preferential rate.</li>
+<li><strong>Import permits, licences and conformity documents.</strong> Many goods are <strong>restricted</strong> (<span class="leg-ref" data-act="CUST">Section 48</span>) and need an import permit or licence from the responsible <span class="def-ref">authority</span>, or a <strong>Consignment-Based Conformity Assessment (CBCA)</strong> certificate under SI 124 of 2020 for goods within the standards regime, or a <strong>Postal/Phytosanitary/health</strong> certificate. The bill of entry must reference and attach these where the goods require them; <strong><span class="leg-ref" data-act="CUST">Section 44(1)(a)</span></strong> ties validity to "the certificate or other document by which the importation is authorized".</li>
+<li><strong>Rebate, drawback, warehousing and transit documents.</strong> Where the CPC claims a <strong>rebate</strong> (Second Schedule), the entry must cite the rebate item and meet its conditions; where it is a <strong>removal in bond</strong> or <strong>transit</strong>, security under <span class="leg-ref" data-act="CUST">Section 83</span> and a Form 30A may be required (Warehousing and Transit modules).</li>
+</ul>
+<h4>C.4 Sub-concept — correspondence (the entry must reconcile with the manifest)</h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 44(1)(a)</span></strong> is the integrity test of the whole system: the particulars on the bill of entry must <strong>correspond</strong> with the goods as <strong>reported by the carrier</strong> under <span class="leg-ref" data-act="CUST">Sections 24</span> (rail), 26 (road), 28 (air), 29 (sea) or 31 (pipeline). The manifest is an <strong>independent</strong> statement made by a different party (the carrier) before the importer enters the goods. If the importer's declared quantity, marks, numbers or description do not match the manifest, the entry is invalid and the mismatch flags risk. This is why documentation is not a private act between importer and form: it is <strong>cross-checked</strong> against the transport chain. Fragmentation fraud and manifest manipulation both attack this reconciliation, which is why ZIMRA's Risk Management targets manifest-versus-entry discrepancies.</p>
+<h4>C.5 Sub-concept — the three value figures the entry must carry</h4>
+<p>Every import bill of entry must declare <strong>three</strong> related but distinct values (<span class="leg-ref" data-act="CUST">Sections 44(1)(c), 44(1)(d) and 44(1)(e)</span>):</p>
+<ul>
+<li><strong>FOB (Free On Board) value</strong> — defined in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong>: for imported goods, the price to the importer including all costs of placing the goods on board the means of transport leaving the country of export, but <strong>excluding</strong> the subsequent costs of delivery to Zimbabwe. It is the "goods at the foreign door" price.</li>
+<li><strong>CIF (Cost, Insurance, Freight) value</strong> — FOB <strong>plus</strong> insurance <strong>plus</strong> freight to the Zimbabwean place of importation. It captures the full landed cost before duty.</li>
+<li><strong>VDP (Value for Duty Purposes / Customs Value)</strong> — the value, determined under <strong>Part X</strong> of the Act (the First Schedule / WTO Valuation Agreement), to which the <strong>tariff-line rate</strong> is applied. In the ordinary case VDP equals the CIF transaction value, but valuation adjustments (additions such as royalties and assists, or the rejection of an unacceptable transaction value) can move it.</li>
+</ul>
+<p>The bill of entry must show all three because they serve different consumers: <strong>FOB</strong> for <span class="def-ref">trade</span> statistics and certain controls, <strong>CIF</strong> as the landed-cost reference, and <strong>VDP</strong> as the duty base. Confusing or conflating them is a classic documentation error.</p>
+<h4>C.6 Sub-concept — the CPC, the code that gives the entry its meaning</h4>
+<p>The <strong>Customs Procedure Code</strong> is the single most consequential field on the bill of entry after value and classification. It tells ASYCUDA the <strong>purpose</strong> of the declaration and therefore the <strong>duty treatment</strong> and the <strong>subsequent obligations</strong>. A home-consumption CPC assesses full duty and frees the goods absolutely. A warehousing CPC suspends duty and obliges the keeper to account for the goods. A removal-in-bond or transit CPC moves duty-unpaid goods under security. A temporary-import CPC suspends duty against a re-export undertaking. A rebate CPC applies a Second Schedule concession on conditions. A drawback CPC sets up a later refund on re-export. Because one Form 21 carries all of these, <strong>choosing the wrong CPC is a substantive error</strong>, not a typo: it can turn a duty-suspended movement into a dutiable importation, or strip a legitimate rebate. We <span class="def-ref">return</span> to CPC errors in section H.</p>
+<h4>C.7 Sub-concept — the declaration of correctness and the relationship disclosure</h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 40(1)(b)</span></strong> requires the declarant to <strong>make and subscribe</strong> a declaration that (i) the particulars are correct and (ii) whether the importer is <strong>related to the supplier</strong> within <span class="leg-ref" data-act="CUST">Section 104(3)</span>. The first limb is the legal foundation for the false-entry offences; the second limb feeds valuation, because a price between <strong>related parties</strong> may not be acceptable as the transaction value unless the relationship did not influence it (Valuation module). The declaration converts the bill of entry from data into a <strong>sworn-equivalent statement</strong>, and it is why an honest mistake must be <strong>corrected</strong> under <span class="leg-ref" data-act="CUST">Section 44(4)</span> rather than left to be discovered.</p>
+</div>
+</details><details class="lesson-details" id="d-procedural-walkthrough-lodging-assessing-and-releasing-a-bill-of-entry-in-asycuda-world">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Procedural walkthrough: lodging, assessing and releasing a bill of entry in ASYCUDA World</h2><p class="lesson-section-desc">A standard road import through Beitbridge, lodged, assessed and released.</p></div>
+</summary>
+<div class="section-content">
+<p>This section traces a standard <strong>road import for home consumption</strong> through Beitbridge, end to end. Variations by mode (air, post, rail) and by procedure (warehousing, transit, export) are noted at each step.</p>
+<p><strong>Step 1 — Pre-arrival reporting and pre-clearance.</strong> The carrier transmits the <strong>road manifest at least three hours before arrival</strong> under <span class="leg-ref" data-act="CUST">Section 26</span>. The importer's <span class="def-ref">clearing agent</span> may <strong>pre-clear</strong> under regulation 5A by lodging the bill of entry and supporting documents on ASYCUDA World <strong>before</strong> the truck reaches the border, so that <span class="def-ref">assessment</span> is ready on arrival. (For rail, the <span class="leg-ref" data-act="CUST">Section 24</span> train manifest and the First Schedule pre-clearance set — rail advice note, invoices, permits, bill of lading, delivery release order, Form 21, <span class="def-ref">insurance</span> certificate, value declaration — are lodged; for air, the AWB-based set under the air pre-clearance list.)</p>
+<p><strong>Step 2 — Assemble the documentary set.</strong> The <span class="def-ref">agent</span> gathers the <strong>commercial <span class="def-ref">invoice</span>, packing list, transport document (BL/AWB/road consignment note), freight and insurance evidence, certificate of origin</strong> (if preference is claimed), <strong>import permit / CBCA certificate</strong> (if the <span class="def-ref">goods</span> are restricted or within the standards regime), and the <strong>declaration of particulars relating to customs value (Form 52A or 53A)</strong>. Missing documents are flagged now, because <span class="leg-ref" data-act="CUST">Section 40(1a)</span> and regulation 18(5) deposits cost <span class="def-ref">money</span> and time.</p>
+<p><strong>Step 3 — Capture the SAD (Form 21) on ASYCUDA World.</strong> Using <strong>Direct Trader Input</strong>, the registered user keys: importer BPN; declarant; <strong>CPC</strong> for home consumption; tariff heading per item (classification); <strong>country of origin</strong> and consignment; <strong>invoice value, freight, insurance</strong>; computed <strong>customs value (VDP)</strong>; and the system computes <strong>duty, surtax, excise and VAT</strong>. The user attaches the scanned supporting documents. The act of submission is the <strong><span class="leg-ref" data-act="CUST">Section 40(1)(b)</span> declaration of correctness</strong>, attributed to the user by digital signature (<span class="leg-ref" data-act="CUST">Sections 98E and 98F</span>).</p>
+<p><strong>Step 4 — Validation and registration.</strong> ASYCUDA validates the SAD (consistency checks, mandatory fields, correspondence with the manifest). On acceptance it <strong>registers</strong> the declaration with a unique reference and the entry acquires legal status as an <strong>entry</strong> under <span class="leg-ref" data-act="CUST">Section 2</span>.</p>
+<p><strong>Step 5 — Risk targeting: Green, Yellow or Red.</strong> The system applies risk rules and routes the declaration to a <strong>lane</strong>:</p>
+<ul>
+<li><strong>Green</strong> — released without intervention (the AEO and low-risk ideal of the Registration and Risk modules);</li>
+<li><strong>Yellow</strong> — <strong>documentary check</strong>: an officer scrutinises the bill of entry and the attached invoice, transport, value and origin documents;</li>
+<li><strong>Red</strong> — <strong>physical examination</strong>: the goods are examined under <span class="leg-ref" data-act="CUST">Section 41</span>, the importer bearing the unpacking/repacking cost.</li>
+</ul>
+<p><strong>Step 6 — Officer verification and queries.</strong> On Yellow or Red, the officer tests <strong>correspondence</strong> (entry versus manifest), <strong>classification</strong>, <strong>valuation</strong> (invoice, Form 52A, freight/insurance), and <strong>origin</strong> (certificate). If a document is missing or deficient, the officer may <strong>release against a deposit</strong> under section 44(1), proviso (i) (missing document), <span class="leg-ref" data-act="CUST">Section 40(1a)</span> (deficient document) or regulation 18(5), or raise a <strong>query</strong> on <strong>Form 45</strong> requiring amendment. If a particular is wrong, the agent must amend.</p>
+<p><strong>Step 7 — Assessment and payment.</strong> The duty, surtax, excise and <strong>VAT on importation</strong> are assessed on the bill of entry. The importer <strong>pays on the date of entry or within seven days</strong> under <span class="leg-ref" data-act="CUST">Section 40(1)(c)</span> (a warehousing or removal-in-bond CPC suspends payment), plus the <strong>clearance fee</strong> under <span class="leg-ref" data-act="CUST">Section 175</span> of the regulations. Late payment attracts the <strong>regulation 176 surcharge</strong> (regulation 18(3)).</p>
+<p><strong>Step 8 — Release.</strong> On payment (or securing) the system authorises release; a <strong>Customs delivery order (Form 21A)</strong> evidences that the goods may leave customs control, and the carrier obtains the officer's <strong>written <span class="def-ref">authority</span></strong> required by <span class="leg-ref" data-act="CUST">Section 38</span> to remove the goods.</p>
+<p><strong>Step 9 — Post-clearance obligations.</strong> The importer must <strong>keep the bill of entry and all supporting documents for six years</strong> (<span class="leg-ref" data-act="CUST">Section 223</span>, met in the Registration module), remains under the <strong>continuing duty to correct</strong> under <span class="leg-ref" data-act="CUST">Section 44(4)</span>, and is exposed to <strong>post-clearance audit</strong> (<span class="leg-ref" data-act="CUST">Section 223A</span>) for the verification window. If an invoice is later credited or corrected, an amendment must be lodged.</p>
+<p><strong>Variations.</strong>
+- <strong>Postal import (<span class="leg-ref" data-act="CUST">Section 45</span>):</strong> the <strong>label/form</strong> on the parcel substitutes for the bill of entry; the officer may demand a full Form 21; warehousing/RIB/rebate/condition goods still need a full entry. Assessment is on <strong>Form 49A</strong> for travellers'/non-merchandise routes.
+- <strong>Air freight (<span class="leg-ref" data-act="CUST">Section 46</span>):</strong> the <span class="leg-ref" data-act="CUST">Section 45</span> scheme applies under a licensed, bonded carrier; the AWB drives the documentary set.
+- <strong>Traveller (<span class="leg-ref" data-act="CUST">Section 40(2)</span>, Form 49):</strong> for non-merchandise accompanied baggage, the bill of entry is dispensed with and a <strong>Form 49 receipt</strong> issued (deemed an entry by regulation 3(5)).
+- <strong>Export (<span class="leg-ref" data-act="CUST">Section 54</span>):</strong> a <strong>Form 21 export entry</strong> is lodged before exportation, one per consignment, supporting export controls, drawback and VAT zero-rating.
+- <strong>Warehousing / removal in bond / transit:</strong> the CPC suspends duty; <strong>security under <span class="leg-ref" data-act="CUST">Section 83</span></strong> and, for transit, <strong>Form 30A</strong> are required.</p>
+</div>
+</details><details class="lesson-details" id="e-worked-computations-how-the-declared-documents-drive-the-amount-payable">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Worked computations: how the declared documents drive the amount payable</h2><p class="lesson-section-desc">How the declared figures convert into the duty actually assessed.</p></div>
+</summary>
+<div class="section-content">
+<p>Documentation is where the value figures are <strong>declared</strong>; this section shows how those declared figures convert into <span class="def-ref">money</span>, and — crucially for a documentation lesson — how a documentary slip (an omitted freight figure, a wrong Incoterm) changes the <span class="def-ref">assessment</span>. We follow the <strong>fixed customs computation cascade</strong>.</p>
+<blockquote>
+<p><strong>Rate and exchange-rate caveat.</strong> The specific <strong>tariff-line rate, surtax and excise</strong> below are <strong>illustrative</strong> and flagged for verification, because the <strong>Tariff Notice (SI 203 of 2022 Tariff Handbook)</strong> was not extracted for this lesson. The <strong>VAT on importation rate of 15.5%</strong> applies from <strong>1 January 2026</strong> under <span class="leg-ref" data-act="VAT">Section 6(1)(b)</span> read with <span class="leg-ref" data-act="VAT">Section 12A</span> of the VAT Act [Chapter 23:12]. The exchange rate is the <strong>ZIMRA Rate of Exchange for Customs Purposes</strong> for the relevant fortnight; an illustrative rate is used and flagged. Confirm all rates and the exchange rate against the source for the period before relying on the figures.</p>
+</blockquote>
+<h4>E.1 Worked example — a road import of cooking utensils through Beitbridge</h4>
+<p><strong>Facts.</strong> A Harare retailer imports a consignment of stainless-steel cooking utensils from a <span class="def-ref">supplier</span> in South Africa. The <strong>commercial <span class="def-ref">invoice</span></strong> shows <strong>FOB Johannesburg ZAR 90 000</strong>. The <strong>road freight</strong> to Beitbridge/Harare is <strong>ZAR 9 000</strong> and <strong><span class="def-ref">insurance</span></strong> is <strong>ZAR 1 000</strong>, separately evidenced. Assume the ZIMRA customs rate of exchange for the period is <strong>USD 1 = ZAR 18.0</strong> (illustrative). The <span class="def-ref">goods</span> are <strong>non-preferential</strong> (declared origin South Africa but no valid SADC certificate of origin lodged, so the general rate applies).</p>
+<pre><code>Step 1 FOB = ZAR 90,000 / 18.0 = USD 5,000.00
+Step 2 + Insurance = ZAR 1,000 / 18.0 = USD 55.56
+ + Freight = ZAR 9,000 / 18.0 = USD 500.00
+ = CIF = USD 5,000.00 + 55.56 + 500.00 = USD 5,555.56
+Step 3 First Schedule valuation adjustments: none = USD 5,555.56
+ =&gt; Customs Value (VDP) = USD 5,555.56
+Step 4 Customs duty = VDP x 40%
+ = 5,555.56 x 0.40 = USD 2,222.22
+Step 5 Surtax = VDP x 25%
+ = 5,555.56 x 0.25 = USD 1,388.89
+Step 6 Excise duty = none for this tariff line = USD 0.00
+Step 7 DPV (Duty Paid Value) = VDP + duty + surtax + excise
+ = 5,555.56 + 2,222.22 + 1,388.89 = USD 9,166.67
+Step 8 VAT on import = DPV x 15.5% (<span class="leg-ref" data-act="CUST">Section 6(1)(b)</span> VAT Act, from 1 Jan 2026)
+ = 9,166.67 x 0.155 = USD 1,420.83
+Step 9 Other levies = none = USD 0.00
+ TOTAL PAYABLE TO ZIMRA = duty + surtax + excise + import VAT
+ = 2,222.22 + 1,388.89 + 0 + 1,420.83 = USD 5,031.94
+</code></pre>
+<p>The documentation lesson is in the cascade: <strong>the freight and insurance figures the importer declared on the bill of entry entered the CIF, and therefore the VDP, and therefore every line below.</strong> Understate freight and you understate the duty base — which is exactly why <strong><span class="leg-ref" data-act="CUST">Section 44(1)(e)</span></strong> makes declaration of CIF a condition of a valid entry and why ZIMRA scrutinises freight/insurance evidence.</p>
+<h4>E.2 The cost of a documentary error — omitting freight</h4>
+<p>Suppose the same importer, carelessly, declares <strong>only the FOB</strong> on the invoice and omits the freight and insurance from the value (a common under-declaration). The VDP would be understated at <strong>USD 5,000.00</strong> instead of <strong>USD 5,555.56</strong>:</p>
+<pre><code>Wrong VDP = USD 5,000.00
+Duty (40%) = USD 2,000.00 (vs 2,222.22 correct)
+Surtax (25%) = USD 1,250.00 (vs 1,388.89 correct)
+DPV = USD 8,250.00
+VAT (15.5%) = USD 1,278.75 (vs 1,420.83 correct)
+TOTAL (wrong) = USD 4,528.75 (vs 5,031.94 correct)
+Under-declared duty/tax = USD 5,031.94 - 4,528.75 = USD 503.19
+</code></pre>
+<p>The <strong>USD 503.19 shortfall</strong> is recoverable on <strong>post-clearance audit</strong>, with the importer exposed to the <strong><span class="leg-ref" data-act="CUST">Section 44</span></strong> invalid-entry consequences and, if the omission is found to be deliberate, the <strong>false-entry penalties</strong> of <span class="leg-ref" data-act="CUST">Sections 174 and 175</span>. The honest cure is the <strong><span class="leg-ref" data-act="CUST">Section 44(4)</span></strong> duty to forthwith report and amend (Form 45/46), paying the correcting <strong>accounting fee</strong> under <span class="leg-ref" data-act="CUST">Section 231</span>.</p>
+<h4>E.3 The value of a documentary asset — a valid certificate of origin</h4>
+<p>Now contrast the <strong>preferential</strong> case. Suppose the same goods <strong>do</strong> qualify as <strong>SADC-originating</strong> and the importer lodges a <strong>valid certificate of origin (the <span class="leg-ref" data-act="CUST">Section 42(c)</span> document)</strong> so that a <strong>preferential duty rate of 0%</strong> applies (SADC, Origin module):</p>
+<pre><code> Non-preferential Preferential (valid CoO)
+Customs Value (VDP) USD 5,555.56 USD 5,555.56
+Customs duty 5,555.56 x 40% = 2,222.22 5,555.56 x 0% = 0.00
+Surtax 5,555.56 x 25% = 1,388.89 (per Tariff Notice)
+DPV 9,166.67 5,555.56 + surtax
+VAT on import (15.5%) 1,420.83 lower (smaller DPV)
+</code></pre>
+<p>Even setting surtax aside, the <strong>single document</strong> — a valid certificate of origin — removes <strong>USD 2,222.22</strong> of customs duty and reduces the VAT base. This is the quantitative reason <strong><span class="leg-ref" data-act="CUST">Section 42(c)</span></strong> and the certificate-of-origin requirement matter so much, and why false origin claims are an enforcement priority: a piece of paper is worth thousands of dollars of duty. The preferential surtax/VAT figures are left partly symbolic and flagged because the exact surtax treatment must be confirmed against the Tariff Notice for the period.</p>
+</div>
+</details><details class="lesson-details" id="f-real-world-applicability-documentation-across-the-four-taxpayer-groups">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Real-world applicability: documentation across the four taxpayer groups</h2><p class="lesson-section-desc">The documentary burden scales with the importer and the consignment.</p></div>
+</summary>
+<div class="section-content">
+<p>The documentary burden is not uniform; it scales with the nature of the importer and the consignment.</p>
+<p><strong><span class="def-ref">Individual</span> travellers.</strong> A returning resident or visitor crossing at Beitbridge with accompanied baggage that is <strong>not merchandise</strong> is dealt with under <strong><span class="leg-ref" data-act="CUST">Section 27</span></strong> (report on arrival) and <strong><span class="leg-ref" data-act="CUST">Section 40(2)</span></strong> (the bill of entry is dispensed with). Their "documentation" is the <strong>oral or red-channel declaration</strong>, the <strong>Form 49 receipt</strong> (which regulation 3(5) deems an entry), and, where duty is assessed, the <strong>Form 49A <span class="def-ref">assessment</span> notice</strong>. The Travellers' Rebate (Second Schedule) is applied here. The compliance lesson for travellers is simple but real: declare everything, keep the Form 49, and understand that a Form 49 is still a legal entry, so a false oral declaration is a false entry.</p>
+<p><strong>Small cross-border traders.</strong> The omalayitsha and informal importers bringing commercial quantities are squarely in the <strong>merchandise</strong> stream, but regulation <strong>18(2)</strong> offers a <strong>simplified entry for consignments of not more than US$1 000</strong> — entry by submitting evidence of nature, quantity, origin, value, freight and <span class="def-ref">insurance</span> and paying the duty and clearance fee, without the full Form 21 apparatus. This group's recurrent risk is <strong>fragmentation</strong> — splitting a single economic consignment into multiple sub-US$1 000 lots to stay in the simplified lane — which ZIMRA treats as an evasion device. Their documentary discipline is to keep genuine invoices and not to manipulate consignment size.</p>
+<p><strong>SMEs.</strong> A Bulawayo manufacturer importing inputs, or a Mutare retailer importing stock, files <strong>full Form 21 bills of entry</strong> through a <strong>licensed <span class="def-ref">clearing agent</span></strong> using DTI. Their documentary universe is the complete commercial set plus value declarations and, where they import from the region, certificates of origin to claim preference. The compliance challenge is <strong>consistency</strong>: invoices that match manifests, correct CPCs, timely amendments, and six-year record-keeping under <span class="leg-ref" data-act="CUST">Section 223</span>. SMEs are the group most exposed to <strong>post-clearance audit</strong> adjustments because they <span class="def-ref">trade</span> regularly but may lack a dedicated compliance function.</p>
+<p><strong>Large corporates.</strong> Mining houses, tobacco merchants, FMCG supermarket chains and multinational manufacturers clearing high volumes through Beitbridge, Plumtree, Forbes and the airports operate <strong>DTI in volume</strong>, often hold <strong>AEO status</strong> (<span class="leg-ref" data-act="CUST">Section 216B</span>) for lighter intervention, and use the <strong>customs <span class="def-ref">credit</span> facility</strong> (regulation 27A; regulation 18(1)(h)), which lets them pay the duty on each entry up to seven days after the date of entry. Their documentation is systematised — electronic invoices, integrated freight and insurance data, master certificates of origin — but the <strong>stakes per error are large</strong>, so their risk is a <strong>systemic</strong> documentary defect (a mis-mapped CPC in an ERP feed, a recurring valuation under-add) replicated across thousands of entries and surfaced by audit. For all groups, the constant is that <strong>the bill of entry and its documents are the record on which ZIMRA assesses, releases and later audits.</strong></p>
+</div>
+</details><details class="lesson-details" id="g-case-law-integration-how-the-courts-treat-the-declaration-and-its-documents">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Case law integration: how the courts treat the declaration and its documents</h2><p class="lesson-section-desc">Sparse on documentation specifically in the source set.</p></div>
+</summary>
+<div class="section-content">
+<p>Reported <strong>Zimbabwean</strong> case law dealing specifically with bill-of-entry documentation is sparse in the sources available for this lesson, and the discipline is governed primarily by the statutory scheme rather than by a rich body of precedent. Rather than risk an incorrect citation, the principles below are anchored in the Act, with persuasive foreign <span class="def-ref">authority</span> flagged as <strong>non-binding</strong>, and the gap honestly noted.</p>
+<p><strong>The declaration as a solemn statement (<span class="leg-ref" data-act="CUST">Sections 40(1)(b), 44 and 174</span>).</strong> The legal architecture treats the bill-of-entry declaration as a statement on which the State is entitled to rely. The offence provisions for <strong>false invoices, false representation and forgery (<span class="leg-ref" data-act="CUST">Section 174</span>)</strong> and for <strong>importation and possession of blank invoices (<span class="leg-ref" data-act="CUST">Section 175</span>)</strong> exist precisely because the system extends provisional trust to the declaration; the courts' role is to enforce that the trust was not abused. The practical principle a tribunal applies is that the declarant is <strong>bound by what the bill of entry says</strong>, and that the remedy for an error is the <strong>statutory correction</strong> route (<span class="leg-ref" data-act="CUST">Section 44(4)</span>; Forms 45/46; <span class="leg-ref" data-act="CUST">Section 231</span> fee), not silent inaction.</p>
+<p><strong>Validity is a matter of compliance, not intention (<span class="leg-ref" data-act="CUST">Section 44</span>).</strong> Because <span class="leg-ref" data-act="CUST">Section 44</span> makes an entry <strong>invalid</strong> unless its objective conditions (correspondence, description, the three value figures, the supporting documents) are met, a tribunal assessing whether <span class="def-ref">goods</span> were lawfully entered looks first at <strong>documentary compliance</strong>. Goods taken on an invalid entry are deemed landed without entry — an offence under <span class="leg-ref" data-act="CUST">Section 44(2)</span> — regardless of good faith, though intention bears on <strong>penalty</strong> and on whether the false-entry offences are engaged.</p>
+<p><strong>Persuasive foreign authority (non-binding).</strong> South African jurisprudence under the Customs and Excise Act 91 of 1964, and United Kingdom and European authority on the WTO Valuation Agreement, consistently hold that the <strong>importer bears the onus</strong> of substantiating the declared customs value and origin with <strong>documents</strong>, and that customs may reject a transaction value unsupported by acceptable documentary evidence. These decisions are <strong>non-binding</strong> in Zimbabwe but illuminate the same principle our <span class="leg-ref" data-act="CUST">Section 42</span> and First Schedule embody: the burden of documentary proof of value and origin lies on the importer.</p>
+<p><strong>Forward link.</strong> Disputes about whether an entry was valid, whether a value or origin was correctly documented, and whether a penalty was properly imposed are resolved through the <strong>objection and appeal</strong> machinery (Appeals module) and ultimately the <strong>Fiscal Appeal Court</strong> (its own module). Documentation is therefore the evidentiary foundation of every customs dispute: the bill of entry and its supporting documents are the <strong>record</strong> the appellate tribunal examines.</p>
+</div>
+</details><details class="lesson-details" id="h-common-pitfalls-where-documentation-goes-wrong">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Common pitfalls: where documentation goes wrong</h2><p class="lesson-section-desc">Declaring FOB and omitting freight and insurance — under-declaration by default.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Under-declaration of value.</strong> Declaring only FOB and omitting freight and <span class="def-ref">insurance</span> (as in section E.2), understating the <span class="def-ref">invoice</span> price, or omitting dutiable additions (royalties, assists). <strong>Correct practice:</strong> declare the full <strong>CIF</strong> and complete the <strong>Form 52A/53A</strong> value declaration honestly; <span class="leg-ref" data-act="CUST">Sections 44(1)(c)–44(1)(e)</span> make it a validity condition.</li>
+<li><strong>Mis-description and mis-classification.</strong> Vague or wrong descriptions ("general <span class="def-ref">goods</span>", "parts") that mask a higher-rated heading. <strong>Correct practice:</strong> describe goods by denomination, characters and origin as <span class="leg-ref" data-act="CUST">Section 44(1)(b)</span> requires, and classify per the Tariff Classification module.</li>
+<li><strong>False or missing certificate of origin.</strong> Claiming SADC/COMESA/AfCFTA preference without a valid certificate, or relying on a defective one. As section E.3 shows, this is worth thousands in duty, so it is an enforcement priority. <strong>Correct practice:</strong> lodge a valid <span class="leg-ref" data-act="CUST">Section 42(c)</span> certificate; if none, accept the general rate.</li>
+<li><strong>Entry/manifest mismatch.</strong> Quantities, marks or descriptions on the bill of entry that do not reconcile with the carrier's manifest (<span class="leg-ref" data-act="CUST">Section 44(1)(a)</span>). <strong>Correct practice:</strong> reconcile to the manifest before submission; this is a primary risk-targeting trigger.</li>
+<li><strong>Wrong CPC.</strong> Entering for home consumption goods meant to be warehoused or removed in bond, or claiming a rebate CPC without meeting its conditions. <strong>Correct practice:</strong> select the CPC that matches the actual procedure; remember it changes the duty treatment, not just a label.</li>
+<li><strong>Fragmentation of consignments.</strong> Splitting one consignment into multiple sub-US$1 000 lots to abuse the regulation 18(2) simplified entry. <strong>Correct practice:</strong> enter the true single consignment.</li>
+<li><strong>Missing supporting documents and late deposits.</strong> Lodging without the invoice, transport document, or freight/insurance evidence, forcing a <strong>deposit</strong> in lieu of the missing document under section 44(1), proviso (i), and regulation 18(5), <strong>forfeited</strong> if the document is not produced within the period the officer specifies (the three months in section 40(1a) is for a document that is incomplete or incorrect). <strong>Correct practice:</strong> assemble the full set before lodging.</li>
+<li><strong>Failure to amend.</strong> Ignoring the <span class="leg-ref" data-act="CUST">Section 44(4)</span> duty to <strong>forthwith report and correct</strong> an untrue particular when a <span class="def-ref">supplier</span> later credits or corrects an invoice. <strong>Correct practice:</strong> lodge a Form 45/46 amendment and pay the <span class="leg-ref" data-act="CUST">Section 231</span> correcting fee promptly — far cheaper than a false-entry finding on audit.</li>
+<li><strong>Late payment.</strong> Missing the <span class="leg-ref" data-act="CUST">Section 40(1)(c)</span> date-of-entry / seven-day payment window, triggering the <strong>regulation 176 surcharge</strong>. <strong>Correct practice:</strong> fund the duty before lodging, or use an approved deferment facility.</li>
+<li><strong>Treating a Form 49 as "not a real declaration".</strong> Travellers and small traders sometimes assume an oral or Form 49 clearance carries no legal weight. Regulation 3(5) <strong>deems it an entry</strong>; a false declaration is a false entry. <strong>Correct practice:</strong> declare fully even on the simplified routes.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="i-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">I. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="customs-documentation"></div>
+</div>
+</details><details class="lesson-details" id="j-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">J. Key takeaways</h2><p class="lesson-section-desc">An entry is a declaration plus its documents; neither alone will do.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>An entry is a declaration plus its documents.</strong> <span class="leg-ref" data-act="CUST">Section 2</span> of the Customs and Excise Act [Chapter 23:02] defines <strong>entry</strong> as a signed bill of entry (Form 21 / the ASYCUDA SAD) <strong>together with</strong> the <span class="def-ref">invoice</span>, transport, value and origin documents. The paper — and the keyed SAD — is the <strong>legal event</strong> on which <span class="def-ref">assessment</span>, release and later audit all turn.</li>
+<li><strong>No importation without entry and payment or security.</strong> <span class="leg-ref" data-act="VAT">Section 38</span> forbids importation without entry and without paying or securing duty (which <strong>includes VAT on importation</strong> under the VAT Act [Chapter 23:12]); <span class="leg-ref" data-act="VAT">Section 39</span> fixes the time (importation, or ten days for inland-appointed places) and the State-warehouse-then-auction default.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 40</span> sets the mechanics; <span class="leg-ref" data-act="CUST">Section 44</span> sets validity.</strong> Deliver the bill of entry, subscribe the declaration of correctness and relationship, pay within the date-of-entry/seven-day window, and produce every document (<span class="leg-ref" data-act="CUST">Section 40</span>). The entry is <strong>invalid</strong> unless it corresponds with the manifest, describes the <span class="def-ref">goods</span> properly, and declares <strong>FOB, CIF and VDP</strong> with supporting documents (<span class="leg-ref" data-act="CUST">Section 44</span>).</li>
+<li><strong>Value and origin are documented through <span class="leg-ref" data-act="CUST">Section 42</span>.</strong> The importer's <strong>declaration of value</strong>, the <strong>declaration of particulars relating to customs value</strong> (Form 52A/53A), and the <strong>certificate of origin</strong> (Form 60/61/65) are the documents that drive valuation and preference — and a single valid certificate of origin can be worth thousands of dollars of duty.</li>
+<li><strong>The CPC gives the entry its meaning.</strong> One Form 21 serves every regime; the <strong>Customs Procedure Code</strong> determines whether duty is assessed, suspended, rebated or deferred. A wrong CPC is a substantive error.</li>
+<li><strong>Errors have a lawful cure.</strong> The continuing duty under <span class="leg-ref" data-act="CUST">Section 44(4)</span> to <strong>forthwith report and amend</strong>, the <strong>Form 45/46</strong> correction route, the <span class="leg-ref" data-act="CUST">Section 40(1a)</span>/regulation 18(5) <strong>release-on-deposit</strong>, and the <span class="leg-ref" data-act="CUST">Section 231</span> <strong>accounting fee</strong> keep an honest mistake from becoming a false-entry offence under <span class="leg-ref" data-act="CUST">Sections 174 and 175</span>.</li>
+<li><strong>The documentary burden scales with the trader.</strong> Travellers clear on <strong>Form 49</strong> under the <span class="leg-ref" data-act="CUST">Section 40(2)</span> dispensation; small traders may use the <strong>regulation 18(2) sub-US$1 000 simplified entry</strong>; SMEs and corporates lodge full <strong>Form 21</strong> entries by DTI, with corporates often holding AEO status and deferment facilities.</li>
+<li><strong>Documentation is the evidentiary spine of the whole chapter.</strong> Classification, valuation, origin, duty computation, warehousing, transit, rebates and drawback are all elaborations of boxes on the bill of entry; offences, post-clearance audit and appeals all examine the bill of entry and its documents. In Zimbabwe's revenue and trade-facilitation strategy, <strong>accurate, complete, honest documentation is simultaneously the trader's protection and the State's primary control.</strong></li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">The core documents with their legal source.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — The core documents of an import clearance and their legal source</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Document</th>
+<th style="text-align: left;">What it is</th>
+<th style="text-align: left;">Governing provision</th>
+<th style="text-align: left;">Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Carrier manifest</td>
+<td style="text-align: left;">Carrier's statement of <span class="def-ref">goods</span> on the conveyance</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Sections 24</span> (rail), 26 (road), 28 (air), 29 (sea), 31 (pipeline)</td>
+<td style="text-align: left;">Independent record the entry must correspond with (<span class="leg-ref" data-act="CUST">Section 44(1)(a)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Bill of entry (Form 21)</td>
+<td style="text-align: left;">The formal customs declaration / ASYCUDA SAD</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 2</span> definition; <span class="leg-ref" data-act="CUST">Section 40</span>; reg 18</td>
+<td style="text-align: left;">The legal act of entry; carries value, classification, origin, CPC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Declaration of correctness</td>
+<td style="text-align: left;">Declarant's signed statement of correctness and supplier-relationship</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40(1)(b)</span>; <span class="leg-ref" data-act="CUST">Section 104(3)</span></td>
+<td style="text-align: left;">Foundation of false-entry liability; feeds valuation</td>
+</tr>
+<tr>
+<td style="text-align: left;">Commercial <span class="def-ref">invoice</span></td>
+<td style="text-align: left;"><span class="def-ref">Supplier</span>'s price document</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40(1)(d)</span>; <span class="leg-ref" data-act="CUST">Section 44(1)(f)(i)</span></td>
+<td style="text-align: left;">Primary evidence of transaction value</td>
+</tr>
+<tr>
+<td style="text-align: left;">Transport document (BL/AWB/road or rail note)</td>
+<td style="text-align: left;">Evidence of carriage and freight</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40(1)(d)</span>; <span class="leg-ref" data-act="CUST">Section 44(1)(f)(ii)</span></td>
+<td style="text-align: left;">Ties consignment to manifest; evidences freight</td>
+</tr>
+<tr>
+<td style="text-align: left;">Freight and <span class="def-ref">insurance</span> evidence</td>
+<td style="text-align: left;">Proof of freight and insurance to place of importation</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 2</span> definitions; <span class="leg-ref" data-act="CUST">Section 44(1)(e)</span></td>
+<td style="text-align: left;">Builds CIF and therefore the duty base</td>
+</tr>
+<tr>
+<td style="text-align: left;">Value declaration (Form 52A/53A)</td>
+<td style="text-align: left;">Structured build-up of customs value</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Sections 42(a)/42(b)</span>; reg 18(4)</td>
+<td style="text-align: left;">Lets the officer test VDP against the First Schedule</td>
+</tr>
+<tr>
+<td style="text-align: left;">Certificate of origin (Form 60/61/65)</td>
+<td style="text-align: left;">Supplier/manufacturer statement of origin</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 42(c)</span>; reg 18(4)</td>
+<td style="text-align: left;">Establishes origin; unlocks SADC/COMESA/AfCFTA preference</td>
+</tr>
+<tr>
+<td style="text-align: left;">Permit / CBCA / health certificate</td>
+<td style="text-align: left;"><span class="def-ref">Authority</span> for restricted/regulated goods</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 44(1)(a)</span>; <span class="leg-ref" data-act="CUST">Section 48</span>; SI 124 of 2020</td>
+<td style="text-align: left;">Without it the importation is not authorised</td>
+</tr>
+<tr>
+<td style="text-align: left;">Customs delivery order (Form 21A)</td>
+<td style="text-align: left;">Authority to release goods</td>
+<td style="text-align: left;">reg (First Schedule)</td>
+<td style="text-align: left;">Evidences lawful removal under <span class="leg-ref" data-act="CUST">Section 38</span></td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Forms and routes: which instrument applies when</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Situation</th>
+<th style="text-align: left;">Instrument</th>
+<th style="text-align: left;">Provision</th>
+<th style="text-align: left;">Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Commercial import for home consumption</td>
+<td style="text-align: left;">Bill of entry Form 21</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40</span>; reg 18(1)(a)</td>
+<td style="text-align: left;">Full documentary set; duty on entry or within 7 days</td>
+</tr>
+<tr>
+<td style="text-align: left;">Consignment not more than US$1 000</td>
+<td style="text-align: left;">Simplified entry</td>
+<td style="text-align: left;">reg 18(2)</td>
+<td style="text-align: left;">Evidence of value/freight/insurance; no full Form 21</td>
+</tr>
+<tr>
+<td style="text-align: left;">Warehousing / removal in bond</td>
+<td style="text-align: left;">Form 21 with suspending CPC + security</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40</span>; reg 18(1)(e); <span class="leg-ref" data-act="CUST">Section 83</span></td>
+<td style="text-align: left;">Duty suspended, secured by bond</td>
+</tr>
+<tr>
+<td style="text-align: left;">Removal in transit (incl COMESA)</td>
+<td style="text-align: left;">Form 21 / Form 30A + security</td>
+<td style="text-align: left;">reg 18(1)(f); <span class="leg-ref" data-act="CUST">Section 83</span></td>
+<td style="text-align: left;">Road Transit Customs Declaration</td>
+</tr>
+<tr>
+<td style="text-align: left;">Postal import</td>
+<td style="text-align: left;">Parcel form/label (or Form 21 if required)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 45</span></td>
+<td style="text-align: left;">Label substitutes for bill of entry</td>
+</tr>
+<tr>
+<td style="text-align: left;">Air freight import</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 45</span> scheme under licensed bonded carrier</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 46</span></td>
+<td style="text-align: left;">AWB-driven</td>
+</tr>
+<tr>
+<td style="text-align: left;">Traveller, non-merchandise baggage</td>
+<td style="text-align: left;">Form 49 (+ Form 49A <span class="def-ref">assessment</span>)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 40(2)</span>; reg 3(5)</td>
+<td style="text-align: left;">Bill of entry dispensed with; still an entry</td>
+</tr>
+<tr>
+<td style="text-align: left;">Export</td>
+<td style="text-align: left;">Form 21 export entry</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 54</span></td>
+<td style="text-align: left;">One per consignment, before exportation</td>
+</tr>
+<tr>
+<td style="text-align: left;">Amend / correct an accepted entry</td>
+<td style="text-align: left;">Form 45 / Form 46 + substitute BoE</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 44(4)</span>; reg 18(6); <span class="leg-ref" data-act="CUST">Section 231</span></td>
+<td style="text-align: left;">Accounting fee applies</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram 1 — The documentation and clearance flow (ASYCUDA World)</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Carrier transmits manifest before arrival] --&gt; B[Importer or <span class="def-ref">agent</span> assembles documents]
+ B --&gt; C[Capture bill of entry Form 21 on ASYCUDA via DTI]
+ C --&gt; D[Attach invoice packing list transport doc freight insurance value declaration certificate of origin]
+ D --&gt; E{System validation and correspondence with manifest}
+ E --&gt;|Fails| F[Reject or query on Form 45]
+ F --&gt; C
+ E --&gt;|Passes| G[Registered as an entry]
+ G --&gt; H{Risk targeting lane}
+ H --&gt;|Green| I[Release without intervention]
+ H --&gt;|Yellow| J[Documentary check]
+ H --&gt;|Red| K[Physical examination under <span class="leg-ref" data-act="CUST">Section 41</span>]
+ J --&gt; L[Assess duty surtax excise VAT]
+ K --&gt; L
+ I --&gt; L
+ L --&gt; M[Pay on entry or within seven days plus clearance fee]
+ M --&gt; N[Customs delivery order Form 21A and release]
+ N --&gt; O[Keep records six years and duty to correct under <span class="leg-ref" data-act="CUST">Section 44</span> 4]
+</pre>
+<h3>Diagram 2 — Decision tree: which documentary route does a consignment take?</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Goods arriving in Zimbabwe] --&gt; B{Merchandise?}
+ B --&gt;|No accompanied baggage| C[Form 49 under <span class="leg-ref" data-act="CUST">Section 40</span> 2]
+ B --&gt;|Yes| D{Value more than US 1000?}
+ D --&gt;|No| E[Simplified entry reg 18 2]
+ D --&gt;|Yes| F{Procedure?}
+ F --&gt;|Home consumption| G[Form 21 pay duty]
+ F --&gt;|Warehouse or bond| H[Form 21 suspending CPC plus security]
+ F --&gt;|Transit| I[Form 21 or Form 30A plus security]
+ F --&gt;|Postal| J[Parcel label under <span class="leg-ref" data-act="CUST">Section 45</span>]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The definitions and the documentation provisions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes and sections — Customs and Excise Act [Chapter 23:02]</strong>
+- <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> — definitions of "bill of entry", "entry", "importer", "free on board value", "freight", "<span class="def-ref">insurance</span>", "duty".
+- <strong><span class="leg-ref" data-act="CUST">Sections 24, 25, 26, 27, 28, 29, 30, 31, 32</span></strong> — reporting of <span class="def-ref">goods</span> on arrival (rail, post, road, persons, aircraft, ships, dispensation, pipeline, amendment of report).
+- <strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> — time of importation.
+- <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> — no importation without entry; "duty" includes VAT-on-import; written <span class="def-ref">authority</span> to remove uncustomed goods.
+- <strong><span class="leg-ref" data-act="CUST">Section 39</span></strong> — entry to be made; ten-day rule; State warehouse and sixty-day public-auction default.
+- <strong><span class="leg-ref" data-act="CUST">Section 40</span></strong> — entry of imported goods (bill of entry, declaration of correctness and relationship, payment on entry or within seven days, production of documents; <span class="leg-ref" data-act="CUST">Sections 40(1a)/40(1b)</span> release-on-deposit; <span class="leg-ref" data-act="CUST">Section 40(2)</span> dispensation).
+- <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> — embargo and examination of goods under customs control.
+- <strong><span class="leg-ref" data-act="CUST">Section 42</span></strong> — declarations of value and certificate of origin.
+- <strong><span class="leg-ref" data-act="CUST">Section 43</span></strong> — entry after sight.
+- <strong><span class="leg-ref" data-act="CUST">Section 44</span></strong> — particulars of goods in entry; validity conditions; invalid-entry offences; <span class="leg-ref" data-act="CUST">Section 44(4)</span> duty to correct.
+- <strong><span class="leg-ref" data-act="CUST">Sections 45 and 46</span></strong> — postal and air-freight entry.
+- <strong><span class="leg-ref" data-act="CUST">Section 54</span></strong> — exporter to deliver customs documents and produce goods.
+- <strong><span class="leg-ref" data-act="CUST">Section 104(3)</span></strong> — related <span class="def-ref">supplier</span> (relationship disclosure on entry).
+- <strong><span class="leg-ref" data-act="CUST">Section 144</span></strong> — bill of entry on payment of excise duty or surtax.
+- <strong><span class="leg-ref" data-act="CUST">Sections 174 and 175</span></strong> — false invoices, false representation, forgery; blank invoices.
+- <strong><span class="leg-ref" data-act="CUST">Sections 223 and 223A</span></strong> — record-keeping (six years) and post-clearance audit.
+- <strong><span class="leg-ref" data-act="CUST">Section 231</span></strong> — fee for correction of a bill of entry.</p>
+<p><strong>Cross-reference — VAT Act [Chapter 23:12]</strong>
+- <strong><span class="leg-ref" data-act="VAT">Section 6(1)(b)</span> read with <span class="leg-ref" data-act="VAT">Section 12A</span></strong> — VAT on importation; standard rate <strong>15.5%</strong> from <strong>1 January 2026</strong> (used as the import-VAT rate in this lesson).</p>
+<p><strong>Regulations and Statutory Instruments — Customs and Excise (General) Regulations, 2001 (SI 154 of 2001, as amended)</strong>
+- <strong>Regulation 3</strong> — <span class="def-ref">prescribed</span> forms; ZIMRA-issued forms (incl. Form 49); Form 49/50 deemed entered by bill of entry.
+- <strong>Regulations 4 and 5</strong> — particulars and legible completion of forms.
+- <strong>Regulation 5A</strong> — pre-clearance of goods.
+- <strong>Regulation 18</strong> — entry of goods on importation (Form 21; DTI; clearance fee <span class="leg-ref" data-act="CUST">Section 175</span>; non-merchandise; rebate; warehousing/RIB with <span class="leg-ref" data-act="CUST">Section 83</span> security; transit/COMESA Form 30A; temporary import; customs <span class="def-ref">credit</span> facility; reg 18(2) US$1 000 simplified entry; reg 18(3) regulation 176 surcharge; reg 18(4) value declaration and certificate of origin; reg 18(5) deposit; reg 18(6) amendment by Form 45/46; reg 18(7) accounting fee).
+- <strong>Regulation 117</strong> — refund of duty overpaid by Form 46 with substitute bill of entry.
+- <strong>First Schedule (Forms)</strong> — Form 21 bill of entry; 21A delivery order; 30A road transit declaration; 31 official correction voucher; 45 query/request to amend; 46 refund/official correction; 47 customs declaration; 49 traveller receipt; 49A <span class="def-ref">assessment</span> notice; 50 duty-free <span class="def-ref">return</span>; 52A/53A/54B value declarations; 60/61/65 certificates of origin; 64 clearing-agent application.
+- <strong>SI 124 of 2020</strong> — Consignment-Based Conformity Assessment (CBCA).</p>
+<p><strong>Tariff Notice</strong>
+- <strong>SI 203 of 2022 — Customs and Excise Tariff Notice / Tariff Handbook</strong> — the source for tariff-line duty rates, surtax coverage and rebate codes. <strong>The specific rates used in section E (40% duty, 25% surtax) are illustrative and flagged for verification against this Notice for the period.</strong></p>
+<p><strong>International instruments</strong>
+- <strong>WCO Harmonized System (HS) Convention</strong> — the classification basis carried on the bill of entry.
+- <strong>WTO Valuation Agreement (GATT Article VII)</strong> — the valuation basis (First Schedule, Part X) behind the declared VDP.
+- <strong>Revised Kyoto Convention (RKC)</strong> and <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong> — standards behind pre-clearance, risk management and release procedures.
+- <strong>SADC Trade Protocol (Annex I, Rules of Origin), COMESA (SI 244 of 2000), AfCFTA</strong> — the preference regimes for which the certificate of origin is the documentary key.</p>
+<p><strong>ZIMRA guidance</strong>
+- ZIMRA <strong>ASYCUDA World</strong> declaration procedures and CPC lists.
+- ZIMRA <strong>Rates of Exchange for Customs Purposes</strong> (issued fortnightly) — the source for the conversion rate; the <strong>USD 1 = ZAR 18.0 / EUR 0.90</strong> rates used are illustrative and flagged for verification for the period.
+- ZIMRA Public Notices on pre-clearance, clearance fees and deferment.</p>
+<blockquote>
+<p><strong>Accuracy note.</strong> Section numbers and form numbers in this lesson are grounded in the Customs and Excise Act [Chapter 23:02] and the General Regulations (SI 154 of 2001, as amended) as extracted from the source documents. All duty/surtax rates and exchange rates in the worked computations are <strong>illustrative</strong> and flagged ; confirm them against the current Tariff Notice and the ZIMRA Rates of Exchange for Customs Purposes for the relevant period before relying on them in practice.</p>
+</blockquote>
+</div>
+</details></div>
+<p style="margin-top:30px;color:#6b7670;font-size:13px;font-style:italic;">Educational content only — not legal or tax advice. For your specific facts, consult a registered Zimbabwean tax practitioner. See our <a href="ai-use-policy.html" style="color:#2c724f;">AI Use Policy</a> for how we maintain accuracy.</p>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item active" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div></section>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body>
+</html>

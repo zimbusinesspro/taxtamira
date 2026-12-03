@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Deferred Tax — Losses, Recognition and Measurement - TaxTami</title>
+<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://gmpg.org/xfn/11" rel="profile"/>
+<link href="https://www.taxtami.com/taxfs-deferred-advanced.html" rel="canonical"/>
+<!-- Stylesheets -->
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/themify-icons.css" rel="stylesheet"/>
+<link href="css/globe-hero.css" rel="stylesheet"/>
+<!-- OG tags -->
+<meta content="en_US" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="TaxTami" property="og:title"/>
+<meta content="https://www.taxtami.com/taxfs-deferred-advanced.html" property="og:url"/>
+<meta content="TaxTami" property="og:site_name"/>
+<meta content="https://www.taxtami.com/images/logotami.png" property="og:image"/>
+<meta content="Zimbabwe-focused tax education, consulting and digital tools for taxpayers, SMEs and professionals." property="og:description"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<!-- Favicon -->
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<meta content="images/favicon.png" name="msapplication-TileImage"/>
+<script type="application/ld+json">
+{"@context":"http://schema.org","@type":"WebSite","name":"TaxTami - Tax Training Zimbabwe","url":"www.taxtami.com"}
+	</script>
+<style class="mermaid-style">.mermaid {
+			background: #f4f8f6;
+			border: 1px solid #c5ddd0;
+			border-radius: 10px;
+			padding: 28px 20px;
+			margin: 24px 0;
+			overflow-x: auto;
+			text-align: center;
+		}.mermaid svg {
+			max-width: 100%;
+			height: auto;
+		}
+	</style>
+<!-- Mermaid.js flowchart renderer -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () { mermaid.initialize({ startOnLoad: true, theme: "base", themeVariables: { primaryColor: "#d6ede2", primaryBorderColor: "#2c724f", primaryTextColor: "#1a3a2a", lineColor: "#2c724f", secondaryColor: "#e9f5ee", tertiaryColor: "#f4faf7", edgeLabelBackground: "#ffffff", fontFamily: "Work Sans, Heebo, sans-serif", fontSize: "14px" } }); });</script>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/legal-ref.css?v=43" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<style>.dom-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; margin-top: 18px; }
+ @media (max-width: 991px) {.dom-layout-row { grid-template-columns: 1fr; } }.dom-main { min-width: 0; }.dom-main.auto-container,.dom-main.container,.dom-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.dom-main section { padding-left: 0 !important; padding-right: 0 !important; }.dom-main.row { margin-left: 0 !important; margin-right: 0 !important; }.dom-main.content-side,.dom-main [class*="col-lg-9"],.dom-main [class*="col-lg-12"],.dom-main [class*="col-md-12"],.dom-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.dom-main img { max-width: 100%; height: auto; }.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }
+
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- tt-lead-para-css -->
+<style>
+  /* === Lead paragraph (v4.2.1) === */
+  p.tt-lead-para {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #1a3a2a;
+    margin: 0 0 18px;
+    padding: 12px 16px;
+    background: #e8f3ec;
+    border-left: 3px solid #2c724f;
+    border-radius: 0 6px 6px 0;
+  }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul { margin: 0; padding-left: 18px; }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<div class="page-wrapper">
+<!-- Main Header-->
+<header class="main-header style-three">
+<!-- Header Top -->
+<div class="header-top">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="top-left">
+<ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span>
+										info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226
+										466</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul>
+</div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Header Upper -->
+<div class="header-upper">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="pull-left logo-box">
+<div class="logo"><a href="index.html"><img alt="Recognition test" src="images/logotami.png" title=""/></a>
+</div>
+</div>
+<div class="nav-outer pull-left clearfix">
+<nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown current"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav>
+</div>
+<div class="outer-box">
+<div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+<div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+<div class="menu-backdrop"></div>
+<div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+<nav class="menu-box">
+<div class="nav-logo"><a href="index.html"><img alt="Six-year limit" src="images/logotami.png" title=""/></a>
+</div>
+<div class="menu-outer"></div>
+</nav>
+</div>
+</header>
+<div class="auto-container" style="max-width:1320px;padding:20px;">
+<div class="dom-layout-row">
+<div class="dom-main">
+<!--Sidebar Page Container-->
+<div class="sidebar-page-container">
+<div class="auto-container">
+<div class="row clearfix">
+<!-- Content Side -->
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="lesson-page-header">
+<span class="lesson-number">Tax in Financial Statements · Lesson 3</span>
+<span class="lesson-name">Deferred Tax — Losses, Recognition and Measurement</span>
+<span class="lesson-excerpt">The third lesson in the module, and the one that confronts recognition head-on.</span>
+</div>
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<!-- New Feature Steps Section -->
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Recognition test</h3>
+<p>Book a DTA only <span class="tt-key">to the extent</span> future taxable profit is <span class="tt-key">probable</span> (IAS 12 paras 24/34)</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Six-year limit</h3>
+<p>Schedule Zimbabwean <span class="tt-key">assessed loss</span>es against the <span class="leg-ref" data-act="ITA">Section 15(3)</span> expiry; mining is exempt</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Measure & review</h3>
+<p>Use the enacted reversal rate, never discount, and re-test every period</p>
+</div>
+</div>
+</section>
+<div class="lower-content">
+<!-- Lesson Navigation -->
+<nav class="lesson-nav" data-navlabel="Tax in Financial Statements Lesson 3, Deferred Tax: Losses & Recognition — Section Navigation" style="flex-wrap: wrap; gap: 10px;">
+<a href="#a-lesson-context-why-recognition-and-measurement-are-the-hard-part">A. Lesson context</a>
+<a href="#b-legislative-and-regulatory-framework">B. Legislative and regulatory framework</a>
+<a href="#c-detailed-conceptual-explanation">C. Detailed conceptual explanation</a>
+<a href="#d-real-world-applicability-and-worked-computations">D. Real-world applicability and worked computations</a>
+<a href="#e-case-law-integration">E. Case law integration</a>
+<a href="#f-common-pitfalls">F. Common pitfalls</a>
+<a href="#g-knowledge-check">G. Practice Questions</a>
+<a href="#h-key-takeaways">H. Key takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">The third lesson in the module, and the one that confronts recognition head-on.</p></div>
+</summary>
+<div class="section-content">
+<p>This lesson is the third in the <strong>Tax in Financial Statements</strong> module and it confronts the two hardest questions a preparer faces once temporary differences have been identified: <strong>should a deferred tax asset (DTA) be recognised at all, and at what rate is every deferred tax balance measured?</strong> Lesson 1 (<strong>taxfs-current-tax</strong>) built the bridge from accounting profit to tax payable; Lesson 2 (<strong>taxfs-deferred-tax-basics</strong>) taught the balance-sheet method — carrying <span class="def-ref">amount</span> versus tax base, the resulting temporary difference, and the mechanical multiplication by the tax rate. Recognition of a <strong>deferred tax liability (DTL)</strong> is almost automatic: <strong>IAS 12 paragraph 15</strong> requires a DTL for <em>all</em> taxable temporary differences (subject only to the goodwill and initial-recognition exemptions). Recognition of a <strong>DTA is conditional</strong> — and that condition is the spine of this lesson.</p>
+<p>The governing recognition rule for deductible temporary differences is <strong>IAS 12 paragraph 24</strong>: a DTA <em>"shall be recognised for all deductible temporary differences to the extent that it is </em><em>probable that taxable profit will be available</em><em> against which the deductible temporary difference can be utilised."</em> The identical test, by <strong>IAS 12 paragraph 34</strong>, governs the DTA arising from the <strong>carryforward of unused tax losses and unused tax credits</strong>. The word that carries the whole lesson is <strong>probable</strong> — more likely than not — and it is assessed against the four-part evidence framework of <strong>paragraphs 28, 29 and 36</strong> (sufficient taxable temporary differences, expected future taxable profit, <span class="tt-key">tax-planning opportunities</span>, and the timing of expiry).</p>
+<p>In Zimbabwe the "unused tax loss" of IAS 12 is the <strong><span class="def-ref">assessed loss</span></strong> of <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong> of the <strong>Income Tax Act [Chapter 23:06]</strong>. Two statutory features dominate the recognition decision. First, an assessed loss may be <strong>carried forward for a maximum of <span class="tt-key">six years</span></strong> — <em>"no part of an assessed loss shall be deducted which was first determined in respect of a <span class="def-ref">year of assessment</span> more than 6 years before"</em> (<strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (iv)(b)</strong>) — <strong>except an assessed loss from <span class="def-ref">mining operations</span>, which carries forward indefinitely</strong>. Second, <strong>proviso (ii)</strong> forfeits the loss entirely where a <strong>change in shareholding</strong> has been effected mainly to traffic in the loss. The six-year clock and the change-of-ownership trap are precisely the kind of <em>"identifiable causes"</em> and <em>"expiry"</em> factors that <strong>paragraph 36</strong> tells the preparer to weigh.</p>
+<p><strong>Measurement</strong> is fixed by <strong>IAS 12 paragraph 47</strong>: every deferred tax balance is measured <em>"at the tax rates that are expected to apply to the period when the asset is realised or the liability is settled, based on tax rates (and tax laws) that have been </em><em>enacted or substantively enacted</em><em> by the end of the reporting period."</em> In Zimbabwe that rate is the <strong>25%</strong> <span class="def-ref">company</span> rate set by <strong><span class="leg-ref" data-act="FA">Section 14(2)(c)</span></strong> of the <strong>Finance Act [Chapter 23:04]</strong>. Three measurement disciplines recur: deferred tax uses the rate <strong>expected on reversal</strong>, not necessarily today's rate (<strong>paragraph 47</strong>); where income passes through bands or special regimes, <strong>average</strong> expected rates apply (<strong>paragraph 49</strong>); and deferred tax is <strong>never discounted</strong>, however distant the reversal (<strong>paragraph 53</strong>).</p>
+<p>Recognition is <strong>not a once-and-for-all decision</strong>. <strong>IAS 12 paragraph 56</strong> requires the carrying amount of a DTA to be <strong>reviewed at each reporting date</strong> and written down to the extent recovery is no longer probable, with the write-down <strong>reversed</strong> if recovery becomes probable again; <strong>paragraph 37</strong> requires the mirror exercise for <strong>previously unrecognised</strong> DTAs, which are brought onto the balance sheet once future taxable profit becomes probable. A DTA is therefore a <em>living estimate</em> that breathes with the company's forecasts — a feature that makes it one of the most judgemental, and most frequently restated, numbers in the financial statements.</p>
+<p>The rates and thresholds that matter in this lesson: company rate <strong>25%</strong> (<strong>Finance Act <span class="leg-ref" data-act="FA">Section 14(2)(c)</span></strong>); assessed-loss carry-forward <strong>six years</strong>, <strong>proviso (iv)(b)</strong> of <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong>, mining excepted; recognition threshold <strong>"probable"</strong> (paras 24, 34); measurement basis <strong>enacted/substantively enacted reversal rate</strong>, <strong>no discounting</strong> (paras 47, 53). The lesson links backwards to Lessons 1 and 2 and forwards to <strong>Lesson 4</strong> (the <strong>effective-tax-rate reconciliation</strong>), where the recognition and de-recognition of DTAs become some of the most important reconciling items in the tax note.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-why-recognition-and-measurement-are-the-hard-part">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context — why recognition and measurement are the hard part</h2><p class="lesson-section-desc">Computing a temporary difference is one thing. Deciding whether to book it is another.</p></div>
+</summary>
+<div class="section-content">
+<p>A student who has mastered Lesson 2 can already compute a temporary difference and multiply it by 25%. That arithmetic is the <em>easy</em> 20% of deferred tax. The difficult, examinable, audit-sensitive 80% is the <strong>judgement</strong> that sits on either side of the multiplication: <strong>whether</strong> a deferred tax asset may be carried at all (recognition), and <strong>which rate</strong> the multiplication uses when the law changes or special regimes apply (measurement). This lesson is built entirely around those two judgements.</p>
+<p>Consider why the asymmetry between assets and liabilities exists at all. A <strong>deferred tax liability</strong> represents tax the <span class="def-ref">company</span> <strong>will have to pay</strong> in future when a taxable temporary difference reverses — for example, when accelerated capital allowances on plant have been fully claimed and the accounting depreciation that follows is no longer matched by a tax deduction. Prudence and the <strong>IAS 12 paragraph 15</strong> rule combine to say: recognise that future obligation in full, because the tax <span class="def-ref">authority</span> will certainly collect it if the company trades at all. A <strong>deferred tax asset</strong>, by contrast, represents a future <strong>reduction</strong> in tax — a benefit the company will enjoy <strong>only if it earns enough taxable profit</strong> to absorb the deduction. <strong>IAS 12 paragraph 27</strong> states the logic exactly: <em>"economic benefits in the form of reductions in tax payments will flow to the entity only if it earns sufficient taxable profits against which the deductions can be offset."</em> A DTA on the balance sheet is, in substance, a forecast that the company will be profitable enough, soon enough, to use its deductions and losses before they expire. That is why the standard guards DTA recognition with the <strong>"probable"</strong> filter and why auditors and <strong>ZIMRA</strong> scrutinise it so closely.</p>
+<p>In Zimbabwe the recognition question has unusually sharp edges because the <strong>Income Tax Act imposes a hard six-year guillotine</strong> on ordinary assessed losses (<strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (iv)(b)</strong>). A loss-making manufacturer that recognises a deferred tax asset on a large <span class="def-ref">assessed loss</span> is asserting that it will <span class="def-ref">return</span> to taxable profitability — and use the loss — <strong>within six years</strong>, before the earliest tranche of that loss is extinguished by operation of law. If the recovery story stretches beyond six years, part of the DTA simply cannot be supported, regardless of how confident management is about eventual profitability. This statutory expiry transforms an abstract IAS 12 probability test into a concrete, datable scheduling exercise, and it is exactly where Zimbabwean practice diverges from the generic IFRS classroom example.</p>
+<p>Where does this lesson sit in the module's architecture? It is the <strong>recognition-and-measurement refinement</strong> of the mechanics taught in Lesson 2. It draws directly on the <strong>assessed loss</strong> concept introduced when we computed current tax in Lesson 1 (a year of tax losses produces no current tax but creates a carry-forward), and it sets up <strong>Lesson 4</strong>: the single largest swing item in many effective-tax-rate reconciliations is <em>"deferred tax asset not recognised"</em> or <em>"recognition of previously unrecognised tax losses."</em> A practitioner who cannot defend a DTA recognition decision cannot prepare a credible ETR note. Audit interest is high precisely because the DTA is an estimate built on management forecasts; <strong>ZIMRA</strong> interest is high because an over-recognised DTA flatters reported profit and because loss-trafficking through <span class="def-ref">share</span> sales (the <strong>proviso (ii)</strong> mischief) is a known avoidance route the <span class="def-ref">Commissioner</span> polices.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and regulatory framework</h2><p class="lesson-section-desc">Two pillars: the recognition paragraphs, and the statutory limits behind them.</p></div>
+</summary>
+<div class="section-content">
+<p>This lesson rests on two pillars: the <strong>recognition and measurement paragraphs of IAS 12</strong> for the accounting, and <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span> of the Income Tax Act with the Finance Act rate</strong> for the Zimbabwean tax law that those paragraphs must be applied to. Each instrument is taken in turn and by number.</p>
+<h4>The accounting standard — IAS 12 <em>Income Taxes</em></h4>
+<ul>
+<li><strong>Paragraph 24 (recognition of a DTA — deductible temporary differences).</strong> <em>"A deferred tax asset shall be recognised for all deductible temporary differences to the extent that it is probable that taxable profit will be available against which the deductible temporary difference can be utilised,"</em> subject to the <strong>initial-recognition exemption</strong> (a transaction that is not a business combination and at the time affects neither accounting profit nor taxable profit).</li>
+<li><strong>Paragraph 25</strong> illustrates the principle: it is inherent in recognising a liability that its settlement will produce future tax deductions, so deductible temporary differences ordinarily generate a DTA.</li>
+<li><strong>Paragraph 27</strong> anchors the prudence logic: deductions reduce tax <em>"only if it earns sufficient taxable profits against which the deductions can be offset."</em></li>
+<li><strong>Paragraph 27A</strong> addresses <strong>restricted loss regimes</strong>: where tax law restricts the use of losses to a <em>specific type</em> of income, a deductible temporary difference is assessed only against other deductible differences of the <strong>appropriate type</strong> — directly relevant to Zimbabwe's ring-fences (mining vs non-mining; <span class="def-ref">petroleum</span> losses; loss against interest income).</li>
+<li><strong>Paragraphs 28 and 29 (sources of taxable profit).</strong> Future taxable profit is "probable" when there are <strong>sufficient taxable temporary differences</strong> with the same <span class="def-ref">authority</span> and entity expected to reverse in the same period (para 28); where those are insufficient, the DTA is recognised to the extent of <strong>expected future taxable profit</strong> or <strong>tax-planning opportunities</strong> (para 29).</li>
+<li><strong>Paragraph 34 (unused tax losses and credits).</strong> <em>"A deferred tax asset shall be recognised for the carryforward of unused tax losses and unused tax credits to the extent that it is probable that future taxable profit will be available against which the unused tax losses and unused tax credits can be utilised."</em></li>
+<li><strong>Paragraph 35 (history of recent losses).</strong> The recognition criteria are the same as for deductible temporary differences, <strong>but</strong> <em>"the existence of unused tax losses is strong evidence that future taxable profit may not be available."</em> A <span class="def-ref">company</span> with a <strong>history of recent losses</strong> recognises a DTA on losses only to the extent of sufficient taxable temporary differences <strong>or <span class="tt-key">convincing other evidence</span></strong>, and <strong>paragraph 82</strong> then requires disclosure of that <span class="def-ref">amount</span> and the supporting evidence.</li>
+<li><strong>Paragraph 36 (the four <span class="def-ref">assessment</span> criteria).</strong> In judging probability, the entity considers: (a) sufficient taxable temporary differences against the same authority; (b) whether taxable profit is probable <strong>before the losses expire</strong>; (c) whether the losses arise from <strong>identifiable causes unlikely to recur</strong>; and (d) <strong>tax-planning opportunities</strong>.</li>
+<li><strong>Paragraph 37 (reassessment of unrecognised DTAs).</strong> At each reporting date the entity reassesses unrecognised DTAs and <strong>recognises</strong> a previously unrecognised DTA to the extent it has become probable that future taxable profit will allow recovery.</li>
+<li><strong>Paragraph 47 (measurement).</strong> Deferred tax is measured <em>"at the tax rates that are expected to apply to the period when the asset is realised or the liability is settled, based on tax rates (and tax laws) that have been </em><em>enacted or substantively enacted</em><em> by the end of the reporting period."</em></li>
+<li><strong>Paragraph 48 (substantive enactment).</strong> Where a government announcement <em>"has the substantive effect of actual enactment,"</em> the announced rate is used even before formal enactment.</li>
+<li><strong>Paragraph 49 (different rates).</strong> Where different rates apply to different levels of taxable income, deferred tax uses the <strong>average</strong> rates expected to apply on reversal.</li>
+<li><strong>Paragraph 51 (manner of recovery).</strong> Measurement reflects the tax consequences that follow <em>"from the manner in which the entity expects... to recover or settle"</em> the carrying amount of the asset or liability.</li>
+<li><strong>Paragraph 53 (no discounting).</strong> <em>"Deferred tax assets and liabilities shall not be discounted,"</em> because reliable scheduling of every reversal is impracticable (<strong>paragraph 54</strong>).</li>
+<li><strong>Paragraph 56 (review of DTAs).</strong> The carrying amount of a DTA <em>"shall be reviewed at the end of each reporting period,"</em> reduced where recovery is no longer probable, and the reduction <strong>reversed</strong> where recovery becomes probable again.</li>
+</ul>
+<h4>The Zimbabwean tax law — Income Tax Act [Chapter 23:06] and the Finance Act</h4>
+<ul>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, Income Tax Act [Chapter 23:06] (<span class="def-ref">assessed loss</span> carry-forward).</strong> After the deductions in subsection (2) and <span class="leg-ref" data-act="ITA">Sections 17 and 18</span>, <em>"there shall be deducted any assessed loss determined in respect of the previous <span class="def-ref">year of assessment</span>."</em> This is the statutory mechanism that creates the carry-forward "unused tax loss" to which IAS 12 paras 34–36 attach.</li>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (iv)(a) (<span class="tt-key">FIFO</span> ordering).</strong> Where a loss has been carried forward over two or more consecutive years, the part <em>"determined in respect of the earliest such year shall be deducted first,"</em> then the next, and so on — a strict <strong>first-in-first-out</strong> consumption order that matters for scheduling against the six-year limit.</li>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (iv)(b) (the six-year limit).</strong> <em>"Except in the case of an assessed loss or any part thereof arising from <span class="def-ref">mining operations</span>, no part of an assessed loss shall be deducted which was first determined in respect of a year of assessment </em><em>more than 6 years</em><em> before the year of assessment in which the deduction is made."</em> This is the single most important Zimbabwean overlay on IAS 12 DTA recognition.</li>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (ii) (change-of-shareholding anti-avoidance).</strong> Where the shareholding of a company with an assessed loss (or of a company controlling it) changes and the <span class="def-ref">Commissioner</span> is satisfied the change was effected <em>"solely or mainly... for taking advantage of such assessed loss, no assessed loss incurred prior to that change shall be deductible."</em> The loss is <strong>forfeited</strong> — a binary event that destroys the DTA.</li>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, proviso (i) (<span class="def-ref">insolvency</span>).</strong> A <span class="def-ref">taxpayer</span> adjudged insolvent or who has assigned his estate to creditors may <strong>not</strong> carry forward a loss incurred before that event.</li>
+<li><strong><span class="leg-ref" data-act="ITA">Section 15(3)</span>, provisos (v) and (vi), and subsections (5)–(6) (ring-fences).</strong> A conversion between a company and a <span class="def-ref">private business corporation</span> preserves the loss only where it is <strong>not</strong> a loss-trafficking scheme (proviso (v)); mining losses across multiple locations require a Commissioner-approved breakdown (proviso (vi)); <strong>petroleum-operation</strong> losses cannot shelter other trades (subsection (5)); and assessed losses generally cannot be set against <strong>interest</strong> income (subsection (6)). These ring-fences are the Zimbabwean embodiment of the <em>"restricted sources"</em> contemplated by <strong>IAS 12 paragraph 27A</strong>.</li>
+<li><strong>Finance Act [Chapter 23:04], <span class="leg-ref" data-act="FA">Section 14(2)(c)</span> (the rate).</strong> <em>"Taxable income of company or trust"</em> is taxed at <strong>25%</strong>. This is the rate at which deferred tax is measured under <strong>IAS 12 paragraph 47</strong>, because 25% is enacted and expected to apply when ordinary temporary differences and recovered losses reverse. The mining rate (<strong><span class="leg-ref" data-act="ITA">Section 14(2)(g)</span></strong>) is also <strong>25%</strong>; special manufacturing/export rates under <strong><span class="leg-ref" data-act="ITA">Section 14(3)</span></strong> (e.g. <strong>20%</strong>) apply where the qualifying conditions are met, in which case paragraph 47 requires deferred tax to be measured at <em>that</em> expected reversal rate.</li>
+<li><strong>AIDS levy.</strong> An additional levy is charged on income tax payable.</li>
+</ul>
+<p>The <strong>policy rationale</strong> behind the statutory overlay is worth stating because it explains the recognition discipline. The six-year limit and the change-of-ownership forfeiture exist to stop <strong>loss trafficking</strong> — the practice of acquiring a dormant loss-making shell purely to shelter a profitable business's income. IAS 12's <em>"probable"</em> test and Zimbabwe's anti-avoidance provisions therefore pull in the same direction: both refuse to let a tax benefit sit on the balance sheet, or reduce tax payable, unless there is a genuine, near-term commercial expectation of using it.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation</h2><p class="lesson-section-desc">Recognition and measurement frameworks built from the ground up.</p></div>
+</summary>
+<div class="section-content">
+<p>This section builds the recognition and measurement frameworks from the ground up, defining each term as it appears and layering plain language onto the statutory and standard-based rule.</p>
+<h4>C1 — The recognition test, decomposed</h4>
+<p>The phrase to interrogate is <em>"to the extent that it is </em><em>probable</em><em> that </em><em>taxable profit</em><em> will be </em><em>available</em><em> against which the deductible temporary difference [or loss] can be utilised"</em> (<strong>IAS 12 paras 24 and 34</strong>). Four words do the work.</p>
+<p><strong>"Probable"</strong> in IFRS means <strong>more likely than not</strong> — a greater-than-50% likelihood. It is a lower hurdle than "virtually certain" and a higher hurdle than "possible." A DTA is therefore neither booked on optimism nor withheld on mere doubt; it turns on a balance-of-probabilities forecast of future taxable profit.</p>
+<p><strong>"Taxable profit"</strong> is profit measured under the <strong>Income Tax Act</strong>, not accounting profit. The future profit that absorbs a deductible difference or <span class="def-ref">assessed loss</span> must be <strong>taxable</strong> profit of the <strong>same taxable entity</strong> assessed by the <strong>same taxation <span class="def-ref">authority</span></strong> (here, ZIMRA). Group relief does not exist in Zimbabwe — each <span class="def-ref">company</span> is assessed separately — so a profitable sister company's income cannot rescue a loss-making company's DTA. This is a critical local point: the "available taxable profit" must be the <strong>loss company's own</strong> future taxable profit.</p>
+<p><strong>"Available"</strong> introduces <strong>timing and ring-fencing</strong>. The profit must arise in a period in which the deduction or loss can actually be used. For an ordinary Zimbabwean assessed loss, "available" is constrained by the <strong>six-year window</strong> (<span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (iv)(b)); for <span class="def-ref">petroleum</span> or interest income it is constrained by the <strong>subsection (5)–(6) ring-fences</strong>; <strong>IAS 12 paragraph 27A</strong> mirrors this by requiring <span class="def-ref">assessment</span> only against income of the <strong>appropriate type</strong> where tax law restricts loss use.</p>
+<p><strong>"To the extent that"</strong> makes recognition <strong>divisible</strong>. A DTA is not all-or-nothing. If management's forecast supports using <strong>USD 600,000</strong> of a <strong>USD 1,000,000</strong> assessed loss within six years, the entity recognises a DTA on <strong>USD 600,000 × 25% = USD 150,000</strong> and leaves the <strong>USD 400,000</strong> of loss <strong>unrecognised</strong> (disclosed under <strong>paragraph 81(e)</strong>). The unrecognised portion is not lost forever in the accounting sense — <strong>paragraph 37</strong> brings it back when recovery becomes probable.</p>
+<h4>C2 — The hierarchy of evidence (paras 28, 29, 36)</h4>
+<p>IAS 12 sets a <strong>descending hierarchy of evidence</strong> for "probable future taxable profit," and a preparer should work down it in order.</p>
+<ol>
+<li><strong>Sufficient taxable temporary differences (para 28).</strong> The strongest, most objective evidence. If the same company has <strong>taxable</strong> temporary differences (future DTLs) reversing in the same period and against the same authority as the deductible difference or loss, the future reversal of those DTLs <em>is itself</em> future taxable profit. Example: a company with an assessed loss but a large <strong>DTL on accelerated capital allowances</strong> has, in effect, built-in future taxable income (the depreciation-led reversal) against which the loss can be set. The DTA is supported up to the <span class="def-ref">amount</span> of those reversing taxable differences with no forecasting required.</li>
+<li><strong>Probable future taxable profit (para 29).</strong> Where step 1 is insufficient, the entity looks to <strong>forecast trading profits</strong>, excluding the reversal of the very deductible differences under assessment (para 29(a)(i)) and ignoring deductible differences expected to <strong>originate</strong> in future (para 29(a)(ii)), because those will themselves need future profit. This step relies on <strong>budgets and business plans</strong> and is where audit challenge concentrates.</li>
+<li><strong>Tax-planning opportunities (paras 29(b), 30).</strong> Actions management could take to create taxable profit in the right period — for example, electing a recovery method, the timing of a disposal that crystallises a taxable gain, or a sale-and-leaseback. They must be <strong>within management's control</strong> and <strong>realistic</strong>.</li>
+</ol>
+<p>Overlaying all three, <strong>paragraph 35</strong> imposes a <strong>prudential brake</strong> for companies with a <strong>history of recent losses</strong>: their forecasts alone are treated with scepticism, and a DTA on losses is recognised only to the extent of <strong>taxable temporary differences</strong> or <strong>convincing other evidence</strong> (a signed long-term contract, a turnaround already evidenced by post-year-end profits, the loss arising from a one-off identifiable cause now removed). <strong>Paragraph 36(c)</strong> singles out exactly this last point: losses from <em>"identifiable causes which are unlikely to recur"</em> (a fire, a one-off impairment, a Covid-era shutdown) are better evidence of future profitability than losses from chronic structural unprofitability.</p>
+<h4>C3 — Mapping IAS 12 onto the Zimbabwean assessed loss</h4>
+<p>The "unused tax loss" of paragraph 34 is the <strong>assessed loss</strong> of <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong>. The mapping introduces three Zimbabwe-specific constraints that the generic IAS 12 narrative omits.</p>
+<p><strong>The six-year guillotine (proviso (iv)(b)).</strong> Because each year's loss is consumed <strong>FIFO</strong> (proviso (iv)(a)) and dies six years after the year it was <em>first determined</em>, a DTA can only be supported to the extent the company expects to generate taxable profit <strong>before each tranche expires</strong>. Recognition therefore requires a <strong>schedule</strong> that lines up each tranche of loss against the year it would be absorbed. A loss tranche projected to be used in year 7 is <strong>not recognisable</strong>, even on a strong forecast, because the law extinguishes it.</p>
+<p><strong>The mining exception.</strong> A loss <em>"arising from <span class="def-ref">mining operations</span>"</em> is <strong>excluded from the six-year limit</strong> and carries forward <strong>indefinitely</strong>. For a Zimbabwean mining company, the expiry constraint of paragraph 36(b) effectively falls away, so the recognition decision turns purely on the probability and timing of future mining taxable profit — a materially more permissive position than for a manufacturer.</p>
+<p><strong>The change-of-ownership forfeiture (proviso (ii)).</strong> This is a <strong>binary, all-or-nothing</strong> event with no IFRS analogue in the ordinary measurement model. If a loss company changes hands and the <span class="def-ref">Commissioner</span> finds the change was mainly to traffic the loss, <strong>the entire pre-change loss is forfeited</strong>. Where such a change is contemplated or has occurred at the reporting date, any DTA on the pre-change loss must be <strong>derecognised</strong> under <strong>paragraph 56</strong>, because recovery is no longer probable — indeed it has become legally impossible.</p>
+<h4>C4 — Measurement: the rate, the band, and the prohibition on discounting</h4>
+<p>Once recognition is settled, <strong>measurement</strong> answers "multiply by what?" The default in Zimbabwe is <strong>25%</strong> (Finance Act <span class="leg-ref" data-act="FA">Section 14(2)(c)</span>), but <strong>paragraph 47</strong> demands the rate <strong>expected to apply when the item reverses</strong>, drawn from law <strong>enacted or substantively enacted</strong> at the reporting date.</p>
+<p><strong>Enacted vs substantively enacted (paras 47–48).</strong> A Zimbabwean Finance Act rate is <em>enacted</em> when the Finance Act is gazetted. Between the <strong>annual Budget announcement</strong> (typically late November) and gazetting, a newly announced rate may be <strong>substantively enacted</strong> if the announcement <em>"has the substantive effect of actual enactment"</em> (para 48). A 31 December reporting company must therefore measure deferred tax at a <strong>Budget-announced new rate</strong> if that announcement is substantively certain by year-end — not at the old rate. Measuring at the wrong rate is one of the commonest deferred-tax errors.</p>
+<p><strong>Average rates for banded or mixed income (para 49).</strong> Where a company's income straddles different rates — for example part ordinary (25%) and part special-regime (a <strong><span class="leg-ref" data-act="ITA">Section 14(3)</span></strong> manufacturing rate) — deferred tax uses the <strong>average</strong> rate <strong>expected to apply</strong> to the profit of the periods in which the differences reverse. The preparer must forecast the <strong>mix</strong> of income on reversal, not simply apply one headline rate.</p>
+<p><strong>Manner of recovery (para 51).</strong> The expected <strong>manner</strong> of recovering an asset can change the rate. Where Zimbabwe taxes a recovery through <em>use</em> (ordinary income tax at 25%) differently from a recovery through <em><span class="def-ref">sale</span></em> (which may engage the <strong>Capital Gains Tax Act [Chapter 23:01]</strong>), the deferred tax follows the <strong>expected</strong> route. An asset held for use is measured on the income-tax consequences of using it; an asset held for sale is measured on the CGT consequences of selling it.</p>
+<p><strong>No discounting (paras 53–54).</strong> Whatever the reversal date, the deferred tax balance is carried at its <strong>undiscounted</strong> amount. A loss expected to reverse in five years and one expected to reverse next year are both measured at face value × rate. The standard forbids discounting because scheduling every reversal reliably is impracticable and permitting (but not requiring) it would destroy comparability.</p>
+<h4>C5 — Recognition is a living estimate (paras 37 and 56)</h4>
+<p>The recognition decision is <strong>revisited every reporting date in both directions</strong>. <strong>Paragraph 56</strong> requires the carrying amount of a recognised DTA to be <strong>reviewed</strong> and <strong>reduced</strong> where it is <em>"no longer probable"</em> that sufficient taxable profit will be available — a write-down that flows through tax expense and, in a bad year, can materially worsen the result. The reduction is <strong>reversed</strong> if recovery becomes probable again. Conversely, <strong>paragraph 37</strong> requires <strong>unrecognised</strong> DTAs to be reassessed and <strong>brought onto the balance sheet</strong> once future profit becomes probable — for example after a turnaround, a new long-term contract, or an improvement in trading conditions. This two-way ratchet is why the line <em>"(de)recognition of deferred tax assets"</em> is so often a leading reconciling item in the ETR note of Lesson 4.</p>
+</div>
+</details><details class="lesson-details" id="d-real-world-applicability-and-worked-computations">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Real-world applicability and worked computations</h2><p class="lesson-section-desc">In USD at the company rate.</p></div>
+</summary>
+<div class="section-content">
+<p>All figures are in <strong>United States dollars (USD)</strong>; the <span class="def-ref">company</span> rate is <strong>25%</strong> under <strong>Finance Act <span class="leg-ref" data-act="FA">Section 14(2)(c)</span></strong> unless a worked example states otherwise; the AIDS levy is omitted for clarity and flagged in section B. Every line is shown.</p>
+<h4>Example 1 — A clean assessed loss, fully recognisable (no history of losses)</h4>
+<p><strong>Facts.</strong> Zambezi Logistics (Pvt) Ltd, consistently profitable, suffers a single bad year ending <strong>31 December 2025</strong>, producing an <strong><span class="def-ref">assessed loss</span> of USD 800,000</strong> caused entirely by a one-off warehouse fire (an identifiable cause, <strong>para 36(c)</strong>). Forecasts show taxable profits of <strong>USD 500,000</strong> in 2026 and <strong>USD 700,000</strong> in 2027.</p>
+<p><strong>Recognition test.</strong> The loss is from an <strong>identifiable, non-recurring cause</strong>; the company has <strong>no history of recent losses</strong>, so paragraph 35's brake does not bite; forecast profits of USD 500,000 + USD 700,000 = <strong>USD 1,200,000</strong> within <strong>two years</strong> comfortably absorb the USD 800,000 loss <strong>well inside</strong> the six-year window (<strong><span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (iv)(b)</strong>). Recovery is <strong>probable</strong> in full.</p>
+<p><strong>Measurement.</strong> DTA = assessed loss × rate = <strong>USD 800,000 × 25% = USD 200,000</strong>.</p>
+<p><strong>Journal at 31 December 2025.</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Debit (USD)</th>
+<th style="text-align: right;"><span class="def-ref">Credit</span> (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Deferred tax asset (SOFP)</td>
+<td style="text-align: right;">200,000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Deferred tax income (P&amp;L — tax credit)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">200,000</td>
+</tr>
+</tbody>
+</table>
+<p>The DTA of <strong>USD 200,000</strong> is recognised in full; the tax credit reduces the reported loss for the year. No portion is unrecognised.</p>
+<h4>Example 2 — Partial recognition against the six-year limit</h4>
+<p><strong>Facts.</strong> Kopje Manufacturing (Pvt) Ltd has accumulated an <strong>assessed loss of USD 1,000,000</strong>, all <em>first determined in the 2025 <span class="def-ref">year of assessment</span></em>. Management's realistic forecast supports taxable profit of <strong>USD 120,000 per year</strong>. There are no taxable temporary differences of consequence.</p>
+<p><strong>Scheduling against expiry.</strong> The 2025 loss must be used by the <strong>2031</strong> year of <span class="def-ref">assessment</span> (six years after 2025). Over the windows 2026–2031 (six years) the forecast generates <strong>6 × USD 120,000 = USD 720,000</strong> of taxable profit. Of the USD 1,000,000 loss, only <strong>USD 720,000</strong> can be utilised <strong>before expiry</strong>; <strong>USD 280,000</strong> will lapse unused.</p>
+<p><strong>Recognition ("to the extent that").</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Component</th>
+<th style="text-align: right;">USD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Assessed loss</td>
+<td style="text-align: right;">1,000,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Utilisable within 6 years (6 × 120,000)</td>
+<td style="text-align: right;">720,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Expiring unused</td>
+<td style="text-align: right;">280,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DTA recognised</strong> = 720,000 × 25%</td>
+<td style="text-align: right;"><strong>180,000</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DTA not recognised</strong> = 280,000 × 25%</td>
+<td style="text-align: right;"><strong>70,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Disclosure.</strong> The <strong>USD 70,000</strong> unrecognised DTA — and the <strong>USD 280,000</strong> of losses with their <strong>2031 expiry</strong> — are disclosed under <strong>IAS 12 paragraph 81(e)</strong> (<span class="def-ref">amount</span> and expiry date of unused losses for which no DTA is recognised). Only <strong>USD 180,000</strong> sits on the balance sheet.</p>
+<h4>Example 3 — Supporting a DTA with reversing taxable temporary differences (para 28)</h4>
+<p><strong>Facts.</strong> Hwange Plant (Pvt) Ltd has an <strong>assessed loss of USD 400,000</strong> and a <strong>deferred tax liability of USD 150,000</strong> arising from accelerated capital allowances; that DTL represents a <strong>taxable temporary difference of USD 600,000</strong> expected to reverse over 2026–2028 (i.e. future taxable income as accounting depreciation outpaces the exhausted allowances). The company has a <strong>history of recent losses</strong>, so <strong>paragraph 35</strong> applies.</p>
+<p><strong>Recognition.</strong> Under paragraph 35, a loss-history company recognises a DTA on losses only to the extent of <strong>sufficient taxable temporary differences</strong> or <strong>convincing other evidence</strong>. Here the <strong>USD 600,000</strong> of reversing taxable differences is objective, built-in future taxable profit against the same <span class="def-ref">authority</span> and entity (<strong>para 28</strong>). The assessed loss of <strong>USD 400,000</strong> is <strong>fully covered</strong> by that USD 600,000 (which reverses within the six-year window), so the DTA on the loss is recognisable <strong>in full</strong> without relying on forecast trading profit.</p>
+<p><strong>Measurement and presentation.</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">USD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">DTL on capital allowances (taxable temp diff 600,000 × 25%)</td>
+<td style="text-align: right;">150,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">DTA on assessed loss (400,000 × 25%)</td>
+<td style="text-align: right;">100,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Net deferred tax liability</strong></td>
+<td style="text-align: right;"><strong>50,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Because both balances relate to the same taxable entity and authority and to income taxes levied by ZIMRA, they are <strong>offset</strong> to a single net <strong>DTL of USD 50,000</strong> in the statement of financial position. The reversing DTL is what made the DTA recoverable — a structurally important link.</p>
+<h4>Example 4 — Rate change: remeasuring deferred tax (paras 47–48)</h4>
+<p><strong>Facts.</strong> Nyanga Estates (Pvt) Ltd carries a <strong>net deferred tax liability</strong> built on a <strong>taxable temporary difference of USD 2,000,000</strong>, measured at <strong>25% = USD 500,000</strong> at 31 December 2025. In the <strong>2026 Budget announcement (late November 2025)</strong>, government announces — with substantive certainty by year-end — that the company rate will <strong>fall to 24%</strong> for years of assessment from 1 January 2026, the period in which the difference will reverse.</p>
+<p><strong>Application of paragraph 47/48.</strong> The rate <strong>expected to apply on reversal</strong> is now <strong>24%</strong>, and the announcement is <strong>substantively enacted</strong> by the reporting date (para 48). The deferred tax must be <strong>remeasured</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">USD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">DTL before remeasurement (2,000,000 × 25%)</td>
+<td style="text-align: right;">500,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">DTL after remeasurement (2,000,000 × 24%)</td>
+<td style="text-align: right;">480,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Remeasurement credit to P&amp;L (deferred tax income)</strong></td>
+<td style="text-align: right;"><strong>20,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Journal.</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Debit (USD)</th>
+<th style="text-align: right;">Credit (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Deferred tax liability</td>
+<td style="text-align: right;">20,000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Deferred tax income (P&amp;L)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">20,000</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>USD 20,000</strong> credit is a <strong>reconciling item</strong> in the 2025 ETR note (Lesson 4): "effect of change in tax rate." Had the underlying item been recognised in <strong>OCI</strong> or <strong>equity</strong>, the remeasurement would have followed it there (<strong>para 61A</strong>), not through P&amp;L.</p>
+<h4>Example 5 — Derecognition on a <span class="tt-key">change of shareholding</span> (para 56 meets <span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (ii))</h4>
+<p><strong>Facts.</strong> Save Valley Trading (Pvt) Ltd carries a <strong>DTA of USD 125,000</strong> on an assessed loss of <strong>USD 500,000</strong>. On <strong>30 November 2026</strong> its entire shareholding is sold to an unrelated profitable group, and the facts indicate the acquirer's main purpose is to use the loss. The <span class="def-ref">Commissioner</span> is expected to invoke <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (ii)</strong> and <strong>disallow the pre-change loss</strong>.</p>
+<p><strong>Accounting.</strong> Recovery of the DTA is <strong>no longer probable</strong> — the statutory forfeiture removes the very loss the DTA represents. Under <strong>paragraph 56</strong> the carrying amount is <strong>reduced to nil</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Debit (USD)</th>
+<th style="text-align: right;">Credit (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Deferred tax expense (P&amp;L)</td>
+<td style="text-align: right;">125,000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Deferred tax asset</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">125,000</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>USD 125,000</strong> write-down hits tax expense in 2026 and appears in the ETR note as a sharply adverse reconciling item. This example shows the Zimbabwean anti-avoidance law driving an IAS 12 measurement outcome that the generic IFRS illustration never raises.</p>
+<h4>Example 6 — Bringing back a previously unrecognised DTA (para 37)</h4>
+<p><strong>Facts.</strong> In 2024, Matabeleland Cotton (Pvt) Ltd judged recovery improbable and left a <strong>USD 90,000</strong> DTA on losses <strong>unrecognised</strong>. During 2026 it signs a five-year <span class="def-ref">supply</span> contract that makes future taxable profit <strong>probable</strong>, and the underlying losses still sit <strong>within their six-year window</strong>.</p>
+<p><strong>Accounting.</strong> Under <strong>paragraph 37</strong>, the previously unrecognised DTA is <strong>recognised</strong> in 2026:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Debit (USD)</th>
+<th style="text-align: right;">Credit (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Deferred tax asset</td>
+<td style="text-align: right;">90,000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Deferred tax income (P&amp;L)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">90,000</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>USD 90,000</strong> credit improves the 2026 result and is the favourable mirror image of Example 5 — "recognition of previously unrecognised tax losses" in the ETR note. The contract is the <em>"convincing other evidence"</em> paragraph 35 demands and the <em>"improvement in trading conditions"</em> paragraph 37 contemplates.</p>
+</div>
+</details><details class="lesson-details" id="e-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Case law integration</h2><p class="lesson-section-desc">Recognition is an accounting estimate rather than a litigated question.</p></div>
+</summary>
+<div class="section-content">
+<p>Deferred tax recognition is an accounting estimate rather than a directly litigated tax question, so the case law that matters operates on the <strong>underlying tax law</strong> — chiefly the deductibility and survival of the <strong><span class="def-ref">assessed loss</span></strong> that the DTA represents. Zimbabwean and persuasive foreign <span class="def-ref">authority</span> is set out below; foreign cases are <strong>non-binding</strong> and cited only for their reasoning.</p>
+<p><strong>ZIMRA v Murowa Diamonds (Pvt) Ltd (Supreme Court, 23-SC-085).</strong> This Supreme Court decision is annotated in the Income Tax Act alongside <strong><span class="leg-ref" data-act="ITA">Section 15</span></strong> on the determination of deductions and assessed losses. It is authority for the disciplined application of the <span class="leg-ref" data-act="ITA">Section 15</span> deduction rules in computing a <span class="def-ref">taxpayer</span>'s taxable income or assessed loss.</p>
+<p><strong>The principle the cases protect.</strong> Because a DTA on losses is only as good as the loss itself, any judicial narrowing of what qualifies as a deductible expense under <strong><span class="leg-ref" data-act="ITA">Section 15(2)</span></strong> (and therefore what enlarges or shrinks an assessed loss) feeds straight into the recognition computation. A loss disallowed by the <span class="def-ref">Commissioner</span> — whether for failing the <em>"in the production of income"</em> test of <strong><span class="leg-ref" data-act="ITA">Section 15(2)(a)</span></strong> or for being capital in nature — never becomes an unused tax loss under IAS 12, so no DTA can attach to it. The classic Zimbabwean and Southern African deduction cases studied in the income-tax modules (the general-deduction line of authority) are thus the <strong>upstream</strong> law that determines whether a deferred tax asset has a base at all.</p>
+<p><strong>Persuasive foreign authority (non-binding).</strong> South African jurisprudence on assessed losses and the "<span class="def-ref">trade</span>" and "income from trade" requirements (decided under the equivalent South African loss provisions) is <strong>persuasive but not binding</strong> in Zimbabwe; it is routinely cited in argument because the two statutes <span class="def-ref">share</span> a common ancestry. Such authority should be labelled as persuasive and never treated as controlling a Zimbabwean <span class="def-ref">assessment</span>. No specific foreign judgment is relied upon in this lesson; practitioners should cite the actual report, not a remembered name.</p>
+<p>The teaching point: <strong>never invent a case</strong>. Where a proposition needs authority and none can be confirmed from the sources, state the statutory rule plainly (here, <strong><span class="leg-ref" data-act="ITA">Section 15(2)</span></strong> and <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong>) rather than attribute it to an unverified judgment.</p>
+</div>
+</details><details class="lesson-details" id="f-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Common pitfalls</h2><p class="lesson-section-desc">Booking an asset on losses without scheduling against the carry-forward limit.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>1. Booking a DTA on losses without scheduling against the six-year limit.</strong> The most frequent Zimbabwean error is multiplying the whole <span class="def-ref">assessed loss</span> by 25% and parking the result as a DTA. <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (iv)(b)</strong> extinguishes any tranche older than six years; a DTA can only be supported to the extent profit is forecast to absorb each tranche <strong>before it expires</strong>. The fix is a tranche-by-tranche schedule (Example 2). Mining losses are the exception — <strong>no six-year limit</strong> — so the error cuts the other way: under-recognising a mining DTA by wrongly applying a six-year cap.</p>
+<p><strong>2. Ignoring paragraph 35 for loss-history companies.</strong> A <span class="def-ref">company</span> with <strong>recent losses</strong> cannot recognise a DTA on the strength of optimistic forecasts alone; <strong>paragraph 35</strong> demands <strong>sufficient taxable temporary differences or convincing other evidence</strong>. Auditors challenge exactly here. The correct approach is to anchor recognition first on reversing <strong>taxable</strong> temporary differences (para 28, Example 3), then on objective evidence (signed contracts, post-year-end profits), and only then on forecasts.</p>
+<p><strong>3. Measuring at today's rate instead of the reversal rate.</strong> <strong>Paragraph 47</strong> requires the rate <strong>expected when the difference reverses</strong>, drawn from <strong>enacted or substantively enacted</strong> law. A Budget-announced rate change that is substantively enacted by the reporting date must be used <strong>now</strong> (paras 47–48, Example 4). Preparers who default to the current 25% miss rate-change remeasurements.</p>
+<p><strong>4. Discounting the deferred tax balance.</strong> Tempting for long-dated reversals, but <strong>paragraph 53 prohibits it absolutely</strong>. Carry every balance undiscounted.</p>
+<p><strong>5. Treating recognition as permanent.</strong> A DTA is <strong>reviewed every period</strong> (<strong>para 56</strong>) and an unrecognised DTA is <strong>reassessed every period</strong> (<strong>para 37</strong>). Forgetting the downward review overstates assets when trading deteriorates; forgetting the upward reassessment understates assets after a turnaround. Both feed the ETR note.</p>
+<p><strong>6. Assuming group relief.</strong> Zimbabwe assesses each company <strong>separately</strong>; there is <strong>no group loss relief</strong>. A DTA must be supported by the <strong>loss company's own</strong> future taxable profit — a profitable <span class="def-ref">parent</span> or sister cannot lend its income to the recognition test.</p>
+<p><strong>7. Overlooking the change-of-ownership trap.</strong> A <span class="def-ref">share</span> <span class="def-ref">sale</span> of a loss company can <strong>forfeit the entire loss</strong> under <strong>proviso (ii)</strong>, requiring immediate <strong>derecognition</strong> (Example 5). Due diligence on any loss-company acquisition must flag that the DTA may vanish on completion.</p>
+<p><strong>8. Setting losses against ring-fenced income.</strong> Petroleum-operation losses cannot shelter other trades (<strong><span class="leg-ref" data-act="ITA">Section 15(3)(5)</span></strong>), assessed losses generally cannot offset <strong>interest</strong> income (<strong><span class="leg-ref" data-act="ITA">Section 15(3)(6)</span></strong>), and mining-location losses need a Commissioner-approved breakdown (<strong>proviso (vi)</strong>). A DTA premised on using a loss against ring-fenced income is unrecoverable and must not be recognised (cf. <strong>IAS 12 para 27A</strong>).</p>
+</div>
+</details><details class="lesson-details" id="g-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="taxfs-deferred-advanced"></div>
+</div>
+</details><details class="lesson-details" id="h-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Key takeaways</h2><p class="lesson-section-desc">Liability recognition is near-automatic; asset recognition is conditional.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>DTL recognition is near-automatic (para 15); DTA recognition is conditional (paras 24, 34).</strong> A DTA stands only <em>"to the extent that it is probable that taxable profit will be available"</em> against which the deductible difference or loss can be used.</li>
+<li><strong>Work the evidence hierarchy in order:</strong> reversing <strong>taxable temporary differences</strong> (para 28) → <strong>forecast taxable profit</strong> (para 29) → <strong>tax-planning opportunities</strong> (para 30). A <strong>history of recent losses</strong> (para 35) restricts you to differences plus <strong>convincing other evidence</strong>.</li>
+<li><strong>The Zimbabwean <span class="def-ref">assessed loss</span> expires in six years</strong> (<strong><span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (iv)(b)</strong>), consumed <strong>FIFO</strong> (proviso (iv)(a)); <strong>mining losses are indefinite</strong>. A DTA must be <strong>scheduled tranche-by-tranche</strong> against expiry, and recognised only <strong>to the extent</strong> profit absorbs each tranche in time.</li>
+<li><strong>A change of shareholding can forfeit the whole loss</strong> (<strong>proviso (ii)</strong>), forcing <strong>derecognition</strong> (para 56); <strong>ring-fences</strong> (<span class="def-ref">petroleum</span>, interest, mining-location — subss (5)–(6), proviso (vi)) limit the income a loss can shelter (cf. para 27A). <strong>There is no group loss relief</strong> — support a DTA only with the loss <span class="def-ref">company</span>'s <strong>own</strong> future taxable profit.</li>
+<li><strong>Measure at the expected reversal rate</strong> that is <strong>enacted or substantively enacted</strong> (paras 47–48) — <strong>25%</strong> under <strong>Finance Act <span class="leg-ref" data-act="FA">Section 14(2)(c)</span></strong>, a special <strong><span class="leg-ref" data-act="ITA">Section 14(3)</span></strong> rate where applicable, or a substantively-enacted new Budget rate; use <strong>average</strong> rates for mixed income (para 49); reflect the <strong>manner of recovery</strong> (para 51); and <strong>never discount</strong> (para 53).</li>
+<li><strong>Recognition is a living estimate:</strong> review recognised DTAs <strong>down</strong> (para 56) and unrecognised DTAs <strong>up</strong> (para 37) every reporting date. These movements are among the <strong>largest reconciling items</strong> in the effective-tax-rate note of <strong>Lesson 4</strong>.</li>
+<li><strong>Policy insight:</strong> IAS 12's <em>"probable"</em> discipline and Zimbabwe's six-year limit and anti-trafficking forfeiture push the same way — a tax benefit may sit on the balance sheet, or reduce tax, only where there is a genuine, near-term, lawful expectation of using it.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">The recognition asymmetry, feature by feature.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Table 1 — DTL vs DTA: the recognition asymmetry</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">Deferred tax liability (DTL)</th>
+<th style="text-align: left;">Deferred tax asset (DTA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Arises from</td>
+<td style="text-align: left;">Taxable temporary differences; unused —</td>
+<td style="text-align: left;">Deductible temporary differences; <strong>unused tax losses/credits</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Recognition rule</td>
+<td style="text-align: left;"><strong>Para 15</strong> — recognise for <strong>all</strong> (bar exemptions)</td>
+<td style="text-align: left;"><strong>Paras 24 / 34</strong> — recognise <strong>to the extent probable</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Condition</td>
+<td style="text-align: left;">Effectively unconditional</td>
+<td style="text-align: left;">Future <strong>taxable profit probable</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Zimbabwe overlay</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>Six-year</strong> loss expiry (<span class="leg-ref" data-act="ITA">Section 15(3)</span> proviso (iv)(b)); change-of-ownership forfeiture (proviso (ii))</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ongoing review</td>
+<td style="text-align: left;">Remeasure on rate change (para 47)</td>
+<td style="text-align: left;">Review <strong>down</strong> (para 56) and <strong>up</strong> (para 37) each period</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table 2 — Evidence for "probable future taxable profit"</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Rank</th>
+<th style="text-align: left;">Source of taxable profit</th>
+<th style="text-align: left;">IAS 12</th>
+<th style="text-align: left;">Strength</th>
+<th style="text-align: left;">Zimbabwe note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Reversing <strong>taxable</strong> temporary differences</td>
+<td style="text-align: left;">Para 28</td>
+<td style="text-align: left;">Strongest (objective)</td>
+<td style="text-align: left;">Same entity/<span class="def-ref">authority</span>; within six-year window</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Forecast future trading profit</td>
+<td style="text-align: left;">Para 29</td>
+<td style="text-align: left;">Judgemental</td>
+<td style="text-align: left;">Restricted by para 35 if loss history</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Tax-planning opportunities</td>
+<td style="text-align: left;">Paras 29(b), 30</td>
+<td style="text-align: left;">Weakest; must be realistic</td>
+<td style="text-align: left;">Within management control</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table 3 — Measurement rules at a glance</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Question</th>
+<th style="text-align: left;">Rule</th>
+<th style="text-align: left;">Paragraph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Which rate?</td>
+<td style="text-align: left;">Expected on reversal; <strong>enacted/substantively enacted</strong></td>
+<td style="text-align: left;">47–48</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mixed/banded income?</td>
+<td style="text-align: left;"><strong>Average</strong> expected rate</td>
+<td style="text-align: left;">49</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="def-ref">Sale</span> vs use?</td>
+<td style="text-align: left;">Follow expected <strong>manner of recovery</strong></td>
+<td style="text-align: left;">51</td>
+</tr>
+<tr>
+<td style="text-align: left;">Discount for time?</td>
+<td style="text-align: left;"><strong>No</strong> — never</td>
+<td style="text-align: left;">53</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">
+flowchart TD
+ A[Deductible temporary difference or <span class="def-ref">assessed loss</span>] --&gt; B{Probable future taxable profit available? IAS 12 paras 24/34}
+ B -- No --&gt; C[Do NOT recognise DTA; disclose unused losses &amp; expiry para 81e]
+ B -- Yes --&gt; D{History of recent losses? para 35}
+ D -- Yes --&gt; E[Recognise only to extent of reversing taxable temp differences para 28 or convincing other evidence]
+ D -- No --&gt; F[Recognise on forecast taxable profit para 29]
+ E --&gt; G{Within Zimbabwe 6-year limit? <span class="leg-ref" data-act="ITA">Section 15</span> 3 proviso iv b - mining exempt}
+ F --&gt; G
+ G -- Beyond 6 yrs / non-mining --&gt; H[Tranche expires - exclude from DTA]
+ G -- Within window --&gt; I[Measure: loss x rate expected on reversal paras 47-49]
+ I --&gt; J[Recognise DTA - review each period paras 56 &amp; 37]
+ C --&gt; K[Reassess unrecognised DTA next period para 37]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The loss carry-forward and rate provisions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes &amp; sections</strong>
+- <strong>Income Tax Act [Chapter 23:06]</strong> — <strong><span class="leg-ref" data-act="ITA">Section 15(2)</span></strong> (general deductions feeding the <span class="def-ref">assessed loss</span>); <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong> (carry-forward of assessed loss); <strong>proviso (i)</strong> (<span class="def-ref">insolvency</span> forfeiture); <strong>proviso (ii)</strong> (change-of-shareholding anti-avoidance forfeiture); <strong>proviso (iv)(a)</strong> (FIFO consumption); <strong>proviso (iv)(b)</strong> (<strong>six-year</strong> limit; mining excepted); <strong>proviso (v)</strong> (<span class="def-ref">company</span>/PBC conversions); <strong>proviso (vi)</strong> (mining-location breakdown); <strong>subsections (5)–(6)</strong> (<span class="def-ref">petroleum</span> and interest-income ring-fences).
+- <strong>Finance Act [Chapter 23:04]</strong> — <strong><span class="leg-ref" data-act="FA">Section 14(2)(c)</span></strong> (company/trust rate <strong>25%</strong>); <strong><span class="leg-ref" data-act="ITA">Section 14(2)(g)</span></strong> (mining rate 25%); <strong><span class="leg-ref" data-act="ITA">Section 14(3)</span></strong> (special manufacturing/export rates, e.g. 20%).
+- <strong>Capital Gains Tax Act [Chapter 23:01]</strong> — relevant where the expected <strong>manner of recovery</strong> of an asset is by <span class="def-ref">sale</span> (IAS 12 para 51).</p>
+<p><strong>Regulations &amp; SIs</strong>
+- Annual Finance Acts giving effect to Budget rate changes (relevant to enacted/substantively enacted measurement, IAS 12 paras 47–48).</p>
+<p><strong>International instruments / standards</strong>
+- <strong>IAS 12</strong> <em>Income Taxes</em> — <strong>para 15</strong> (DTL recognition for all taxable temporary differences); <strong>para 24</strong> (DTA recognition — deductible temporary differences; initial-recognition exemption); <strong>para 25</strong> (liability-settlement logic); <strong>para 27</strong> (deductions usable only against sufficient taxable profit); <strong>para 27A</strong> (restricted-source/ring-fenced losses); <strong>paras 28–29</strong> (sources of probable taxable profit); <strong>para 30</strong> (tax-planning opportunities); <strong>para 34</strong> (DTA on unused tax losses/credits); <strong>para 35</strong> (history of recent losses; convincing other evidence); <strong>para 36</strong> (four <span class="def-ref">assessment</span> criteria, incl. expiry); <strong>para 37</strong> (reassessment of unrecognised DTAs); <strong>paras 47–48</strong> (measurement at enacted/substantively enacted reversal rates); <strong>para 49</strong> (average rates); <strong>para 51</strong> (manner of recovery); <strong>para 53–54</strong> (no discounting); <strong>para 56</strong> (review of DTA carrying <span class="def-ref">amount</span>); <strong>paras 58, 61A</strong> (P&amp;L vs OCI/equity); <strong>paras 81(e), 82</strong> (disclosure of unrecognised DTAs and supporting evidence).</p>
+<p><strong>Case law</strong>
+- <strong>ZIMRA v Murowa Diamonds (Pvt) Ltd</strong> 23-SC-085 (Supreme Court) — annotated to <strong><span class="leg-ref" data-act="ITA">Section 15</span></strong> of the Income Tax Act on the determination of deductions / assessed loss.
+- Southern African assessed-loss and "<span class="def-ref">trade</span>" authorities — <strong>persuasive, non-binding</strong> in Zimbabwe; cite the actual report when relied upon.</p>
+<p><strong>ZIMRA / professional guidance</strong>
+- ZIMRA practice on assessed losses, change-of-ownership scrutiny, and mining-location loss breakdowns (administering <span class="leg-ref" data-act="ITA">Section 15(3)</span>).</p>
+<hr/>
+<p><em>Continuity: builds on </em><em>taxfs-current-tax</em><em> (Lesson 1 — current tax and the accounting-profit-to-tax bridge) and </em><em>taxfs-deferred-tax-basics</em><em> (Lesson 2 — the balance-sheet method, carrying amount vs tax base, DTL/DTA mechanics); feeds </em><em>taxfs-etr-reconciliation</em><em> (Lesson 4 — the effective-tax-rate reconciliation and disclosures), where (de)recognition of deferred tax assets is a primary reconciling item.</em></p>
+</div>
+</details></div>
+
+</div>
+</div>
+</div>
+</div>
+<!--Sidebar Side-->
+</div>
+</div>
+</div>
+<!-- Main Footer -->
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item active" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<!--End pagewrapper-->
+<!-- Search Popup -->
+<div class="search-popup">
+<button class="close-search style-two"><span class="icofont-brand-nexus"></span></button>
+<button class="close-search"><span class="icofont-arrow-up"></span></button>
+<form action="blog.html" method="post">
+<div class="form-group">
+<input name="search-field" placeholder="Search Here" required="" type="search" value=""/>
+<button type="submit"><i class="fa fa-search"></i></button>
+</div>
+</form>
+</div>
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+<script src="js/vendor/modernizr-3.6.0.min.js"></script>
+<script src="js/vendor/jquery-3.6.0.min.js"></script>
+<script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<script src="js/script.js"></script>
+<!-- Scroll Spy for Lesson Navigation -->
+<script>
+		document.addEventListener('DOMContentLoaded', () => {
+			const sections = document.querySelectorAll('.lesson-section');
+			const navLinks = document.querySelectorAll('.lesson-nav a');
+			window.addEventListener('scroll', () => {
+				let current = '';
+				sections.forEach(section => {
+					const sectionTop = section.offsetTop;
+					if (pageYOffset >= sectionTop - 150) { current = section.getAttribute('id'); }
+				});
+				navLinks.forEach(link => {
+					link.classList.remove('active');
+					if (link.getAttribute('href').includes(current)) { link.classList.add('active'); }
+				});
+			});
+		});
+	</script>
+<script src="js/globe-hero.js" type="module"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/list-formatter.js?v=36"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+</body>
+</html>

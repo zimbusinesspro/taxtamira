@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Zimbabwean Tax Zimbabwe Tax Calculators | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Twenty-two fully working Zimbabwean tax calculators: PAYE, ITF1, fringe benefit, corporate tax, presumptive, WHT, dividends, VAT, IMTT, CGT, stamp duty, estate duty, mining royalties, penalties, TCC eligibility, objection deadline, refund, USD/ZiG, TaRMS utilities." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/calculators.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <link href="css/account-nav.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Zimbabwean Tax Zimbabwe Tax Calculators | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/calculators.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Twenty-two fully working Zimbabwean tax calculators: PAYE, ITF1, fringe benefit, corporate tax, presumptive, WHT, dividends, VAT, IMTT, CGT, stamp duty, estate duty, mining royalties, penalties, TCC eligibility, objection deadline, refund, USD/ZiG, TaRMS utilities." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<!-- itcmenu-theme-style -->
+<style>
+        /* ── Lesson grid section ── */
+        
+
+        /* ── Grid ── */
+        @media (min-width: 768px) {
+          }
+
+        @media (min-width: 1024px) {
+          }
+
+        /* ── Card ── */
+        /* gradient overlay – hidden */
+        .tt-feat-overlay {
+          display: none;
+        }
+
+        /* ── Lesson badge ── */
+        /* First card: yellow filled badge */
+        .tt-feat-card:first-child .tt-feat-card:hover .tt-feat-card:first-child:hover /* ── Icon ── */
+        .tt-feat-card:hover /* ── Title ── */
+        .tt-feat-title-wrap {
+          font-size: 1rem;
+          font-weight: 700;
+          margin-bottom: 10px;
+          padding: 0;
+          line-height: 1.35;
+          position: relative;
+        }
+
+        /* accent bar – replaced by bottom box-shadow on card */
+        .tt-feat-accent {
+          display: none;
+        }
+
+        .tt-feat-card:hover /* ── Description ── */
+        .tt-feat-desc {
+          font-size: 0.845rem;
+          color: #6b7280;
+          padding: 0;
+          line-height: 1.7;
+          margin: 0;
+          flex: 1;
+        }
+      
+/* ── Green section banner (mirrors customsmenu) ── */
+
+.module-theme { color: #d6ede2; font-size: 0.9rem; font-style: italic; }
+.customs-module-section </style>
+<!-- unified-hub-banner-style -->
+<style>
+/* ── Unified green section banner across all hubs ── */
+.customs-module-section,
+.domestic-module-section,
+.tarms-module-section,
+
+</style>
+<!-- hub-hero-css-injected -->
+<style>
+  /* Unified hub-page hero (matches TaRMS Essentials theme) */
+</style>
+
+<link href="css/hub-theme.css?v=42" rel="stylesheet">
+<link href="css/search.css?v=5" rel="stylesheet">
+<link rel="stylesheet" href="css/legislation-viewer.css?v=1"/>
+</head>
+<body class="courses-page" data-hub="calc">
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Zimbabwean Tax Calculators</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+  <div class="lang-toggle" id="lang-toggle">
+    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+  </div>
+  <div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul>
+            </div>
+<div class="top-right pull-right">
+  <ul class="social-box">
+    <li class="share">Our Social</li>
+    <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+    <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+    <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+  </ul>
+</div>
+
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown current"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+<div class="banner-section">
+  <div class="main-slider-carousel owl-carousel owl-theme">
+<div class="slide" data-bg-image="images/main-slider/dombo1.svg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Salary, business and withholding</div>
+          <h1>Calculate <span>PAYE</span> in Seconds</h1>
+          <div class="text">Dual-currency PAYE, bonus, ITF1 reconciliation, fringe benefits and the full corporate / withholding tax suite — every employment-tax computation handled.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>11</strong>Income calculators</div><div class="stat-chip"><strong>USD + ZiG</strong>Dual currency</div><div class="stat-chip"><strong>2025</strong>Live rates</div></div>
+          <div class="btn-box">
+            <a href="calculator-paye.html" class="theme-btn btn-style-one"><span class="txt">PAYE Calculator</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="slide" data-bg-image="images/main-slider/dombo2.jpg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Capital, property and estate</div>
+          <h1>Plan <span>Disposals</span> with Confidence</h1>
+          <div class="text">Capital gains tax, suspensive sales, stamp duty, estate duty and mining royalties — the wealth-tax toolkit, with inflation allowance baked in.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>5</strong>Capital calculators</div><div class="stat-chip"><strong>Inflation</strong>Allowance</div><div class="stat-chip"><strong>ITF12C</strong>Ready</div></div>
+          <div class="btn-box">
+            <a href="calculator-cgt.html" class="theme-btn btn-style-one"><span class="txt">CGT Calculator</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="slide" data-bg-image="images/main-slider/dombo3.jpg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Compliance, penalties and filing</div>
+          <h1>Never <span>Miss</span> a Deadline</h1>
+          <div class="text">Penalty &amp; interest, TCC eligibility, objection deadlines, refund position, and TaRMS-specific due-date and reconciliation tools.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>5</strong>Compliance calculators</div><div class="stat-chip"><strong>3</strong>Filing tools</div><div class="stat-chip"><strong>Live</strong>Calendars</div></div>
+          <div class="btn-box">
+            <a href="calculator-penalty.html" class="theme-btn btn-style-one"><span class="txt">Penalty Calculator</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+    <section class="tt-feat-section">
+      <div class="auto-container">
+          <div class="sec-title">
+            <div class="title">A Structured Library of Zimbabwean Tax Calculators.</div>
+            <h2>Tax Calculators, <span>Made Clear</span> and Compliant<br /><span></span></h2>
+            <p style="max-width: 80rem; margin: 16px auto 0; padding: 0 24px; color: #4b5563; font-size: 1rem; line-height: 1.6;">
+              27 fully working calculators built around current Zimbabwean tax law &mdash; income tax, VAT, CGT, withholding taxes, presumptive tax, IMTT, compliance tools and TaRMS workflow utilities. Every calculator is paired with a step-by-step walkthrough and links to the relevant TaxTami lesson.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="tt-feat-section"><div class="auto-container"><div class="tt-hub-filters" role="toolbar" aria-label="Lesson filters">
+<span class="tt-hub-filters-label">Filter</span>
+<button class="tt-hub-filter-chip is-active" data-filter="all">All <span class="tt-hub-filter-chip-count" data-count-all>0</span></button>
+<button class="tt-hub-filter-chip" data-filter="bookmarked">&#9733; Bookmarked <span class="tt-hub-filter-chip-count" data-count-bookmarked>0</span></button>
+<button class="tt-hub-filter-chip" data-filter="quick">&#9201; Quick (&lt; 30 min)</button>
+<button class="tt-hub-filter-chip" data-filter="long">&#9203; Long (&ge; 60 min)</button>
+<button class="tt-hub-filter-chip" data-filter="beginner">&bull;&deg;&deg; Beginner</button>
+<button class="tt-hub-filter-chip" data-filter="intermediate">&bull;&bull;&deg; Intermediate</button>
+<button class="tt-hub-filter-chip" data-filter="advanced">&bull;&bull;&bull; Advanced</button>
+</div>
+</div></section>
+<section class="tt-feat-section calc-module-section is-collapsed" id="m1">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Salary & Employment</h3>
+            <div class="module-theme">PAYE, bonuses, ITF1 reconciliation and fringe benefits &middot; 4 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-paye.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-paye.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-paye.html" data-bookmark-title="PAYE / Net Salary" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Salary Calculator 1</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">PAYE / Net Salary</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">IT 9 / PAYE</span>&mdash; PAYE Return</span>
+              <p class="tt-feat-desc">Dual-currency Pay-As-You-Earn for USD and ZiG salaries, with AIDS levy, NSSA, pension and medical-aid credits.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Treat each currency as its own pay-run</span><span class="tt-feat-keychip">Apply the band table for that currency</span></div>
+</a>
+            <a href="calculator-bonus.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-bonus.html" data-bookmark-title="Bonus & 13th Cheque" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Salary Calculator 2</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Bonus & 13th Cheque</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">IT 9 / PAYE</span>&mdash; PAYE Return</span>
+              <p class="tt-feat-desc">Marginal PAYE on a bonus, with the USD 700 annual exemption split correctly across the year.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify the exempt portion</span><span class="tt-feat-keychip">Compute the taxable bonus</span></div></a>
+            <a href="calculator-itf1.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-itf1.html" data-bookmark-title="ITF1 Annual Reconciliation" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Salary Calculator 3</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">ITF1 Annual Reconciliation</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">ITF 1</span>&mdash; Personal Income Tax Return</span>
+              <p class="tt-feat-desc">Combine income, deductions, credits and PAYE paid to compute your annual refund or balance owed.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Deductions</span><span class="tt-feat-keychip">Credits & tax already paid</span></div></a>
+            <a href="calculator-fbt.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-fbt.html" data-bookmark-title="Fringe Benefit Tax" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Salary Calculator 4</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Fringe Benefit Tax</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">IT 9 / PAYE</span>&mdash; PAYE Return</span>
+              <p class="tt-feat-desc">Deemed value of a company car, housing, school fees or low-interest staff loan under the 7th Schedule.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Company car</span><span class="tt-feat-keychip">Housing</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="tt-feat-section calc-module-section is-collapsed" id="m2">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Business, Corporate & Withholding</h3>
+            <div class="module-theme">Corporate income tax, presumptive tax, withholding tax and dividend taxes &middot; 7 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-corporate.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-corporate.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-corporate.html" data-bookmark-title="Corporate Tax + QPDs" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 1</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Corporate Tax + QPDs</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">ITF 12C</span>&mdash; Corporate Income Tax Return</span>
+              <p class="tt-feat-desc">24.72% effective corporate income tax mapped to the four QPD instalments (s.72) for any year-end.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Apply the headline rate</span><span class="tt-feat-keychip">Add the AIDS levy</span></div>
+</a>
+            <a href="calculator-presumptive.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-presumptive.html" data-bookmark-title="Presumptive Tax" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 2</div>
+              <div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Presumptive Tax</span>
+              </div>
+              <p class="tt-feat-desc">Quarterly fixed-fee tax for hairdressers, taxis, omnibuses, restaurants, cottage industry and informal traders.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Compute the quarterly amount</span><span class="tt-feat-keychip">Pay on the QPD dates</span></div></a>
+            <a href="calculator-wht.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-wht.html" data-bookmark-title="WHT on Contracts" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 3</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">WHT on Contracts</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">WHT</span>&mdash; Withholding Tax Return</span>
+              <p class="tt-feat-desc">10% withholding tax under s.80 ITA where the contractor doesn't have a valid TCC.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Verify the TCC</span><span class="tt-feat-keychip">Compute WHT (gross-down)</span></div></a>
+            <a href="calculator-wht-tenders.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-wht-tenders.html" data-bookmark-title="WHT on Tenders" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 4</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">WHT on Tenders</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">WHT</span>&mdash; Withholding Tax Return</span>
+              <p class="tt-feat-desc">10% WHT on tender awards where the supplier's TCC isn't on file.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Verify the TCC</span><span class="tt-feat-keychip">Apply WHT if no TCC</span></div></a>
+            <a href="calculator-dividend-resident.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-dividend-resident.html" data-bookmark-title="Resident Dividends Tax" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 5</div><div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Resident Dividends Tax</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">WHT</span>&mdash; Withholding Tax (Dividends)</span>
+              <p class="tt-feat-desc">10% on listed shares, 15% on unlisted &mdash; final tax for individuals.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Net is paid to shareholder</span><span class="tt-feat-keychip">Company remits to ZIMRA</span></div></a>
+            <a href="calculator-dividend-nonresident.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-dividend-nonresident.html" data-bookmark-title="Non-Resident Dividends" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 6</div><div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Non-Resident Dividends</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">WHT</span>&mdash; Withholding Tax (NR Dividends)</span>
+              <p class="tt-feat-desc">15% statutory plus quick-pick treaty rates (SA, UK, Mauritius, Botswana, China).</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Courses</span><span class="tt-feat-keychip">Company</span></div></a>
+            <a href="calculator-nr-fees.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-nr-fees.html" data-bookmark-title="NR Fees & Royalties" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Business Calculator 7</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">NR Fees & Royalties</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">WHT</span>&mdash; Withholding Tax (NR Fees)</span>
+              <p class="tt-feat-desc">15% withholding on technical fees, management fees, royalties and remittances to non-residents.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify the payment class</span><span class="tt-feat-keychip">Apply the treaty rate if available</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="tt-feat-section calc-module-section is-collapsed" id="m3">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>VAT & Transaction Taxes</h3>
+            <div class="module-theme">VAT, VAT apportionment and the intermediated money transfer tax &middot; 3 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-vat.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-vat.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-vat.html" data-bookmark-title="VAT (15.5%)" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">VAT/Transaction Calculator 1</div>
+              <div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">VAT (15.5%)</span>
+              </div>
+              <p class="tt-feat-desc">Add VAT to a tax-exclusive price, or extract the VAT element from a tax-inclusive total.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify what you have</span><span class="tt-feat-keychip">Add VAT &mdash; the easy direction</span></div>
+</a>
+            <a href="calculator-vat-apportionment.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-vat-apportionment.html" data-bookmark-title="VAT Apportionment" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">VAT/Transaction Calculator 2</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">VAT Apportionment</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">VAT 7</span>&mdash; VAT Return</span>
+              <p class="tt-feat-desc">Recoverable input VAT for businesses with mixed (taxable + exempt) supplies, with de minimis test.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Input VAT incurred</span><span class="tt-feat-keychip">Compute the supplies ratio</span></div></a>
+            <a href="calculator-imtt.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-imtt.html" data-bookmark-title="IMTT" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">VAT/Transaction Calculator 3</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">IMTT</span>
+              </div>
+              <p class="tt-feat-desc">Intermediated Money Transfer Tax on local and FCA transfers with the statutory cap and exemptions.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Confirm the transfer is taxable</span><span class="tt-feat-keychip">Identify the rate</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="tt-feat-section calc-module-section is-collapsed" id="m4">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Capital, Property & Estate</h3>
+            <div class="module-theme">CGT, suspensive sales, stamp duty, estate duty and mining royalties &middot; 5 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-cgt.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-cgt.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-cgt.html" data-bookmark-title="Capital Gains Tax" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Capital Calculator 1</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Capital Gains Tax</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">CGT 1</span>&mdash; Capital Gains Tax Return</span>
+              <p class="tt-feat-desc">CGT on a specified-asset disposal: assets bought before and after 22 February 2019, listed securities and the inflation allowance.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Confirm it is a specified asset</span><span class="tt-feat-keychip">Compute the gross capital amount</span></div></a>
+            <a href="calculator-cgt-suspensive.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-cgt-suspensive.html" data-bookmark-title="CGT Suspensive Sale" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Capital Calculator 2</div><div class="tt-feat-icon"><span class="icon ti-home"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">CGT Suspensive Sale</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">CGT Return</span>&mdash; Capital Gains Tax Return</span>
+              <p class="tt-feat-desc">Apportion CGT over instalments under s.10 of the Capital Gains Tax Act.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Compute the total gain once</span><span class="tt-feat-keychip">Compute the gain ratio</span></div></a>
+            <a href="calculator-stamp-duty.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-stamp-duty.html" data-bookmark-title="Stamp Duty" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Capital Calculator 3</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Stamp Duty</span>
+              </div>
+              <p class="tt-feat-desc">Sliding-scale duty on conveyances of immovable property, plus bond and share-transfer rates.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Courses</span><span class="tt-feat-keychip">Company</span></div></a>
+            <a href="calculator-estate-duty.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-estate-duty.html" data-bookmark-title="Estate Duty" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Capital Calculator 4</div>
+              <div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Estate Duty</span>
+              </div>
+              <p class="tt-feat-desc">Dutiable estate after debts, funeral expenses, surviving-spouse and general abatements.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Gross estate</span><span class="tt-feat-keychip">Less: deductions</span></div></a>
+            <a href="calculator-mining-royalties.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-mining-royalties.html" data-bookmark-title="Mining Royalties" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Capital Calculator 5</div>
+              <div class="tt-feat-icon"><span class="icon ti-home"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Mining Royalties</span>
+              </div>
+              <p class="tt-feat-desc">By mineral &mdash; gold, platinum, diamonds, lithium, coal, base metals &mdash; on gross sales.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Courses</span><span class="tt-feat-keychip">Company</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="tt-feat-section calc-module-section is-collapsed" id="m5">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Compliance, Penalties & Currency</h3>
+            <div class="module-theme">Penalty &amp; interest, TCC eligibility, objection deadlines, refunds and the USD&harr;ZiG conversion &middot; 5 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-penalty.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-penalty.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-penalty.html" data-bookmark-title="Penalty & Interest" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Compliance Calculator 1</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Penalty & Interest</span>
+              </div>
+              <p class="tt-feat-desc">Late submission and late payment penalties plus prescribed interest, day-by-day to today.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify the principal</span><span class="tt-feat-keychip">Apply the civil penalty</span></div>
+</a>
+            <a href="calculator-tcc-eligibility.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-tcc-eligibility.html" data-bookmark-title="TCC Eligibility Checker" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Compliance Calculator 2</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">TCC Eligibility Checker</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">ITF263</span>&mdash; Tax Clearance Certificate</span>
+              <p class="tt-feat-desc">Sixty-second self-check before applying for an ITF 263 Tax Clearance Certificate.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Returns up-to-date</span><span class="tt-feat-keychip">No outstanding tax</span></div></a>
+            <a href="calculator-objection-deadline.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-objection-deadline.html" data-bookmark-title="Objection Deadline" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Compliance Calculator 3</div><div class="tt-feat-icon"><span class="icon ti-comments"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Objection Deadline</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">IT 14 / Obj</span>&mdash; Notice of Objection</span>
+              <p class="tt-feat-desc">The 30-day window to object to a ZIMRA assessment under s.62 ITA, with countdown to today.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Grounds</span><span class="tt-feat-keychip">Supporting evidence</span></div></a>
+            <a href="calculator-refund.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-refund.html" data-bookmark-title="Refund / Credit Position" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Compliance Calculator 4</div><div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Refund / Credit Position</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">VAT 8</span>&mdash; VAT Refund Claim</span>
+              <p class="tt-feat-desc">Refund vs. balance, with options to carry forward or offset against another tax type.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Sum what you've paid</span><span class="tt-feat-keychip">Compare to liability</span></div></a>
+            <a href="calculator-fx.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-fx.html" data-bookmark-title="USD &harr; ZiG Conversion" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Compliance Calculator 5</div>
+              <div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">USD &harr; ZiG Conversion</span>
+              </div>
+              <p class="tt-feat-desc">Convert between currencies for tax declarations using the prescribed RBZ rate.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Income arising in either currency</span><span class="tt-feat-keychip">Use the date-of-transaction rate</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="tt-feat-section calc-module-section is-collapsed" id="m6">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Filing & Reconciliation Tools</h3>
+            <div class="module-theme">TaRMS return due-dates, PAYE&rarr;ITF 16 reconciliation and the VAT 7 pre-submission check &middot; 3 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-tarms-duedate.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-tarms-duedate.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-tarms-duedate.html" data-bookmark-title="TaRMS Return Due-Date" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Filing Tool 1</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">TaRMS Return Due-Date</span>
+              </div>
+              <p class="tt-feat-desc">Next ZIMRA filing deadline by tax type and period &mdash; PAYE, VAT, IMTT, QPDs, ITF12C, ITF1, ITF16, CGT.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify the tax type</span><span class="tt-feat-keychip">Identify the period</span></div>
+</a>
+            <a href="calculator-paye-itf16.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-paye-itf16.html" data-bookmark-title="PAYE &rarr; ITF 16 Reconciliation" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Filing Tool 2</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">PAYE &rarr; ITF 16 Reconciliation</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">ITF 16</span>&mdash; Annual PAYE Reconciliation</span>
+              <p class="tt-feat-desc">12 monthly P2 returns vs. year-end ITF 16, with materiality flag and recommended remedy.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Sum 12 monthly P2s</span><span class="tt-feat-keychip">Recompute on annual basis</span></div></a>
+            <a href="calculator-vat7.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-vat7.html" data-bookmark-title="VAT 7 Pre-Submission" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Filing Tool 3</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">VAT 7 Pre-Submission</span>
+              </div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">VAT 7</span>&mdash; VAT Return</span>
+              <p class="tt-feat-desc">Net VAT payable or refund before clicking Submit on TaRMS, with sanity-check flags.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Input VAT</span><span class="tt-feat-keychip">Output VAT</span></div>
+</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="tt-feat-section calc-module-section is-collapsed" id="m7">
+        <div class="auto-container">
+          <div class="customs-module-header">
+<div><h3>Customs &amp; Trade</h3>
+            <div class="module-theme">General customs duty, excise and surtax, vehicle import duty, and the customs tariff tool &middot; 4 calculators<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="calculator-customs-duty.html">Open course menu &rarr;</a>
+</div>
+          <div class="tt-feat-grid">
+ <a href="calculator-customs-duty.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-customs-duty.html" data-bookmark-title="General Customs Duty" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Calculator 1</div><div class="tt-feat-icon"><span class="icon ti-package"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">General Customs Duty</span>
+              </div>
+              <p class="tt-feat-desc">Total taxes on any imported good: CIF value, customs duty, surtax and VAT at 15.5%.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Find the duty rate by HS code</span><span class="tt-feat-keychip">Pay before clearance</span></div></a>
+ <a href="calculator-excise.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-excise.html" data-bookmark-title="Excise &amp; Surtax" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Calculator 2</div><div class="tt-feat-icon"><span class="icon ti-bolt"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Excise &amp; Surtax</span>
+              </div>
+              <p class="tt-feat-desc">Excise duty and surtax on fuel, alcohol, tobacco and second-hand vehicles, at specific or ad-valorem rates.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Identify the tariff line</span><span class="tt-feat-keychip">Add VAT on excise</span></div></a>
+ <a href="calculator-vehicle-import.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-vehicle-import.html" data-bookmark-title="Vehicle Import Duty" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Calculator 3</div><div class="tt-feat-icon"><span class="icon ti-car"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Vehicle Import Duty</span>
+              </div>
+              <p class="tt-feat-desc">Duty, surtax, surcharge and VAT on a vehicle imported into Zimbabwe, by tariff line and age.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Customs value (CIF)</span><span class="tt-feat-keychip">Apply customs duty</span></div></a>
+ <a href="calculator-customs-tariff.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="calculator-customs-tariff.html" data-bookmark-title="Customs Tariff Tool" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Calculator 4</div><div class="tt-feat-icon"><span class="icon ti-search"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Tariff Tool</span>
+              </div>
+              <p class="tt-feat-desc">Search the customs tariff by code or description, see the statutory instrument behind each rate, and estimate duty, excise, surtax and VAT.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Find the tariff line</span><span class="tt-feat-keychip">Estimate duty on it</span></div></a>
+          </div>
+        </div>
+      </section>
+
+      
+
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+</bo
+<script>
+function ttFeatHover(el, hover) {
+  // Visual hover handled in CSS; this hook is preserved for parity with itcmenu.
+}
+</script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+
+<script src="js/vendor/jquery-3.6.0.min.js"></script>
+<script src="js/owl.js"></script>
+<script>
+/* Hub Hero slider — same init as the homepage */
+jQuery(function ($) {
+  if ($('.main-slider-carousel').length) {
+    $('.main-slider-carousel').owlCarousel({
+      loop: true, margin: 0, nav: true, autoplay: true,
+      autoplayTimeout: 6000, smartSpeed: 700, dots: true, items: 1,
+      navText: ['<span class="fa fa-angle-left"></span>','<span class="fa fa-angle-right"></span>']
+    });
+  }
+  // Apply data-bg-image to each slide background
+  $('[data-bg-image]').each(function () {
+    $(this).css('background-image', 'url("' + $(this).attr('data-bg-image') + '")');
+  });
+});
+</script>
+
+<script src="js/hub-collapsible.js?v=7" defer></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+</body>
+</html>

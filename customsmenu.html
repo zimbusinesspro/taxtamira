@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Customs Course Menu | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="TaxTami's customs course — 38 lessons across 10 modules covering tariff, valuation, origin, modes of entry, bonded movement, control & enforcement, regional trade and disputes." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://www.taxtami.com/customsmenu.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/account-nav.css" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <style>
+    
+    .tt-feat-card:hover .tt-feat-title-wrap { margin-bottom: 8px; }
+    .tt-feat-desc { color: #4a554f; font-size: 13.5px; line-height: 1.55; margin: 4px 0 0; }
+    .customs-hero { background: linear-gradient(135deg,#2c724f 0%,#1a5038 100%); color: #fff; padding: 60px 0 50px; text-align:center; }
+    .customs-hero h1 { color:#fff; font-size:38px; font-weight:700; margin:0 0 12px; }
+    .customs-hero p { color:#d6ede2; font-size:17px; max-width:720px; margin:0 auto; line-height:1.6; }
+    .customs-hero .badge-row { margin-top: 18px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap; }
+    .customs-hero .badge-row span { background: rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding: 5px 14px; border-radius: 0; font-size: 12px; color:#fff; }
+  </style>
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<!-- unified-hub-banner-style -->
+<style>
+/* ── Unified green section banner across all hubs ── */
+.customs-module-section,
+.domestic-module-section,
+.tarms-module-section,
+
+</style>
+<!-- customs-anchor-marker-css -->
+<style>
+  /* Module anchor markers — invisible scroll targets with offset for sticky header */
+  .anchor-marker { display: block; height: 0; visibility: hidden; scroll-margin-top: 100px; }
+</style>
+<!-- hub-hero-css-injected -->
+<style>
+  /* Unified hub-page hero (matches TaRMS Essentials theme) */
+</style>
+
+<link href="css/hub-theme.css?v=43" rel="stylesheet">
+<link href="css/search.css?v=5" rel="stylesheet">
+<link rel="stylesheet" href="css/legislation-viewer.css?v=1"/>
+</head>
+<body class="courses-page" data-hub="customs">
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Customs Course</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+  <div class="lang-toggle" id="lang-toggle">
+    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+  </div>
+  <div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul>
+            </div>
+<div class="top-right pull-right">
+  <ul class="social-box">
+    <li class="share">Our Social</li>
+    <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+    <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+    <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+  </ul>
+</div>
+
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png" /></a></div></div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+<div class="banner-section">
+  <div class="main-slider-carousel owl-carousel owl-theme">
+<div class="slide" data-bg-image="images/main-slider/dombo1.svg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Tariff, valuation and origin</div>
+          <h1>Get the <span>Duty Build-Up</span> Right</h1>
+          <div class="text">HS code, value for duty purposes, origin and preference — the four-step build-up that produces customs duty, surtax and import VAT.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>4-step</strong>Build-up</div><div class="stat-chip"><strong>18</strong>Trade lessons</div><div class="stat-chip"><strong>2025</strong>Finance Act</div></div>
+          <div class="btn-box">
+            <a href="customs-tariff-classification.html" class="theme-btn btn-style-one"><span class="txt">Tariff Classification</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="slide" data-bg-image="images/main-slider/dombo2.jpg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Procedures and ASYCUDA</div>
+          <h1>Move Goods Through <span>ZIMRA</span> Cleanly</h1>
+          <div class="text">Bills of Entry, bonded warehouses, transit, drawback and deferred clearances — the practical procedure stack on top of ASYCUDA World.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>ASYCUDA</strong>World</div><div class="stat-chip"><strong>12</strong>Procedural lessons</div><div class="stat-chip"><strong>Documentation</strong>Packs</div></div>
+          <div class="btn-box">
+            <a href="customs-asycuda.html" class="theme-btn btn-style-one"><span class="txt">ASYCUDA Lesson</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="slide" data-bg-image="images/main-slider/dombo3.jpg">
+  <div class="auto-container w-100">
+    <div class="row clearfix">
+      <div class="content-column col-lg-7 col-md-12 col-sm-12">
+        <div class="inner-column">
+          <div class="title">Risk, AEO and post-clearance audit</div>
+          <h1>Earn <span>Trusted-Trader</span> Status</h1>
+          <div class="text">Risk management, AEO certification, post-clearance audit preparation, customs offences and penalties — the compliance side of customs.</div>
+          <div class="slide-stats"><div class="stat-chip"><strong>AEO</strong>Programme</div><div class="stat-chip"><strong>4</strong>Compliance lessons</div><div class="stat-chip"><strong>Audit</strong>Ready files</div></div>
+          <div class="btn-box">
+            <a href="customs-risk-management.html" class="theme-btn btn-style-one"><span class="txt">Read Risk Management</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+<section class="tt-feat-section"><div class="auto-container"><div class="tt-hub-filters" role="toolbar" aria-label="Lesson filters">
+<span class="tt-hub-filters-label">Filter</span>
+<button class="tt-hub-filter-chip is-active" data-filter="all">All <span class="tt-hub-filter-chip-count" data-count-all>0</span></button>
+<button class="tt-hub-filter-chip" data-filter="bookmarked">&#9733; Bookmarked <span class="tt-hub-filter-chip-count" data-count-bookmarked>0</span></button>
+<button class="tt-hub-filter-chip" data-filter="quick">&#9201; Quick (&lt; 30 min)</button>
+<button class="tt-hub-filter-chip" data-filter="long">&#9203; Long (&ge; 60 min)</button>
+<button class="tt-hub-filter-chip" data-filter="easier" title="Easier than most TaxTami lessons, judged from each lesson's practice questions">&bull;&deg;&deg; Easier</button>
+<button class="tt-hub-filter-chip" data-filter="moderate" title="About as hard as most TaxTami lessons, judged from each lesson's practice questions">&bull;&bull;&deg; Moderate</button>
+<button class="tt-hub-filter-chip" data-filter="harder" title="Harder than most TaxTami lessons, judged from each lesson's practice questions">&bull;&bull;&bull; Harder</button>
+</div>
+</div></section>
+<section class="tt-feat-section customs-module-section is-collapsed" id="m1">
+<div class="auto-container">
+<span id="m1" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.1 &mdash; Foundations of Customs</h3>
+<div class="module-theme">Classification, valuation, origin & entry essentials &middot; 5 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-tariff-classification.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-tariff-classification.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-tariff-classification.html" data-bookmark-title="Tariff Classification" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 1.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Tariff Classification</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">86</span>, <span class="leg-ref" data-act="CUST">87</span>, <span class="leg-ref" data-act="CUST">87(1)</span>, <span class="leg-ref" data-act="CUST">87(3)</span>, <span class="leg-ref" data-act="CUST">96</span>, <span class="leg-ref" data-act="CUST">97</span>, <span class="leg-ref" data-act="CUST">225</span>, <span class="leg-ref" data-act="CUST">226</span></div>
+              <p class="tt-feat-desc">How to find the right HS code for your goods using the Customs & Excise Tariff Notice — the foundation of duty, surtax and VAT.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-valuation.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-valuation.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-valuation.html" data-bookmark-title="Customs Valuation" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 1.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Valuation</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">106</span>, <span class="leg-ref" data-act="CUST">106(2)</span>, <span class="leg-ref" data-act="CUST">107</span>, <span class="leg-ref" data-act="CUST">109</span>, <span class="leg-ref" data-act="CUST">111A</span>, <span class="leg-ref" data-act="CUST">113</span>, <span class="leg-ref" data-act="CUST">113(2)</span>, <span class="leg-ref" data-act="CUST">114</span></div> <p class="tt-feat-desc">The six WTO valuation methods, when each applies, and how transaction value, royalties and freight enter the customs value.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-origin-preference.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-origin-preference.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-origin-preference.html" data-bookmark-title="Origin & Preference" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 1.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Origin & Preference</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12</span>, <span class="leg-ref" data-act="CUST">44(1)(f)(iii)</span>, <span class="leg-ref" data-act="CUST">85</span>, <span class="leg-ref" data-act="CUST">88</span>, <span class="leg-ref" data-act="CUST">89</span>, <span class="leg-ref" data-act="CUST">90&ndash;93</span>, <span class="leg-ref" data-act="CUST">99&ndash;103</span>, <span class="leg-ref" data-act="CUST">102</span></div> <p class="tt-feat-desc">Rules of origin, certificates, and how preferential origin under SADC, COMESA and AfCFTA reduces your duty bill.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-registration.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-registration.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-registration.html" data-bookmark-title="Customs Registration & Licensing" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 1.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-id-badge"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Registration & Licensing</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">68</span>, <span class="leg-ref" data-act="CUST">69</span>, <span class="leg-ref" data-act="CUST">98E</span>, <span class="leg-ref" data-act="CUST">98F</span>, <span class="leg-ref" data-act="CUST">128</span>, <span class="leg-ref" data-act="CUST">216A</span>, <span class="leg-ref" data-act="CUST">216B</span>, <span class="leg-ref" data-act="CUST">219</span></div> <p class="tt-feat-desc">Getting a BPN, registering as importer/exporter, and licensing as a clearing agent or warehouse keeper.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Importer registration</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">55 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-documentation.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-documentation.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-documentation.html" data-bookmark-title="Documentation & Bills of Entry" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 1.5</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Documentation & Bills of Entry</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">1</span>, <span class="leg-ref" data-act="CUST">24</span>, <span class="leg-ref" data-act="CUST">40</span>, <span class="leg-ref" data-act="CUST">40(1a)</span>, <span class="leg-ref" data-act="CUST">44</span>, <span class="leg-ref" data-act="CUST">44(4)</span>, <span class="leg-ref" data-act="CUST">175</span>, <span class="leg-ref" data-act="CUST">231</span></div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">Form 21</span>&mdash; Customs Bill of Entry</span> <p class="tt-feat-desc">Form 21, commercial invoice, packing list, bill of lading, certificate of origin — what each document does and when it is required.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Form 49 — for travellers</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m2">
+<div class="auto-container">
+<span id="m2" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.2 &mdash; Duty Computation & Reliefs</h3>
+<div class="module-theme">How duty is calculated, rebates, drawback, refunds and deferred clearance &middot; 5 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-duty-calculation.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-duty-calculation.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-duty-calculation.html" data-bookmark-title="Calculation of Duty, Surtax & VAT" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 2.1</div><div class="tt-feat-icon"><span class="icon ti-ruler-pencil"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Calculation of Duty, Surtax & VAT</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">86</span>, <span class="leg-ref" data-act="CUST">95</span>, <span class="leg-ref" data-act="CUST">97</span>, <span class="leg-ref" data-act="CUST">98</span>, <span class="leg-ref" data-act="CUST">113</span>, <span class="leg-ref" data-act="CUST">114</span>, <span class="leg-ref" data-act="CUST">115A</span>, <span class="leg-ref" data-act="CUST">226</span></div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">Form 21</span>&mdash; Customs Bill of Entry</span>
+              <p class="tt-feat-desc">Step-by-step build-up: CIF + duty + surtax + VAT 15.5%, with worked examples for general goods and motor vehicles.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-rebates.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-rebates.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-rebates.html" data-bookmark-title="Rebates & Suspensions" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 2.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Rebates & Suspensions</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12(3)</span>, <span class="leg-ref" data-act="CUST">120</span>, <span class="leg-ref" data-act="CUST">120(3)(a)</span>, <span class="leg-ref" data-act="CUST">120(5)</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">124</span>, <span class="leg-ref" data-act="CUST">125</span>, <span class="leg-ref" data-act="CUST">174(o)</span></div> <p class="tt-feat-desc">Statutory rebates, commercial rebates, suspension orders and bond conditions — when goods can enter duty-free.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-export-drawback.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-export-drawback.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-export-drawback.html" data-bookmark-title="Export Drawback of Duty" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 2.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Export Drawback of Duty</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12(2)</span>, <span class="leg-ref" data-act="CUST">86</span>, <span class="leg-ref" data-act="CUST">98</span>, <span class="leg-ref" data-act="CUST">120</span>, <span class="leg-ref" data-act="CUST">120(1)(b)</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">125</span>, <span class="leg-ref" data-act="CUST">174(o)</span></div> <p class="tt-feat-desc">Recovering duty paid on inputs that were re-exported as part of finished goods, plus drawback claim mechanics.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-refunds-bonds.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-refunds-bonds.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-refunds-bonds.html" data-bookmark-title="Refunds, Remissions & Bonds" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 2.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-money"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Refunds, Remissions & Bonds</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">69</span>, <span class="leg-ref" data-act="CUST">83</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">125</span>, <span class="leg-ref" data-act="CUST">126</span>, <span class="leg-ref" data-act="CUST">202</span>, <span class="leg-ref" data-act="CUST">216A</span>, <span class="leg-ref" data-act="CUST">217</span></div> <p class="tt-feat-desc">Recovering overpaid or wrongly-paid duty; surety bonds for clearing agents and bonded warehouses.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Refunds — duty paid in error or excess</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-deferred-clearances.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-deferred-clearances.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-deferred-clearances.html" data-bookmark-title="Deferred Clearances" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 2.5</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Deferred Clearances</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">38(4)</span>, <span class="leg-ref" data-act="CUST">39</span>, <span class="leg-ref" data-act="CUST">40(1)(c)</span>, <span class="leg-ref" data-act="CUST">83</span>, <span class="leg-ref" data-act="CUST">202</span>, <span class="leg-ref" data-act="CUST">234</span>, <span class="leg-ref" data-act="CUST">234(2)</span>, <span class="leg-ref" data-act="CUST">234(3)</span></div> <p class="tt-feat-desc">Cash deposits, customs bonds, removal-in-bond (RIB), removal-in-transit (RIT), and the 10-day acquittal cycle that releases urgent and perishable consignments early.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">85 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m3">
+<div class="auto-container">
+<span id="m3" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.3 &mdash; Modes of Entry: Imports</h3>
+<div class="module-theme">Vehicle, rail, air, post and courier import workflows &middot; 7 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-motor-traffic.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-motor-traffic.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-motor-traffic.html" data-bookmark-title="Motor Traffic & Vehicle Imports" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Motor Traffic & Vehicle Imports</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">15(2)</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">38</span>, <span class="leg-ref" data-act="CUST">113</span>, <span class="leg-ref" data-act="CUST">124</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">191</span>, <span class="leg-ref" data-act="CUST">193</span></div>
+              <p class="tt-feat-desc">Vehicle entry through Beitbridge and other border posts, the prescribed Forex Rate List, ZINARA / VID / Central Vehicle Registry sequence.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">60 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-imports-rail.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-imports-rail.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-imports-rail.html" data-bookmark-title="Imports by Rail" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Imports by Rail</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">18</span>, <span class="leg-ref" data-act="CUST">19</span>, <span class="leg-ref" data-act="CUST">20</span>, <span class="leg-ref" data-act="CUST">21</span>, <span class="leg-ref" data-act="CUST">24</span>, <span class="leg-ref" data-act="CUST">24(5)</span>, <span class="leg-ref" data-act="CUST">37(1)(c)</span>, <span class="leg-ref" data-act="CUST">115A</span></div> <p class="tt-feat-desc">NRZ entry, rail bond conditions, and the special rules for goods arriving by rail.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-imports-air.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-imports-air.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-imports-air.html" data-bookmark-title="Imports by Air" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Imports by Air</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">14(1)(d)</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">18</span>, <span class="leg-ref" data-act="CUST">28</span>, <span class="leg-ref" data-act="CUST">37(1)(b)</span>, <span class="leg-ref" data-act="CUST">45</span>, <span class="leg-ref" data-act="CUST">46</span>, <span class="leg-ref" data-act="CUST">226</span></div> <p class="tt-feat-desc">Airway bills, courier vs. cargo, the airport-handling sequence and time limits for clearance.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-imports-post.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-imports-post.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-imports-post.html" data-bookmark-title="Imports by Post" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Imports by Post</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12</span>, <span class="leg-ref" data-act="CUST">25</span>, <span class="leg-ref" data-act="CUST">37(2)</span>, <span class="leg-ref" data-act="CUST">40</span>, <span class="leg-ref" data-act="CUST">45</span>, <span class="leg-ref" data-act="CUST">45(1)</span>, <span class="leg-ref" data-act="CUST">45(3)</span>, <span class="leg-ref" data-act="CUST">113(2)(d)</span></div> <p class="tt-feat-desc">Postal entry, parcel notices, ZIMRA's role at Zimpost sorting offices and the de minimis rules.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-form49-pcw.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-form49-pcw.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-form49-pcw.html" data-bookmark-title="Form 49 & Personal Customs Warrant" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.5</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Form 49 & Personal Customs Warrant</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">40(1)</span>, <span class="leg-ref" data-act="CUST">40(2)</span>, <span class="leg-ref" data-act="CUST">40(2)(d)</span>, <span class="leg-ref" data-act="CUST">42</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">173</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">231</span></div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">Form 49</span>&mdash; Traveller's Customs Declaration</span> <p class="tt-feat-desc">Travellers' allowances, the F49 declaration, accompanied baggage and the duty-free threshold.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-asycuda.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-asycuda.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-asycuda.html" data-bookmark-title="ASYCUDA World Declarations" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.6</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">ASYCUDA World Declarations</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">1</span>, <span class="leg-ref" data-act="CUST">40</span>, <span class="leg-ref" data-act="CUST">42</span>, <span class="leg-ref" data-act="CUST">44</span>, <span class="leg-ref" data-act="CUST">83</span>, <span class="leg-ref" data-act="CUST">98D</span>, <span class="leg-ref" data-act="CUST">98H(6)</span>, <span class="leg-ref" data-act="CUST">223</span></div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">Form 21</span>&mdash; Customs Bill of Entry</span> <p class="tt-feat-desc">Filing on ASYCUDA World, the assessment notice, status codes, and how to fix common rejection errors.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Channel routing logic (publicly known)</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-ecommerce.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-ecommerce.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-ecommerce.html" data-bookmark-title="E-commerce & Cross-Border Online Shopping" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 3.7</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">E-commerce & Cross-Border Online Shopping</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12</span>, <span class="leg-ref" data-act="CUST">12(2)</span>, <span class="leg-ref" data-act="CUST">45</span>, <span class="leg-ref" data-act="CUST">45(3)</span>, <span class="leg-ref" data-act="CUST">45(4)</span>, <span class="leg-ref" data-act="CUST">105(2)(d)</span>, <span class="leg-ref" data-act="CUST">115A</span>, <span class="leg-ref" data-act="CUST">174</span></div>
+<span class="tt-feat-form-code tt-feat-form-code-generic"><span class="tt-feat-form-code-label">Form to Fill:</span> Form/Document</span> <p class="tt-feat-desc">Amazon, Alibaba, Shein and other online imports — postal vs. courier treatment, valuation and the de minimis threshold.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m4">
+<div class="auto-container">
+<span id="m4" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.4 &mdash; Bonded Movement, Exports & SEZs</h3>
+<div class="module-theme">Warehousing, deferred clearance, exports and SEZs &middot; 5 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-bonded-warehouses.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-bonded-warehouses.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-bonded-warehouses.html" data-bookmark-title="Bonded Warehouses & Deferred Clearances" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 4.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-home"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Bonded Warehouses & Deferred Clearances</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">69</span>, <span class="leg-ref" data-act="CUST">70</span>, <span class="leg-ref" data-act="CUST">71</span>, <span class="leg-ref" data-act="CUST">71(4)</span>, <span class="leg-ref" data-act="CUST">75</span>, <span class="leg-ref" data-act="CUST">76</span>, <span class="leg-ref" data-act="CUST">82</span>, <span class="leg-ref" data-act="CUST">179</span></div>
+              <p class="tt-feat-desc">Government and private bonded warehouses, removal-in-bond (RIB), in-transit goods and warehousing periods.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-containerisation.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-containerisation.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-containerisation.html" data-bookmark-title="Containerisation" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 4.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Containerisation</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">18</span>, <span class="leg-ref" data-act="CUST">19</span>, <span class="leg-ref" data-act="CUST">19(1)(a)</span>, <span class="leg-ref" data-act="CUST">20</span>, <span class="leg-ref" data-act="CUST">21</span>, <span class="leg-ref" data-act="CUST">21(1a)</span>, <span class="leg-ref" data-act="CUST">188</span>, <span class="leg-ref" data-act="CUST">193</span></div> <p class="tt-feat-desc">Container seals, container release orders, demurrage, and the reefer/dry container distinction.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-exportation.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-exportation.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-exportation.html" data-bookmark-title="Exportation of Goods" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 4.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Exportation of Goods</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">10(1)(a)</span>, <span class="leg-ref" data-act="CUST">54</span>, <span class="leg-ref" data-act="CUST">54(1)</span>, <span class="leg-ref" data-act="CUST">54A</span>, <span class="leg-ref" data-act="CUST">58</span>, <span class="leg-ref" data-act="CUST">60</span>, <span class="leg-ref" data-act="CUST">61</span>, <span class="leg-ref" data-act="CUST">174</span>; VAT Act &mdash; Sections <span class="leg-ref" data-act="VAT">2</span>, <span class="leg-ref" data-act="VAT">12B</span>, <span class="leg-ref" data-act="VAT">12B&ndash;12F</span>, <span class="leg-ref" data-act="VAT">12C</span>, <span class="leg-ref" data-act="VAT">12D</span></div> <p class="tt-feat-desc">Export documentation, the export bill of entry, exchange-control declarations and CD1 forms.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-sezs.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-sezs.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-sezs.html" data-bookmark-title="Free Trade Zones & Special Economic Zones" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 4.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Free Trade Zones & Special Economic Zones</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">23(f)</span>, <span class="leg-ref" data-act="CUST">62&ndash;67</span>, <span class="leg-ref" data-act="CUST">63</span>, <span class="leg-ref" data-act="CUST">64</span>, <span class="leg-ref" data-act="CUST">65</span>, <span class="leg-ref" data-act="CUST">65(b)</span>, <span class="leg-ref" data-act="CUST">65(d)</span>, <span class="leg-ref" data-act="CUST">120</span></div> <p class="tt-feat-desc">Sunway City, Victoria Falls SEZ and other zones — duty deferral, exemptions and operating-licence requirements.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">What an SEZ does for customs</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-temporary-imports.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-temporary-imports.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-temporary-imports.html" data-bookmark-title="Temporary Imports & ATA Carnets" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 4.5</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Temporary Imports & ATA Carnets</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">40(3)</span>, <span class="leg-ref" data-act="CUST">54</span>, <span class="leg-ref" data-act="CUST">83</span>, <span class="leg-ref" data-act="CUST">120(3)(b)</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">124</span>, <span class="leg-ref" data-act="CUST">217</span>, <span class="leg-ref" data-act="CUST">226(a)</span></div> <p class="tt-feat-desc">Trade fairs, exhibition stands, professional equipment, broadcasting gear — temporary admission rules and the carnet system.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Two routes</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m5">
+<div class="auto-container">
+<span id="m5" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.5 &mdash; Control & Enforcement</h3>
+<div class="module-theme">Channels, searches, offences and integrity &middot; 4 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-controls.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+<a href="customs-controls.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-controls.html" data-bookmark-title="Customs Controls Framework" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 5.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Controls Framework</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">4</span>, <span class="leg-ref" data-act="CUST">13(1)(c)</span>, <span class="leg-ref" data-act="CUST">20</span>, <span class="leg-ref" data-act="CUST">47</span>, <span class="leg-ref" data-act="CUST">47(1)(f)</span>, <span class="leg-ref" data-act="CUST">48</span>, <span class="leg-ref" data-act="CUST">66</span>, <span class="leg-ref" data-act="CUST">94</span></div>
+              <p class="tt-feat-desc">Red, yellow, green and blue channels; physical inspection, document review and the spectrum of customs controls.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-searches.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-border-control.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-border-control.html" data-bookmark-title="Border Control & Integrated Border Management" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 5.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Border Control & Integrated Border Management</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">14</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">18</span>, <span class="leg-ref" data-act="CUST">21</span>, <span class="leg-ref" data-act="CUST">26</span>, <span class="leg-ref" data-act="CUST">27</span>, <span class="leg-ref" data-act="CUST">36</span>, <span class="leg-ref" data-act="CUST">38</span></div> <p class="tt-feat-desc">How Zimbabwe controls its borders — the IBM model, ZIMRA's coordination with immigration and police, and frontline operations at Beitbridge, Forbes, Plumtree and Victoria Falls.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span></div>
+</a>
+<a href="customs-searches.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-searches.html" data-bookmark-title="Searches — Your Rights and Obligations" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 5.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Searches — Your Rights and Obligations</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">7</span>, <span class="leg-ref" data-act="CUST">8</span>, <span class="leg-ref" data-act="CUST">9</span>, <span class="leg-ref" data-act="CUST">9(6)</span>, <span class="leg-ref" data-act="CUST">11</span>, <span class="leg-ref" data-act="CUST">23</span>, <span class="leg-ref" data-act="CUST">41</span>, <span class="leg-ref" data-act="CUST">193</span></div> <p class="tt-feat-desc">Powers of search, your rights as the consignee or traveller, and what an officer can and cannot do without a warrant.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">85 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-offences.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-offences.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-offences.html" data-bookmark-title="Customs Offences & Penalties" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 5.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Offences & Penalties</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">173</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">181</span>, <span class="leg-ref" data-act="CUST">182</span>, <span class="leg-ref" data-act="CUST">200</span>, <span class="leg-ref" data-act="CUST">202</span>, <span class="leg-ref" data-act="CUST">208</span>, <span class="leg-ref" data-act="CUST">209</span></div> <p class="tt-feat-desc">Smuggling, undervaluation, false documentation — the offence framework, penalty bands and the criminal/civil distinction.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-appeals.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-appeals.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-appeals.html" data-bookmark-title="Customs Appeals Process" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 5.5</div><div class="tt-feat-icon"><span class="icon ti-comments"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Appeals Process</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">87(3)</span>, <span class="leg-ref" data-act="CUST">113</span>, <span class="leg-ref" data-act="CUST">119</span>, <span class="leg-ref" data-act="CUST">193(10)</span>, <span class="leg-ref" data-act="CUST">193(12)</span>, <span class="leg-ref" data-act="CUST">196</span>, <span class="leg-ref" data-act="CUST">200</span>, <span class="leg-ref" data-act="CUST">200(8)</span></div>
+<span class="tt-feat-form-code"><span class="tt-feat-form-code-label">Form to Fill:</span> <span class="tt-feat-form-code-key">IT 14 / Obj</span>&mdash; Notice of Objection</span> <p class="tt-feat-desc">Internal review, objection to the Commissioner, appeal to the Fiscal Appeal Court — the formal recourse path.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m6">
+<div class="auto-container">
+<span id="m6" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.6 &mdash; Risk-Based Compliance & Audit</h3>
+<div class="module-theme">Risk profiling, AEO, post-clearance audit and field audit techniques &middot; 4 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-risk-management.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-risk-management.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-risk-management.html" data-bookmark-title="Risk Management & AEO" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 6.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Risk Management & AEO</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">38</span>, <span class="leg-ref" data-act="CUST">41</span>, <span class="leg-ref" data-act="CUST">98C</span>, <span class="leg-ref" data-act="CUST">192</span>, <span class="leg-ref" data-act="CUST">193</span>, <span class="leg-ref" data-act="CUST">216B</span>, <span class="leg-ref" data-act="CUST">223</span>, <span class="leg-ref" data-act="CUST">223A</span></div>
+              <p class="tt-feat-desc">How ZIMRA risk-profiles consignments, what triggers red-channel selection, and qualifying for the Authorised Economic Operator (AEO) programme.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-pca.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-pca.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-pca.html" data-bookmark-title="Preparing for a Post-Clearance Audit" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 6.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Preparing for a Post-Clearance Audit</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">202</span>, <span class="leg-ref" data-act="CUST">204</span>, <span class="leg-ref" data-act="CUST">216B</span>, <span class="leg-ref" data-act="CUST">223</span>, <span class="leg-ref" data-act="CUST">223(2)</span>, <span class="leg-ref" data-act="CUST">223A</span>, <span class="leg-ref" data-act="CUST">224</span></div> <p class="tt-feat-desc">What a PCA covers, the records ZIMRA looks for, how to respond to audit queries and protect your position.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Three audit types</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-minerals-id.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-minerals-id.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-minerals-id.html" data-bookmark-title="Minerals Identification" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 6.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-home"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Minerals Identification</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">6(1)(b)</span>, <span class="leg-ref" data-act="CUST">15(2)(a)</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">54(5)</span>, <span class="leg-ref" data-act="CUST">60</span>, <span class="leg-ref" data-act="CUST">61</span>, <span class="leg-ref" data-act="CUST">61(1)</span>, <span class="leg-ref" data-act="CUST">183</span></div> <p class="tt-feat-desc">How customs officers and clearing agents identify gold, base metals, chrome, lithium, tantalite, gemstones and rare-earth concentrates — and the misdeclaration patterns that trigger detention.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">60 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-audit-techniques.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-audit-techniques.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-audit-techniques.html" data-bookmark-title="Audit Techniques" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 6.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Audit Techniques</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">9</span>, <span class="leg-ref" data-act="CUST">10</span>, <span class="leg-ref" data-act="CUST">98G</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">202</span>, <span class="leg-ref" data-act="CUST">223</span>, <span class="leg-ref" data-act="CUST">223A</span>, <span class="leg-ref" data-act="CUST">224</span></div> <p class="tt-feat-desc">Post-clearance audit methodology — planning, fieldwork, documentary and computational testing, sampling, and the audit-report cycle from selection to closing meeting.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m7">
+<div class="auto-container">
+<span id="m7" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.7 &mdash; Special Persons & Goods</h3>
+<div class="module-theme">Diplomatic, NGO, returning residents, prohibitions &middot; 4 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-returning-residents.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-returning-residents.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-returning-residents.html" data-bookmark-title="Returning Residents Rebate" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 7.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Returning Residents Rebate</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12(2)</span>, <span class="leg-ref" data-act="CUST">14(1)(i)</span>, <span class="leg-ref" data-act="CUST">40(2)</span>, <span class="leg-ref" data-act="CUST">41</span>, <span class="leg-ref" data-act="CUST">120(3)(a)</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">124</span>, <span class="leg-ref" data-act="CUST">173</span></div>
+              <p class="tt-feat-desc">The s.124 rebate for genuine returning residents — qualifying period abroad, one-vehicle rule, evidence required.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Who qualifies</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-diplomatic-ngo.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-diplomatic-ngo.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-diplomatic-ngo.html" data-bookmark-title="Diplomatic & NGO Privileged Imports" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 7.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-id-badge"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Diplomatic & NGO Privileged Imports</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12(2)</span>, <span class="leg-ref" data-act="CUST">74(2)</span>, <span class="leg-ref" data-act="CUST">120</span>, <span class="leg-ref" data-act="CUST">120(6)(e)</span>, <span class="leg-ref" data-act="CUST">121</span>, <span class="leg-ref" data-act="CUST">172B(1)(d)</span>, <span class="leg-ref" data-act="CUST">172B(1)(e)</span>, <span class="leg-ref" data-act="CUST">174</span></div> <p class="tt-feat-desc">Vienna Convention rebates, embassy and UN imports, NGO procurement under MoU rebate orders.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Diplomatic rebates</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-strategic-cbrn.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-strategic-cbrn.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-strategic-cbrn.html" data-bookmark-title="Strategic Goods & Permits" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 7.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Strategic Goods & Permits</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">47</span>, <span class="leg-ref" data-act="CUST">47(1)(f)</span>, <span class="leg-ref" data-act="CUST">47(4)</span>, <span class="leg-ref" data-act="CUST">48</span>, <span class="leg-ref" data-act="CUST">48(2)</span>, <span class="leg-ref" data-act="CUST">61</span>, <span class="leg-ref" data-act="CUST">61(3)</span>, <span class="leg-ref" data-act="CUST">188</span></div> <p class="tt-feat-desc">Strategic Trade Controls (STCE), CBRN materials, the permit framework and what you need before you import or export controlled items.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">60 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span><span class="tt-feat-next" data-href="customs-prohibited-restricted.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-prohibited-restricted.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-prohibited-restricted.html" data-bookmark-title="Prohibited & Restricted Goods" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 7.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Prohibited & Restricted Goods</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">47</span>, <span class="leg-ref" data-act="CUST">47(1)(f)</span>, <span class="leg-ref" data-act="CUST">48</span>, <span class="leg-ref" data-act="CUST">48(2)</span>, <span class="leg-ref" data-act="CUST">61</span>, <span class="leg-ref" data-act="CUST">183</span>, <span class="leg-ref" data-act="CUST">193</span>, <span class="leg-ref" data-act="CUST">193(3)</span></div> <p class="tt-feat-desc">Drugs, counterfeit goods, second-hand vehicles over the age cap, asbestos, used clothing — what you cannot or should not bring in.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Restricted (allowed under conditions)</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">65 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m8">
+<div class="auto-container">
+<span id="m8" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.8 &mdash; Regional & International Trade</h3>
+<div class="module-theme">SADC, COMESA, AfCFTA, the WTO TFA framework, green customs and border control &middot; 5 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-regional-ftas.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+<a href="customs-regional-ftas.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-regional-ftas.html" data-bookmark-title="SADC, COMESA & AfCFTA" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 8.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">SADC, COMESA & AfCFTA</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">12(2)</span>, <span class="leg-ref" data-act="CUST">87</span>, <span class="leg-ref" data-act="CUST">88</span>, <span class="leg-ref" data-act="CUST">89</span>, <span class="leg-ref" data-act="CUST">89(3)</span>, <span class="leg-ref" data-act="CUST">99</span>, <span class="leg-ref" data-act="CUST">100</span>, <span class="leg-ref" data-act="CUST">101</span></div>
+              <p class="tt-feat-desc">Preferential origin under each protocol, certificate-of-origin process, current implementation status and Zimbabwe's tariff offers.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Member states (selection)</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">60 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-tfa-rkc.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-tfa-rkc.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-tfa-rkc.html" data-bookmark-title="WTO Trade Facilitation Agreement & RKC" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 8.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">WTO Trade Facilitation Agreement & RKC</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">15</span>, <span class="leg-ref" data-act="CUST">15(2)</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">196</span></div> <p class="tt-feat-desc">The Trade Facilitation Agreement, Revised Kyoto Convention, single-window principle and what they mean for Zimbabwean traders.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">35 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-green.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-green.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-green.html" data-bookmark-title="Green Customs — CITES & MEAs Overview" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 8.3</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Green Customs — CITES & MEAs Overview</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">47</span>, <span class="leg-ref" data-act="CUST">47(1)(f)</span>, <span class="leg-ref" data-act="CUST">47(4)</span>, <span class="leg-ref" data-act="CUST">48</span>, <span class="leg-ref" data-act="CUST">48(2)</span>, <span class="leg-ref" data-act="CUST">48(2a)</span>, <span class="leg-ref" data-act="CUST">188</span>, <span class="leg-ref" data-act="CUST">188(2)</span></div> <p class="tt-feat-desc">Endangered species (CITES), Basel, Stockholm, Rotterdam and Montreal — high-level overview of the multilateral environmental agreements customs enforces.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-mea.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+<a href="customs-mea.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-mea.html" data-bookmark-title="Multilateral Environmental Agreements — Deep Dive" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 8.4</div>
+              <div class="tt-feat-icon"><span class="icon ti-world"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Multilateral Environmental Agreements — Deep Dive</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">15</span>, <span class="leg-ref" data-act="CUST">15(2)</span>, <span class="leg-ref" data-act="CUST">16</span>, <span class="leg-ref" data-act="CUST">174</span></div> <p class="tt-feat-desc">A full lesson on Basel, Rotterdam, Stockholm, Montreal and Minamata — hazardous waste, PIC chemicals, POPs, ozone-depleting substances and mercury enforcement at the border.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">30 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-easier" title="Easier: judged from this lesson's practice questions" aria-label="Easier">&#9679; &#9675; &#9675;</span><span class="tt-feat-next" data-href="customs-border-control.html" role="link" tabindex="0">Next &rarr;</span></div></a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m9">
+<div class="auto-container">
+<span id="m9" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.9 &mdash; Disputes & Recourse</h3>
+<div class="module-theme">Appeals, Fiscal Appeal Court and judicial review &middot; 2 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-fiscal-appeal.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-fiscal-appeal.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-fiscal-appeal.html" data-bookmark-title="Fiscal Appeal Court" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 9.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-comments"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Fiscal Appeal Court</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">18</span>, <span class="leg-ref" data-act="CUST">18(4)</span>, <span class="leg-ref" data-act="CUST">18(6)</span>, <span class="leg-ref" data-act="CUST">18(7)</span>, <span class="leg-ref" data-act="CUST">19</span>, <span class="leg-ref" data-act="CUST">87</span>, <span class="leg-ref" data-act="CUST">119</span>, <span class="leg-ref" data-act="CUST">125</span></div>
+              <p class="tt-feat-desc">How to lodge an appeal under the Fiscal Appeal Court Act, time limits, costs and procedure.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Composition of the court</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-judicial-review.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-judicial-review.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-judicial-review.html" data-bookmark-title="Judicial Review in the High Court" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 9.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-comments"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Judicial Review in the High Court</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">68</span>, <span class="leg-ref" data-act="CUST">87</span>, <span class="leg-ref" data-act="CUST">119</span>, <span class="leg-ref" data-act="CUST">133</span>, <span class="leg-ref" data-act="CUST">134(3)</span>, <span class="leg-ref" data-act="CUST">193(12)</span>, <span class="leg-ref" data-act="CUST">196</span>, <span class="leg-ref" data-act="CUST">223A</span></div> <p class="tt-feat-desc">When and how a customs decision can be reviewed by the High Court, the standard of review and remedies available.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">Grounds for judicial review</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">75 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="tt-feat-section customs-module-section is-collapsed" id="m10">
+<div class="auto-container">
+<span id="m10" class="anchor-marker"></span>
+<div class="customs-module-header">
+<div><h3>Course 6.10 &mdash; Professional Standards</h3>
+<div class="module-theme">Integrity, ethics and customs report writing &middot; 2 lessons<span class="tt-module-bookmark-count is-empty" data-module-bookmark-count>&#9733; 0</span></div></div>
+<a class="module-link" href="customs-integrity-ethics.html">Open course menu &rarr;</a>
+</div>
+<div class="tt-feat-grid">
+ <a href="customs-integrity-ethics.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-integrity-ethics.html" data-bookmark-title="Integrity & Ethics in Customs" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button>
+              <div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 10.1</div>
+              <div class="tt-feat-icon"><span class="icon ti-shield"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Integrity & Ethics in Customs</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">9</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">181</span>, <span class="leg-ref" data-act="CUST">181(2)</span>, <span class="leg-ref" data-act="CUST">188</span>, <span class="leg-ref" data-act="CUST">210</span>, <span class="leg-ref" data-act="CUST">210A</span>, <span class="leg-ref" data-act="CUST">216C</span></div>
+              <p class="tt-feat-desc">The Anti-Corruption framework, gifts and hospitality rules, the consequences of facilitating corruption.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">80 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-moderate" title="Moderate: judged from this lesson's practice questions" aria-label="Moderate">&#9679; &#9679; &#9675;</span><span class="tt-feat-next" data-href="customs-report-writing.html" role="link" tabindex="0">Next &rarr;</span></div>
+</a>
+<a href="customs-report-writing.html" class="tt-feat-card" onmouseenter="ttFeatHover(this,true)" onmouseleave="ttFeatHover(this,false)"><button class="tt-feat-bookmark" data-bookmark-url="customs-report-writing.html" data-bookmark-title="Customs Report Writing" aria-label="Bookmark this lesson" title="Bookmark this lesson" type="button">&#9734;</button><div class="tt-feat-overlay" style="background:linear-gradient(to top,rgba(244,250,246,0.9),transparent)"></div>
+              <div class="tt-feat-lesson-num">Customs Lesson 10.2</div>
+              <div class="tt-feat-icon"><span class="icon ti-files"></span></div>
+              <div class="tt-feat-title-wrap">
+                <div class="tt-feat-accent"></div>
+                <span class="tt-feat-title-text">Customs Report Writing</span>
+              </div>
+<div class="tt-feat-legref">Customs and Excise Act &mdash; Sections <span class="leg-ref" data-act="CUST">7</span>, <span class="leg-ref" data-act="CUST">9</span>, <span class="leg-ref" data-act="CUST">174</span>, <span class="leg-ref" data-act="CUST">191</span>, <span class="leg-ref" data-act="CUST">192</span>, <span class="leg-ref" data-act="CUST">193</span>, <span class="leg-ref" data-act="CUST">193(10)</span>, <span class="leg-ref" data-act="CUST">200</span></div>
+<span class="tt-feat-form-code tt-feat-form-code-generic"><span class="tt-feat-form-code-label">Form to Fill:</span> Form/Document</span> <p class="tt-feat-desc">Writing audit responses, reasons for tariff disagreement, narrative letters of objection — clear, persuasive customs writing.</p>
+<div class="tt-feat-keychips"><span class="tt-feat-keychip">Legislation</span><span class="tt-feat-keychip">All TaxTami Lessons</span></div>
+<div class="tt-feat-meta"><span class="tt-feat-meta-pill tt-feat-meta-time">70 min</span><span class="tt-feat-meta-pill tt-feat-meta-diff tt-feat-meta-diff-harder" title="Harder: judged from this lesson's practice questions" aria-label="Harder">&#9679; &#9679; &#9679;</span></div>
+</a>
+</div>
+</div>
+</section>
+
+      <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+
+<script src="js/vendor/jquery-3.6.0.min.js"></script>
+<script src="js/owl.js"></script>
+<script>
+/* Hub Hero slider — same init as the homepage */
+jQuery(function ($) {
+  if ($('.main-slider-carousel').length) {
+    $('.main-slider-carousel').owlCarousel({
+      loop: true, margin: 0, nav: true, autoplay: true,
+      autoplayTimeout: 6000, smartSpeed: 700, dots: true, items: 1,
+      navText: ['<span class="fa fa-angle-left"></span>','<span class="fa fa-angle-right"></span>']
+    });
+  }
+  // Apply data-bg-image to each slide background
+  $('[data-bg-image]').each(function () {
+    $(this).css('background-image', 'url("' + $(this).attr('data-bg-image') + '")');
+  });
+});
+</script>
+
+<script src="js/hub-collapsible.js?v=8" defer></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+</body>
+</html>

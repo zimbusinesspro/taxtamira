@@ -3,43 +3,200 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8"/>
-<title>TaxTami - Tax Training Zimbabwe</title>
-<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description">
+<title>Introduction to Capital Gains Tax | TaxTami - Tax Training Zimbabwe</title>
+<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://gmpg.org/xfn/11" rel="profile"/>
-<link href="replace_with_your_PAGE_URL" rel="canonical">
+<link href="https://www.taxtami.com/cgtnonpermissibledeductions.html" rel="canonical"/>
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet"/>
 <link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
 <link href="css/responsive.css" rel="stylesheet"/>
 <link href="css/globe-hero.css" rel="stylesheet"/>
-<!-- Open Graph (OG) meta tags are snippets of code that control how URLs are displayed when shared on social media  -->
-<meta content="en_US" property="og:locale">
+<!-- Open Graph (OG) meta tags are snippets of code that control how URLs are displayed when shared on social media -->
+<meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="TaxTami" property="og:title"/>
-<meta content="PAGE_URL" property="og:url"/>
+<meta content="https://www.taxtami.com/cgtnonpermissibledeductions.html" property="og:url"/>
 <meta content="TaxTami" property="og:site_name"/>
 <!-- For the og:image content, replace the # with a link of an image -->
-<meta content="#" property="og:image"/>
+<meta content="https://www.taxtami.com/images/logotami.png" property="og:image">
 <meta content="Zimbabwe-focused tax education, consulting and digital tools for taxpayers, SMEs and professionals." property="og:description"/>
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet">
 <!-- Add site Favicon -->
 <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
 <link href="images/favicon.png" rel="icon" type="image/x-icon"/>
-<meta content="images/favicon.png" name="msapplication-TileImage"/>
-<!-- Structured Data  -->
+<meta content="images/favicon.png" name="msapplication-TileImage">
+<!-- Structured Data -->
 <script type="application/ld+json">
 {
-  "@context": "http://schema.org",
-  "@type": "WebSite",
-  "name": "TaxTami - Tax Training Zimbabwe",
-  "url": "www.taxtami.com"
+ "@context": "http://schema.org",
+ "@type": "WebSite",
+ "name": "TaxTami - Tax Training Zimbabwe",
+ "url": "www.taxtami.com"
 }
 </script>
-</meta></link></meta></head>
+</meta></link>
+</meta>
+
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/legal-ref.css?v=43" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<style id="collapsible-pills-styles">
+		/* ── Collapsible sections ─────────────────────────────────────────── */.section-heading-toggle {
+			cursor: pointer;
+			user-select: none;
+			display: flex;
+			align-items: baseline;
+			justify-content: space-between;
+			gap: 10px;
+			padding-right: 4px;
+		}.section-heading-toggle:hover {
+			color: #2c724f;
+		}.section-toggle-icon {
+			flex-shrink: 0;
+			width: 22px;
+			height: 22px;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			border-radius: 50%;
+			background: #e9f5ee;
+			border: 1.5px solid #b8d9c8;
+			color: #2c724f;
+			font-size: 0.65rem;
+			transition: transform 0.3s ease, background 0.2s;
+			margin-top: 2px;
+			font-style: normal;
+		}.section-heading-toggle.collapsed-state.section-toggle-icon {
+			transform: rotate(-90deg);
+			background: #f4faf7;
+		}.section-body {
+			overflow: hidden;
+			transition: max-height 0.42s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+			max-height: 99999px;
+			opacity: 1;
+		}.section-body.is-collapsed {
+			max-height: 0 !important;
+			opacity: 0;
+		}.lesson-section>h1.section-heading-toggle {
+			cursor: default;
+		}.lesson-section>h1.section-toggle-icon {
+			display: none;
+		}
+	</style>
+<link href="css/themify-icons.css" rel="stylesheet"/>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
 <body>
 <div class="page-wrapper">
 <!-- Main Header-->
@@ -52,15 +209,20 @@
 <div class="top-left">
 <!-- Info List -->
 <ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
 <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span>
 										info@taxtami.com</a></li>
 <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226
 										466</a></li>
-<li class="language-switcher-li" style="margin-left: 15px;">
-<select class="custom-select-box" id="language-switcher" style="padding: 2px 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 13px;">
-<option value="en">English</option>
-<option value="sn">Shona</option>
-</select>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
 </li>
 </ul>
 </div>
@@ -69,11 +231,10 @@
 <!-- Social Box -->
 <ul class="social-box">
 <li class="share">Our Social</li>
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-<li><a class="icofont-rss" href="https://rss.com/"></a></li>
-<li><a class="icofont-play-alt-1" href="https://www.youtube.com/"></a></li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
 </ul>
 </div>
 </div>
@@ -99,24 +260,70 @@
 </div>
 <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
 <ul class="navigation clearfix">
-<li class="dropdown"><a data-i18n="nav-domestic" href="#">Domestic Tax Courses</a>
-<ul>
-<li><a data-i18n="nav-income" href="itcmenu.html">Income Tax Courses</a></li>
-<li><a data-i18n="nav-vat" href="vatmenu.html">Value Added Tax Courses (VAT)</a></li>
-<li><a data-i18n="nav-cgt" href="cgtmenu.html">Capital Gains Tax (CGT)</a></li>
-<li><a data-i18n="nav-debt" href="debtmenu.html">ZIMRA Debt Management Courses</a></li>
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown current"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
 </ul>
 </li>
-<li class="dropdown"><a data-i18n="nav-news" href="#">Rev-News</a>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
 <ul class="from-right">
-<li><a data-i18n="nav-tax-news" href="taxnews.html">Public Notice Updates</a></li>
-<li><a data-i18n="nav-insights" href="taxinsights.html">Tax Deep Dive</a></li>
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
 </ul>
 </li>
-<li><a data-i18n="nav-about" href="about.html">About Us</a></li>
-<li><a data-i18n="nav-contact" href="contact.html">Contact</a></li>
-</ul>
-</div>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
 </nav>
 </div>
 <!-- Outer Box -->
@@ -130,12 +337,13 @@
 </div>
 </div>
 <!--End Header Upper-->
-<!-- Mobile Menu  -->
+<!-- Mobile Menu -->
 <div class="mobile-menu">
 <div class="menu-backdrop"></div>
 <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
 <nav class="menu-box">
-<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a></div>
+<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a>
+</div>
 <div class="menu-outer">
 <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
 </div>
@@ -147,8 +355,10 @@
 <div class="sidebar-page-container">
 <div class="auto-container">
 <!-- Service Title Box -->
-<div class="service-title-box">
-<h2>Introduction to Capital Gains Tax</h2>
+<div class="lesson-page-header">
+<span class="lesson-number"><span class="key-term">Capital Gains Tax</span> · Lesson 11</span>
+<span class="lesson-name">CGT Non-Permissible Deductions</span>
+<span class="lesson-excerpt">The other half of the deduction story: what the Act refuses to let you subtract.</span>
 </div>
 <div class="row clearfix">
 <!-- Content Side -->
@@ -165,448 +375,957 @@
 <canvas></canvas>
 </div>
 </div>
+<!-- New Feature Steps Section -->
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>The Closed-List Principle</h3>
+<p>CGT operates on a closed-list deduction principle: only the costs expressly authorised in <span class="leg-ref" data-act="CGT">Section 11</span> of the CGT Act may be subtracted from the selling price.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Common Disallowed Items</h3>
+<p>Routine repairs, personal-use expenses, financing costs, and items already deducted under the Income Tax Act are explicitly disallowed for CGT. Distinguishing capital <span class="tt-key">improvements</span> from repairs is the most common audit issue.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Documentation and Record-Keeping</h3>
+<p>Taxpayers must retain invoices, contracts, valuation reports, and proof of payment for every deduction. <span class="leg-ref" data-act="CGT">Section 12</span> of the CGT Act bars claiming the same expenditure under both income tax and CGT.</p>
+</div>
+</div>
+</section>
 <div class="lower-content">
+<div style="padding: 14px 0 4px 0;"></div>
 <!-- A. Lesson Context -->
-<section class="lesson-section" id="context">
-<h3><span class="section-letter">A</span> Lesson Context</h3>
-<p><strong>Defining “Non-Permissible Deductions”:</strong> In the context of
-											<span class="key-term">Capital Gains Tax</span> (CGT) in Zimbabwe, non-permissibe deductions are
-											expenditures or losses that, while they may be real costs to the taxpayer,
-											are expressly forbidden by law from being deducted when calculating a
-											<span class="key-term">capital gain</span>. While <span class="leg-ref">Section 11(2)</span> of the <span class="leg-ref">Capital Gains Tax Act [Chapter
-											23:01]</span> lists what <em>can</em> be deducted, there are specific limitations
-											and prohibitions that ensure only legitimate, capital-related costs reduce
-											the taxable base.</p>
-<p><strong>Topic Relevance:</strong> Understanding what cannot be deducted is
-											just as critical as knowing what can. Taxpayers often mistakenly attempt to
-											deduct personal expenses, revenue-nature costs (which belong in Income Tax),
-											or costs already claimed elsewhere. Failure to identify these "red flags"
-											leads to incorrect tax returns, <span class="key-term">ZIMRA</span> assessments, and avoidable penalties.
-											This lesson clarifies the boundaries of "allowability" in CGT.</p>
-</section>
 <!-- B. Legislative Framework -->
-<section class="lesson-section" id="legislation">
-<h3><span class="section-letter">B</span> Legislative Framework</h3>
-<div class="framework-box">
-<p><strong>Governing Statutes:</strong> The primary authority for deductions
-												in Zimbabwe is the <strong><span class="leg-ref">Capital Gains Tax Act [Chapter
-													23:01]</span></strong>. Unlike the <span class="leg-ref">Income Tax Act</span>, which has a broad
-												<span class="key-term">general deduction</span> formula, the CGT Act is very specific.</p>
-<ul class="list-style-one">
-<li><strong><span class="leg-ref">Section 11(2)</span>:</strong> Exhaustive list of allowable
-													deductions (Cost of acquisition, improvements, costs of sale, and
-													the 5% inflation allowance).</li>
-<li><strong><span class="leg-ref">Section 26</span> (<span class="key-term">General Anti-Avoidance</span>):</strong> Empowers the
-													Commissioner-General to disallow any deduction that forms part of a
-													scheme to avoid tax.</li>
-<li><strong>Prohibitions by Omission:</strong> Unlike Income Tax, if a
-													deduction is not specifically mentioned in <span class="leg-ref">Section 11</span>, it is
-													<strong>de facto</strong> non-permissible.</li>
-</ul>
-</div>
-</section>
 <!-- C. Detailed Conceptual Explanation -->
-<section class="lesson-section" id="explanation">
-<h3><span class="section-letter">C</span> Detailed Conceptual Explanation</h3>
-<h4>1. The "Exhaustive List" Rule</h4>
-<p>In Income Tax, you can often argue for a deduction if it was incurred for the
-											purposes of trade. <strong>CGT is different.</strong> If an expense is not
-											on the list in <span class="leg-ref">Section 11</span>, you cannot deduct it. This makes the CGT
-											deduction regime much stricter.</p>
-<h4>2. Specific Non-Permissible Items</h4>
-<ul class="list-style-one">
-<li><strong>Personal and Domestic Expenses:</strong> Costs related to the
-												taxpayer’s private life (e.g., home repairs on a PPR that are not
-												"improvements," or personal legal fees) are never deductible.</li>
-<li><strong>Revenue-Nature Expenses:</strong> Any expense that has already
-												been deducted for <strong>Income Tax</strong> purposes (e.g., repairs
-												and maintenance of a rental property claimed against rental income)
-												cannot be claimed again as an "improvement" for CGT. This prevents
-												"double dipping."</li>
-<li><strong>Fines and Penalties:</strong> Any <span class="key-term">penalty</span> or fine paid to a
-												regulatory body (including <span class="key-term">ZIMRA</span>) is strictly <span class="key-term">non-deductible</span>.</li>
-<li><strong>Notional Costs:</strong> You cannot deduct the "value" of your
-												own labour (sweat equity) in improving a property. Only actual, incurred
-												expenditure is allowed.</li>
-<li><strong><span class="key-term">Interest</span> on Loans:</strong> <span class="key-term">Interest</span> paid on a bond or loan used
-												to purchase a property is generally <strong>not deductible</strong> for
-												CGT in Zimbabwe, as it is considered a recurring revenue expense rather
-												than a cost of the asset itself.</li>
+<details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">The other half of the deduction story: what the Act refuses to let you subtract.</p></div>
+</summary>
+<div class="section-content">
+<p>This lesson teaches the <strong>other half</strong> of the capital gains deduction story. In the companion lesson on <a class="lesson-link" href="cgtdeductions.html" data-slug="cgtdeductions">Allowable Deductions When Calculating CGT</a> we built up the <strong><span class="tt-key">closed list</span></strong> of deductions a <span class="def-ref">taxpayer</span> <strong>may</strong> claim against the capital <span class="def-ref">amount</span> under <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span></strong> of the <strong>Capital Gains Tax Act [Chapter 23:01]</strong>. This lesson turns the list over and asks the harder, more examinable question: <strong>which costs can a taxpayer never deduct, and why?</strong> Getting this wrong is expensive — a practitioner who deducts a non-permissible cost understates the capital gain, the <span class="def-ref">assessment</span> is corrected on audit, and <strong>additional tax of up to 100%</strong> (imported via <strong><span class="leg-ref" data-act="ITA">Section 23</span></strong> of the CGT Act from <strong><span class="leg-ref" data-act="ITA">Section 46</span></strong> of the Income Tax Act [Chapter 23:06]) can follow.</p>
+<p>The single most important structural fact is this: <strong>capital gains tax has no general deduction formula.</strong> Income tax has the famous "general deduction formula" in <strong><span class="leg-ref" data-act="ITA">Section 15(2)(a)</span></strong> of the Income Tax Act — "expenditure and losses incurred… in the production of… income" — and then a list of express prohibitions in <strong><span class="leg-ref" data-act="CGT">Section 16</span></strong>. CGT is built the opposite way round. There is <strong>no</strong> open-ended permission; <strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong> is an <strong>exhaustive closed list</strong>, and <strong>anything not named in it is automatically non-permissible.</strong> So in CGT the question is never "is this cost <span class="tt-key">prohibited</span>?" but "is this cost on the list?" If it is not, it falls away, regardless of how genuinely it was incurred.</p>
+<p>On top of that structural rule, the law adds <strong>four express, targeted prohibitions</strong> that disallow even amounts that would otherwise qualify:</p>
+<ul>
+<li><strong><span class="leg-ref" data-act="CGT">Section 12</span> — exempt assets.</strong> "Notwithstanding the provisions of section eleven, no deduction shall be made in respect of expenditure on or in relation to specified assets the <span class="def-ref">sale</span> of which is exempt from tax." This is <strong>symmetry</strong>: if the gain is not taxed, the costs are not relieved either (<em>C W (Pvt) Ltd v COT</em> 89-ZLR-361; <em>Ellis N.O. v COT</em> 92-SC-001).</li>
+<li><strong>The income-tax carve-out inside <span class="leg-ref" data-act="CGT">Sections 11(2)(a) and 11(2)(b)</span>.</strong> Acquisition, construction and improvement costs are deductible "<strong>other than expenditure in respect of which a deduction is allowable in the determination of the seller's taxable income</strong>" for income-tax purposes. This stops <strong><span class="tt-key">double-dip</span>ping</strong> — you cannot claim the same cost once as an income-tax deduction (or capital allowance) and again as a CGT deduction.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(4)</span> — no double deduction.</strong> Where one amount could be deducted under more than one provision, the taxpayer <strong>elects one</strong>; it cannot be claimed twice.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos — <span class="tt-key">assessed capital losses</span>.</strong> A brought-forward capital loss is disallowed where it is the product of <strong>loss-trafficking</strong> (a shareholding change engineered to use the loss) or where the taxpayer has become <strong>insolvent</strong>.</li>
 </ul>
-<h4>3. The Inflation Allowance Restriction</h4>
-<p>While the law allows a 5% inflation allowance per year, this is calculated
-											<em>only</em> on the costs listed in <span class="leg-ref">Section 11(2)</span>. You cannot claim
-											inflation allowance on expenses that were not actually incurred or were
-											prohibited.</p>
-</section>
+<p>Finally — and this is where most real-world <span class="def-ref">money</span> is lost — the <strong>Finance Act [Chapter 23:04]</strong> rewrites the deduction rules by <strong><span class="def-ref">currency</span> and date</strong> through <strong><span class="leg-ref" data-act="FA">Section 39A</span></strong>. For <strong>foreign-currency (USD) gains</strong>, <strong><span class="leg-ref" data-act="FA">Section 39A(9a)</span></strong> disallows <strong>every <span class="leg-ref" data-act="CGT">Section 11</span> deduction except (a), (b), (d), (e), (f) and (g)</strong> and replaces the CPI inflation allowance in <strong><span class="leg-ref" data-act="CGT">Section 11(2)(c)</span></strong> with a flat <strong>2½% per year of cost</strong>. Worse, <strong><span class="leg-ref" data-act="FA">Section 39A(10)</span></strong> disallows <strong>all <span class="leg-ref" data-act="CGT">Section 11</span> deductions</strong> for any <span class="def-ref">specified asset</span> <strong>acquired between 1 February 2009 and 22 February 2019</strong> and sold afterwards — the "<span class="tt-key">dead zone</span>." And for any asset <strong>acquired before 22 February 2019</strong>, <strong><span class="leg-ref" data-act="FA">Section 38(a)</span></strong> of the Finance Act charges <strong>5% of the gross capital amount</strong>, so deductions are <strong>economically irrelevant</strong> — the tax is on proceeds, not gain. The rate split date is <strong>22 February 2019</strong>, not 1 February 2009 (re-pegged by Finance Act 7/2021, backdated).</p>
+<p>The practical lesson is that "non-permissible deductions" in Zimbabwean CGT is not one rule but a <strong>layered system</strong>: a closed list that excludes by silence, four express prohibitions that exclude by name, and a currency/date overlay in the Finance Act that switches deductions off entirely for large classes of taxpayer. This lesson walks every layer clause by clause, with USD worked computations for each.</p>
+<blockquote class="tt-proposed-pointer" data-status="proposed-2027-budget" style="border-left:4px solid #c8a13a;background:#fff8e6;padding:12px 16px;margin:16px 0;border-radius:6px;"><p><strong>Proposed &mdash; 2027 Budget (not law).</strong> The 2027 Budget Statement of 19 November 2026 proposes changes to age-related exemptions, which would move from 55 to 59 (see <a class="lesson-link" href="cgtexemptions.html#proposed-2027-budget">Capital Gains Tax Exemptions</a>). Nothing is law until the Finance Act is gazetted; this page states the law for 2026.</p></blockquote>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-the-converse-of-the-deduction-list">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context: the converse of the deduction list</h2><p class="lesson-section-desc">Every tax on a gain answers two questions — what comes in, and what may be taken out.</p></div>
+</summary>
+<div class="section-content">
+<p>Every tax on a <strong>gain</strong> must answer two questions in sequence: what is brought <strong>in</strong> (the proceeds side), and what is taken <strong>out</strong> (the cost side). The difference is the gain on which tax is levied. We have already studied the proceeds side — the <strong>gross capital <span class="def-ref">amount</span></strong> under <strong><span class="leg-ref" data-act="CGT">Section 8(1)</span></strong> of the <strong>Capital Gains Tax Act [Chapter 23:01]</strong> — and the deductions side — the <strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong> list. This lesson studies the <strong>boundary</strong> of the deductions side: the costs that sit <strong>outside</strong> the list, or that are pushed outside it by an express prohibition or by the Finance Act.</p>
+<p>Why does this deserve its own lesson? Because <strong>the cost side is where taxpayers and even practitioners make their most confident mistakes.</strong> A seller who has spent real <span class="def-ref">money</span> — bank interest on the loan that bought the property, municipal rates over fifteen years of ownership, <span class="def-ref">insurance</span> premiums, the cost of their own time managing a renovation, transfer duty paid on acquisition — feels, intuitively, that all of these should reduce the taxable gain. They were genuine outflows connected to the asset. In income tax, many of them would be deductible. In <strong>capital gains tax, almost none of them are</strong>, and the reason is structural, not punitive: <strong>CGT simply does not have a provision that lets them in.</strong></p>
+<p>To see this, contrast the two architectures the student already knows.</p>
+<p><strong>Income tax (Income Tax Act [Chapter 23:06]).</strong> As established in <a class="lesson-link" href="itcfoundations.html" data-slug="itcfoundations">Introduction to Taxation in Zimbabwe</a> and <a class="lesson-link" href="itcprohibited.html" data-slug="itcprohibited">Prohibited Deductions under <span class="leg-ref" data-act="CGT">Section 16</span></a>, income tax works by <strong>permission then prohibition</strong>. <strong><span class="leg-ref" data-act="CGT">Section 15(2)(a)</span></strong> grants a broad, general deduction — "expenditure and losses to the extent to which they are incurred for the purposes of <span class="def-ref">trade</span> or in the production of income," excluding amounts of a capital nature. That open door lets in a vast range of business costs. <strong><span class="leg-ref" data-act="CGT">Section 16</span></strong> ("Cases in which no deduction shall be made") then <strong>closes specific doors</strong> — private expenditure, recoverable losses, income tax itself, <span class="def-ref">entertainment</span>, excessive related-party fees, and so on. The default is <strong>deductible</strong>; you need a named prohibition to keep something out.</p>
+<p><strong>Capital gains tax (CGT Act [Chapter 23:01]).</strong> CGT works by <strong>enumeration only</strong>. There is <strong>no general deduction formula</strong>. <strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong> lists eight specific deductible items — (a) acquisition/construction cost, (b) improvements, (c) the CPI inflation allowance, (d) selling costs, (e) bad debts, (f)/(g) taxed appeal costs, (h) the de minimis allowance — and that is the <strong>entire universe</strong> of what may be deducted. The default is <strong>non-deductible</strong>; you need a named <strong>permission</strong> to get something in.</p>
+<p>This single inversion explains most CGT non-permissible-deduction problems. When a student asks "can I deduct loan interest against my capital gain?" the income-tax-trained instinct is to look for a prohibition, find none, and conclude "yes." The correct CGT method is the reverse: look for the <strong>permission</strong> in <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span></strong>, find none (interest is not acquisition cost, not an improvement, not a selling cost), and conclude "<strong>no — it is not on the list, therefore it is non-permissible.</strong>"</p>
+<p>Where ZIMRA audit interest is high: because under-claiming hurts the <span class="def-ref">taxpayer</span> and over-claiming hurts the fiscus, ZIMRA scrutinises the <strong>cost side</strong> of every CGT 1 <span class="def-ref">return</span> closely — especially (1) inflated "improvement" figures that are really repairs or holding costs, (2) deductions claimed on <strong>exempt</strong> disposals (barred by <strong><span class="leg-ref" data-act="CGT">Section 12</span></strong>), (3) the same cost claimed for both income tax and CGT (barred by the <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span></strong> carve-out), and (4) any <span class="leg-ref" data-act="CGT">Section 11</span> deduction claimed on a <strong>USD</strong> gain or a <strong>dead-zone</strong> asset where <strong><span class="leg-ref" data-act="FA">Section 39A</span></strong> has switched the deductions off. Each of these is examined below.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-framework-every-provision-that-disallows-a-cgt-deduction">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative framework: every provision that disallows a CGT deduction</h2><p class="lesson-section-desc">The disallowing rules are scattered across two Acts; read together they form a pattern.</p></div>
+</summary>
+<div class="section-content">
+<p>The non-permissible-deduction rules are scattered across the CGT Act and the Finance Act. Read together they form several disallowance mechanisms. We take each by its section number.</p>
+<h4>B.1 The closed-list rule — <span class="leg-ref" data-act="CGT">Section 11(2)</span>, CGT Act [Chapter 23:01]</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 11(1)</span></strong> opens: "For the purposes of determining the capital gain of any <span class="def-ref">person</span> there shall be deducted from the capital <span class="def-ref">amount</span> of such person <strong>the amounts allowed to be deducted in terms of this section</strong>." The phrase "the amounts allowed to be deducted <strong>in terms of this section</strong>" is the closed-list lock. Only the amounts that <strong>this section</strong> allows may be deducted; the section then lists them exhaustively in <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a) to 11(2)(h)</span></strong>. There is no residual or catch-all paragraph, and no incorporation of the income-tax general deduction formula. <strong>Consequence: any cost not described by one of <span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span> is non-permissible by operation of the closed list, without needing any express prohibition.</strong></p>
+<p>The paragraphs (studied fully in <a class="lesson-link" href="cgtdeductions.html" data-slug="cgtdeductions">Allowable Deductions When Calculating CGT</a>) are: <strong>(a)</strong> acquisition or construction cost; <strong>(b)</strong> additions, alterations or improvements; <strong>(c)</strong> the inflation allowance (CPI formula); <strong>(d)</strong> expenditure directly incurred for or in connection with the <strong><span class="def-ref">sale</span></strong>; <strong>(e)</strong> bad debts previously brought into the capital amount; <strong>(f)</strong> and <strong>(g)</strong> costs taxed by the Registrar of the High/<span class="def-ref">Special Court</span> and the Supreme Court on a successful appeal; <strong>(h)</strong> the de minimis allowance (whole gain deductible where the year's total capital gains are <strong>US$50 or less</strong>).</p>
+<p>What is conspicuously <strong>absent</strong> from the list — and therefore non-permissible — includes: <strong>interest</strong> on borrowings used to acquire or hold the asset; <strong>rates, levies and land tax</strong> paid during ownership; <strong><span class="def-ref">insurance</span> premiums</strong>; <strong>repairs and maintenance</strong> that do not amount to an addition, alteration or improvement; <strong>valuation and holding costs</strong> unconnected to the sale; the <strong>opportunity cost</strong> or notional value of the owner's own labour; <strong>transfer duty</strong> and conveyancing on <strong>acquisition</strong> (as opposed to costs of the <strong>sale</strong>, which are (d)); and any <strong>general overhead</strong> of owning the asset.</p>
+<h4>B.2 Express prohibition on exempt assets — <span class="leg-ref" data-act="CGT">Section 12</span>, CGT Act</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 12</span> ("Circumstances in which no deductions may be made")</strong> reads in full:</p>
+<blockquote>
+<p>"Notwithstanding the provisions of section eleven, no deduction shall be made in respect of expenditure on or in relation to specified assets the sale of which is exempt from tax."</p>
+</blockquote>
+<p>Three features matter. First, the opening word <strong>"Notwithstanding"</strong> makes <span class="leg-ref" data-act="CGT">Section 12</span> an <strong>override</strong> of <span class="leg-ref" data-act="CGT">Section 11</span> — even an amount that fits squarely within the <span class="leg-ref" data-act="CGT">Section 11(2)</span> list is <strong>disallowed</strong> if the asset's sale is exempt. Second, the test is <strong>the sale being exempt from tax</strong>, i.e. covered by an <strong>exemption</strong> in <strong><span class="leg-ref" data-act="CGT">Section 10</span></strong> of the CGT Act (the <span class="leg-ref" data-act="CGT">Sections 10(a)–10(r)</span> list studied in <a class="lesson-link" href="cgtexemptions.html" data-slug="cgtexemptions">Capital Gains Tax Exemptions</a> — exempt bodies, deceased-estate realisations, State and statutory-corporation loan stock, the over-55 principal-private-residence exemption <span class="leg-ref" data-act="CGT">Section 10(l)</span>, VFEX-listed <span class="def-ref">securities</span> <span class="leg-ref" data-act="CGT">Section 10(r)</span>, and so on). Third, the principle is <strong>symmetry</strong>: tax relieves costs only where it taxes gains. If the gain escapes tax under <span class="leg-ref" data-act="CGT">Section 10</span>, the matching costs cannot be used to manufacture or enlarge a <strong>loss</strong> that would shelter other taxable gains.</p>
+<p>This is the only provision in the CGT Act actually <strong>headed</strong> "no deductions" — but, as we shall see, it is far from the only provision that <strong>produces</strong> a non-permissible deduction.</p>
+<h4>B.3 The income-tax carve-out — <span class="leg-ref" data-act="CGT">Sections 11(2)(a) and 11(2)(b)</span>, CGT Act</h4>
+<p>Both <strong><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span></strong> (acquisition/construction cost) and <strong><span class="leg-ref" data-act="CGT">Section 11(2)(b)</span></strong> (improvements) contain an identical internal exclusion. <span class="leg-ref" data-act="CGT">Section 11(2)(a)</span> allows acquisition or construction expenditure "<strong>other than expenditure in respect of which a deduction is allowable in the determination of the seller's taxable income as defined in subsection (1) of <span class="leg-ref" data-act="ITA">Section 8</span> of the <span class="def-ref">Taxes Act</span></strong>." <span class="leg-ref" data-act="CGT">Section 11(2)(b)</span> repeats the same carve-out for improvements.</p>
+<p>The effect is an <strong>anti-double-dip rule built into the permissive paragraphs themselves.</strong> If a cost has <strong>already been (or could be) deducted for income-tax purposes</strong> — most importantly as a <strong>capital allowance</strong> (Special Initial Allowance or wear-and-tear under the Fourth Schedule to the Income Tax Act), or as a trading-stock cost, or under the general deduction formula — then it is <strong>carved out of the CGT deduction.</strong> It cannot do double duty. This keeps income tax and CGT <strong>mutually exclusive on the cost side</strong>, mirroring the mutual-exclusivity on the proceeds side (the gross capital amount excludes amounts proved to be income-tax gross income, established in <a class="lesson-link" href="introductiontocapitalgains.html" data-slug="introductiontocapitalgains">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</a> and <a class="lesson-link" href="itccapitalvsrevenue.html" data-slug="itccapitalvsrevenue">Capital vs Revenue Receipts</a>).</p>
+<p>This is technically a <strong>permission with a hole in it</strong> rather than a free-standing prohibition, but its practical result is a <strong>non-permissible deduction</strong>: the portion of cost relieved for income tax is <strong>not available</strong> as a CGT deduction.</p>
+<h4>B.4 No double deduction within CGT — <span class="leg-ref" data-act="CGT">Section 11(4)</span>, CGT Act</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 11(4)</span></strong> provides that where an amount would be deductible "<strong>under more than 1 provision of this Act</strong>," whether in the same or different years, the <span class="def-ref">taxpayer</span> "<strong>shall not be entitled to claim that such amount shall be deducted more than once</strong>," and where the overlap is in the <strong>same year</strong>, the taxpayer must <strong>elect</strong> which single provision to use. This prevents internal double-counting — for example, claiming the same expenditure as both an improvement under (b) and a selling cost under (d). The second claim is <strong>non-permissible</strong>.</p>
+<h4>B.5 Disallowed assessed capital losses — <span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos, CGT Act</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 11(3)</span></strong> allows a brought-forward <strong><span class="def-ref">assessed capital loss</span></strong> (defined in <strong><span class="leg-ref" data-act="CGT">Section 2</span></strong> as the excess of deductions over the capital amount) to be deducted from the current year's capital amount. But three provisos govern the carry-forward:</p>
+<ul>
+<li><strong>Proviso (i) — anti-loss-trafficking.</strong> If during a year there is a <strong>change in the shareholding</strong> of a <span class="def-ref">company</span> with an assessed capital loss (or of a company that controls it), and the <span class="def-ref">Commissioner</span> is satisfied the change was made <strong>"solely or mainly… for taking advantage of such assessed capital loss,"</strong> then <strong>no loss incurred before the change is deductible.</strong> "Control" is defined as holding the <strong>majority of voting rights</strong>. This mirrors the income-tax loss-trafficking proviso in <strong><span class="leg-ref" data-act="ITA">Section 15(3)</span></strong> of the Income Tax Act (see <a class="lesson-link" href="itccorporate.html" data-slug="itccorporate">Corporate Income Tax in Zimbabwe</a>).</li>
+<li><strong>Proviso (ii) — <span class="def-ref">insolvency</span>.</strong> A taxpayer who has been <strong>adjudged or declared insolvent</strong>, or has <strong>assigned property to creditors</strong>, <strong>cannot carry forward</strong> an assessed capital loss incurred before that event.</li>
+<li><strong>Proviso (iii) — conversion preserved (a saving, not a prohibition).</strong> Conversely, where a company converts to a <strong><span class="def-ref">private business corporation</span></strong> under the Companies and Other Business Entities Act [Chapter 24:31], or vice versa, the assessed capital loss <strong>survives</strong> the conversion. This is included for completeness: it is the one provision in <span class="leg-ref" data-act="CGT">Section 11(3)</span> that <strong>preserves</strong> rather than disallows.</li>
+</ul>
+<h4>B.6 Rollover-funded expenditure lock-out — <span class="leg-ref" data-act="CGT">Section 13(4)</span>, CGT Act</h4>
+<p>Where a <span class="def-ref">specified asset</span> is damaged or destroyed, <strong><span class="leg-ref" data-act="CGT">Section 13(3)</span></strong> grants a <strong>two-year replacement rollover</strong>: to the extent the receipt (e.g. insurance proceeds) is reinvested within two years in a like replacement asset or in repairs, the deemed sale under <span class="leg-ref" data-act="CGT">Section 13(1)</span> does <strong>not</strong> apply to the amount reinvested. The catch is <strong><span class="leg-ref" data-act="CGT">Section 13(4)</span></strong>: "<strong>Expenditure to which subsection (3) relates shall not be allowable as a deduction in terms of section eleven upon the subsequent sale of the specified asset concerned.</strong>" In other words, the cost you funded with the <strong>tax-deferred</strong> receipt is <strong>locked out</strong> of your future <span class="leg-ref" data-act="CGT">Section 11</span> deduction. If you could both defer the gain <strong>and</strong> later deduct the replacement cost, you would get relief twice. <strong><span class="leg-ref" data-act="CGT">Section 13(4)</span> makes that future deduction non-permissible.</strong></p>
+<h4>B.7 The Finance Act overlay — <span class="leg-ref" data-act="FA">Sections 38 and 39A</span>, Finance Act [Chapter 23:04]</h4>
+<p>The CGT Act tells you what may be deducted; the <strong>Finance Act</strong> then <strong>switches deductions on or off by <span class="def-ref">currency</span> and acquisition date.</strong> Three rules confirmed against the Finance Act as at 27 May 2025:</p>
+<p><strong><span class="leg-ref" data-act="FA">Section 38</span> — the rate split.</strong> CGT is "<strong>$0.05 / US$0.05 for each dollar of the gross capital amount</strong>" for an asset <strong>acquired before 22 February 2019</strong>, and "<strong>$0.20 / US$0.20 for each dollar of the capital gain</strong>" for an asset <strong>acquired after 22 February 2019</strong>. For a <strong>pre-22 February 2019</strong> asset, the charge is on the <strong>gross capital amount</strong> — proceeds, before any <span class="leg-ref" data-act="CGT">Section 11</span> deduction — so <strong>deductions have no effect on the tax at all.</strong> They are not "prohibited," but they are <strong>economically inert</strong>: claiming or not claiming them changes nothing. The threshold is <strong>22 February 2019</strong> (substituted by Finance Act 7/2021, backdated), <strong>not</strong> the older 1 February 2009 date.</p>
+<p><strong><span class="leg-ref" data-act="FA">Section 39A(9a)</span> — the foreign-currency restriction.</strong> "For the purposes of determining the capital gain… in a foreign currency, <strong>no amounts shall be deducted therefrom that are allowed to be deducted in terms of <span class="leg-ref" data-act="CGT">Section 11</span></strong>… <strong>other than</strong> — (a) the amount referred to in <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a), 11(2)(b), 11(2)(d), 11(2)(e), 11(2)(f) and 11(2)(g)</span></strong>; and (b)… <strong>an amount of 2½% of the purchase price</strong> of the specified asset [per year], and 2½% of the cost of additions/improvements." So for a <strong>USD gain</strong>, the <strong>CPI inflation allowance in <span class="leg-ref" data-act="CGT">Section 11(2)(c)</span> is non-permissible</strong> — it is replaced by the flat <strong>2½%-per-year</strong> allowance — and the <strong>de minimis allowance in <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> is also outside the permitted list.</strong> (Inserted by Finance Act 7/2021, backdated to 22 February 2019.)</p>
+<p><strong><span class="leg-ref" data-act="FA">Section 39A(10)</span> — the dead zone.</strong> "For the purposes of determining the capital gain… in respect of a specified asset <strong>acquired on or after the 1st February, 2009, but before the 22nd February, 2019</strong>, and disposed of after that date, <strong>no amounts shall be deducted therefrom that are allowed to be deducted in terms of <span class="leg-ref" data-act="CGT">Section 11</span></strong>." For these assets, <strong>the entire <span class="leg-ref" data-act="CGT">Section 11</span> list is non-permissible</strong> — every cost is disallowed and the rate bites on <strong>approximately the full proceeds.</strong> This is the harshest non-permissible-deduction rule in the CGT system. (Inserted by Finance (No.2) Act 7/2019.)</p>
+<p>A fourth provision, <strong><span class="leg-ref" data-act="FA">Section 39A(11)</span></strong>, presumes any <strong>purported Zimbabwe-dollar</strong> sale to have been made in <strong>USD at market value</strong> unless the seller proves otherwise — which can pull a transaction into the USD-restricted regime of <span class="leg-ref" data-act="FA">Section 39A(9a)</span> and so disallow the CPI allowance.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-the-six-families-of-non-permissible-deduction">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation: the six families of non-permissible deduction</h2><p class="lesson-section-desc">Six families of disallowed cost, each traceable to a specific provision.</p></div>
+</summary>
+<div class="section-content">
+<p>It helps to organise every disallowed CGT cost into <strong>six families</strong>, each traceable to a provision in section B.</p>
+<h4>Family 1 — "Not on the list" (the structural default; <span class="leg-ref" data-act="CGT">Section 11(2)</span>)</h4>
+<p>This is the largest family. A cost is non-permissible <strong>simply because <span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span> does not describe it.</strong> No prohibition is needed; the closed list excludes by silence. Walk the common candidates:</p>
+<ul>
+<li><strong>Interest on acquisition or holding finance.</strong> A mortgage bond or loan used to buy the property generates interest over years of ownership. Interest is <strong>not</strong> "expenditure incurred on the acquisition" (<span class="leg-ref" data-act="CGT">Section 11(2)(a)</span> captures the <strong>price/construction cost</strong>, not the <strong>cost of financing</strong> it), <strong>not</strong> an improvement, and <strong>not</strong> a selling cost. <strong>Non-permissible.</strong> (Contrast income tax, where interest in the production of income is deductible under <span class="leg-ref" data-act="ITA">Sections 15(2)(a)/15(2)(b)</span>.)</li>
+<li><strong>Rates, levies, land tax, and municipal charges</strong> paid during ownership: recurrent holding costs, not on the list. <strong>Non-permissible.</strong></li>
+<li><strong><span class="def-ref">Insurance</span> premiums</strong> on the asset: a holding cost, not on the list. <strong>Non-permissible.</strong> (Note the asymmetry: insurance <strong>proceeds</strong> on damage/destruction are <strong>taxed</strong> as a deemed <span class="def-ref">sale</span> under <span class="leg-ref" data-act="CGT">Section 13(1)</span>, but the premiums that bought the cover are <strong>not deductible</strong> — see Common Pitfalls.)</li>
+<li><strong>Repairs and maintenance</strong> that merely keep the asset in its existing state. <span class="leg-ref" data-act="CGT">Section 11(2)(b)</span> allows "<strong>additions, alterations or improvements</strong>" — capital enhancements that change the asset's character or extend it. <strong>Routine repairs</strong> restore rather than improve; they are non-permissible for CGT. (This is the classic repair-versus-improvement line, the same distinction the student met in income tax.)</li>
+<li><strong>The owner's own labour or time</strong> (e.g. a developer who project-manages their own renovation): no expenditure has been <strong>"incurred"</strong> — there is no outflow — so nothing is deductible. <strong>Non-permissible.</strong></li>
+<li><strong>Acquisition transfer duty and conveyancing.</strong> <span class="leg-ref" data-act="CGT">Section 11(2)(d)</span> allows costs "<strong>directly incurred for the purposes of or in connection with the sale</strong>" — the <strong>disposal</strong> end. Costs incurred to <strong>buy</strong> the asset (transfer duty, conveyancing on purchase) are not selling costs. They may, however, qualify under <strong><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span></strong> if they form part of the <strong>cost of acquisition</strong> — a point of genuine difficulty flagged under Common Pitfalls.</li>
+</ul>
+<h4>Family 2 — Exempt-asset expenditure (<span class="leg-ref" data-act="CGT">Section 12</span>)</h4>
+<p>If the disposal is <strong>exempt under <span class="leg-ref" data-act="CGT">Section 10</span></strong>, <strong>every</strong> related cost is non-permissible, <strong>even costs that would otherwise be squarely on the <span class="leg-ref" data-act="CGT">Section 11</span> list.</strong> The "Notwithstanding section eleven" override is absolute. Examples: improvements to a <strong>principal private residence</strong> sold by an <strong>over-55 seller</strong> (gain exempt under <strong><span class="leg-ref" data-act="CGT">Section 10(l)</span></strong>) cannot be deducted to create a loss; the cost of <strong>VFEX-listed shares</strong> (exempt under <strong><span class="leg-ref" data-act="CGT">Section 10(r)</span></strong>, Act 8/2020) cannot be deducted; expenditure on <strong>State or statutory-corporation loan stock</strong> exempt under <strong><span class="leg-ref" data-act="CGT">Section 10(c)</span></strong> is non-permissible (the very point litigated in <em>C W (Pvt) Ltd</em> and <em>Ellis N.O.</em>).</p>
+<h4>Family 3 — Income-tax double-dip (<span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span> carve-out)</h4>
+<p>Any acquisition, construction or improvement cost <strong>already relieved for income tax</strong> is carved out. The flagship case is <strong><span class="tt-key">capital allowances</span></strong>: a commercial building on which the owner claimed <strong>Special Initial Allowance / wear-and-tear</strong> under the Fourth Schedule has, to that extent, <strong>already deducted</strong> the cost against income. That portion is <strong>non-permissible</strong> as a CGT deduction. The carve-out reaches anything "<strong>allowable in the determination of the seller's taxable income</strong>" — note "<strong>allowable</strong>," so it bites whether or not the <span class="def-ref">taxpayer</span> actually claimed it, provided it <strong>could</strong> have been claimed.</p>
+<h4>Family 4 — Internal double-counting (<span class="leg-ref" data-act="CGT">Section 11(4)</span>)</h4>
+<p>The same <span class="def-ref">amount</span> cannot be deducted under two CGT provisions. If a cost is claimed under (b) as an improvement it cannot <strong>also</strong> be claimed under (d) as a selling cost; the taxpayer <strong>elects</strong> one. The duplicate is non-permissible.</p>
+<h4>Family 5 — Tainted or extinguished assessed losses (<span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos)</h4>
+<p>A brought-forward capital loss is <strong>disallowed</strong> where it is the fruit of <strong>loss-trafficking</strong> (majority-shareholding change to exploit the loss) or where the taxpayer has gone <strong>insolvent</strong>. The loss exists arithmetically but is <strong>non-permissible</strong> as a deduction in the current year.</p>
+<h4>Family 6 — Currency / date switch-off (Finance Act <span class="leg-ref" data-act="FA">Section 38</span>, <span class="leg-ref" data-act="FA">Section 39A</span>)</h4>
+<p>Even a perfectly listed, non-exempt, non-double-counted deduction can be <strong>switched off</strong> by the Finance Act:</p>
+<ul>
+<li><strong>Pre-22 February 2019 acquisition (<span class="leg-ref" data-act="FA">Section 38(a)</span>):</strong> charge is 5% of <strong>gross</strong> — deductions are <strong>inert</strong>.</li>
+<li><strong>USD gain (<span class="leg-ref" data-act="FA">Section 39A(9a)</span>):</strong> <strong><span class="leg-ref" data-act="CGT">Section 11(2)(c)</span> CPI allowance</strong> and <strong><span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> de minimis</strong> are non-permissible; only (a), (b), (d), (e), (f), (g) survive, plus the <strong>2½%/yr</strong> substitute.</li>
+<li><strong>Dead-zone asset, acquired 1 Feb 2009 – 22 Feb 2019 (<span class="leg-ref" data-act="FA">Section 39A(10)</span>):</strong> <strong>all</strong> <span class="leg-ref" data-act="CGT">Section 11</span> deductions non-permissible; tax on ≈ full proceeds.</li>
+</ul>
+<p>The six families are cumulative filters. A cost must pass <strong>all</strong> of them to be deducted: it must be <strong>on the list</strong> (Family 1), the asset must <strong>not be exempt</strong> (Family 2), the cost must <strong>not be relieved for income tax</strong> (Family 3), it must <strong>not duplicate</strong> another CGT deduction (Family 4); a loss must <strong>not be tainted</strong> (Family 5); and the <strong>Finance Act <span class="def-ref">currency</span>/date overlay</strong> must not switch it off (Family 6).</p>
+<h4>A step framework for the exam</h4>
+<p>When asked "is cost X deductible against the capital gain?", apply this sequence:</p>
+<ol>
+<li><strong>Is the disposal exempt under <span class="leg-ref" data-act="CGT">Section 10</span>?</strong> If yes → <strong><span class="leg-ref" data-act="CGT">Section 12</span></strong>: nothing is deductible. Stop.</li>
+<li><strong>What is the acquisition date?</strong> Before 22 Feb 2019 → <span class="leg-ref" data-act="FA">Section 38(a)</span> <strong>5% of gross</strong>; deductions are irrelevant (compute on proceeds). Acquired 1 Feb 2009 – 22 Feb 2019 → <strong><span class="leg-ref" data-act="FA">Section 39A(10)</span></strong>: no deductions at all. After 22 Feb 2019 → continue.</li>
+<li><strong>Is the gain in USD?</strong> If yes → only <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a), 11(2)(b), 11(2)(d), 11(2)(e), 11(2)(f) and 11(2)(g)</span></strong> plus <strong>2½%/yr</strong>; <strong>no CPI (c)</strong>, <strong>no de minimis (h)</strong>.</li>
+<li><strong>Is cost X described by a surviving paragraph of <span class="leg-ref" data-act="CGT">Section 11(2)</span>?</strong> If no → non-permissible (Family 1).</li>
+<li><strong>Has cost X already been relieved for income tax</strong> (capital allowance, <span class="leg-ref" data-act="CGT">Section 15(2)</span> deduction)? If yes → carved out (Family 3).</li>
+<li><strong>Is cost X already being claimed under another CGT provision</strong> the same year? If yes → elect one (<span class="leg-ref" data-act="CGT">Section 11(4)</span>, Family 4).</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="d-real-world-applicability-with-worked-usd-computations">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Real-world applicability with worked USD computations</h2><p class="lesson-section-desc">Worked in the post-2019 regime, in USD.</p></div>
+</summary>
+<div class="section-content">
+<p>All computations below are for a <strong><span class="def-ref">year of assessment</span></strong> in the post-22 February 2019 regime unless stated, and use the <strong>20% of the capital gain</strong> rate for post-2019 acquisitions and <strong>5% of the gross capital <span class="def-ref">amount</span></strong> for pre-2019 acquisitions (<strong>Finance Act <span class="leg-ref" data-act="FA">Section 38</span></strong>). Figures are illustrative; the CPI inflation allowance in <span class="leg-ref" data-act="CGT">Section 11(2)(c)</span> is shown only where the gain is in Zimbabwe dollars, because <strong><span class="leg-ref" data-act="FA">Section 39A(9a)</span></strong> disallows it for USD gains and substitutes 2½%/yr.</p>
+<h4>Individual — the "everything should count" homeowner (Family 1)</h4>
+<p><strong>Tatenda</strong> bought a residential rental flat in <strong>March 2021</strong> (post-2019; 20%-of-gain regime, USD) for <strong>USD 80,000</strong>, financing it with a bank loan. He sells it in the current year for <strong>USD 130,000</strong>. Over four years he paid <strong>USD 18,000</strong> of <strong>mortgage interest</strong>, <strong>USD 4,000</strong> of <strong>municipal rates</strong>, <strong>USD 3,000</strong> of <strong><span class="def-ref">insurance</span></strong>, and <strong>USD 6,000</strong> on a new roof and an added garage (a genuine <strong>improvement</strong>). Conveyancing on the <strong><span class="def-ref">sale</span></strong> cost <strong>USD 2,500</strong>. He is under 55 and the flat is a rental (not his principal private residence), so no exemption applies.</p>
+<p>Tatenda's instinct is to deduct everything: 80,000 + 18,000 + 4,000 + 3,000 + 6,000 + 2,500 = "costs" of USD 113,500, leaving a gain of only USD 16,500. <strong>This is wrong.</strong> Apply the filters:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Item</th>
+<th style="text-align: right;">Amount (USD)</th>
+<th style="text-align: left;">Paragraph</th>
+<th style="text-align: left;">Permissible?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Acquisition cost</td>
+<td style="text-align: right;">80,000</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span></td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Mortgage interest</td>
+<td style="text-align: right;">18,000</td>
+<td style="text-align: left;">— (not on list)</td>
+<td style="text-align: left;"><strong>No (Family 1)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Municipal rates</td>
+<td style="text-align: right;">4,000</td>
+<td style="text-align: left;">— (holding cost)</td>
+<td style="text-align: left;"><strong>No (Family 1)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Insurance premiums</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: left;">— (holding cost)</td>
+<td style="text-align: left;"><strong>No (Family 1)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Roof + garage (improvement)</td>
+<td style="text-align: right;">6,000</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(b)</span></td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">2½%/yr allowance in lieu of CPI (USD gain)</td>
+<td style="text-align: right;">see below</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="FA">Section 39A(9a)(b)</span></td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Selling conveyancing</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(d)</span></td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>2½%/yr</strong> allowance (<span class="leg-ref" data-act="FA">Section 39A(9a)(b)</span>) replaces the disallowed CPI allowance: 2½% × USD 80,000 × 4 years = <strong>USD 8,000</strong> on the cost, plus 2½% × USD 6,000 × (say) 3 years on the improvement = <strong>USD 450</strong>, total <strong>USD 8,450</strong>.</p>
+<p>Computation:</p>
+<pre><code>Gross capital amount (proceeds) USD 130,000
+Less <span class="leg-ref" data-act="CGT">Section 10</span> exemptions 0
+Capital amount USD 130,000
+Less permissible <span class="leg-ref" data-act="CGT">Section 11</span> deductions:
+ Acquisition cost (a) USD 80,000
+ Improvement: roof + garage (b) USD 6,000
+ 2½%/yr allowance in lieu of CPI (39A(9a)) USD 8,450
+ Selling conveyancing (d) USD 2,500
+ Total deductions USD 96,950
+Capital gain USD 33,050
+CGT at 20% (<span class="leg-ref" data-act="FA">Section 38(b)</span>) USD 6,610
+</code></pre>
+<p>The <strong>USD 25,000</strong> of interest, rates and insurance Tatenda wanted to deduct is <strong>non-permissible</strong>, raising his gain from his imagined USD 16,500 to <strong>USD 33,050</strong> and his tax from a hoped USD 3,300 to <strong>USD 6,610</strong>. Had he filed his CGT 1 with the non-permissible deductions, ZIMRA would have corrected the <span class="def-ref">assessment</span> and could have added <strong>additional tax under <span class="leg-ref" data-act="ITA">Section 46</span></strong> (imported via <span class="leg-ref" data-act="CGT">Section 23</span>).</p>
+<h4>Individual — the exempt over-55 seller (Family 2, <span class="leg-ref" data-act="CGT">Section 12</span>)</h4>
+<p><strong>Mrs Dube</strong>, aged 60, sells her <strong>principal private residence</strong> — her home throughout ownership — for <strong>USD 200,000</strong>, having spent <strong>USD 40,000</strong> on a new wing. Because she is <strong>over 55</strong>, the entire gain is <strong>exempt under <span class="leg-ref" data-act="CGT">Section 10(l)</span></strong> (see <a class="lesson-link" href="saleofprincipalprivateresidenceppr.html" data-slug="saleofprincipalprivateresidenceppr">CGT on Property Sales</a>). She asks whether she can instead deduct her USD 40,000 of improvements to crystallise a <strong>capital loss</strong> she could carry to a future taxable disposal. <strong><span class="leg-ref" data-act="CGT">Section 12</span> says no:</strong> "no deduction shall be made in respect of expenditure on or in relation to specified assets the sale of which is exempt from tax." The disposal is exempt; the improvement cost is <strong>non-permissible</strong>; there is <strong>no loss to carry</strong>. Symmetry holds: no tax on the gain, no relief for the cost. Tax payable: <strong>nil</strong>; deductible loss generated: <strong>nil</strong>.</p>
+<h4>SME / company — the capital-allowance double-dip (Family 3)</h4>
+<p><strong>Nyasha Trading (Pvt) Ltd</strong> owns a warehouse it bought and built for <strong>USD 300,000</strong> in 2020 (post-2019, USD). Over the years it claimed <strong>Special Initial Allowance and wear-and-tear</strong> under the Fourth Schedule to the Income Tax Act totalling <strong>USD 120,000</strong> against its trading income. It now sells the warehouse for <strong>USD 500,000</strong>, with <strong>USD 10,000</strong> of selling <span class="def-ref">agent</span>'s commission.</p>
+<p>The temptation is to deduct the <strong>full USD 300,000</strong> construction cost. But <strong><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span></strong> carves out "<strong>expenditure in respect of which a deduction is allowable in the determination of the seller's taxable income</strong>." The <strong>USD 120,000</strong> already relieved through capital allowances is <strong>non-permissible</strong> for CGT.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Item</th>
+<th style="text-align: right;">Amount (USD)</th>
+<th style="text-align: left;">Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Construction cost</td>
+<td style="text-align: right;">300,000</td>
+<td style="text-align: left;">gross figure</td>
+</tr>
+<tr>
+<td style="text-align: left;">Less capital allowances already given (income tax)</td>
+<td style="text-align: right;">(120,000)</td>
+<td style="text-align: left;"><strong>carved out — non-permissible for CGT</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Net permissible acquisition/construction cost (a)</td>
+<td style="text-align: right;">180,000</td>
+<td style="text-align: left;">deductible</td>
+</tr>
+</tbody>
+</table>
+<pre><code>Gross capital amount (proceeds) USD 500,000
+Less permissible <span class="leg-ref" data-act="CGT">Section 11</span> deductions:
+ Net construction cost (a), after carve-out USD 180,000
+ 2½%/yr allowance on cost (39A(9a)(b))* USD 27,000
+ Selling commission (d) USD 10,000
+ Total deductions USD 217,000
+Capital gain USD 283,000
+CGT at 20% (<span class="leg-ref" data-act="FA">Section 38(b)</span>) USD 56,600
+</code></pre>
+<p><em>Illustrative: 2½% × USD 180,000 × 6 years = USD 27,000 (the allowance runs on the </em><em>cost</em>*).</p>
+<p>Recall too the <strong>mutual-exclusivity</strong> safety net: where capital allowances were claimed, a later <strong>recoupment</strong> may be taxed as <strong>income</strong> under <strong><span class="leg-ref" data-act="ITA">Section 8(1)(j)</span></strong> of the Income Tax Act on the sale (see <a class="lesson-link" href="itccapitalvsrevenue.html" data-slug="itccapitalvsrevenue">Capital vs Revenue Receipts</a>). The CGT computation deals only with the <strong>capital</strong> element; the recouped allowances are an <strong>income-tax</strong> matter, and the CGT gross capital amount <strong>excludes</strong> amounts that are income-tax gross income. The two systems meet but never overlap on the same dollar — which is exactly what the <span class="leg-ref" data-act="CGT">Section 11(2)(a)</span> carve-out enforces on the cost side.</p>
+<h4>SME — the dead-zone trap (Family 6, <span class="leg-ref" data-act="FA">Section 39A(10)</span>)</h4>
+<p><strong>Mukoma Hardware</strong> acquired a commercial stand in <strong>June 2015</strong> — squarely inside the <strong>dead zone</strong> (1 Feb 2009 – 22 Feb 2019) — for <strong>USD 60,000</strong>, spent <strong>USD 25,000</strong> on improvements, and sells it now for <strong>USD 150,000</strong> with <strong>USD 6,000</strong> selling costs. The asset was acquired <strong>on or after 1 February 2009 but before 22 February 2019</strong>, so it falls under <strong><span class="leg-ref" data-act="FA">Section 39A(10)</span></strong>: <strong>no <span class="leg-ref" data-act="CGT">Section 11</span> deductions whatsoever.</strong></p>
+<p>Note the <strong>rate</strong>. The asset was acquired <strong>before 22 February 2019</strong>, so <strong><span class="leg-ref" data-act="FA">Section 38(a)</span></strong> charges <strong>5% of the gross capital amount</strong>:</p>
+<pre><code>Gross capital amount (proceeds) USD 150,000
+Deductions: NONE permitted (<span class="leg-ref" data-act="FA">Section 39A(10)</span>; <span class="leg-ref" data-act="FA">Section 38(a)</span> charges on gross)
+CGT at 5% of gross (<span class="leg-ref" data-act="FA">Section 38(a)</span>) USD 7,500
+</code></pre>
+<p>Here the two rules align: under the pre-2019 5%-of-gross rate the deductions were already inert, and <span class="leg-ref" data-act="FA">Section 39A(10)</span> confirms none are available. <strong>Tax: USD 7,500 on USD 150,000 of proceeds</strong>, regardless of the USD 91,000 of real cost. This is the punitive edge of the regime; the only relief is that the <strong>rate</strong> is 5% rather than 20%.</p>
+<h4>Large corporate — tainted assessed capital loss (Family 5, <span class="leg-ref" data-act="CGT">Section 11(3)</span> proviso (i))</h4>
+<p><strong>HoldCo</strong> has a subsidiary <strong>LossCo</strong> carrying an <strong><span class="def-ref">assessed capital loss</span> of USD 2,000,000</strong> from a 2022 property disposal. A buyer wants LossCo <strong>only</strong> for that loss, to shelter a <strong>USD 5,000,000</strong> gain it expects on its own portfolio. It acquires <strong>70% of LossCo's voting shares</strong> (majority — "control") and routes the gain through LossCo. The <span class="def-ref">Commissioner</span>, satisfied the shareholding change was effected <strong>"solely or mainly… for taking advantage of such assessed capital loss,"</strong> invokes <strong><span class="leg-ref" data-act="CGT">Section 11(3)</span> proviso (i)</strong>: <strong>no assessed capital loss incurred before the change is deductible.</strong> The USD 2,000,000 loss is <strong>non-permissible</strong>; the USD 5,000,000 gain is taxed in full at 20% = <strong>USD 1,000,000</strong>, with no shelter. This is the CGT analogue of the income-tax loss-trafficking rule (<a class="lesson-link" href="itccorporate.html" data-slug="itccorporate">Corporate Income Tax in Zimbabwe</a>, <span class="leg-ref" data-act="CGT">Section 15(3)</span>).</p>
+</div>
+</details><details class="lesson-details" id="e-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Case law integration</h2><p class="lesson-section-desc">Thin authority — the tax is young and most disputes settle before judgment.</p></div>
+</summary>
+<div class="section-content">
+<p>Zimbabwean CGT case law on deductions is thin — the system is young (the CGT Act commenced <strong>1 August 1981</strong>) and most disputes are about <strong>valuation</strong> and <strong>exemption</strong> rather than the cost list. The cases below are the load-bearing authorities; where a point rests on principle rather than a decided case, that is stated.</p>
+<p><strong>C W (Pvt) Ltd v COT 1989 (ZLR) 361</strong> and <strong>Ellis N.O. v COT 1992-SC-001.</strong> These companion authorities concern the <strong>exemption</strong> for State / local-authority / statutory-corporation <strong>loan stock</strong> (now <strong><span class="leg-ref" data-act="CGT">Section 10(c)</span></strong>). Their relevance to <strong>non-permissible deductions</strong> is the <strong>symmetry principle behind <span class="leg-ref" data-act="CGT">Section 12</span></strong>: where the gain on a <span class="def-ref">specified asset</span> is removed from charge by an exemption, the matching costs cannot be used to generate relief. An exempt asset is <strong>outside the system on both sides</strong> — no taxable gain, and (by <strong><span class="leg-ref" data-act="CGT">Section 12</span></strong>) no deductible cost. The cases establish that the exemption operates cleanly to take the whole transaction out, which is precisely why <span class="leg-ref" data-act="CGT">Section 12</span> must disallow the costs.</p>
+<p><strong>R (Pvt) Ltd v Zimra 2019-HH-792.</strong> A disposal otherwise than by <span class="def-ref">sale</span> (a transfer at undervalue / in specie) is a <strong>deemed sale at fair market price</strong> under <strong><span class="leg-ref" data-act="CGT">Section 8(2)(b)</span></strong>. The case matters here because it fixes the <strong>proceeds</strong> side at fair market price even where little or no cash changes hands — and the deduction side is then confined to the <strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong> list. A <span class="def-ref">taxpayer</span> cannot answer a deemed-sale <span class="def-ref">assessment</span> by inflating costs that are not on the list; the gain is FMP <strong>less only permissible deductions.</strong> It also anchors the <strong>transferee's cost base</strong> at the deemed price under <strong><span class="leg-ref" data-act="CGT">Section 11(2)(a)(ii)</span>B</strong>, so the next owner's permissible acquisition cost is the FMP previously brought to tax — neither more (no stepped-up phantom cost) nor a separately deductible <span class="def-ref">amount</span>.</p>
+<p><strong>Old Mutual (Pvt) Ltd v Zimra 2016-HH-143.</strong> The court confirmed that an amount being <strong>"capital" is not the same as being "tax-free."</strong> Capital receipts are exactly what CGT exists to reach. For deductions, the lesson is that a taxpayer cannot argue a cost should be deductible "because the gain is capital and therefore special" — the gain is taxable, and the deductions are limited to the <strong>closed <span class="leg-ref" data-act="CGT">Section 11</span> list</strong> like any other.</p>
+<p><strong>Sommer Ranching (Pvt) Ltd v COT 1999-SC-065.</strong> <span class="def-ref">Authority</span> that the CGT Act borrows the <strong>Income Tax Act machinery</strong> <em>mutatis mutandis</em> (via <strong><span class="leg-ref" data-act="ITA">Section 23</span></strong>). This underpins the import of <strong>additional-tax (<span class="leg-ref" data-act="ITA">Section 46</span>)</strong> and <strong>assessment (<span class="leg-ref" data-act="ITA">Section 45</span>)</strong> powers that ZIMRA uses to correct a <span class="def-ref">return</span> claiming non-permissible deductions, and confirms that the read-across is of <strong>machinery</strong>, not of the income-tax <strong>general deduction formula</strong> — which is precisely why CGT has <strong>no</strong> general deduction and the list stays closed.</p>
+<p><strong>Sibanda G v Masanga L 2024-SC-090.</strong> Illustrates the practical friction of <strong>fair-market-price</strong> determinations under <strong><span class="leg-ref" data-act="CGT">Section 14</span></strong> and the <strong>transfer gate</strong> (<span class="leg-ref" data-act="CGT">Section 30A</span>): where ZIMRA's FMP differs from the deal price, the assessment — and the permissible-deduction computation that feeds it — can stall a transfer. Relevant to deductions because the <strong>base cost</strong> of the next owner depends on the figure ZIMRA accepts.</p>
+<p><strong>On the income-tax double-dip (persuasive analogue):</strong> the anti-double-dip logic of the <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span></strong> carve-out parallels income-tax authority on the boundary between deductible expenditure and capital allowances (e.g. <em>A Bank v Zimra 2020-HH-270</em>, discussed in <a class="lesson-link" href="itcprohibited.html" data-slug="itcprohibited">Prohibited Deductions under <span class="leg-ref" data-act="CGT">Section 16</span></a>, on capital expenditure being recovered only through the allowance regime, not the general formula). That is an <strong>income-tax</strong> authority cited by analogy; it is not a CGT decision on <span class="leg-ref" data-act="CGT">Section 11</span>.</p>
+<p>Where Zimbabwe lacks an on-point CGT decision — for instance on whether a specific holding cost is "on the list" — the matter is governed by the <strong>statutory closed list itself</strong>, strictly construed (a charging-and-relief provision is read literally; "no equity about a tax"), not by an invented authority.</p>
+</div>
+</details><details class="lesson-details" id="f-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Common pitfalls</h2><p class="lesson-section-desc">Importing the income tax mindset: genuine and asset-related does not mean deductible here.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>1. Importing the income-tax mindset.</strong> The deadliest error: assuming that because a cost is genuine and asset-related it must be deductible. CGT has <strong>no general deduction formula</strong>; the test is <strong>"is it on the <span class="leg-ref" data-act="CGT">Section 11(2)</span> list?"</strong> not "is it prohibited?" Interest, rates, <span class="def-ref">insurance</span> and <span class="tt-key">routine repairs</span> are all <strong>non-permissible</strong> despite being real and asset-related.</p>
+<p><strong>2. Deducting on an exempt disposal (<span class="leg-ref" data-act="CGT">Section 12</span>).</strong> Claiming improvement or acquisition costs on a <span class="def-ref">sale</span> that is <strong>exempt under <span class="leg-ref" data-act="CGT">Section 10</span></strong> — most often an <strong>over-55 PPR</strong> (<span class="leg-ref" data-act="CGT">Section 10(l)</span>) or <strong>VFEX shares</strong> (<span class="leg-ref" data-act="CGT">Section 10(r)</span>) — to manufacture a carry-forward loss. <strong><span class="leg-ref" data-act="CGT">Section 12</span> disallows it outright.</strong> No tax, but no loss either.</p>
+<p><strong>3. Double-dipping capital allowances (<span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span> carve-out).</strong> Deducting the <strong>full</strong> cost of a commercial building for CGT when <strong>capital allowances</strong> already relieved part of it for income tax. The relieved portion is <strong>carved out</strong>. ZIMRA cross-checks the income-tax file.</p>
+<p><strong>4. Confusing acquisition costs with selling costs.</strong> <strong><span class="leg-ref" data-act="CGT">Section 11(2)(d)</span></strong> allows costs of the <strong>sale</strong> only. <strong>Transfer duty and conveyancing on the original purchase</strong> are <strong>not</strong> selling costs — they may instead form part of <strong>acquisition cost under (a)</strong>, but they cannot be claimed under (d). Misclassifying them risks the claim being disallowed on a technicality even where a correct (a) claim was available.</p>
+<p><strong>5. Forgetting the <span class="def-ref">currency</span> rewrite (<span class="leg-ref" data-act="FA">Section 39A(9a)</span>).</strong> Claiming the <strong>CPI inflation allowance (<span class="leg-ref" data-act="CGT">Section 11(2)(c)</span>)</strong> on a <strong>USD</strong> gain. For foreign-currency gains the CPI allowance is <strong>non-permissible</strong>; only the <strong>2½%/yr</strong> substitute is available. Claiming both, or claiming CPI, overstates the deduction.</p>
+<p><strong>6. Ignoring the dead zone (<span class="leg-ref" data-act="FA">Section 39A(10)</span>).</strong> Treating an asset <strong>acquired 1 Feb 2009 – 22 Feb 2019</strong> as if normal deductions apply. <strong>None do.</strong> This is counter-intuitive and frequently missed; the only mercy is that such assets attract the <strong>5%-of-gross</strong> rate under <span class="leg-ref" data-act="FA">Section 38(a)</span>, not 20% of an undeducted gain.</p>
+<p><strong>7. Deducting against a pre-2019 5%-of-gross charge.</strong> Spending effort computing deductions for an asset <strong>acquired before 22 February 2019</strong> when the charge is <strong>5% of the gross capital <span class="def-ref">amount</span></strong> — deductions are <strong>inert</strong>. The work is wasted; worse, a <span class="def-ref">taxpayer</span> who believes deductions reduced the tax may under-provide.</p>
+<p><strong>8. Insurance asymmetry.</strong> Treating insurance <strong>premiums</strong> as deductible because insurance <strong>proceeds</strong> on damage/destruction are <strong>taxed</strong> (deemed sale, <strong><span class="leg-ref" data-act="CGT">Section 13(1)</span></strong>). Premiums are a <strong>holding cost — non-permissible.</strong> The system taxes the proceeds but does not relieve the premium.</p>
+<p><strong>9. Double-counting within CGT (<span class="leg-ref" data-act="CGT">Section 11(4)</span>).</strong> Claiming the same renovation as both an <strong>improvement (b)</strong> and a <strong>selling cost (d)</strong>. The taxpayer must <strong>elect one</strong>; the duplicate is non-permissible.</p>
+<p><strong>10. Assuming a loss always carries forward (<span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos).</strong> Relying on a brought-forward <strong><span class="def-ref">assessed capital loss</span></strong> after a <strong>shareholding change</strong> designed to use it, or after <strong><span class="def-ref">insolvency</span></strong>. The loss is <strong>non-permissible</strong> in those circumstances.</p>
+</div>
+</details><details class="lesson-details" id="g-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="cgtnonpermissibledeductions"></div>
+</div>
+</details><details class="lesson-details" id="h-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Key takeaways</h2><p class="lesson-section-desc">There is no general deduction formula — the list is closed, and that is the whole point.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>CGT has no general deduction formula.</strong> <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span></strong> of the <strong>CGT Act [Chapter 23:01]</strong> is a <strong>closed list</strong>; anything not on it is <strong>non-permissible by default.</strong> The exam question is "is it on the list?", never "is it prohibited?"</li>
+<li><strong>Common non-permissible "list" costs (Family 1):</strong> loan <strong>interest</strong>, <strong>rates and levies</strong>, <strong><span class="def-ref">insurance</span> premiums</strong>, <strong>routine repairs</strong>, the owner's own <strong>labour</strong>, and <strong>acquisition</strong> transfer duty/conveyancing (the last may instead qualify under (a), not (d)).</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 12</span> disallows all costs on an exempt disposal</strong> — symmetry. No taxable gain, no deductible cost; cited authorities <em>C W (Pvt) Ltd</em> and <em>Ellis N.O.</em></li>
+<li><strong>The <span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span> carve-out</strong> blocks <strong>double-dipping</strong>: any cost already relieved for <strong>income tax</strong> (especially <strong>capital allowances</strong>) is non-permissible for CGT — keeping the two taxes mutually exclusive on the cost side.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(4)</span></strong> forbids claiming the same <span class="def-ref">amount</span> under two CGT provisions (elect one); <strong><span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos</strong> disallow <strong>assessed capital losses</strong> tainted by <strong>loss-trafficking</strong> or <strong><span class="def-ref">insolvency</span></strong>; <strong><span class="leg-ref" data-act="CGT">Section 13(4)</span></strong> locks out <strong>rollover-funded</strong> replacement cost from future <span class="leg-ref" data-act="CGT">Section 11</span> deductions.</li>
+<li><strong>The Finance Act switches deductions off by <span class="def-ref">currency</span> and date.</strong> <strong><span class="leg-ref" data-act="FA">Section 39A(9a)</span>:</strong> USD gains lose the <strong>CPI allowance (c)</strong> and <strong>de minimis (h)</strong> — only (a), (b), (d), (e), (f), (g) + <strong>2½%/yr</strong> survive. <strong><span class="leg-ref" data-act="FA">Section 39A(10)</span>:</strong> the <strong>dead zone</strong> (acquired 1 Feb 2009 – 22 Feb 2019) loses <strong>all</strong> deductions. <strong><span class="leg-ref" data-act="FA">Section 38(a)</span>:</strong> pre-22 Feb 2019 assets are taxed on <strong>gross</strong> at 5%, so deductions are <strong>inert</strong>.</li>
+<li><strong>The rate split date is 22 February 2019</strong> (Finance Act 7/2021, backdated), <strong>not</strong> 1 February 2009.</li>
+<li><strong>Policy insight:</strong> non-permissible-deduction rules in CGT are mostly <strong>structural</strong> (a closed list) and <strong>symmetry-driven</strong> (no relief where no charge), reinforced by <strong>anti-avoidance</strong> (loss-trafficking, double-dip) and a <strong>currency/date overlay</strong> that protects USD revenue in a multi-currency economy. The practitioner's safest habit is to compute <strong>proceeds first</strong>, then admit costs <strong>only</strong> through a named, surviving paragraph.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">Permissible against non-permissible costs, tested against the statutory list.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — Permissible vs non-permissible CGT costs</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Cost</th>
+<th style="text-align: left;">On the <span class="leg-ref" data-act="CGT">Section 11(2)</span> list?</th>
+<th style="text-align: left;">Permissible for CGT?</th>
+<th style="text-align: left;">Governing rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Purchase / construction price</td>
+<td style="text-align: left;">Yes — (a)</td>
+<td style="text-align: left;"><strong>Yes</strong> (less income-tax carve-out)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Additions, alterations, improvements</td>
+<td style="text-align: left;">Yes — (b)</td>
+<td style="text-align: left;"><strong>Yes</strong> (less income-tax carve-out)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(b)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">CPI inflation allowance (ZWL gains)</td>
+<td style="text-align: left;">Yes — (c)</td>
+<td style="text-align: left;"><strong>Yes for ZWL; NO for USD</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(c)</span>; <span class="leg-ref" data-act="FA">Section 39A(9a)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">2½%/yr allowance (USD gains)</td>
+<td style="text-align: left;">Substitute for (c)</td>
+<td style="text-align: left;"><strong>Yes (USD only)</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="FA">Section 39A(9a)(b)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Selling costs (<span class="def-ref">agent</span>, conveyancing on <span class="def-ref">sale</span>)</td>
+<td style="text-align: left;">Yes — (d)</td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(d)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Bad debts previously in capital <span class="def-ref">amount</span></td>
+<td style="text-align: left;">Yes — (e)</td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(e)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Taxed court-appeal costs (successful)</td>
+<td style="text-align: left;">Yes — (f)/(g)</td>
+<td style="text-align: left;"><strong>Yes</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Sections 11(2)(f) and 11(2)(g)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Loan / mortgage <strong>interest</strong></td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;">closed list (Family 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Rates</strong>, levies, land tax</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;">closed list (Family 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="def-ref">Insurance</span></strong> premiums</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;">closed list (Family 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Routine repairs</strong> / maintenance</td>
+<td style="text-align: left;">No (not an improvement)</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;">closed list (Family 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Owner's own <strong>labour</strong> / time</td>
+<td style="text-align: left;">No (no expenditure incurred)</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;">closed list (Family 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Acquisition</strong> transfer duty / conveyancing</td>
+<td style="text-align: left;">Possibly via (a)</td>
+<td style="text-align: left;">Only as acquisition cost, <strong>not</strong> as a selling cost</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(2)(a)</span> vs (d)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any cost on an <strong>exempt</strong> disposal</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>No</strong> (overridden)</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CGT">Section 12</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Cost already deducted for <strong>income tax</strong></td>
+<td style="text-align: left;">Carved out of (a)/(b)</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span> carve-out</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same cost under two CGT provisions</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>No</strong> (elect one)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(4)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="def-ref">Assessed loss</span> after loss-trafficking / <span class="def-ref">insolvency</span></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any <span class="leg-ref" data-act="CGT">Section 11</span> cost on a <strong>dead-zone</strong> asset (acq. 1 Feb 2009–22 Feb 2019)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>No</strong></td>
+<td style="text-align: left;"><span class="leg-ref" data-act="FA">Section 39A(10)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Any deduction where asset acquired <strong>before 22 Feb 2019</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><strong>Inert</strong> (5% of gross)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="FA">Section 38(a)</span></td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — The disallowance mechanisms vs the structural default</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Mechanism</th>
+<th style="text-align: left;">Provision</th>
+<th style="text-align: left;">What it disallows</th>
+<th style="text-align: left;">Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Closed list (default)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Sections 11(1)–11(2)</span></td>
+<td style="text-align: left;">Anything not in (a)–(h)</td>
+<td style="text-align: left;">No general deduction formula in CGT</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exempt-asset bar</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 12</span></td>
+<td style="text-align: left;">All costs where sale is <span class="leg-ref" data-act="CGT">Section 10</span>-exempt</td>
+<td style="text-align: left;">Symmetry (no charge → no relief)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Income-tax carve-out</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span></td>
+<td style="text-align: left;">Cost already relieved for income tax</td>
+<td style="text-align: left;">Anti-double-dip; mutual exclusivity</td>
+</tr>
+<tr>
+<td style="text-align: left;">No double deduction</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(4)</span></td>
+<td style="text-align: left;">Same amount under two CGT provisions</td>
+<td style="text-align: left;">Internal anti-duplication</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tainted/extinguished loss</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Section 11(3)</span> provisos</td>
+<td style="text-align: left;">Trafficked or post-insolvency capital loss</td>
+<td style="text-align: left;">Anti-avoidance / insolvency policy</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="def-ref">Currency</span> / date switch-off</td>
+<td style="text-align: left;">FA <span class="leg-ref" data-act="FA">Sections 39A(9a) and 39A(10)</span>; <span class="leg-ref" data-act="FA">Section 38(a)</span></td>
+<td style="text-align: left;">CPI (USD); all (dead zone); inert (pre-2019)</td>
+<td style="text-align: left;">Protect USD revenue; rate design</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram — Is this CGT cost deductible?</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Cost incurred in relation to a <span class="def-ref">specified asset</span>] --&gt; B{Is the disposal exempt under <span class="leg-ref" data-act="CGT">Section 10</span>?}
+ B --&gt;|Yes| X[Non-permissible - <span class="leg-ref" data-act="CGT">Section 12</span> overrides <span class="leg-ref" data-act="CGT">Section 11</span>]
+ B --&gt;|No| C{Acquisition date?}
+ C --&gt;|Before 22 Feb 2019| D[Charge is 5% of gross <span class="leg-ref" data-act="CGT">Section 38a</span> - deductions inert]
+ C --&gt;|1 Feb 2009 to 22 Feb 2019| E[Non-permissible - <span class="leg-ref" data-act="FA">Section 39A</span> 10 dead zone]
+ C --&gt;|After 22 Feb 2019| F{Gain in USD?}
+ F --&gt;|Yes| G{Cost in <span class="leg-ref" data-act="CGT">Section 11</span> 2 a b d e f g or 2.5% per yr?}
+ F --&gt;|No ZWL| H{Cost described by <span class="leg-ref" data-act="CGT">Section 11</span> 2 a to h?}
+ G --&gt;|No| Y[Non-permissible - <span class="leg-ref" data-act="FA">Section 39A</span> 9a excludes CPI c and de minimis h]
+ G --&gt;|Yes| I{Already relieved for income tax?}
+ H --&gt;|No| Z[Non-permissible - not on the closed list]
+ H --&gt;|Yes| I
+ I --&gt;|Yes| J[Carved out - non-permissible <span class="leg-ref" data-act="CGT">Section 11</span> 2 a or b]
+ I --&gt;|No| K{Claimed under another CGT provision same year?}
+ K --&gt;|Yes| L[Elect one - duplicate non-permissible <span class="leg-ref" data-act="CGT">Section 11</span> 4]
+ K --&gt;|No| M[Permissible deduction]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The gross capital amount and deduction provisions.</p></div>
+</summary>
+<div class="section-content">
+<h3>Statutes &amp; sections</h3>
+<ul>
+<li><strong>Capital Gains Tax Act [Chapter 23:01]</strong> — <strong><span class="leg-ref" data-act="CGT">Section 8(1)</span></strong> (gross capital <span class="def-ref">amount</span> → capital amount → capital gain funnel); <strong><span class="leg-ref" data-act="CGT">Section 11(1)</span></strong> (closed-list lock: only amounts "allowed to be deducted in terms of this section"); <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(h)</span></strong> (the exhaustive deduction list, with the income-tax carve-out in (a) and (b)); <strong><span class="leg-ref" data-act="CGT">Section 11(3)</span></strong> provisos (i) loss-trafficking, (ii) <span class="def-ref">insolvency</span>, (iii) PBC-conversion preservation; <strong><span class="leg-ref" data-act="CGT">Section 11(4)</span></strong> (no double deduction / election); <strong><span class="leg-ref" data-act="CGT">Sections 11(5)–11(6)</span></strong> (lessor and deed-of-sale base); <strong><span class="leg-ref" data-act="CGT">Section 12</span></strong> ("Circumstances in which no deductions may be made" — exempt-asset bar); <strong><span class="leg-ref" data-act="CGT">Sections 13(1)–13(4)</span></strong> (damage/destruction deemed <span class="def-ref">sale</span>; 2-year replacement rollover; <span class="leg-ref" data-act="CGT">Section 13(4)</span> future-deduction lock-out); <strong><span class="leg-ref" data-act="CGT">Section 10</span></strong> (exemptions that trigger <span class="leg-ref" data-act="CGT">Section 12</span>); <strong><span class="leg-ref" data-act="CGT">Section 14</span></strong> (<span class="def-ref">Commissioner</span>'s fair-market-price determination); <strong><span class="leg-ref" data-act="CGT">Section 23</span></strong> (imports Income Tax Act <span class="def-ref">assessment</span>/additional-tax machinery <em>mutatis mutandis</em>).</li>
+<li><strong>Income Tax Act [Chapter 23:06]</strong> — <strong><span class="leg-ref" data-act="ITA">Section 8(1)</span></strong> (gross income; the carve-out reference point in CGT <span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span>); <strong><span class="leg-ref" data-act="CGT">Section 15(2)(a)</span></strong> (income-tax general deduction formula — the architecture CGT does <strong>not</strong> have); <strong><span class="leg-ref" data-act="CGT">Section 16</span></strong> (income-tax express prohibitions — contrast); <strong>Fourth Schedule</strong> (capital allowances, the principal double-dip carve-out); <strong><span class="leg-ref" data-act="ITA">Section 46</span></strong> (additional tax up to 100%, applied to CGT via <span class="leg-ref" data-act="CGT">Section 23</span>).</li>
+<li><strong>Finance Act [Chapter 23:04]</strong> — <strong><span class="leg-ref" data-act="FA">Section 38</span></strong> (rates: 5% of gross capital amount if acquired before 22 Feb 2019; 20% of gain if after); <strong><span class="leg-ref" data-act="FA">Section 39A(9a)</span></strong> (USD gains: only <span class="leg-ref" data-act="CGT">Sections 11(2)(a), 11(2)(b), 11(2)(d), 11(2)(e), 11(2)(f) and 11(2)(g)</span> plus 2½%/yr in lieu of CPI — CPI (c) and de minimis (h) non-permissible); <strong><span class="leg-ref" data-act="FA">Section 39A(10)</span></strong> (dead zone: no <span class="leg-ref" data-act="CGT">Section 11</span> deductions for assets acquired 1 Feb 2009 – 22 Feb 2019); <strong><span class="leg-ref" data-act="FA">Section 39A(11)</span></strong> (purported-ZWL sale presumed USD).</li>
+</ul>
+<h3>Case law</h3>
+<ul>
+<li><strong>C W (Pvt) Ltd v COT 1989 (ZLR) 361</strong> and <strong>Ellis N.O. v COT 1992-SC-001</strong> — exemption of State/statutory-corporation loan stock (now <span class="leg-ref" data-act="CGT">Section 10(c)</span>); underpin the <strong>symmetry</strong> behind <span class="leg-ref" data-act="CGT">Section 12</span> (exempt asset → no deductible cost).</li>
+<li><strong>R (Pvt) Ltd v Zimra 2019-HH-792</strong> — disposal otherwise than by sale = deemed sale at fair market price (<span class="leg-ref" data-act="CGT">Section 8(2)(b)</span>); transferee cost base fixed at the deemed price (<span class="leg-ref" data-act="CGT">Section 11(2)(a)(ii)</span>B); deductions confined to the <span class="leg-ref" data-act="CGT">Section 11</span> list.</li>
+<li><strong>Old Mutual (Pvt) Ltd v Zimra 2016-HH-143</strong> — "capital" ≠ "tax-free"; capital gains are taxable and deductions limited to the closed list.</li>
+<li><strong>Sommer Ranching (Pvt) Ltd v COT 1999-SC-065</strong> — CGT borrows Income Tax Act <strong>machinery</strong> <em>mutatis mutandis</em> (not the general deduction formula); supports <span class="leg-ref" data-act="CGT">Section 23</span> import of assessment/additional-tax powers.</li>
+<li><strong>Sibanda G v Masanga L 2024-SC-090</strong> — fair-market-price (<span class="leg-ref" data-act="CGT">Section 14</span>) friction and the transfer gate; relevance to the base cost of the next owner.</li>
+<li><em>A Bank v Zimra 2020-HH-270</em> (income-tax, <strong>persuasive analogue</strong>) — capital expenditure recovered only via the allowance regime, not the general formula; cited by analogy to the <span class="leg-ref" data-act="CGT">Sections 11(2)(a)/11(2)(b)</span> carve-out.</li>
+</ul>
+<h3>ZIMRA guidance</h3>
+<ul>
+<li><strong>Comprehensive Guide to Form CGT 1 (ZIMRA External Guide)</strong> — the per-disposal <span class="def-ref">Return</span> for Remittance of CGT on which the deduction computation is declared; mandatory supporting documents for cost claims.</li>
+</ul>
+</div>
+</details>
 <!-- D. Real-World Applicability -->
-<section class="lesson-section" id="applicability">
-<h3><span class="section-letter">D</span> Real-World Applicability</h3>
-<div class="applicability-grid">
-<div class="applicability-card">
-<span class="icon ti-user" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Property Sellers</h4>
-<p>Homeowners often try to deduct "maintenance" (painting, fixing
-													leaks). These are prohibited; only structural "improvements" (adding
-													a room, borehole) are allowed.</p>
-</div>
-<div class="applicability-card">
-<span class="icon ti-briefcase" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Investment Companies</h4>
-<p>Must ensure that management fees for the investment portfolio are not
-													claimed against CGT, as these are typically revenue-nature expenses.
-												</p>
-</div>
-<div class="applicability-card">
-<span class="icon ti-world" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Estates</h4>
-<p>Executors must distinguish between the cost of the asset to the
-													deceased and personal legal fees of the heirs, which are
-													non-permissible.</p>
-</div>
-</div>
-</section>
 <!-- E. Case Law Integration -->
-<section class="lesson-section" id="caselaw">
-<h3><span class="section-letter">E</span> Case Law Integration</h3>
-<div class="case-box">
-<div class="case-citation"><em class="case-name">ITC 1148</em> (31 SATC 123) - Relevant Persistence
-											</div>
-<p><strong>Principle:</strong> Established that expenditure to be deductible
-												must be closely linked to the <em>acquisition</em> or
-												<em>improvement</em> of the asset. Indirect costs or costs that merely
-												preserve the value (maintenance) are rejected.</p>
-<p><strong>Zimbabwean Application:</strong> This aligns with <span class="key-term">ZIMRA</span>’s strict
-												interpretation of <span class="leg-ref">Section 11(2)</span>.</p>
-</div>
-</section>
 <!-- F. Common Pitfalls -->
-<section class="lesson-section" id="pitfalls">
-<h3><span class="section-letter">F</span> Common Pitfalls</h3>
-<div class="pitfall-box">
-<p class="pitfall-title"><span class="ti-alert"></span> The "Double
-												Deduction" Attempt</p>
-<p>Claiming the cost of a new roof as a CGT deduction even though it was
-												already claimed as a "repair" in the annual Income Tax return for a
-												rental business.</p>
-</div>
-<div class="pitfall-box">
-<p class="pitfall-title"><span class="ti-alert"></span> Sweat Equity Error
-											</p>
-<p>Building a wall yourself and trying to deduct $5,000 because "that's what
-												a builder would charge." <span class="key-term">ZIMRA</span> only allows the $1,500 you spent on
-												bricks and cement.</p>
-</div>
-</section>
 <!-- G. Knowledge Check -->
-<section class="lesson-section" id="quiz">
-<h3><span class="section-letter">G</span> Knowledge Check</h3>
-<div class="quiz-question">
-<p><strong>Q1:</strong> Mr. Moyo bought a house for $50,000. He spent $2,000
-												on painting and $5,000 on building a garage. Which amount is a
-												non-permissible deduction for CGT?</p>
-</div>
-<div class="quiz-question">
-<p><strong>Q2:</strong> Can <span class="key-term">interest</span> paid on a mortgage for an investment
-												property be deducted for CGT purposes in Zimbabwe?</p>
-</div>
-</section>
 <!-- H. Quiz Answers with Explanations -->
-<section class="lesson-section" id="answers">
-<h3><span class="section-letter">H</span> Quiz Answers with Explanations</h3>
-<div class="quiz-explanation">
-<p><strong>Answer 1:</strong> The $2,000 painting cost. This is considered
-												maintenance/repairs (revenue nature) and is not an "improvement" that
-												adds value to the <span class="key-term">capital asset</span>.</p>
-</div>
-<div class="quiz-explanation">
-<p><strong>Answer 2:</strong> No. <span class="key-term">Interest</span> is generally a recurring expense
-												allowed under Income Tax (if linked to trade) but is not an allowable
-												deduction under <span class="leg-ref">Section 11(2)</span> of the CGT Act.</p>
-</div>
-</section>
 <!-- I. Key Takeaways -->
-<section class="lesson-section takeaway-list" id="takeaways">
-<h3><span class="section-letter" style="background: var(--white); color: var(--primary-color);">I</span>
-											Key Takeaways</h3>
-<div class="row">
-<div class="col-md-6">
-<ul>
-<li><strong>Strict Legality:</strong> If it's not in <span class="leg-ref">Section 11(2)</span>,
-														it's not deductible.</li>
-<li><strong>No Double Dipping:</strong> Items claimed in Income Tax
-														are prohibited in CGT.</li>
-</ul>
-</div>
-<div class="col-md-6">
-<ul>
-<li><strong>Maintenance vs Improvement:</strong> Maintain is
-														prohibited; Improve is allowed.</li>
-<li><strong>Actual Cost:</strong> No notional or labor costs for
-														your own work.</li>
-</ul>
-</div>
-</div>
-</section>
 </div>
 </div>
 </div>
 </div>
 <!--Sidebar Side-->
 <div class="sidebar-side col-lg-3 col-md-12 col-sm-12">
-<aside class="sidebar sticky-top">
-<!-- Category Widget -->
-<div class="sidebar-widget categories-widget">
-<div class="category-boxed">
-<a class="overlay-link" href="introductiontoitc.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-blackboard"></div>
-<h6>TaRMS Fundamentals</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="grossincomedefinition.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-home"></div>
-<h6>Introduction to Capital Gains Tax</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="specificinclusionsingrossincome.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stats-up"></div>
-<h6>Rates Of Capital Gains Tax</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="exemptions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shield"></div>
-<h6>Calculation of Capital Gains Tax</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="generaldeductionformula.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-home"></div>
-<h6>CGT Deemed Sales</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="specificallowabledeductions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stamp"></div>
-<h6>CGT Exemptions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="prohibiteddeductions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-money"></div>
-<h6>CGT Allowable Deductions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxcredits.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shopping-cart-full"></div>
-<h6>CGT Non Permissible Deductions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="capitalallowances.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-truck"></div>
-<h6>Effects of Exchange Rate Variations</h6>
-</div>
-</div>
-<!-- Category Widget -->
-<div class="sidebar-widget categories-widget">
-<div class="category-boxed">
-<a class="overlay-link" href="taxationofcompanies.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-blackboard"></div>
-<h6>Determination of Fair Market Prices</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxationoffarmers.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stats-up"></div>
-<h6>Transfer of Assets Between Companies Under The Same Control</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxationofpartnerships.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shield"></div>
-<h6>Transfer of Assets between Spouses</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxationofminers.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stamp"></div>
-<h6>Transfer of Business Property by an Individual to Company</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="hirepurchase.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-money"></div>
-<h6>CGT Suspensive Sales</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxationofdeceasedestates.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shopping-cart-full"></div>
-<h6>Provision Relating To Credit Sales Where Ownership Passes</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxavoidance&amp;transferpricing.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-truck"></div>
-<h6>Sale of Principal Private Residence (PPR)</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="taxavoidance&amp;transferpricing.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-truck"></div>
-<h6>Substitution of Business</h6>
-</div>
-</div>
-</div>
-<!-- brochure Widget -->
-<div class="sidebar-widget brochures-widget">
-<div class="widget-content">
-<h4>Our brochures</h4>
-<div class="text">Download our Zimbabwean Tax Guide</div>
-<ul class="brochure-list">
-<li><a href="#"><span class="icon far fa-file-pdf"></span>Download PDF</a>
-</li>
-<li><a href="#"><span class="icon far fa-file-word"></span>Download DOC</a>
-</li>
-</ul>
-</div>
-</div>
-<!-- Enquiry Widget -->
-<div class="sidebar-widget enquiry-widget">
-<div class="widget-content">
-<h4>Contact TaxTami</h4>
-<div class="text">We prodive a dedicated support 24/7 for any of your tax
-											related questions.</div>
-<div class="number">Number :<a href="tel:+263 716 663 800">+263 716 663 800</a>
-</div>
-<a class="theme-btn btn-style-two" href="#"><span class="email" href="mailto:info@taxtami.com">Send Email</span></a>
-</div>
-</div>
-</div></aside>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item active" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
 </div>
 </div>
 </div>
 </div>
 <!-- Main Footer -->
-<footer class="main-footer style-two">
-<div class="auto-container">
-<!--Widgets Section-->
-<div class="widgets-section">
-<div class="row clearfix">
-<!-- Column -->
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget logo-widget">
-<div class="logo">
-<a href="index.html"><img alt="" src="images/logotami.png"/></a>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
 </div>
-<div class="call">
-											Call us directly
-											<a class="phone" href="tel:+263 716 663 800">+263 716 663 800</a>
-<a class="email" href="mailto:info@taxtami.com">info@taxtami.com</a>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
 </div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
 </div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
 </div>
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Company</h5>
-<ul class="list-link">
-<li><a href="">About Us</a></li>
-<li><a href="">Team</a></li>
-<li><a href="">Careers</a></li>
-<li><a href="">Investors</a></li>
-<li><a href="">Contact Us</a></li>
-<li><a href="">Offices</a></li>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
-<!-- Column -->
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Quick Links</h5>
-<ul class="list-link">
-<li><a href="">FAQS</a></li>
-<li><a href="">Support</a></li>
-<li><a href="">Sitemap</a></li>
-<li><a href="">Community</a></li>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
-</div>
-</div>
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget newsletter-widget">
-<h5>Our Newsletter</h5>
-<div class="text">Subscribe to our newsletter and we will inform you about
-											latest updates and offers</div>
-<!-- Newsletter Form -->
-<div class="newsletter-form">
-<form action="contact.html" method="post">
-<div class="form-group">
-<input name="email" placeholder="Email Address..." required="" type="email" value=""/>
-<button class="theme-btn icofont-arrow-right" type="submit"></button>
-</div>
-</form>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Footer Bottom -->
-<div class="footer-bottom">
-<div class="auto-container">
-<div class="bottom-inner">
-<div class="row clearfix">
-<div class="col-lg-8 col-md-12 col-sm-12">
-<div class="copyright">Copyright ©
-										<script async="" src="www.zimbusiness.pro"></script>
-<script>document.write(new Date().getFullYear());</script> All rights reserved |
-										This template is made by <a href="www.zimbusiness.pro" target="_blank">www.zimbusiness.pro</a>
-</div>
-</div>
-<div class="col-lg-4 col-md-12 col-sm-12">
-<ul class="social-nav">
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-<li><a class="icofont-rss" href="https://rss.com/"></a></li>
-<li><a class="icofont-play-alt-1" href="https://www.youtube.com/"></a></li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 </footer>
 </div>
@@ -638,9 +1357,88 @@
 <script src="js/tilt.jquery.min.js"></script>
 <script src="js/jquery.paroller.min.js"></script>
 <script src="js/jquery-ui.js"></script>
-<script src="js/translations.js"></script>
-<script src="js/i18n.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
 <script src="js/script.js"></script>
 <script src="js/globe-hero.js" type="module"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/list-formatter.js?v=36"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script id="collapsible-sections-js">
+		(function () {
+			document.addEventListener('DOMContentLoaded', function () {
+				var sections = document.querySelectorAll('.lesson-section');
+				sections.forEach(function (sec) {
+					var heading = sec.querySelector(':scope > h1,:scope > h2');
+					if (!heading) return;
+					var body = document.createElement('div');
+					body.className = 'section-body';
+					var kids = Array.prototype.slice.call(sec.childNodes).filter(function (n) { return n !== heading; });
+					kids.forEach(function (k) { body.appendChild(k); });
+					sec.appendChild(body);
+					if (heading.tagName === 'H1') return;
+					var icon = document.createElement('i');
+					icon.className = 'section-toggle-icon';
+					icon.setAttribute('aria-hidden', 'true');
+					icon.textContent = '▾';
+					heading.classList.add('section-heading-toggle');
+					heading.appendChild(icon);
+					heading.addEventListener('click', function () {
+						var open = !body.classList.contains('is-collapsed');
+						if (open) { body.classList.add('is-collapsed'); heading.classList.add('collapsed-state'); sec.classList.add('section-is-collapsed'); }
+						else { body.classList.remove('is-collapsed'); heading.classList.remove('collapsed-state'); sec.classList.remove('section-is-collapsed'); }
+					});
+				});
+			});
+		}());
+	</script>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
 </body>
 </html>

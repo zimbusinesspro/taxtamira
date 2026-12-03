@@ -1,38 +1,76 @@
 <!DOCTYPE html>
+
 <html lang="en-US">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8" />
     <title>PAYE Year-End Reconciliation 2025 - TaxTami - Tax Training Zimbabwe</title>
-    <meta name="description"
-        content="Guide for employers on the 2025 PAYE reconciliation, IT16 changes, and final deduction system requirements." />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="profile" href="https://gmpg.org/xfn/11">
-
+    <meta
+        content="Guide for employers on the 2025 PAYE reconciliation, IT16 changes, and final deduction system requirements."
+        name="description" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link href="https://gmpg.org/xfn/11" rel="profile" />
     <!-- Stylesheets -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/main.css" rel="stylesheet">
-    <link href="css/responsive.css" rel="stylesheet">
-
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+    <link href="css/responsive.css" rel="stylesheet" />
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&family=Sacramento&display=swap"
-        rel="stylesheet">
-
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap"
+        rel="stylesheet" />
     <!-- Add site Favicon -->
-    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
-    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+    <link href="css/lang-toggle.css" rel="stylesheet" />
+    <link href="css/footer-theme.css" rel="stylesheet" />
+  <link href="https://www.taxtami.com/paye-reconciliation-2025.html" rel="canonical" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "WebPage",
+  "name": "TaxTami - Tax Training Zimbabwe",
+  "url": "https://www.taxtami.com/paye-reconciliation-2025.html"
+}
+</script>
+  <!-- TaxTami auth gate + lesson tracker -->
+  <script type="module" src="js/auth-gate.js"></script>
+  <script type="module" src="js/lesson-tracker.js"></script>
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+  <link href="css/account-nav.css" rel="stylesheet" />
+<link href="css/search.css?v=4" rel="stylesheet">
 </head>
 
 <body>
-
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">PAYE Reconciliation 2025</h1>
     <div class="page-wrapper">
-
         <!-- Main Header-->
         <header class="main-header style-three">
-
             <!-- Header Top -->
             <div class="header-top">
                 <div class="auto-container">
@@ -40,80 +78,121 @@
                         <!-- Top Left -->
                         <div class="top-left">
                             <ul class="info-list">
+                                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
                                 <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span>
                                         info@taxtami.com</a></li>
                                 <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226
                                         466</a></li>
-                            
-								<li class="language-switcher-li" style="margin-left: 15px;">
-									<select id="language-switcher" class="custom-select-box" style="padding: 2px 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 13px;">
-										<option value="en">English</option>
-										<option value="sn">Shona</option>
-									</select>
-								</li>
-</ul>
+                                <li class="lang-toggle-li">
+                                    <div class="lang-toggle" id="lang-toggle">
+                                        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+                                        <span class="lang-sep">|</span>
+                                        <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+                                        <span class="lang-sep">|</span>
+                                        <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+                                    </div>
+                                    <div id="google_translate_element" style="display:none;"></div>
+                                </li>
+                            </ul>
                         </div>
-
                         <!-- Top Right -->
                         <div class="top-right pull-right">
                             <ul class="social-box">
                                 <li class="share">Our Social</li>
-                                <li><a href="#" class="icofont-twitter"></a></li>
-                                <li><a href="#" class="icofont-facebook"></a></li>
-                                <li><a href="#" class="icofont-instagram"></a></li>
+                                <li><a class="icofont-twitter" href="#"></a></li>
+                                <li><a class="icofont-facebook" href="#"></a></li>
+                                <li><a class="icofont-instagram" href="#"></a></li>
                             </ul>
                         </div>
                     </div>
                 </div>
             </div>
-
             <!-- Header Upper -->
             <div class="header-upper">
                 <div class="auto-container">
                     <div class="inner-container clearfix">
-
                         <div class="pull-left logo-box">
-                            <div class="logo"><a href="index.html"><img src="images/logotami.png" alt="" title=""></a>
+                            <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a>
                             </div>
                         </div>
-
                         <div class="nav-outer pull-left clearfix">
                             <nav class="main-menu navbar-expand-md">
-                                <div class="navbar-header">
-                                    <button class="navbar-toggler" type="button" data-toggle="collapse"
-                                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                                        aria-expanded="false" aria-label="Toggle navigation">
-                                        <span class="icon-bar"></span>
-                                        <span class="icon-bar"></span>
-                                        <span class="icon-bar"></span>
-                                    </button>
-                                </div>
-
-                                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
-                                    <ul class="navigation clearfix">
-                                        <li><a href="index.html" data-i18n="nav-home">Home</a></li>
-                                        <li class="dropdown"><a href="#" data-i18n="nav-domestic">Domestic Tax Courses</a>
-                                            <ul>
-                                                <li><a href="itcmenu.html" data-i18n="nav-income">Income Tax Courses</a></li>
-                                                <li><a href="vatmenu.html" data-i18n="nav-vat">Value Added Tax Courses (VAT)</a></li>
-                                                <li><a href="cgtmenu.html" data-i18n="nav-cgt">Capital Gains Tax (CGT)</a></li>
-                                                <li><a href="debtmenu.html" data-i18n="nav-debt">ZIMRA Debt Management Courses</a></li>
-                                            </ul>
-                                        </li>
-                                        <li class="dropdown current"><a href="#">Rev-News</a>
-                                            <ul class="from-right">
-                                                <li class="current"><a href="taxnews.html">Public Notice Updates</a>
-                                                </li>
-                                                <li><a href="taxinsights.html" data-i18n="nav-insights">Tax Deep Dive</a></li>
-                                            </ul>
-                                        </li>
-                                        <li><a href="about.html" data-i18n="nav-about">About Us</a></li>
-                                        <li><a href="contact.html" data-i18n="nav-contact">Contact</a></li>
-                                    </ul>
-                                </div>
-                            </nav>
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
                         </div>
-
                         <div class="outer-box">
                             <div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
                             <div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
@@ -121,41 +200,40 @@
                     </div>
                 </div>
             </div>
-
         </header>
-
         <!--Sidebar Page Container-->
         <div class="sidebar-page-container">
             <div class="auto-container">
-                <div class="service-title-box">
-                    <h2>How to Navigate the 2025 PAYE Year-End Reconciliation</h2>
+                <div class="lesson-page-header">
+                    <span class="lesson-name">How to Navigate the 2025 PAYE Year-End Reconciliation</span>
+                    <span class="lesson-excerpt">A practical step-by-step guide to completing the PAYE year-end
+                        reconciliation in Zimbabwe for 2025, covering TaRMS submission procedures, common reconciliation
+                        errors, and how to resolve discrepancies with ZIMRA.</span>
                 </div>
                 <div class="row clearfix">
-
                     <div class="content side col-lg-9 col-md-12 col-sm-12">
                         <div class="service-detail">
                             <div class="inner-box">
                                 <div class="image">
-                                    <img src="images/resource/news-6.jpg" alt="PAYE Reconciliation 2025" />
+                                    <img alt="PAYE Reconciliation 2025" src="images/resource/news-6.jpg" />
                                 </div>
                                 <div class="lower-content">
-                                    <p>ZIMRA has issued a significant update regarding the year-end procedures for
+                                    <p><strong>ZIMRA</strong> has issued a significant update regarding the year-end
+                                        procedures for
                                         employers. With the successful rollout of the Tax and Revenue Management System
-                                        (TaRMS), the traditional ITF16 submission has undergone a major change.</p>
-
+                                        (<strong>TaRMS</strong>), the traditional ITF16 submission has undergone a major
+                                        change.</p>
                                     <div class="alert alert-info">
                                         <strong>Big Change:</strong> Since detailed PAYE returns are now captured
                                         monthly in TaRMS, employers are <strong>no longer required to submit the
                                             ITF16</strong> previously due in January 2026.
                                     </div>
-
                                     <h4>Your Year-End To-Do List</h4>
                                     <p>While the ITF16 is gone, the responsibility to reconcile remains. Employers must
                                         follow these critical steps during the December 2025 payroll cycle:</p>
-
                                     <ul>
                                         <li><strong>Review All 2025 Calculations:</strong> Perform a full audit of every
-                                            employee's PAYE for the entire calendar year.</li>
+                                            employee's <strong>PAYE</strong> for the entire calendar year.</li>
                                         <li><strong>Final Deduction System (FDS):</strong> Ensure all adjustments are
                                             made in the final December payroll.</li>
                                         <li><strong>Settle Shortfalls:</strong> If your reconciliation reveals tax due,
@@ -163,39 +241,37 @@
                                         <li><strong>Manage Refunds:</strong> Any over-collected tax should be refunded
                                             to employees through the usual payroll process.</li>
                                     </ul>
-
                                     <h4>Beyond PAYE: A General Compliance Health Check</h4>
                                     <p>The year-end is also the perfect time to review your overall tax status across
-                                        all applicable tax heads (Income Tax, VAT, CGT, etc.). ZIMRA recommends
+                                        all applicable tax heads (Income Tax, VAT, CGT, etc.). <strong>ZIMRA</strong>
+                                        recommends
                                         verifying:</p>
                                     <ol>
                                         <li><strong>Registrations:</strong> Are you correctly registered for every tax
                                             type your business operates?</li>
                                         <li><strong>Return Integrity:</strong> Have all returns been submitted on time
                                             and supported by source documentation?</li>
-                                        <li><strong>Payment Allocation:</strong> Confirm that payments in TaRMS are
+                                        <li><strong>Payment Allocation:</strong> Confirm that payments in
+                                            <strong>TaRMS</strong> are
                                             correctly allocated to the right tax periods.</li>
                                         <li><strong>FDMS Compliance:</strong> For VAT operators, double-check your
                                             onboarding to the Fiscalisation Data Management System and the functionality
                                             of your fiscal devices.</li>
                                     </ol>
-
                                     <blockquote>
                                         "Accuracy in your December adjustments prevents future audits and unnecessary
-                                        penalties. Utilizing the TaRMS electronic platform makes this reconciliation
+                                        penalties. Using the <strong>TaRMS</strong> electronic platform makes this
+                                        reconciliation
                                         smoother than ever."
                                     </blockquote>
-
                                     <p>If you identify any discrepancies or errors, we urge you to regularize your
                                         position immediately by submitting amended returns or outstanding payments.</p>
-
-                                    <div class="post-date">January 2026 by <span>Tapiwanashe Nhunduru</span></div>
+                                    <div class="post-date">January 2026 by <span>TaxTami Editorial</span></div>
                                     <div class="post-date small">Based on ZIMRA Public Notice issued 26/01/2026</div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                     <div class="sidebar-side col-lg-3 col-md-12 col-sm-12">
                         <aside class="sidebar sticky-top">
                             <div class="sidebar-widget enquiry-widget">
@@ -204,45 +280,141 @@
                                     <div class="text">Our consultants can assist with your year-end reconciliations and
                                         TaRMS compliance audits.</div>
                                     <div class="number">Call: <a href="tel:+263772226466">+263 716 663 800</a></div>
-                                    <a href="contact.html" class="theme-btn btn-style-two">Contact Us</a>
+                                    <a class="theme-btn btn-style-two" href="contact.html">Contact Us</a>
                                 </div>
                             </div>
-                        </aside>
+                        <!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations & the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Five Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return & Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles & Intra-group Services</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax & DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source & Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements & Treaty Relief</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences & the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition & Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation & Disclosures</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances & Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease & Additional Profits Tax</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits & Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits & Investigations — Selection, Triggers & Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional & Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court & Fiscal Appeal Court</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+</aside>
                     </div>
-
                 </div>
             </div>
         </div>
-
-        <footer class="main-footer">
-            <div class="auto-container">
-                <div class="footer-bottom">
-                    <div class="auto-container">
-                        <div class="bottom-inner">
-                            <div class="row clearfix">
-                                <div class="col-lg-12 col-md-12 col-sm-12 text-center">
-                                    <div class="copyright">Copyright ©
-                                        <script>document.write(new Date().getFullYear());</script> TaxTami. All rights
-                                        reserved.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Main Footer -->
+        <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+                <span>TaxTami</span>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
             </div>
-        </footer>
-
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+                  <li><a href="taxinsights.html">Tax Insights</a></li>
+                  <li><a href="taxnews.html">Tax News</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
     </div>
-
     <script src="js/vendor/jquery-3.6.0.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
-    			<script src="js/translations.js"></script>
-			<script src="js/i18n.js"></script>
-<script src="js/script.js"></script>
-
+    <script src="js/lang-toggle.js"></script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+        type="text/javascript"></script>
+    <script src="js/script.js"></script>
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
 </body>
 
 </html>
-
-

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Border Control | TaxTami - Tax Training Zimbabwe</title>
+<meta content="Border Control — Zimbabwean customs course lesson on entry processing, integrated border management, and ZIMRA's frontline enforcement role." name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.taxtami.com/customs-border-control.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/><link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/legal-ref.css"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/><link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/><link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<style>.customs-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; }
+ @media (max-width: 991px) {.customs-layout-row { grid-template-columns: 1fr; } }.customs-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.customs-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.customs-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.customs-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.customs-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.customs-sidebar-header a:hover { color: #1a5038; }.customs-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.customs-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.customs-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.customs-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.customs-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.customs-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.customs-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.customs-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.customs-sidebar-item.active.icon { color: #ffffff; }.customs-sidebar-item.lesson-text { flex: 1; }.customs-sidebar::-webkit-scrollbar { width: 6px; }.customs-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- customs-main-css-injected -->
+<style>.customs-main { min-width: 0; }.customs-main.auto-container,.customs-main.container,.customs-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main section { padding-left: 0 !important; padding-right: 0 !important; }.customs-main.row { margin-left: 0 !important; margin-right: 0 !important; }.customs-main.content-side,.customs-main [class*="col-lg-9"],.customs-main [class*="col-lg-12"],.customs-main [class*="col-md-12"],.customs-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main img { max-width: 100%; height: auto; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs pages too) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- lesson-meta-pill-css -->
+<style>.lesson-page-header.lesson-meta {
+ display: inline-flex; align-items: center; gap: 6px;
+ background: #f0f7f3; color: #1a5038;
+ padding: 4px 12px; border-radius: 14px;
+ font-size: 0.85rem; font-weight: 600;
+ margin-top: 8px;
+ }.lesson-page-header.lesson-meta.meta-sep { color: #c97a37; padding: 0 4px; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- customs-spacing-v3.7 -->
+<style>
+ /* Customs spacing parity with ITC (v3.7) */.customs-main-wrapper >.lower-content,
+ body section.lower-content {
+ padding-top: 65px !important;
+ padding-bottom: 60px !important;
+ }.customs-layout-row {
+ margin-top: 18px !important;
+ }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1 — sized to match body, deeper green) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Strategic Goods &amp; Permits — What You Need Before Importing or Exporting Controlled Items</h1>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top"><div class="auto-container"><div class="inner-container clearfix"><div class="top-left"><ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul></div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div></div></div>
+<div class="header-upper"><div class="auto-container"><div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a></div></div>
+<div class="nav-outer pull-left clearfix"><nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav></div></div></div></div>
+</header>
+<!-- /.row -->
+<section class="lower-content" style="padding:65px 0 60px;background:#f8faf9;">
+<div class="auto-container" style="max-width:1280px;">
+<div class="customs-layout-row">
+<div class="customs-main">
+<div class="lesson-page-header">
+<span class="lesson-number">Customs Course · Lesson 5.2</span>
+<span class="lesson-name">Border Control — Entry Processing, IBM, and the ZIMRA Frontline</span>
+<span class="lesson-excerpt">How Zimbabwe controls its borders — the legislative architecture, the integrated border management model, ZIMRA's coordination with immigration and police, and the day-to-day frontline routine at Beitbridge, Forbes, Plumtree and Victoria Falls.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>How Zimbabwe controls its borders — the legislative architecture, the integrated border management model, ZIMRA's coordination with immigration and police, and the day-to-day frontline routine at Beitbridge, Forbes, Plumtree and Victoria Falls.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p><span class="leg-ref" data-act="CUST">Sections 14, 15, 16</span> — appointment of ports of entry (<span class="leg-ref" data-act="CUST">Section 14</span>); erection of barriers (<span class="leg-ref" data-act="CUST">Section 15</span>); use of appointed places (<span class="leg-ref" data-act="CUST">Section 16</span>).</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>Four foundational reasons drive border control:</p>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</div>
+</div>
+<nav class="lesson-nav" data-navlabel="Customs Lesson 8.4, Border Control — Section Navigation" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+<a href="#a-lesson-context-why-border-control-is-the-first-pillar-of-the-customs-system">A. Lesson Context</a>
+<a href="#b-legislative-and-regulatory-framework-parts-ii-and-iii-of-the-customs-and-excise-act-and-the-regional-trade-facilitation-overlay">B. Legislative and Regulatory Framework</a>
+<a href="#c-detailed-conceptual-explanation-from-borderline-to-customs-control">C. Detailed Conceptual Explanation</a>
+<a href="#d-procedural-walkthrough-zimra-practice-controlling-and-clearing-a-road-consignment-at-beitbridge">D. Procedural Walkthrough (ZIMRA Practice)</a>
+<a href="#e-worked-computations-quantifying-what-border-control-protects">E. Worked Computations</a>
+<a href="#f-real-world-applicability-border-control-across-taxpayer-groups">F. Real-World Applicability</a>
+<a href="#g-case-law-integration">G. Case Law Integration</a>
+<a href="#h-common-pitfalls">H. Common Pitfalls</a>
+<a href="#i-knowledge-check">I. Practice Questions</a>
+<a href="#j-key-takeaways">J. Key Takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">Before anything is classified or valued, it has to be lawfully brought in and <span class="tt-key">report</span>ed.</p></div>
+</summary>
+<div class="section-content">
+<p>Every consignment that is later classified, valued, assessed for duty and released begins its life as a <strong>conveyance crossing a line on a map</strong>. Before a single bill of entry is lodged in ASYCUDA World, customs law must first answer four prior questions: <em>where</em> may <span class="def-ref">goods</span> lawfully enter Zimbabwe, <em>which route</em> must they follow, <em>who</em> must report their arrival, and <em>what powers</em> an officer holds over the ship, aircraft, vehicle, train, pipeline and <span class="def-ref">person</span> that bring them in. This lesson teaches that foundational layer — <strong>border control and entry processing</strong> — the operational and legal machinery that converts an uncontrolled border crossing into a goods movement under customs control. It is the gateway on which the entire classification → valuation → origin → duty spine (Modules 3–6) ultimately rests, because nothing can be assessed until it has first been <strong>reported, secured and brought to entry</strong>.</p>
+<p>The governing law is <strong>Part II (Powers of Officers, <span class="leg-ref" data-act="CUST">Sections 5–13</span>)</strong> and <strong>Part III (Importation of Goods, <span class="leg-ref" data-act="CUST">Sections 14 to 49C</span>)</strong> of the <strong>Customs and Excise Act [Chapter 23:02]</strong>. Part III opens with <strong><span class="leg-ref" data-act="CUST">Section 14</span></strong>, under which the <strong><span class="def-ref">Minister</span></strong>, by <strong>statutory instrument</strong>, appoints the <strong>ports of entry</strong> (Beitbridge, Forbes/Mutare, Chirundu, Plumtree, Kazungula, Nyamapanda, Victoria Falls and others), the <strong>roads or routes</strong> along which imported and export goods must travel, the <strong>warehousing ports</strong>, and the <strong>customs aerodromes</strong> (Robert Gabriel Mugabe International, Joshua Mqabuko Nkomo International in Bulawayo, Victoria Falls International) at or through which <strong>alone</strong> goods may be imported or <span class="def-ref">exported</span>. <strong><span class="leg-ref" data-act="CUST">Section 16</span></strong> makes it an offence for any ship, aircraft, vehicle or person engaged in importing or exporting to enter or leave Zimbabwe <strong>other than through an appointed port or along a defined route</strong> — subject only to the <span class="def-ref">Commissioner</span>'s special permission under <strong><span class="leg-ref" data-act="CUST">Section 16(2)</span></strong>. <strong><span class="leg-ref" data-act="CUST">Section 15</span></strong> empowers the Commissioner to erect <strong><span class="tt-key">customs barriers</span></strong>, and refusing to stop at one is an offence.</p>
+<p>The Act then builds a chain of <strong>controlled places</strong>: <strong>landing, loading and examination places</strong> (<span class="leg-ref" data-act="CUST">Section 17</span>); <strong>transit sheds and customs areas</strong> into which <span class="tt-key">uncustomed goods</span> may be removed before entry (<span class="leg-ref" data-act="CUST">Section 18</span>); <strong>container depots</strong> (<span class="leg-ref" data-act="CUST">Section 19</span>); and <strong>private railway sidings</strong> (<span class="leg-ref" data-act="CUST">Section 20</span>) — each licensed, each bonded, each with the cardinal condition that <strong>no goods may be removed until entry has been made and all the requirements of the Act satisfied</strong>. <strong><span class="leg-ref" data-act="CUST">Section 21</span></strong> states the master rule of border control in one line: <strong>uncustomed goods shall not be removed</strong> from any ship, aircraft, vehicle or container except to a State warehouse, a licensed place (<span class="leg-ref" data-act="CUST">Sections 18/19/20</span>) or a bonded warehouse — breach carrying a fine of <strong>level twelve or three times the duty-paid value, whichever is greater, or five years' imprisonment</strong>. <strong><span class="leg-ref" data-act="CUST">Sections 22–23</span></strong> control physical entrances and exits to customs areas and authorise officers to <strong>stop, search and detain</strong> any person, vehicle or goods.</p>
+<p>The <strong>reporting</strong> obligations are mode-specific and time-bound. The <strong>pilot of an aircraft</strong> must make first landing at an appointed customs aerodrome and report within <strong>three hours</strong> (<strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>); the <strong>master of a ship</strong> must report within <strong>twenty-four hours</strong> before any goods are discharged (<strong><span class="leg-ref" data-act="CUST">Section 29</span></strong>); the <strong>person in charge of a road omnibus or goods vehicle</strong> carrying passengers or goods for profit must transmit advance <strong>manifests at least three hours before arrival</strong> and report on arrival (<strong><span class="leg-ref" data-act="CUST">Section 26</span></strong>); a <strong>responsible person</strong> on a train must submit train manifests (<strong><span class="leg-ref" data-act="CUST">Section 24</span></strong>); the <strong>Postmaster-General</strong> reports postal articles (<strong><span class="leg-ref" data-act="CUST">Section 25</span></strong>); and <strong>every person arriving in Zimbabwe</strong> — with or without goods — must proceed directly to the custom house or customs post and, if called upon, <strong>unreservedly declare</strong> all goods, <strong>including <span class="def-ref">currency</span></strong> (<strong><span class="leg-ref" data-act="CUST">Section 27</span></strong>). <strong><span class="leg-ref" data-act="CUST">Section 36</span></strong> then <em>deems</em> anything shown on a manifest or bill of lading as consigned to Zimbabwe to have been <strong>imported</strong>, <strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> fixes the precise <strong>time of importation</strong> for each mode, and <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> lays down the iron rule that <strong>no goods may be imported without entry being made and the duty paid or secured</strong> — where "duty" expressly includes <strong>import VAT</strong> under the <strong>VAT Act [Chapter 23:12]</strong>.</p>
+<p>Layered onto this statutory skeleton are two modern operational doctrines that the Act itself does not name but that dominate ZIMRA practice: <strong>Integrated Border Management (IBM)</strong> — the coordinated-border-management philosophy promoted by the <strong>WCO</strong> and the <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA, Article 8 — Border Agency Cooperation)</strong>, under which customs, immigration, the port health <span class="def-ref">authority</span>, the police, agriculture/veterinary inspectors and standards bodies coordinate their controls rather than duplicate them — and the <strong>One-Stop Border Post (OSBP)</strong>, where the controls of <strong>two adjoining countries</strong> are performed in a single sequence. Zimbabwe operates Africa's pioneering OSBP at <strong>Chirundu</strong> (with Zambia) and has rebuilt <strong>Beitbridge</strong> (with South Africa) as a modernised, decongested crossing. These rest on regional law — the <strong>SADC Protocol on Trade</strong>, the <strong>COMESA</strong> framework, the <strong>AfCFTA</strong>, and OSBP-specific bilateral agreements — rather than on the C&amp;E Act, and so this lesson flags their precise legal instruments for verification while teaching their operational logic in full.</p>
+<p>For the officer and the <span class="def-ref">clearing agent</span>, the practical message of this module is that <strong>control precedes <span class="def-ref">assessment</span></strong>. A consignment that has been smuggled past an appointed port, removed from a transit shed without authority, or never reported, is not merely "unentered" — it is <strong>uncustomed and liable to seizure and forfeiture</strong>, and the persons responsible commit serious offences regardless of whether the correct duty would eventually have been small. Master this layer and every later module — documentation, ASYCUDA filing, valuation, duty computation, post-clearance audit — has a lawful foundation to stand on.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-why-border-control-is-the-first-pillar-of-the-customs-system">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson Context: Why Border Control Is the First Pillar of the Customs System</h2><p class="lesson-section-desc">The earlier modules covered the substantive machinery. This is what happens before any of it.</p></div>
+</summary>
+<div class="section-content">
+<p>In the previous modules of this Customs &amp; Excise course we have moved through the <strong>substantive</strong> machinery of customs: how <span class="def-ref">goods</span> are <strong>classified</strong> to a tariff heading (Module 3), how they are <strong>valued</strong> under the First Schedule and the WTO Valuation Agreement (Module 4), how their <strong>origin</strong> confers or denies preference (Module 5), and how <strong>duty, surtax, excise and import VAT</strong> are computed in cascade (Module 6). We then studied the <strong>reliefs and procedures</strong> — rebates, refunds, bonds, drawbacks, bonded warehousing, deferred clearances, ASYCUDA World, containerisation, exportation, temporary imports and SEZs (Modules 7–16) — and the <strong>modes of import and traveller clearance</strong> — air, post, rail, returning residents, Form 49/PCW and e-commerce (Modules 17–22). Each of those lessons assumed something we have not yet taught directly: that the goods had already <strong>lawfully crossed the border and come under customs control</strong>. This module supplies that missing foundation. It is, in the logical order of a real consignment, the <strong>first</strong> thing that happens — even though we teach it after the substance, because the substance gives the control its purpose.</p>
+<p>Consider the simplest possible picture. A haulage truck loaded with forty tonnes of cooking-oil concentrate leaves Durban bound for Harare. At some moment it reaches the <strong>Limpopo River</strong> at <strong>Beitbridge</strong>. The instant it crosses that river it has, in the language of <strong><span class="leg-ref" data-act="CUST">Section 37(1)(e)</span></strong> of the Customs and Excise Act <strong>[Chapter 23:02]</strong>, been <strong>imported</strong> — "imported" meaning, under the <span class="leg-ref" data-act="CUST">Section 2</span> interpretation, <em>to bring goods or cause goods to be brought into Zimbabwe</em>. From that instant the goods are <strong>uncustomed</strong> — duty has not been paid or secured — and a dense web of obligations crystallises: the truck may only have crossed at an <strong>appointed port</strong> (<span class="leg-ref" data-act="CUST">Section 16</span>), it must follow a <strong>defined route</strong> to the custom house (<span class="leg-ref" data-act="CUST">Section 14(1)(b)</span>), its driver must have transmitted an <strong>advance manifest</strong> and must now <strong>report</strong> the goods (<span class="leg-ref" data-act="CUST">Section 26</span>), the goods may not be <strong>removed or delivered</strong> until <strong>entry is made and the duty paid or secured</strong> (<span class="leg-ref" data-act="CUST">Sections 21, 38</span>), and at every step an <strong>officer</strong> may <strong>board, search, seal, detain and examine</strong> (<span class="leg-ref" data-act="CUST">Sections 7–9, 22–23</span>). Border control is simply the name we give to this entire apparatus of <em>getting goods lawfully from the borderline into the <span class="def-ref">assessment</span> system</em>.</p>
+<h4>The three objects of border control: conveyances, goods and persons</h4>
+<p>Customs border control simultaneously governs three distinct objects, and a good officer always keeps the distinction clear:</p>
+<ul>
+<li>The <strong>conveyance</strong> — the ship, aircraft, road vehicle, railway train or pipeline that physically carries the goods across the line. The Act controls <em>where</em> it may cross (<span class="leg-ref" data-act="CUST">Sections 14, 16</span>), gives officers power to <em>board and search</em> it (<span class="leg-ref" data-act="CUST">Sections 5, 7</span>), and imposes <em>reporting</em> duties on the <span class="def-ref">person</span> in charge (<span class="leg-ref" data-act="CUST">Sections 24, 26, 28, 29, 31</span>).</li>
+<li>The <strong>goods</strong> — the cargo itself, which while <strong>uncustomed</strong> is hedged about with anti-<span class="tt-key">removal</span> rules (<span class="leg-ref" data-act="CUST">Sections 21, 38</span>), must be deposited only in <strong>controlled places</strong> (<span class="leg-ref" data-act="CUST">Sections 17–20</span>), and is <strong><span class="tt-key">deemed imported</span></strong> and pinned to a <strong>time of importation</strong> (<span class="leg-ref" data-act="CUST">Sections 36, 37</span>).</li>
+<li>The <strong>person</strong> — the traveller, driver, master, pilot, crew member or pedestrian, who must <strong>proceed directly</strong> to a custom house and <strong>declare</strong> (<span class="leg-ref" data-act="CUST">Section 27</span>), and who may be <strong>stopped and searched</strong> (<span class="leg-ref" data-act="CUST">Section 9</span>).</li>
+</ul>
+<p>Why does the State invest so heavily in this first layer? Because the border is where Zimbabwe's revenue, its industries, its public health and its security are most exposed. Every dollar of customs duty, surtax, excise and import VAT depends on goods being <strong>brought to entry</strong> rather than slipping past; the <strong>Risk Management</strong> and <strong>Post-Clearance Audit</strong> functions we will study in Modules 28–30 are downstream safety nets that only function because the goods entered the system at the border in the first place. Equally, prohibited and restricted goods (Modules 26–27), strategic/CBRN goods, narcotics, counterfeit products, smuggled cigarettes and under-declared fuel are all intercepted — if they are intercepted at all — at this control layer. Beitbridge alone handles a very large <span class="def-ref">share</span> of Zimbabwe's overland <span class="def-ref">trade</span> and is one of the busiest inland crossings in Sub-Saharan Africa, which is precisely why the integrity of border control there is a national-revenue question, not a mere procedural one.</p>
+<h4>Where this sits in the framework, and where it points next</h4>
+<p>This lesson is the hinge between the <strong>conveyance arriving</strong> and the <strong>declaration being lodged</strong>. It points forward immediately to <strong>Documentation &amp; Bills of Entry</strong> (Module 2) and <strong>ASYCUDA World</strong> (Module 12) — the moment of "entry" that border control exists to compel — and it underpins the <strong>enforcement</strong> cluster that follows it in the syllabus: <strong>Searches</strong> (Module 24), <strong>Offences &amp; Penalties</strong> (Module 25), <strong>Prohibited &amp; Restricted Goods</strong> (Module 26), <strong>Risk Management &amp; AEO</strong> (Module 28) and <strong>Post-Clearance Audit</strong> (Module 29). Having mastered, in earlier modules, <em>what</em> must be declared and <em>how much</em> is payable, we now master <em>the controlled environment within which that declaration is compelled, and the powers that make the compulsion real</em>.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework-parts-ii-and-iii-of-the-customs-and-excise-act-and-the-regional-trade-facilitation-overlay">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and Regulatory Framework: Parts II and III of the Customs and Excise Act, and the Regional Trade-Facilitation Overlay</h2><p class="lesson-section-desc">Overwhelmingly a creature of the Act, supplemented by the regulations.</p></div>
+</summary>
+<div class="section-content">
+<p>Border control is overwhelmingly a creature of the <strong>Customs and Excise Act [Chapter 23:02]</strong>, supplemented by the <strong>Customs and Excise (General) Regulations</strong>, ministerial <strong>statutory instruments</strong> appointing ports and routes, and — for OSBP and IBM — a layer of <strong>regional and bilateral law</strong> that sits outside the Act. We take each in turn, marching through the governing provisions in their statutory order so that nothing is assumed.</p>
+<h4>B.1 The defined terms that do the work (<span class="leg-ref" data-act="CUST">Section 2</span> interpretation)</h4>
+<p>Border-control provisions are unintelligible without their definitions, all drawn from the <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> interpretation clause:</p>
+<ul>
+<li><strong>"import"</strong> means <em>to bring <span class="def-ref">goods</span> or cause goods to be brought into Zimbabwe</em> — the triggering act of the entire customs system.</li>
+<li><strong>"importer"</strong>, in relation to goods, <em>includes any owner of or other <span class="def-ref">person</span> possessed of or beneficially interested in any goods at any time before entry of the same has been made and the requirements of this Act fulfilled</em> — note how wide this is: liability attaches before, not only after, entry.</li>
+<li><strong>"port"</strong> means any place appointed by the <span class="def-ref">Minister</span> under <strong><span class="leg-ref" data-act="CUST">Section 14(1)(a)</span></strong> or <strong><span class="leg-ref" data-act="CUST">Section 14(2)(a)</span></strong>, and a <strong>customs aerodrome</strong> "whether within a port or not, shall be deemed to be a port for aircraft." A "port" in Zimbabwean customs law is therefore not only a seaport (Zimbabwe is landlocked) but any <strong>appointed land border crossing or airport</strong>.</li>
+<li><strong>"customs aerodrome"</strong> means any aerodrome appointed by the Minister under <strong><span class="leg-ref" data-act="CUST">Section 14(1)(d)</span></strong>.</li>
+<li><strong>"customs area"</strong> means any place appointed by the <span class="def-ref">Commissioner</span> under <strong><span class="leg-ref" data-act="CUST">Section 18(1)</span></strong> for the deposit of uncustomed goods.</li>
+<li><strong>"officer"</strong> means an officer of the department of the <strong><span class="def-ref">Zimbabwe Revenue Authority</span></strong> declared under the <strong>Revenue <span class="def-ref">Authority</span> Act [Chapter 23:11]</strong> to be responsible for assessing, collecting and enforcing revenue — the human <span class="def-ref">agent</span> of all the powers below.</li>
+<li><strong>"proper officer"</strong> means the officer designated by rule, regulation or by the Commissioner as the proper officer at that port or in that matter.</li>
+<li><strong>"master"</strong> means, in relation to a ship or vehicle, any person (other than a ship's pilot) having charge of it; <strong>"pilot"</strong> means any person having charge of an aircraft. These are the persons on whom the reporting duties fall.</li>
+<li><strong>"entry"</strong>, in relation to clearance for importation, warehousing, removal or exportation, means <em>the presentation in accordance with this Act of a correctly completed and signed declaration on a bill of entry in writing and, where direct trader input facilities exist, includes the recording of the declaration</em> electronically — i.e. the ASYCUDA World lodgement. Border control exists to compel this act.</li>
+<li><strong>"State warehouse"</strong> means premises appointed by the Commissioner under <strong><span class="leg-ref" data-act="CUST">Section 232</span></strong> — the secure place to which uncontrolled or unentered goods are removed.</li>
+<li><strong>"uncustomed goods"</strong> — goods on which duty has not been paid or secured and which have not been released; the recurring object of the anti-removal rules.</li>
+</ul>
+<h4>B.2 Part II — Powers of Officers (<span class="leg-ref" data-act="CUST">Sections 5–9</span>)</h4>
+<p>Before Part III tells us <em>where</em> goods may enter, Part II arms the officer who polices that entry:</p>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 5</span> — Stationing of officers on ships or trains.</strong> The Commissioner or proper officer may station an officer on any ship or train within the limits of a port or place, and the master/person in charge must provide accommodation and board as reasonably required.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 6</span> — Officers to travel free when on duty</strong> on any ship or train.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 7</span> — Powers of officers in relation to ships, aircraft or vehicles.</strong> This is the cornerstone boarding power. Under <strong><span class="leg-ref" data-act="CUST">Section 7(1)</span></strong> an officer may <strong>board any ship</strong> arriving at or about to depart from a port, or within Zimbabwean waters, <strong>stay on board</strong> as long as necessary, has <strong>free access to and the right to search every part</strong> of the ship, examine all goods and containers, <strong>fasten down hatchways</strong>, lock/seal/mark/secure goods or containers, <strong>remove goods to a State warehouse</strong>, and secure the ship's wireless apparatus. <strong><span class="leg-ref" data-act="CUST">Section 7(2)</span></strong> extends these powers <em>mutatis mutandis</em> to <strong>trains, aircraft and vehicles</strong> arriving in or about to depart from Zimbabwe, or any aircraft/vehicle within Zimbabwe <strong>suspected of containing uncustomed goods</strong>. <strong><span class="leg-ref" data-act="CUST">Section 7(3)</span></strong> lets the officer force open any locked place or package if the keys are not produced; <strong><span class="leg-ref" data-act="CUST">Section 7(4)</span></strong> allows him to <strong>stop and detain</strong> any ship, aircraft or vehicle; <strong><span class="leg-ref" data-act="CUST">Section 7(5)</span></strong> protects sealed containers from interference.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 8</span> — Sealing of goods on ships, aircraft or vehicles.</strong> Building on <span class="leg-ref" data-act="CUST">Section 7</span>, the officer may <strong>seal up all sealable goods</strong> (unconsumed stores, the crew's personal property), and the master/pilot/crew must <strong>declare</strong> such sealable goods on demand. No officer's seal may be broken while the conveyance remains in Zimbabwe except by an officer's authority.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 9</span> — General powers of officers.</strong> The officer may <strong>stop and search any person</strong> (including any person on a ship, aircraft or vehicle) reasonably believed to have secreted dutiable goods, contravening goods, or evidence of an offence — with the safeguards that a person may demand to be taken before the proper officer first, and a <strong>female may be searched only by a medical practitioner or a female, with strict regard to decency</strong>. <span class="leg-ref" data-act="CUST">Section 9</span> also confers wide powers to enter business premises without notice, seize documents and require production of records — powers that feed the post-clearance audit and investigations functions.</li>
+</ul>
+<h4>B.3 Part III — Importation of Goods: the architecture of controlled entry (<span class="leg-ref" data-act="CUST">Sections 14–23</span>)</h4>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 14</span> — Ports of entry and routes.</strong> The pivot of the whole scheme. By <strong>order in a statutory instrument</strong>, the <strong>Minister</strong> may: <strong>(a)</strong> appoint <strong>ports</strong> at or through which <strong>alone</strong> goods may be imported or <span class="def-ref">exported</span>; <strong>(b)</strong> define the <strong>roads or routes</strong> over which imported or export goods must be conveyed to or from a particular port; <strong>(c)</strong> appoint <strong>warehousing ports</strong>; <strong>(d)</strong> appoint <strong>customs aerodromes</strong> at which aircraft may land/depart and <strong>through which alone</strong> goods may be imported or exported <strong>by air</strong>; <strong>(e)</strong> specify <strong>hours</strong> during which goods may not be imported/exported without written permission; <strong>(f)</strong> appoint <strong>custom houses</strong> (even beyond Zimbabwe's borders) for revenue collection and administration; <strong>(g)</strong> specify the custom houses or <strong>customs posts</strong> at which uncustomed goods for certain places or passengers' goods must be entered; <strong>(h)</strong> direct that goods consigned to a specified area be imported only when entry is effected at a specified custom house; and <strong>(i)</strong> provide for entry of passengers' baggage on board a <strong>railway train</strong>. <strong><span class="leg-ref" data-act="CUST">Section 14(2)</span></strong> lets the Minister appoint ports and customs posts for <strong>particular or limited purposes</strong> and periods.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 15</span> — Establishment of customs barriers.</strong> The Commissioner may establish <strong>customs barriers</strong> on any road or route for the control of imports and exports. <strong>Failing to stop</strong> at, or breaking, a barrier is an offence (fine up to <strong>level five</strong> or up to <strong>six months'</strong> imprisonment).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 16</span> — Prohibition of importation or exportation except through <span class="tt-key">appointed ports</span> or by <span class="tt-key">defined routes</span>.</strong> All ships, aircraft, vehicles and persons engaged in importing or exporting <strong>shall enter or leave Zimbabwe through appointed ports/aerodromes and follow appointed routes</strong> (<span class="leg-ref" data-act="CUST">Section 16(1)</span>). The Commissioner may, <strong>in special circumstances</strong>, permit entry/exit through other places or routes subject to conditions (<span class="leg-ref" data-act="CUST">Section 16(2)</span>). Any pipeline must be laid along a defined route (<span class="leg-ref" data-act="CUST">Section 16(3)</span>). Contravention is an offence (<span class="leg-ref" data-act="CUST">Section 16(4)</span>) — fine up to <strong>level five</strong> or <strong>six months</strong>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 17</span> — Appointment of landing, loading and examination places.</strong> The Commissioner may appoint, at any port, the <strong>places for landing/embarking persons and landing, loading and examining goods (including baggage)</strong>. Landing or loading goods elsewhere, without written permission, is an offence.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 18</span> — Appointment of transit sheds and customs areas.</strong> The Commissioner may <strong>appoint and license</strong> sheds or places (owned/occupied by a carrier or the Posts and Telecommunications Corporation) as <strong>transit sheds or customs areas</strong> into which goods may, <strong>before entry</strong>, be removed from a ship, aircraft or vehicle. The licence may require the licensee to <strong>enter into a bond</strong> with surety for the payment of duty, to <strong>maintain records</strong> of movement, and <strong>not to permit removal</strong> of goods until entry is made and the Act satisfied (<span class="leg-ref" data-act="CUST">Section 18(1a)</span>). Licences <strong>expire on 31 December</strong> and may be renewed yearly (<span class="leg-ref" data-act="CUST">Section 18(1b)</span>). The owner must provide office accommodation for officers (<span class="leg-ref" data-act="CUST">Sections 18(2)–18(3)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 19</span> — Appointment of container depots</strong> for the storage, detention, unpacking and examination of containers and delivery of their duly-entered contents. Conditions mirror <span class="leg-ref" data-act="CUST">Section 18</span>: a <strong>bond</strong> with surety, accommodation for other importers' goods at a uniform charge, <strong>record-keeping</strong>, <strong>no removal until entry made</strong>, annual expiry, and cancellation/suspension powers for breach.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 20</span> — Appointment of private railway sidings</strong> as places where uncustomed goods (other than containerised goods) may be delivered to the licensee by the <strong>National Railways of Zimbabwe</strong>, again on <strong>bond</strong>, for the licensee's own use only, with <strong>no disposal until entry made</strong>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 21</span> — Uncustomed goods not to be removed.</strong> The master anti-removal rule: <strong>no uncustomed goods may be removed</strong> from any ship, aircraft, vehicle or container to any place, <strong>except</strong> (a) to a <strong>State warehouse</strong>/place of security at an officer's direction, (b) to a place <strong>licensed under <span class="leg-ref" data-act="CUST">Sections 18, 19 or 20</span></strong>, or (c) goods entered for warehousing removed to a <strong>bonded warehouse (<span class="leg-ref" data-act="CUST">Section 68</span>)</strong> or approved place. Contravention (<span class="leg-ref" data-act="CUST">Section 21(1a)</span>) carries a fine of <strong>level twelve or three times the duty-paid value, whichever is greater, or five years' imprisonment</strong>. The <strong>importer</strong> bears all lighterage, wharfage, handling and transport charges to the controlled place (<span class="leg-ref" data-act="CUST">Section 21(2)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 22</span> — Entrance and exit to or from customs areas.</strong> The Commissioner may <strong>appoint entrances and exits</strong> to customs areas; once appointed, <strong>no person, vehicle or goods</strong> may enter or leave <strong>otherwise than through them</strong> (offence: level five / six months). Any person, vehicle or goods entering or leaving may be <strong>detained for search or examination</strong> (<span class="leg-ref" data-act="CUST">Section 22(3)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 23</span> — Vehicles entering or leaving customs areas.</strong> The driver of any vehicle within, entering or leaving a customs area must, <strong>on an officer's signal, stop for search and examination</strong>, and may not move off until permitted.</li>
+</ul>
+<h4>B.4 Part III continued — Reporting, deeming and the entry imperative (<span class="leg-ref" data-act="CUST">Sections 24–39</span>)</h4>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 24</span> — Submission of train manifests.</strong> On arrival of a train carrying uncustomed goods, the <strong>"responsible person"</strong> (stationmaster, person in charge of the train, or shipping-line representative) must submit a <strong>train manifest</strong> and supporting invoices/waybills; goods may not be removed from the customs area without an officer's written permission.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 25</span> — Postmaster-General to report goods imported by post</strong> — by manifest or other approved manner, producing them for examination (the postal spine taught in Module 18).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 26</span> — Person in charge of vehicle to report goods.</strong> Defines <strong>"customs port"</strong> (a port of entry/exit, including an appointed aerodrome), <strong>"omnibus"</strong> (net mass over <strong>2 300 kg</strong> and seating for <strong>eight or more</strong>) and <strong>"goods vehicle"</strong> (carrying capacity over <strong>ten tonnes</strong>, or over <strong>five tonnes</strong> combined when drawing trailers). The person in charge of an <strong>omnibus or goods vehicle for profit</strong> must, <strong>no later than three hours before arrival</strong> (advance manifest), transmit passenger, crew and goods manifests to ZIMRA, and <strong>on arrival</strong> proceed immediately to the custom house and make <strong>full report</strong> before unloading. A <strong>declaration</strong> as to the truth of the report may be required (<span class="leg-ref" data-act="CUST">Section 26(3)</span>); the vehicle may not be removed until permitted (<span class="leg-ref" data-act="CUST">Section 26(4)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 27</span> — Persons to report goods in their possession.</strong> <strong>Every person arriving in Zimbabwe</strong>, whether or not carrying goods, must <strong>proceed directly</strong> to the appropriate custom house/customs post (by mode), then <strong>unreservedly declare</strong> all goods and <strong>truthfully answer</strong> the officer's questions, producing goods for inspection and not disposing of them until released. Crucially, <strong><span class="leg-ref" data-act="CUST">Section 27(3)</span></strong> provides that <strong>"goods" includes Zimbabwean and foreign <span class="def-ref">currency</span></strong> — the statutory basis for currency declaration at the border.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 28</span> — Report of aircraft.</strong> The pilot must make <strong>first landing at an appointed customs aerodrome</strong> (<span class="leg-ref" data-act="CUST">Section 28(1)</span>) and, <strong>within three hours</strong> of landing (or as extended), <strong>before any goods are unloaded</strong>, make a <span class="def-ref">prescribed</span> <strong>report</strong> and answer questions (<span class="leg-ref" data-act="CUST">Section 28(2)</span>); provide particulars, a list of <strong>sealable goods</strong>, a passenger/crew list and <strong>cargo manifests</strong> (<span class="leg-ref" data-act="CUST">Section 28(3)</span>); disembark passengers and baggage for examination if required (<span class="leg-ref" data-act="CUST">Section 28(4)</span>); and no person may enter the aircraft before report and examination (<span class="leg-ref" data-act="CUST">Section 28(5)</span>). Landing elsewhere triggers an immediate-report duty (<span class="leg-ref" data-act="CUST">Section 28(6)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 29</span> — Report of arrival of ships.</strong> The master must report <strong>within twenty-four hours</strong> of arrival and <strong>before any goods are discharged</strong>, making a written report, subscribing a <strong>declaration</strong> of its truth, and producing log books, stowage plans, a <strong>sealable-goods list</strong>, a <strong>passenger list</strong> and a <strong>manifest</strong> (relevant to Zimbabwe's dry ports and bonded-corridor traffic).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 30</span> — Dispensation</strong> of the report at second and subsequent ports; <strong><span class="leg-ref" data-act="CUST">Section 31</span> — pipeline operator reporting</strong>; <strong><span class="leg-ref" data-act="CUST">Section 32</span> — report may be amended</strong> (where no fraudulent intent); <strong><span class="leg-ref" data-act="CUST">Section 33</span> — cargo may remain on board</strong>; <strong><span class="leg-ref" data-act="CUST">Section 34</span> — liability for duty</strong> of the master/pilot/person in charge; <strong><span class="leg-ref" data-act="CUST">Section 35</span> — appointment of agent</strong>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 36</span> — Goods deemed to have been imported.</strong> All goods <strong>reported</strong> or shown on a <strong>bill of lading, manifest, consignment note or waybill</strong> as consigned to Zimbabwe are <strong>deemed imported</strong> unless the contrary is proved — a powerful evidential presumption underpinning shortage/landing investigations.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 37</span> — Time of importation.</strong> Fixes the precise moment of importation by mode: by <strong>ship</strong>, unloading or arrival at first port of call, whichever earlier (<span class="leg-ref" data-act="CUST">Section 37(1)(a)</span>); by <strong>aircraft</strong>, unloading or first landing, whichever earlier (b); by <strong>train</strong>, unloading or arrival at first port of entry, whichever earlier (c); by <strong>pipeline</strong>, discharge or passing the first metered point (d); by <strong>other means</strong> (i.e. road, on foot), <strong>when the goods cross the borders of Zimbabwe</strong> (e); and from an EPZ, when goods cross the zone boundary (f). For <strong>post</strong>, the time is when the goods arrive at the post office where duty is assessed (<span class="leg-ref" data-act="CUST">Section 37(2)</span>). This section is the trigger for the entry time-limits in <span class="leg-ref" data-act="CUST">Section 39</span>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 38</span> — No importation without entry.</strong> The keystone: <strong>no goods shall be imported without entry being made and the duty being paid or secured</strong> (<span class="leg-ref" data-act="CUST">Section 38(1)</span>); occupiers of customs areas/transit sheds and carriers may not remove or permit removal of uncustomed goods without an officer's <strong>written authority</strong> (<span class="leg-ref" data-act="VAT">Sections 38(2)–38(3)</span>); and "duty" here <strong>includes import VAT</strong> under the <strong>VAT Act [Chapter 23:12]</strong> (<span class="leg-ref" data-act="CUST">Section 38(4)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 39</span> — Entry of goods to be made</strong> — at the port of entry <strong>at the time of importation</strong>, or within <strong>ten days</strong> for goods removed to a <span class="leg-ref" data-act="CUST">Sections 18/19</span> place, with the Commissioner's power to extend; in default the goods go to the <strong>State warehouse</strong> and, if unentered within <strong>sixty days</strong>, may be <strong>sold by public auction</strong>.</li>
+</ul>
+<h4>B.5 The regional and international overlay: IBM, OSBP, the TFA and the RKC</h4>
+<p>The Act builds the national skeleton; <strong><span class="def-ref">trade</span> facilitation</strong> law adds the modern flesh. Three instruments matter, and because their precise articles are not contained in the C&amp;E Act sources, their operational substance is taught here while exact legal references are flagged for verification:</p>
+<ul>
+<li><strong>WTO Trade Facilitation Agreement (TFA)</strong> — in force from <strong>22 February 2017</strong>; Zimbabwe is a WTO member and party. <strong>Article 8 (Border Agency Cooperation)</strong> requires border agencies to cooperate and coordinate to facilitate trade — the legal seed of <strong>IBM</strong>. <strong>Article 7</strong> (release and clearance, including risk management, post-clearance audit and authorised operators) and <strong>Article 10</strong> (formalities, single window) shape the entry-processing modernisation ZIMRA pursues.</li>
+<li><strong>Revised Kyoto Convention (RKC)</strong> — the WCO blueprint for simplified and harmonised procedures; its <strong>General Annex</strong> standards on arrival, temporary storage and clearance map directly onto <span class="leg-ref" data-act="CUST">Sections 17–39</span>.</li>
+<li><strong>One-Stop Border Post (OSBP) framework</strong> — operationally, an OSBP performs the exit controls of the departing country and the entry controls of the arriving country in <strong>one combined stop</strong>, often in shared facilities, under a bilateral or regional legal instrument and <strong>extraterritorial jurisdiction</strong> arrangements. <strong>Chirundu</strong> (Zimbabwe–Zambia) is widely recognised as <strong>Africa's first OSBP</strong>, operationalised in <strong>December 2009</strong>, and <strong>Beitbridge</strong> (Zimbabwe–South Africa) has been redeveloped as a modernised crossing.</li>
+</ul>
+<p>Regional preference law (the <strong>SADC Protocol on Trade</strong>, <strong>COMESA</strong>, <strong>AfCFTA</strong>) — studied in Module 5 — interacts with border control because preferential goods still cross at the same appointed ports and follow the same reporting rules; preference affects the <em>rate</em>, not the <em>control</em>. The standards and SPS overlay — <strong>Consignment-Based Conformity <span class="def-ref">Assessment</span> (CBCA)</strong> under <strong>SI 124 of 2020</strong> and <strong>port-health/veterinary controls</strong> — are the non-revenue agencies that IBM coordinates with customs at the border.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-from-borderline-to-customs-control">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed Conceptual Explanation: From Borderline to Customs Control</h2><p class="lesson-section-desc">Each term defined on first use, tracing the machinery from frontier to entry.</p></div>
+</summary>
+<div class="section-content">
+<p>We now build the concepts from the ground up, defining each term on first use and tracing how the statutory machinery actually operates at a Zimbabwean border post.</p>
+<h4>C.1 The "appointed port" concept — why goods may enter <em>only</em> at designated places</h4>
+<p>The foundational idea of border control is <strong>channelling</strong>: the State funnels all lawful <span class="def-ref">trade</span> through a finite number of <strong>appointed ports</strong> so that control can be concentrated where the staff, the scanners, the weighbridges and the ASYCUDA terminals are. <strong><span class="leg-ref" data-act="CUST">Section 14(1)(a)</span></strong> gives the <span class="def-ref">Minister</span> the power to appoint, by <strong>statutory instrument</strong>, the places that are <strong>ports</strong> — and the word "<strong>alone</strong>" in that paragraph is load-bearing: <span class="def-ref">goods</span> may be imported or <span class="def-ref">exported</span> <em>only</em> at or through an appointed port. A <strong>"port"</strong> (<span class="leg-ref" data-act="CUST">Section 2</span> definition) is thus not a harbour; for landlocked Zimbabwe it is any <strong>appointed land crossing</strong> (Beitbridge, Forbes/Mutare, Chirundu, Plumtree, Kazungula, Nyamapanda, Victoria Falls) or <strong>customs aerodrome</strong> deemed a port for aircraft.</p>
+<p>Two further controls reinforce channelling. First, <strong>defined routes</strong> under <strong><span class="leg-ref" data-act="CUST">Section 14(1)(b)</span></strong>: the Minister can prescribe the <strong>road or route</strong> along which imported or export goods must travel between the border and the custom house. This is why a truck cleared at Beitbridge cannot lawfully wander off the designated corridor — deviation is evidence of an intention to divert uncustomed goods. Second, <strong>customs barriers</strong> under <strong><span class="leg-ref" data-act="CUST">Section 15</span></strong>: physical control points on those roads where vehicles must <strong>stop</strong> (refusing is an offence). The combined effect of <span class="leg-ref" data-act="CUST">Sections 14–16</span> is a closed channel: <strong>enter only here, travel only along this route, stop where told.</strong> <strong><span class="leg-ref" data-act="CUST">Section 16</span></strong> criminalises breaking the channel — entering or leaving other than through an appointed port or defined route — subject only to the <span class="def-ref">Commissioner</span>'s <strong>special-circumstances permission</strong> under <strong><span class="leg-ref" data-act="CUST">Section 16(2)</span></strong> (used, for instance, for an aircraft forced down by weather, an emergency diversion, or a sanctioned abnormal-load route).</p>
+<h4>C.2 "Uncustomed goods" and the chain of custody</h4>
+<p>The single most important status in border control is <strong>"uncustomed"</strong>. Goods are uncustomed from the <strong>time of importation</strong> (<span class="leg-ref" data-act="CUST">Section 37</span>) until duty has been <strong>paid or secured</strong> and the goods <strong>released</strong> after entry (<span class="leg-ref" data-act="CUST">Sections 38–39</span>). While uncustomed, goods are effectively in the <strong>legal custody of customs</strong> even though physically in a carrier's or licensee's hands — and the Act protects that custody with a chain of anti-removal rules.</p>
+<p>Think of it as an unbroken <strong>chain of custody</strong> from the borderline to release:</p>
+<ol>
+<li>The goods cross the border and are <strong>deemed imported</strong> (<span class="leg-ref" data-act="CUST">Section 36</span>) at a <strong>fixed time</strong> (<span class="leg-ref" data-act="CUST">Section 37</span>).</li>
+<li>They may be <strong>landed/unloaded only at appointed places</strong> (<span class="leg-ref" data-act="CUST">Section 17</span>) and may not be removed from the conveyance except to a controlled place (<span class="leg-ref" data-act="CUST">Section 21</span>).</li>
+<li>They may be deposited, <strong>before entry</strong>, only in a <strong>transit shed or customs area (<span class="leg-ref" data-act="CUST">Section 18</span>)</strong>, a <strong>container depot (<span class="leg-ref" data-act="CUST">Section 19</span>)</strong>, a <strong>private siding (<span class="leg-ref" data-act="CUST">Section 20</span>)</strong>, or a <strong>State warehouse</strong>.</li>
+<li>They may <strong>not be removed</strong> from that controlled place, nor delivered to the consignee, <strong>until entry is made and the duty paid or secured</strong> (<span class="leg-ref" data-act="CUST">Sections 18(1a)(iii), 19(1)(d), 20(1)(c), 21, 38</span>).</li>
+<li><strong>Entry</strong> (the ASYCUDA bill of entry) breaks the chain lawfully; <strong>any other removal</strong> breaks it unlawfully and renders the goods liable to seizure and the remover to the severe <strong><span class="leg-ref" data-act="CUST">Section 21(1a)</span></strong> penalty (level twelve / 3× duty-paid value / five years).</li>
+</ol>
+<p>Define the key controlled places now, on first use:</p>
+<ul>
+<li>A <strong>transit shed / customs area</strong> (<span class="leg-ref" data-act="CUST">Section 18</span>) is a licensed, <strong>bonded</strong> building or yard into which uncustomed goods are removed from the conveyance pending entry — the licensee guarantees the duty by bond and undertakes not to release goods until entry is made.</li>
+<li>A <strong>container depot</strong> (<span class="leg-ref" data-act="CUST">Section 19</span>) is the inland equivalent for <strong>containers</strong> — places where containers are stored, <strong>unpacked</strong> ("destuffed") and examined, and their <strong>duly entered</strong> contents delivered. (Containerisation, seals and the Container Release Order were studied in Module 13.)</li>
+<li>A <strong>private railway siding</strong> (<span class="leg-ref" data-act="CUST">Section 20</span>) is a licensed siding where uncustomed rail goods are delivered to a single licensee for that licensee's <strong>own use</strong>, under bond.</li>
+<li>A <strong>State warehouse</strong> (<span class="leg-ref" data-act="CUST">Section 232</span>) is the <strong>State's own secure store</strong> to which an officer removes goods that are unentered, abandoned, detained or seized.</li>
+</ul>
+<p>The deep logic is <strong>fiscal security</strong>: by requiring a <strong>bond</strong> at every controlled place (a legally enforceable promise, backed by surety, to pay the duty if the goods go missing), the Act ensures the revenue is protected even while the goods sit physically uncleared. The licensee becomes a co-guarantor of the chain of custody.</p>
+<h4>C.3 The reporting obligations — mode by mode</h4>
+<p>"<strong>Report</strong>" in customs law means the formal notification to customs, by the <span class="def-ref">person</span> in charge of a conveyance, of the conveyance's arrival and the goods it carries — the <strong>first information</strong> customs receives, against which later declarations are checked. The Act tailors the duty to each mode because the operational realities differ.</p>
+<ul>
+<li><strong>Road (<span class="leg-ref" data-act="CUST">Sections 26, 23, 27</span>).</strong> The dominant mode for Zimbabwe. The person in charge of an <strong>omnibus</strong> (over 2 300 kg, 8+ seats) or <strong>goods vehicle</strong> (over 10 tonnes, or over 5 tonnes with trailers) carrying passengers or goods <strong>for profit</strong> must transmit <strong>advance manifests at least three hours before arrival</strong> — the pre-arrival data that feeds ZIMRA's risk engine before the truck even reaches Beitbridge — and, on arrival, proceed immediately to the custom house and make a <strong>full report</strong> before unloading (<span class="leg-ref" data-act="CUST">Section 26(2)</span>). The driver must stop on signal in the customs area (<span class="leg-ref" data-act="CUST">Section 23</span>) and <strong>every occupant</strong> must declare under <span class="leg-ref" data-act="CUST">Section 27</span>.</li>
+<li><strong>Air (<span class="leg-ref" data-act="CUST">Section 28</span>).</strong> The pilot makes <strong>first landing at an appointed customs aerodrome</strong>, reports <strong>within three hours</strong> before unloading, and provides cargo manifests, sealable-goods and passenger/crew lists. Air cargo and the Air Waybill were studied in Module 17; here the focus is the <strong>arrival report</strong> that precedes the air-cargo entry.</li>
+<li><strong>Rail (<span class="leg-ref" data-act="CUST">Section 24</span>).</strong> The <strong>responsible person</strong> submits the <strong>train manifest</strong> and supporting documents on arrival; goods stay in the customs area until released. Rail manifests and sidings were studied in Module 19.</li>
+<li><strong>Sea/dry port (<span class="leg-ref" data-act="CUST">Section 29</span>).</strong> Although landlocked, Zimbabwe receives sea-origin cargo via corridors and dry ports; the <strong>24-hour</strong> master's report and manifest discipline (<span class="leg-ref" data-act="CUST">Section 29</span>) governs shipborne traffic reaching a Zimbabwean port.</li>
+<li><strong>Post (<span class="leg-ref" data-act="CUST">Section 25</span>).</strong> The <strong>Postmaster-General</strong> reports postal articles by manifest (Module 18).</li>
+<li><strong>Persons (<span class="leg-ref" data-act="CUST">Section 27</span>).</strong> Independent of cargo reporting, <strong>every arriving person</strong> must proceed directly and declare all goods <strong>including <span class="def-ref">currency</span></strong> (<span class="leg-ref" data-act="CUST">Section 27(3)</span>). Section 27 is the duty to report and declare. The two traveller routes, signposted in practice as <strong>red and green channels</strong>, are appointed under <strong>regulation 17(2)</strong>, and choosing the nothing-to-declare route is a deemed declaration under the proviso to <strong>regulation 16</strong>. Section 27 also underpins <strong>currency declaration</strong> at Beitbridge and the airports.</li>
+</ul>
+<p>A unifying feature is the <strong>declaration of truth</strong>: reports under <span class="leg-ref" data-act="CUST">Sections 26, 28 and 29</span> must be <strong>subscribed</strong> (sworn/affirmed) as true, and <strong><span class="leg-ref" data-act="CUST">Section 32</span></strong> allows correction of an innocent error but <strong>not</strong> of a fraudulent one — converting a false report into the serious offences studied in Module 25.</p>
+<h4>C.4 "Deemed imported" and the precise "time of importation"</h4>
+<p>Two evidential sections make the system administrable. <strong><span class="leg-ref" data-act="CUST">Section 36</span></strong> <em>deems</em> anything shown on a manifest, bill of lading, consignment note or waybill as consigned to Zimbabwe to have been <strong>imported</strong> unless the contrary is proved — so a carrier who lands fewer packages than the manifest shows must <strong>account for the shortage</strong> or be treated as having imported (and owing duty on) the missing goods. <strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> then fixes the exact <strong>time of importation</strong> for each mode, which matters because it starts the <strong>entry clock</strong> (<span class="leg-ref" data-act="CUST">Section 39</span>), fixes the <strong>rate of duty and exchange rate</strong> applicable (the rate in force at the time of importation/entry), and determines which <strong>Tariff Notice edition</strong> applies. For road and pedestrians the time is simply <strong>"when the goods cross the borders of Zimbabwe"</strong> (<span class="leg-ref" data-act="CUST">Section 37(1)(e)</span>) — the Limpopo-crossing instant in our opening example.</p>
+<h4>C.5 Integrated Border Management (IBM) and the One-Stop Border Post (OSBP)</h4>
+<p><strong>IBM</strong> — sometimes called <strong>Coordinated Border Management (CBM)</strong> — is the doctrine that the many agencies present at a border (customs, immigration, police, port health, veterinary/agriculture, standards/CBCA, the road <span class="def-ref">authority</span>) should <strong>coordinate their controls, <span class="def-ref">share</span> data and sequence their interventions</strong> rather than each stopping the traveller or truck independently. Its legal seed is <strong>TFA Article 8 (Border Agency Cooperation)</strong>. Operationally, IBM at Beitbridge means a single, sequenced flow: immigration clears the <strong>person</strong>, customs controls the <strong>goods and conveyance</strong>, port health and veterinary deal with <strong>SPS risks</strong>, and the scanner/weighbridge feed a <strong>shared risk picture</strong> — minimising duplicated stops.</p>
+<p>An <strong>OSBP</strong> takes coordination across the <strong>international</strong> boundary: instead of a truck stopping twice (exit controls in country A, then entry controls in country B), both countries' controls happen in <strong>one location and one sequence</strong>, typically with officers of each country exercising <strong>extraterritorial jurisdiction</strong> in a defined <strong>common control zone</strong> under a bilateral/regional agreement. <strong>Chirundu</strong> (Zimbabwe–Zambia), operationalised in <strong>December 2009</strong>, is the African pioneer; <strong>Beitbridge</strong> has been modernised toward the same decongestion goals. The revenue and trade-facilitation payoff is large: shorter dwell times, lower transport costs, reduced opportunities for the bribery and diversion that thrive on congestion — while the <strong>control</strong> content (<span class="leg-ref" data-act="CUST">Sections 14–39</span>) remains fully in force, merely delivered more efficiently.</p>
+</div>
+</details><details class="lesson-details" id="d-procedural-walkthrough-zimra-practice-controlling-and-clearing-a-road-consignment-at-beitbridge">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Procedural Walkthrough (ZIMRA Practice): Controlling and Clearing a Road Consignment at Beitbridge</h2><p class="lesson-section-desc">A commercial road import traced from the border post through to processing.</p></div>
+</summary>
+<div class="section-content">
+<p>The following traces, end to end, the border-control and entry-processing steps for a commercial <strong>road import</strong> at <strong>Beitbridge</strong> — the most common Zimbabwean scenario — and flags where each step rests on the Act. The forms and ASYCUDA mechanics build on Modules 1, 2 and 12.</p>
+<ol>
+<li><strong>Pre-arrival manifest (<span class="leg-ref" data-act="CUST">Section 26(2)(a)</span>).</strong> At least <strong>three hours before arrival</strong>, the transporter (or <span class="def-ref">clearing agent</span>) transmits the <strong>passenger, crew and <span class="def-ref">goods</span> manifests</strong> to ZIMRA at Beitbridge electronically. This pre-arrival data is loaded into ASYCUDA World and screened by the <strong>risk-management engine</strong> before the truck reaches the bridge.</li>
+<li><strong>Pre-lodgement of the bill of entry (good practice).</strong> The clearing <span class="def-ref">agent</span>, having received the commercial <span class="def-ref">invoice</span>, packing list, transport document and (where applicable) <strong>Certificate of Origin</strong>, <strong>CBCA certificate</strong> and any import permit, captures a <strong>Form 21 (bill of entry for home consumption)</strong> in ASYCUDA World with the correct <strong>Customs Procedure Code (CPC)</strong> — the code that tells the system the purpose of the declaration (home consumption, warehousing, transit, temporary import, rebate, etc.). Pre-lodgement means the declaration is ready before the goods physically arrive.</li>
+<li><strong>Crossing and time of importation (<span class="leg-ref" data-act="CUST">Section 37(1)(e)</span>).</strong> The truck crosses the Limpopo at the <strong>appointed port</strong> of Beitbridge (<span class="leg-ref" data-act="CUST">Sections 14/16</span>) — the <strong>time of importation</strong> — and proceeds along the <strong>defined route</strong> (<span class="leg-ref" data-act="CUST">Section 14(1)(b)</span>) into the <strong>customs area</strong>.</li>
+<li><strong>Stop, report and entry into the customs area (<span class="leg-ref" data-act="CUST">Sections 22, 23, 26(2)(b)</span>).</strong> The driver stops on the officer's signal (<span class="leg-ref" data-act="CUST">Section 23</span>), enters the customs area only through an <strong>appointed entrance</strong> (<span class="leg-ref" data-act="CUST">Section 22</span>), and the <span class="def-ref">person</span> in charge makes the <strong>full arrival report</strong> at the custom house before unloading, subscribing a <strong>declaration of truth</strong> if required (<span class="leg-ref" data-act="CUST">Section 26(3)</span>). Occupants declare personal goods and <strong><span class="def-ref">currency</span></strong> under <strong><span class="leg-ref" data-act="CUST">Section 27</span></strong>.</li>
+<li><strong>Deposit in a controlled place (<span class="leg-ref" data-act="CUST">Sections 17–21</span>).</strong> Pending completion of entry, the goods remain on the truck or are off-loaded only at an <strong>appointed examination place</strong> (<span class="leg-ref" data-act="CUST">Section 17</span>) or into a <strong>licensed transit shed/customs area</strong> (<span class="leg-ref" data-act="CUST">Section 18</span>) — they may <strong>not</strong> be removed elsewhere (<span class="leg-ref" data-act="CUST">Section 21</span>).</li>
+<li><strong>Validation and risk targeting (entry → lane).</strong> The agent finalises the <strong>Form 21</strong> lodgement; ASYCUDA validates it and assigns a <strong>risk lane</strong>:
+ - <strong>Green</strong> — released without intervention;
+ - <strong>Yellow</strong> — <strong>documentary</strong> check (invoice, origin, permits, valuation);
+ - <strong>Red</strong> — <strong>physical examination</strong> of the goods (and possibly scanner/weighbridge);
+ - <strong>Blue</strong> — released but flagged for <strong>post-clearance audit</strong> (Module 29).</li>
+<li><strong>Examination (<span class="leg-ref" data-act="CUST">Sections 7–9, 17</span>).</strong> For a Red lane, the officer exercises <strong><span class="leg-ref" data-act="CUST">Section 7</span></strong> powers to examine the consignment at the appointed place, may <strong>open locked packages</strong> (<span class="leg-ref" data-act="CUST">Section 7(3)</span>), <strong>seal</strong> goods (<span class="leg-ref" data-act="CUST">Section 8</span>), and <strong>search persons</strong> reasonably suspected (<span class="leg-ref" data-act="CUST">Section 9</span>). Discrepancies against the manifest engage the <strong><span class="leg-ref" data-act="CUST">Section 36</span></strong> deeming presumption.</li>
+<li><strong><span class="def-ref">Assessment</span> and payment (<span class="leg-ref" data-act="CUST">Section 38</span>).</strong> Duty, surtax, excise (if any) and <strong>import VAT</strong> are assessed in the <strong>statutory cascade</strong> (Module 6) and must be <strong>paid or secured</strong> — <strong>no importation without entry and payment</strong> (<span class="leg-ref" data-act="CUST">Section 38</span>). "Duty" expressly includes import VAT (<span class="leg-ref" data-act="CUST">Section 38(4)</span>).</li>
+<li><strong>Release.</strong> On payment, ASYCUDA issues the <strong>release order</strong>; the goods are now <strong>customed</strong> and may lawfully leave the customs area through an <strong>appointed exit</strong> (<span class="leg-ref" data-act="CUST">Section 22</span>).</li>
+<li><strong>Post-clearance obligations (<span class="leg-ref" data-act="CUST">Section 223</span>; Module 29).</strong> The importer and agent <strong>retain records</strong> for the statutory period and remain exposed to <strong>post-clearance audit</strong>; a Blue-lane release means audit is already scheduled. Failure to enter within time sends goods to the <strong>State warehouse</strong> and, after <strong>sixty days</strong>, to <strong>auction</strong> (<span class="leg-ref" data-act="CUST">Section 39</span>).</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="e-worked-computations-quantifying-what-border-control-protects">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Worked Computations: Quantifying What Border Control Protects</h2><p class="lesson-section-desc">Border control charges no duty of its own — its significance is what it enables.</p></div>
+</summary>
+<div class="section-content">
+<p>Border control is not itself a charging provision — it produces <strong>no duty of its own</strong>. Its computational significance is twofold: (i) it fixes the <strong>time of importation</strong>, which fixes the <strong>rate and exchange rate</strong> to apply, and (ii) breaches convert into <strong>penalties</strong> measured by the <strong>duty-paid value (DPV)</strong> of the <span class="def-ref">goods</span>. We therefore work two illustrative computations: the <strong>revenue at stake</strong> on a properly cleared consignment, and the <strong>penalty exposure</strong> when the chain of custody is broken. All tariff lines and rates must be confirmed against the current Tariff Notice; where unconfirmed, figures are computed symbolically and flagged.</p>
+<h4>E.1 Computation 1 — Revenue protected by bringing a road consignment to entry</h4>
+<p><strong>Facts.</strong> A Harare FMCG importer brings a consignment of household goods across <strong>Beitbridge</strong> by road. Transaction data: <strong>FOB USD 40,000</strong>, <strong><span class="def-ref">insurance</span> USD 600</strong>, <strong>freight to Beitbridge USD 3,400</strong>. Assume, for illustration, a <strong>customs duty rate of 40%</strong>, <strong>surtax of 25%</strong>, <strong>no excise</strong>, and the <strong>import VAT rate of 15.5%</strong> in force from <strong>1 January 2026</strong>. The declaration is in <strong>USD</strong>, so no exchange conversion is needed for this example (the goods are invoiced in USD).</p>
+<pre><code>Step 1 FOB = USD 40,000
+Step 2 + Insurance = USD 600
+ + Freight to place of importation (Beitbridge) = USD 3,400
+ = CIF = USD 44,000
+Step 3 First Schedule valuation adjustments (none assumed)
+ =&gt; Customs Value (VDP) = USD 44,000
+Step 4 Customs duty = 44,000 x 40% = USD 17,600
+Step 5 Surtax = 44,000 x 25% = USD 11,000
+Step 6 Excise = none = USD 0
+Step 7 DPV = 44,000 + 17,600 + 11,000 + 0 = USD 72,600
+Step 8 Import VAT = 72,600 x 15.5% = USD 11,253
+Step 9 Other levies = none = USD 0
+ TOTAL PAYABLE TO ZIMRA = 17,600 + 11,000 + 0 + 11,253 = USD 39,853
+</code></pre>
+<p><strong>Teaching point.</strong> Border control exists to ensure that <strong>USD 39,853</strong> is collected <em>before</em> these goods reach the Harare market. If the truck had instead <strong>broken the chain</strong> — diverted off the defined route (<span class="leg-ref" data-act="CUST">Section 16</span>), or the goods removed from the customs area without <span class="def-ref">authority</span> (<span class="leg-ref" data-act="CUST">Sections 21, 38</span>) — that entire sum would have been at risk, and the goods would have entered the economy <strong>uncustomed</strong>.</p>
+<h4>E.2 Computation 2 — Penalty exposure when uncustomed goods are unlawfully removed</h4>
+<p><strong>Facts.</strong> Suppose the same consignment is <strong>removed from the Beitbridge customs area without an officer's written authority</strong> — a contravention of <strong><span class="leg-ref" data-act="CUST">Section 21(1)</span></strong> (and <span class="leg-ref" data-act="CUST">Section 38(2)</span>). The penalty under <strong><span class="leg-ref" data-act="CUST">Section 21(1a)</span></strong> is a fine of <strong>level twelve OR three times the duty-paid value, whichever is the greater</strong>, or imprisonment up to <strong>five years</strong>.</p>
+<pre><code>Duty-paid value (DPV) of the goods (from E.1, Step 7) = USD 72,600
+Three times DPV = 72,600 x 3 = USD 217,800
+Level-twelve fine (monetary <span class="def-ref">amount</span> per the standard scale) = [VERIFY: confirm the current
+ level-twelve fine amount under the
+ Criminal Law (Codification and Reform)
+ Act standard scale / current SI]
+Penalty applied = the GREATER of the level-twelve fine and USD 217,800
+ =&gt; USD 217,800 (three times DPV almost always governs for high-value goods)
+PLUS the goods themselves are liable to SEIZURE and FORFEITURE,
+AND the duty of USD 39,853 (E.1) remains payable.
+</code></pre>
+<p><strong>Teaching point.</strong> The penalty is deliberately calibrated to the <strong>value of what was put at risk</strong>, not to the modest administrative effort of an entry. Breaking the chain of custody on a <strong>USD 72,600</strong> consignment exposes the offender to roughly <strong>USD 217,800</strong> in fines <strong>plus forfeiture of the goods plus the original duty</strong> — a multiple of any conceivable saving from evasion. This is the quantitative expression of the principle that <strong>control precedes <span class="def-ref">assessment</span></strong>: the law makes evasion at the border economically irrational.</p>
+<h4>E.3 Why the time of importation changes the numbers</h4>
+<p>A third, smaller illustration shows why <strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> matters computationally. Suppose a new <strong>Tariff Notice</strong> raised the duty on the goods from <strong>40%</strong> to <strong>60%</strong> effective <strong>1 March 2026</strong>, and the goods <strong>crossed Beitbridge on 28 February 2026</strong> but were not entered until <strong>3 March 2026</strong>. Because <strong><span class="leg-ref" data-act="CUST">Section 37(1)(e)</span></strong> fixes the time of importation at the <strong>moment of crossing</strong>, and duty is generally charged at the rate in force at importation/entry as the law provides, the correct rate turns on the statutory rule for the relevant date.</p>
+<pre><code>If the 40% rate (in force at the 28 Feb crossing) applies:
+ Customs duty = 44,000 x 40% = USD 17,600
+If the 60% rate (in force at the 3 Mar entry) applies:
+ Customs duty = 44,000 x 60% = USD 26,400
+Difference driven solely by the timing rule = USD 8,800
+</code></pre>
+<p><strong>Teaching point.</strong> Precisely because such large sums turn on a single date, <strong><span class="leg-ref" data-act="CUST">Section 37</span></strong>'s mode-specific timing rules and <strong><span class="leg-ref" data-act="CUST">Section 39</span></strong>'s entry deadlines are not academic — they are the difference between <strong>USD 17,600</strong> and <strong>USD 26,400</strong> of duty on one truckload.</p>
+</div>
+</details><details class="lesson-details" id="f-real-world-applicability-border-control-across-taxpayer-groups">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Real-World Applicability: Border Control Across Taxpayer Groups</h2><p class="lesson-section-desc">Everyone crossing a frontier meets it; the documentary weight varies enormously.</p></div>
+</summary>
+<div class="section-content">
+<p>Border control touches every category of <span class="def-ref">person</span> who crosses a Zimbabwean frontier, but its weight and documentary intensity differ sharply by group.</p>
+<h4>F.1 Individual travellers</h4>
+<p>A returning resident or visitor arriving at <strong>Beitbridge</strong> or <strong>Robert Gabriel Mugabe International Airport</strong> is squarely within <strong><span class="leg-ref" data-act="CUST">Section 27</span></strong>: they must proceed directly to the customs post and, if called upon, <strong>unreservedly declare</strong> all <span class="def-ref">goods</span> — <strong>including <span class="def-ref">currency</span></strong> (<span class="leg-ref" data-act="CUST">Section 27(3)</span>). Their practical interface is the two traveller routes appointed under regulation 17(2) (the <strong>red and green channels</strong>; choosing the green route is a deemed declaration under the proviso to regulation 16), the <strong>Travellers' Rebate</strong> (Second Schedule; Module 20) and the <strong>Form 47/49 / Petty Collection Warrant</strong> simplified clearance (Module 21). For this group, border control is mostly about <strong>honest declaration and the currency limit</strong>: undeclared cash above the threshold, or commercial quantities passed off as personal effects (the classic <strong>"fragmentation"</strong> abuse), are the typical enforcement triggers. They face <strong><span class="leg-ref" data-act="CUST">Section 9</span></strong> personal search powers, exercised with the statutory decency safeguards.</p>
+<h4>F.2 Small cross-border traders</h4>
+<p>The omalayitsha and informal cross-border traders who move goods through Beitbridge and Plumtree operate under <strong>simplified <span class="def-ref">trade</span> regimes</strong> but are fully subject to the <strong>reporting</strong> and <strong>anti-removal</strong> rules. Their characteristic border-control risks are <strong>undervaluation</strong>, <strong>mis-description</strong>, and <strong>splitting consignments</strong> to stay under simplified-regime thresholds. IBM matters to them because coordinated controls and OSBP throughput reduce the <strong>dwell time</strong> that erodes the margins of perishable or fast-moving stock.</p>
+<h4>F.3 SMEs</h4>
+<p>A Bulawayo manufacturer importing inputs, or a Mutare retailer importing stock through <strong>Forbes</strong>, engages the <strong>full Form 21</strong> entry process with <strong>advance manifests</strong> (<span class="leg-ref" data-act="CUST">Section 26</span>), a <strong><span class="def-ref">clearing agent</span></strong>, and frequently a <strong>CBCA</strong> certificate and import permits. For SMEs the border-control stakes are <strong>cash-flow</strong> (duty and VAT payable before release under <span class="leg-ref" data-act="CUST">Section 38</span>) and <strong>compliance reputation</strong> (a clean record lowers their <strong>risk score</strong> and yields more Green lanes). They are the group most helped by <strong>pre-lodgement</strong> and <strong>deferment</strong> facilities.</p>
+<h4>F.4 Large corporates</h4>
+<p>Mining houses, large manufacturers, fuel importers and supermarket chains move high <strong>volumes</strong> and high <strong>values</strong> through Beitbridge, Plumtree, Chirundu and the airports, often as <strong>Authorised Economic Operators (AEO)</strong> — trusted traders who, having demonstrated strong internal controls, receive <strong>trade-facilitation benefits</strong> (more Green lanes, reduced intervention, priority treatment). For corporates, border control is a <strong>logistics-and-governance</strong> discipline: their bonded transit, container-depot and warehousing arrangements (<span class="leg-ref" data-act="CUST">Sections 18–20, 68</span>) make them <strong>co-guarantors of the chain of custody</strong>, and a single transit-fraud or removal-without-authority finding can jeopardise both their AEO status and their bonds. They are also the principal users of <strong>OSBP</strong> efficiencies and the principal subjects of <strong>post-clearance audit</strong>.</p>
+</div>
+</details><details class="lesson-details" id="g-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Case Law Integration</h2><p class="lesson-section-desc">Little reported authority on ports, routes and reporting mechanics specifically.</p></div>
+</summary>
+<div class="section-content">
+<p>Zimbabwean reported <span class="def-ref">authority</span> dealing squarely with border-control mechanics (ports, routes, reporting, removal of uncustomed <span class="def-ref">goods</span>) is sparse, and much of the enforcement practice is resolved administratively or in the magistrates' courts rather than in reported judgments. Where a specific on-point Zimbabwean authority cannot be confirmed from the sources, the safe and honest course is to teach the <strong>statutory principle</strong> and cite <strong>persuasive</strong> foreign authority, clearly labelled non-binding.</p>
+<ul>
+<li>
+<p><strong>Principle — the deeming presumption and the burden of proof.</strong> Under <strong><span class="leg-ref" data-act="CUST">Section 36</span></strong>, goods shown on a manifest as consigned to Zimbabwe are <strong>deemed imported</strong> unless the contrary is proved; and the Act elsewhere (the burden-of-proof provisions) places the <strong>onus on the importer/possessor</strong> to show that goods are duly customed. The practical effect — repeatedly applied at Zimbabwean border posts — is that a carrier with a <strong>manifest shortage</strong> must <strong>account for the missing goods</strong> or be treated as having imported and owing duty on them.</p>
+</li>
+<li>
+<p><strong>Persuasive (South Africa, non-binding).</strong> South African customs jurisprudence under the analogous Customs and Excise Act 91 of 1964 — for example decisions on <strong>forfeiture of goods removed from customs control</strong> and on the <strong>strict liability</strong> character of failing to enter — illuminates how courts treat breaches of the chain of custody: forfeiture attaches to the <strong>goods</strong> regardless of the innocence of a downstream purchaser, because the control is <em>in rem</em>. These decisions are <strong>persuasive only</strong> in Zimbabwe and must be checked against Zimbabwean statutory wording before reliance.</p>
+</li>
+<li>
+<p><strong>Persuasive (international principle).</strong> The <strong>WTO TFA</strong> and <strong>RKC</strong> standards on <strong>pre-arrival processing</strong>, <strong>risk management</strong> and <strong>border-agency cooperation</strong> are increasingly treated by courts and tribunals across the region as the benchmark of good administration; while not "case law", they inform how a reviewing court assesses whether ZIMRA's border procedures were <strong>reasonable and lawful</strong> in administrative-law challenges (the subject of Module 39, Judicial Review).</p>
+</li>
+</ul>
+<p>The teaching point for officers: <strong>never rely on a half-remembered case name in a report or a court</strong>. State the governing <strong>section</strong> (14, 16, 21, 36, 38), prove the facts, and let the statute do the work; cite a case only when it can be verified.</p>
+</div>
+</details><details class="lesson-details" id="h-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Common Pitfalls</h2><p class="lesson-section-desc">The failures that recur in enforcement, audit and investigations work.</p></div>
+</summary>
+<div class="section-content">
+<p>The border-control failures that recur in ZIMRA enforcement, post-clearance audit and investigations work — each tied to its provision and the correct practice:</p>
+<ol>
+<li><strong>Crossing or diverting away from an appointed port/route (<span class="leg-ref" data-act="CUST">Sections 14, 16</span>).</strong> Using an unappointed crossing, or leaving the <strong>defined route</strong> between border and custom house, is the classic smuggling pattern. <em>Correct practice:</em> enter only at appointed ports, follow the defined route, stop at customs barriers (<span class="leg-ref" data-act="CUST">Section 15</span>); seek <strong><span class="leg-ref" data-act="CUST">Section 16(2)</span></strong> permission for any genuine exception.</li>
+<li><strong>Removing uncustomed <span class="def-ref">goods</span> from a customs area/transit shed/container depot without written <span class="def-ref">authority</span> (<span class="leg-ref" data-act="CUST">Sections 18(1a)(iii), 19(1)(d), 21, 38(2)</span>).</strong> The single most serious border-control offence, carrying the <strong>level twelve / 3× DPV / five-year</strong> penalty and <strong>forfeiture</strong>. <em>Correct practice:</em> no movement of uncustomed goods until <strong>entry is made, duty paid or secured, and written release obtained</strong>.</li>
+<li><strong>Failing to report, or reporting late (<span class="leg-ref" data-act="CUST">Sections 26, 28, 29</span>).</strong> Missing the <strong>three-hour advance manifest</strong> (road), the <strong>three-hour</strong> post-landing report (air) or the <strong>24-hour</strong> ship's report. <em>Correct practice:</em> transmit advance manifests on time; report before unloading.</li>
+<li><strong>False or fraudulently amended reports (<span class="leg-ref" data-act="CUST">Sections 32, 173/174</span>).</strong> <span class="leg-ref" data-act="CUST">Section 32</span> permits correction of an <strong>innocent</strong> error only; a fraudulent report becomes a false-declaration offence. <em>Correct practice:</em> declare accurately; correct innocent slips promptly and transparently.</li>
+<li><strong>Manifest shortages unaccounted for (<span class="leg-ref" data-act="CUST">Section 36</span>).</strong> Landing fewer packages than manifested without explanation triggers the deeming presumption and a duty demand on the missing goods. <em>Correct practice:</em> reconcile manifest to landed cargo; document and report any genuine shortage immediately.</li>
+<li><strong><span class="def-ref">Currency</span> non-declaration (<span class="leg-ref" data-act="CUST">Section 27(3)</span>).</strong> Travellers treating cash as outside "goods" — it is expressly included. <em>Correct practice:</em> declare currency at or above the limit on arrival.</li>
+<li><strong>Fragmentation/splitting of consignments</strong> to abuse simplified-regime or traveller-rebate thresholds. <em>Correct practice:</em> aggregate genuinely connected consignments; apply the correct regime to the true total.</li>
+<li><strong>Unlicensed or lapsed controlled places (<span class="leg-ref" data-act="CUST">Sections 18(1b), 19(1)(e), 20(1)(d)</span>).</strong> Depositing uncustomed goods in a shed/depot/siding whose <strong>annual licence has expired on 31 December</strong> and not been renewed. <em>Correct practice:</em> verify the licence is current before deposit.</li>
+<li><strong>Treating OSBP/IBM efficiency as a relaxation of control.</strong> Faster throughput at Chirundu or a modernised Beitbridge does <strong>not</strong> dilute <span class="leg-ref" data-act="CUST">Sections 14–39</span>; the control content is unchanged. <em>Correct practice:</em> maintain full reporting, entry and anti-removal discipline regardless of facility modernisation.</li>
+<li><strong>Assuming border control ends at release.</strong> The <strong>post-clearance</strong> window (Module 29) and record-keeping obligations continue. <em>Correct practice:</em> retain records and expect audit, especially after a <strong>Blue-lane</strong> release.</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="i-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">I. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="customs-border-control"></div>
+</div>
+</details><details class="lesson-details" id="j-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">J. Key Takeaways</h2><p class="lesson-section-desc"><span class="tt-key">Control precedes</span> assessment — everything downstream depends on it.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Control precedes <span class="def-ref">assessment</span>.</strong> Border control (Parts II–III, <span class="leg-ref" data-act="CUST">Sections 5–39</span> of the Customs and Excise Act <strong>[Chapter 23:02]</strong>) is the first pillar of the customs system: nothing can be classified, valued or assessed until it has been <strong>reported, secured and brought to entry</strong>.</li>
+<li><strong>Channelling is the core mechanism.</strong> <span class="def-ref">Goods</span> may be imported or <span class="def-ref">exported</span> <strong>only</strong> at <strong>appointed ports</strong> (<span class="leg-ref" data-act="CUST">Section 14</span>), along <strong>defined routes</strong> (<span class="leg-ref" data-act="CUST">Section 14(1)(b)</span>), past <strong>customs barriers</strong> (<span class="leg-ref" data-act="CUST">Section 15</span>); entering otherwise is an offence (<span class="leg-ref" data-act="CUST">Section 16</span>).</li>
+<li><strong>The chain of custody is sacrosanct.</strong> <strong>Uncustomed goods may not be removed</strong> except to a State warehouse or a licensed transit shed/customs area, container depot or private siding (<span class="leg-ref" data-act="CUST">Sections 17–21</span>); breach carries a <strong>level twelve / three-times-DPV / five-year</strong> penalty and <strong>forfeiture</strong> (<span class="leg-ref" data-act="CUST">Section 21(1a)</span>).</li>
+<li><strong>Reporting is mode-specific and time-bound.</strong> Road advance manifest <strong>3 hours</strong> before arrival (<span class="leg-ref" data-act="CUST">Section 26</span>), aircraft report within <strong>3 hours</strong> of landing (<span class="leg-ref" data-act="CUST">Section 28</span>), ship within <strong>24 hours</strong> (<span class="leg-ref" data-act="CUST">Section 29</span>), trains (<span class="leg-ref" data-act="CUST">Section 24</span>), post (<span class="leg-ref" data-act="CUST">Section 25</span>); and <strong>every <span class="def-ref">person</span></strong> must declare all goods <strong>including <span class="def-ref">currency</span></strong> (<span class="leg-ref" data-act="CUST">Section 27</span>).</li>
+<li><strong>Deeming and timing make the system work.</strong> Goods consigned to Zimbabwe are <strong>deemed imported</strong> (<span class="leg-ref" data-act="CUST">Section 36</span>) at a <strong>fixed time of importation</strong> (<span class="leg-ref" data-act="CUST">Section 37</span>), which sets the rate, exchange rate and entry clock; and <strong>no goods may be imported without entry and payment</strong> of duty — including <strong>import VAT</strong> (<span class="leg-ref" data-act="CUST">Section 38</span>, read with the <strong>VAT Act [Chapter 23:12]</strong>).</li>
+<li><strong>IBM and OSBP modernise delivery, not control.</strong> Coordinated border management (<strong>TFA Art 8</strong>) and one-stop posts (<strong>Chirundu</strong>, modernised <strong>Beitbridge</strong>) cut dwell time and cost while <span class="leg-ref" data-act="CUST">Sections 14–39</span> remain fully in force — advancing Zimbabwe's <strong>trade-facilitation</strong> and <strong>regional-integration</strong> commitments without surrendering revenue protection.</li>
+<li><strong>Big-picture insight.</strong> Effective border control is simultaneously a <strong>revenue</strong> instrument (securing duty before goods circulate), a <strong>security and public-health</strong> instrument (the interception point for prohibited, restricted and strategic goods), and a <strong>trade-facilitation</strong> instrument (the place where Zimbabwe honours its WTO and regional commitments) — which is why the modern border is governed as much by risk management and inter-agency cooperation as by the classic powers of boarding and search.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">Reporting obligations by mode of transport, and who carries each.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — Border-control reporting obligations by mode</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Mode</th>
+<th style="text-align: left;"><span class="def-ref">Person</span> responsible</th>
+<th style="text-align: left;">Core duty</th>
+<th style="text-align: left;">Time limit</th>
+<th style="text-align: left;">Governing section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Road (omnibus/<span class="def-ref">goods</span> vehicle for profit)</td>
+<td style="text-align: left;">Person in charge of the vehicle</td>
+<td style="text-align: left;">Transmit advance manifests; report fully on arrival before unloading</td>
+<td style="text-align: left;">Advance manifest <strong>≥ 3 hours before arrival</strong></td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 26</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Air</td>
+<td style="text-align: left;">Pilot</td>
+<td style="text-align: left;">First land at appointed customs aerodrome; report; provide manifests, sealable-goods and passenger lists</td>
+<td style="text-align: left;">Report <strong>within 3 hours</strong> of landing, before unloading</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 28</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Sea / dry port</td>
+<td style="text-align: left;">Master of the ship</td>
+<td style="text-align: left;">Written report + declaration of truth; produce manifest, log books, stowage plans</td>
+<td style="text-align: left;"><strong>Within 24 hours</strong> of arrival, before discharge</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 29</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Rail</td>
+<td style="text-align: left;">"Responsible person" (stationmaster / person in charge / shipping-line rep)</td>
+<td style="text-align: left;">Submit train manifest + supporting invoices/waybills</td>
+<td style="text-align: left;">On arrival of the train</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 24</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Post</td>
+<td style="text-align: left;">Postmaster-General</td>
+<td style="text-align: left;">Report all postal articles by manifest; produce for examination</td>
+<td style="text-align: left;">On arrival</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 25</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Any person</td>
+<td style="text-align: left;">The traveller / pedestrian / occupant</td>
+<td style="text-align: left;">Proceed directly; unreservedly declare all goods incl. <span class="def-ref">currency</span></td>
+<td style="text-align: left;">On arrival</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 27</span></strong> (<span class="leg-ref" data-act="CUST">Section 27(3)</span>: currency)</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Controlled places for uncustomed goods (<span class="leg-ref" data-act="CUST">Sections 17–21, 232</span>)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Controlled place</th>
+<th style="text-align: left;">What it is</th>
+<th style="text-align: left;">Key conditions</th>
+<th style="text-align: left;">Section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Landing / loading / examination place</td>
+<td style="text-align: left;">Appointed spot at a port for handling goods/baggage</td>
+<td style="text-align: left;">Handling elsewhere without permission is an offence</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 17</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Transit shed / customs area</td>
+<td style="text-align: left;">Licensed bonded shed/yard for uncustomed goods before entry</td>
+<td style="text-align: left;">Bond + surety; records; <strong>no removal until entry made</strong>; annual licence</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 18</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Container depot</td>
+<td style="text-align: left;">Inland place to store, unpack and examine containers</td>
+<td style="text-align: left;">Bond + surety; records; no removal until entry; annual licence</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 19</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Private railway siding</td>
+<td style="text-align: left;">Licensed siding for the licensee's own uncustomed rail goods</td>
+<td style="text-align: left;">Bond; own use only; no disposal until entry</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 20</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">State warehouse</td>
+<td style="text-align: left;">The State's secure store for unentered/detained/seized goods</td>
+<td style="text-align: left;">Appointed by <span class="def-ref">Commissioner</span>; auction after 60 days unentered (<span class="leg-ref" data-act="CUST">Section 39</span>)</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Sections 232, 21, 39</span></strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Table 3 — Risk-targeting lanes at entry processing</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Lane</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Officer action</th>
+<th style="text-align: left;">Statutory powers engaged</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Green</strong></td>
+<td style="text-align: left;">Low risk</td>
+<td style="text-align: left;">Automatic release, no intervention</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Yellow</strong></td>
+<td style="text-align: left;">Documentary risk</td>
+<td style="text-align: left;">Check <span class="def-ref">invoice</span>, origin, permits, valuation</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 9</span> (records)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Red</strong></td>
+<td style="text-align: left;">Physical risk</td>
+<td style="text-align: left;">Examine goods; scanner/weighbridge</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Sections 7, 8, 9, 17</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Blue</strong></td>
+<td style="text-align: left;">Released, audit later</td>
+<td style="text-align: left;">Release now; schedule post-clearance audit</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 223</span> (Module 29)</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram 1 — Border control and entry-processing flow (road import at Beitbridge)</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Goods approach Beitbridge] --&gt; B[Advance manifest transmitted 3 hours before arrival - <span class="leg-ref" data-act="CUST">Section 26</span>]
+ B --&gt; C[Cross at appointed port - time of importation - <span class="leg-ref" data-act="CUST">Sections 14</span> 16 37]
+ C --&gt; D[Follow defined route to customs area - <span class="leg-ref" data-act="CUST">Section 14</span> 1 b]
+ D --&gt; E[Stop on signal - report before unloading - <span class="leg-ref" data-act="CUST">Sections 23</span> 26]
+ E --&gt; F[Persons declare goods and currency - <span class="leg-ref" data-act="CUST">Section 27</span>]
+ F --&gt; G[Goods held in controlled place - no removal - <span class="leg-ref" data-act="CUST">Sections 17 to 21</span>]
+ G --&gt; H[Lodge Bill of Entry Form 21 with CPC in ASYCUDA - <span class="leg-ref" data-act="CUST">Section 38</span>]
+ H --&gt; I{Risk targeting lane}
+ I --&gt;|Green| J[Release - no intervention]
+ I --&gt;|Yellow| K[Document check - <span class="leg-ref" data-act="CUST">Section 9</span>]
+ I --&gt;|Red| L[Physical examination - <span class="leg-ref" data-act="CUST">Sections 7</span> 8 9]
+ K --&gt; M[Assess duty surtax excise import VAT - cascade]
+ L --&gt; M
+ J --&gt; M
+ M --&gt; N[Pay or secure duty - <span class="leg-ref" data-act="CUST">Section 38</span>]
+ N --&gt; O[Release order - exit through appointed exit - <span class="leg-ref" data-act="CUST">Section 22</span>]
+ O --&gt; P[Post-clearance obligations and audit window - <span class="leg-ref" data-act="CUST">Section 223</span>]
+</pre>
+<h3>Diagram 2 — Lawful vs unlawful breaking of the chain of custody</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Uncustomed goods under customs control] --&gt; B{How are they removed}
+ B --&gt;|Entry made - duty paid or secured - written release| C[LAWFUL - goods customed and released]
+ B --&gt;|Removed without <span class="def-ref">authority</span>| D[UNLAWFUL - breach of <span class="leg-ref" data-act="CUST">Sections 21 and 38</span>]
+ D --&gt; E[Goods liable to seizure and forfeiture]
+ D --&gt; F[Penalty - level twelve or 3 times DPV - or 5 years - <span class="leg-ref" data-act="CUST">Section 21</span> 1a]
+ D --&gt; G[Duty still payable]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The interpretation and control provisions.</p></div>
+</summary>
+<div class="section-content">
+<h3>Statutes and sections — Customs and Excise Act [Chapter 23:02]</h3>
+<ul>
+<li><strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> — interpretation: "import", "importer", "port", "customs aerodrome", "customs area", "officer", "proper officer", "master", "pilot", "entry", "State warehouse".</li>
+<li><strong><span class="leg-ref" data-act="CUST">Sections 5–6</span></strong> — stationing of officers on ships/trains; free travel on duty.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 7</span></strong> — powers of officers to board, search, seal, detain ships, aircraft and vehicles.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 8</span></strong> — sealing of sealable <span class="def-ref">goods</span> on ships, aircraft or vehicles.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 9</span></strong> — general powers: stop and search persons (with decency safeguards); enter premises; seize/require records.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 14</span></strong> — ports of entry and routes; customs aerodromes; warehousing ports; custom houses and posts (the appointment power).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 15</span></strong> — establishment of customs barriers; offence to fail to stop.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 16</span></strong> — prohibition of import/export except through appointed ports or defined routes; special-circumstances permission (<span class="leg-ref" data-act="CUST">Section 16(2)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 17</span></strong> — appointment of landing, loading and examination places.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 18</span></strong> — transit sheds and customs areas; bond, records, no-removal-until-entry; annual licence.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 19</span></strong> — container depots; bond, records, no removal until entry.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 20</span></strong> — private railway sidings; bond; own use; no disposal until entry.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 21</span></strong> — uncustomed goods not to be removed; penalty (level 12 / 3× duty-paid value / 5 years).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Sections 22–23</span></strong> — entrances/exits to customs areas; stop, search, detain vehicles and persons.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 24</span></strong> — submission of train manifests (responsible <span class="def-ref">person</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 25</span></strong> — Postmaster-General to report postal articles.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 26</span></strong> — person in charge of vehicle to report; advance manifest ≥ 3 hours; "omnibus"/"goods vehicle"/"customs port" definitions.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 27</span></strong> — persons to report goods in their possession; <span class="leg-ref" data-act="CUST">Section 27(3)</span> "goods" includes <span class="def-ref">currency</span>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 28</span></strong> — report of aircraft; first landing; report within 3 hours; manifests/lists.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 29</span></strong> — report of arrival of ships; within 24 hours before discharge.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Sections 30–35</span></strong> — dispensation; pipeline reporting; amendment of report; cargo on board; liability for duty; appointment of <span class="def-ref">agent</span>.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 36</span></strong> — goods deemed to have been imported.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 37</span></strong> — time of importation (mode-specific).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> — no importation without entry and payment/securing of duty; "duty" includes import VAT (<span class="leg-ref" data-act="CUST">Section 38(4)</span>).</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 39</span></strong> — entry to be made; 10-day removal window; State warehouse; auction after 60 days.</li>
+<li><strong><span class="leg-ref" data-act="CUST">Section 232</span></strong> — State warehouse (appointment).</li>
+</ul>
+<h3>Cross-reference — VAT Act [Chapter 23:12]</h3>
+<ul>
+<li><strong><span class="leg-ref" data-act="VAT">Section 6(1)(b)</span></strong> read with <strong><span class="leg-ref" data-act="VAT">Section 12A</span></strong> — VAT on importation; the import VAT collected at entry. Current standard rate <strong>15.5%</strong> from <strong>1 January 2026</strong>.</li>
+</ul>
+<h3>Regulations and Statutory Instruments</h3>
+<ul>
+<li><strong>Customs and Excise (General) Regulations</strong> — procedural detail for entry, reporting and controlled places.</li>
+<li><strong>Ministerial orders under <span class="leg-ref" data-act="CUST">Section 14</span></strong> appointing ports, routes and customs aerodromes (statutory instruments).</li>
+<li><strong>SI 124 of 2020</strong> — Consignment-Based Conformity <span class="def-ref">Assessment</span> (CBCA), the standards control coordinated with customs at the border.</li>
+</ul>
+<h3>Tariff Notice</h3>
+<ul>
+<li><strong>SI 203 of 2022</strong> — Customs and Excise Tariff Notice / Tariff Handbook — source for the duty and surtax rates applied in worked computations (illustrative rates flagged for confirmation against the specific tariff line and any later amendment).</li>
+</ul>
+<h3>International instruments</h3>
+<ul>
+<li><strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong> — in force 22 February 2017; <strong>Art 7</strong> (release/clearance, risk management, PCA, authorised operators), <strong>Art 8</strong> (border agency cooperation — the IBM seed), <strong>Art 10</strong> (formalities, single window).</li>
+<li><strong>Revised Kyoto Convention (RKC)</strong> — WCO standards on arrival, temporary storage and clearance (General Annex).</li>
+<li><strong>WCO Framework / SAFE</strong> — risk management and AEO underpinnings (Module 28).</li>
+<li><strong>SADC Protocol on Trade</strong>, <strong>COMESA</strong>, <strong>AfCFTA</strong> — regional frameworks within which OSBPs operate (Module 5).</li>
+<li><strong>One-Stop Border Post instruments</strong> — Chirundu (Zimbabwe–Zambia, 2009) and Beitbridge modernisation.</li>
+</ul>
+<h3>Case law</h3>
+<ul>
+<li>Zimbabwean <span class="def-ref">authority</span> on border-control mechanics is sparse; the area is governed primarily by <strong>statute (<span class="leg-ref" data-act="CUST">Sections 14, 16, 21, 36, 38</span>)</strong>. Persuasive South African authority on forfeiture of goods removed from customs control and on the strict character of failure to enter is <strong>non-binding</strong>.</li>
+</ul>
+<h3>ZIMRA guidance</h3>
+<ul>
+<li>ZIMRA Customs procedures, advance-manifest requirements, traveller red/green channels, currency-declaration limits, and ASYCUDA World risk-lane configuration (Green/Yellow/Red/Blue).</li>
+<li>ZIMRA <strong>Rates of Exchange for Customs Purposes</strong> (issued fortnightly) — used where invoices are in a currency other than USD; the worked examples in this lesson are USD-invoiced and therefore require no conversion.</li>
+</ul>
+</div>
+</details></div>
+<p style="margin-top:30px;color:#6b7670;font-size:13px;font-style:italic;">Educational content only — not legal or tax advice. For your specific facts, consult a registered Zimbabwean tax practitioner.</p>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item active" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div></section>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body></html>

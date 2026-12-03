@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+<title>TaxTami Tax Quest</title>
+<style>
+:root{--g1:#1a5038;--g2:#2c724f;--ink:#10231a;--paper:#f3f7f4;--gold:#f4b740;--bad:#d65745;--good:#2c9e5e;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html,body{margin:0;height:100%;background:#0e1a14;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);overflow:hidden;}
+#wrap{position:fixed;inset:0;display:flex;flex-direction:column;}
+#hud{display:flex;gap:8px;align-items:center;padding:8px 12px;background:var(--g1);color:#fff;font-weight:600;font-size:14px;flex-wrap:wrap;}
+#hud .pill{background:rgba(255,255,255,.14);padding:4px 10px;border-radius:999px;}
+#hud .title{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:8px;}
+#hud .logo{width:22px;height:22px;border-radius:6px;background:var(--gold);color:var(--g1);display:grid;place-items:center;font-weight:900;font-size:13px;}
+#stage{position:relative;flex:1;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#163a28,#0e1a14);}
+canvas{border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.45);touch-action:none;max-width:100%;max-height:100%;image-rendering:pixelated;image-rendering:crisp-edges;}
+#prompt{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:var(--g1);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;transition:.15s;pointer-events:none;}
+#prompt.show{opacity:1;}
+#dpad{position:absolute;bottom:16px;left:16px;display:none;gap:6px;grid-template-columns:repeat(3,46px);grid-template-rows:repeat(3,46px);opacity:.92;}
+#dpad button{border:none;background:rgba(26,80,56,.85);color:#fff;font-size:20px;border-radius:10px;font-weight:800;}
+#dpad .u{grid-area:1/2}#dpad .l{grid-area:2/1}#dpad .r{grid-area:2/3}#dpad .d{grid-area:3/2}
+#talkBtn{position:absolute;bottom:26px;right:16px;display:none;width:84px;height:84px;border-radius:50%;border:none;background:var(--gold);color:var(--g1);font-weight:900;font-size:15px;box-shadow:0 8px 22px rgba(0,0,0,.4);}
+#overlay{position:fixed;inset:0;background:rgba(8,16,12,.66);display:none;align-items:flex-end;justify-content:center;z-index:20;}
+#overlay.show{display:flex;}
+#card{background:var(--paper);width:100%;max-width:620px;border-radius:18px 18px 0 0;padding:18px 18px 22px;max-height:92vh;overflow:auto;animation:rise .18s ease-out;}
+@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(0)}}
+.npcrow{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
+.avatar{width:52px;height:52px;border-radius:12px;background:#cfe6d8;display:grid;place-items:center;image-rendering:pixelated;}
+.avatar canvas{box-shadow:none;border-radius:8px;}
+.npcname{font-weight:800;color:var(--g1);}
+.npctopic{font-size:12px;color:#5a6b62;font-weight:600;text-transform:uppercase;letter-spacing:.4px;}
+.story{background:#fff;border-left:4px solid var(--g2);padding:10px 12px;border-radius:8px;margin:8px 0;font-style:italic;color:#27392f;}
+.stem{font-weight:700;font-size:16px;margin:10px 0;}
+.opts{display:flex;flex-direction:column;gap:8px;}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:2px solid #d7e3db;background:#fff;border-radius:12px;padding:11px 12px;font-size:15px;cursor:pointer;}
+.opt:hover{border-color:var(--g2);}.opt .k{font-weight:900;color:var(--g2);}
+.opt.correct{border-color:var(--good);background:#e7f6ec;}.opt.wrong{border-color:var(--bad);background:#fbe9e6;}.opt.dim{opacity:.55;}
+.expl{margin-top:12px;background:#eef5f0;border-radius:10px;padding:12px;font-size:14px;display:none;}
+.expl.show{display:block;}.expl .verdict{font-weight:800;margin-bottom:4px;}.expl .src{margin-top:8px;font-size:12px;color:#5a6b62;}
+.btnrow{display:flex;gap:10px;margin-top:14px;}.btn{flex:1;border:none;border-radius:12px;padding:12px;font-weight:800;font-size:15px;cursor:pointer;}
+.btn.go{background:var(--g1);color:#fff;}
+#toast{position:fixed;top:54px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--g1);font-weight:800;padding:8px 16px;border-radius:999px;opacity:0;transition:.25s;z-index:30;}
+#toast.show{opacity:1;}
+#win{position:fixed;inset:0;background:rgba(8,16,12,.85);display:none;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;z-index:40;padding:24px;}
+#win.show{display:flex;}#win h1{color:var(--gold);margin:0 0 6px;font-size:30px;}
+.hintbar{font-size:12px;color:#bcd;opacity:.8;text-align:center;padding:4px;}
+</style></head>
+<body>
+<div id="wrap">
+ <div id="hud"><span class="title"><span class="logo">T</span> Tax Quest</span>
+  <span class="pill">🪙 <span id="coins">0</span></span><span class="pill">🎯 <span id="acc">100%</span></span>
+  <span class="pill">🔥 <span id="streak">0</span></span><span class="pill">🏘️ <span id="cleared">0</span>/<span id="total">0</span></span></div>
+ <div id="stage">
+  <canvas id="game" width="768" height="528"></canvas>
+  <div id="prompt"></div>
+  <div id="dpad"><button class="u" data-dir="up">▲</button><button class="l" data-dir="left">◀</button><button class="r" data-dir="right">▶</button><button class="d" data-dir="down">▼</button></div>
+  <button id="talkBtn">TALK</button>
+ </div>
+ <div class="hintbar">Move: arrow keys / WASD (or pad). Talk: E / TALK.</div>
+</div>
+<div id="overlay"><div id="card">
+ <div class="npcrow"><div class="avatar" id="dAv"></div><div><div class="npcname" id="dName"></div><div class="npctopic" id="dTopic"></div></div></div>
+ <div class="story" id="dStory"></div><div class="stem" id="dStem"></div><div class="opts" id="dOpts"></div>
+ <div class="expl" id="dExpl"><div class="verdict" id="dVerdict"></div><div id="dExplText"></div><div class="src" id="dSrc"></div></div>
+ <div class="btnrow" id="dBtns"></div>
+</div></div>
+<div id="toast"></div>
+<div id="win"><h1>District cleared! 🎉</h1><p id="winStats"></p><p style="font-size:14px;opacity:.85">More districts (Customs port, Mine, CGT estate, TaRMS desk) coming next.</p><button class="btn go" style="max-width:240px" onclick="location.reload()">Play again</button></div>
+<script>
+const ASSETS = {"grass": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUklEQVR4nGOsOdLzn4ECwESJZrINePPuDcObd28YGBgYGFjIMUBESAS7C5BNJhaguADZZGLBwATiwBmALZBJikZsgUw7LxCbJnB6gdg0MfDRCABYDhoLTpRSTgAAAABJRU5ErkJggg==", "grass2": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAWUlEQVR4nGMs2df6n4ECwESJZvoY8O7dW4Z3797ilGchZICQkDBlLiAEsBpAyNnIAKsXCDmboAtIAXADSHE2MoB7gRRnY3UBuYBkA9C9SjAhoQN0rw58ZgIAQU0aAm8x6zoAAAAASUVORK5CYII=", "path": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAATElEQVR4nGO8dmTafwYKABMlmqlrwId37ygzQEBIiDIDiAXoLiXZAHSX0jYWiAlYvAYQE7CDKCHBAKkJCsMAXP7GZTDRXsBlMMVhAADfOBJPx+sl6AAAAABJRU5ErkJggg==", "water": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAQElEQVR4nGOMWnDiPwMFgIkSzcPEABYGBgYGG105nAqOXH5E2ABCivCBgQ+DgTeAhZACQjFE0ABCMTTwYUCxAQASwQ3b+ZbTdgAAAABJRU5ErkJggg==", "tree": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAYCAYAAADzoH0MAAAAr0lEQVR4nGNkwANsesL+w9hHSlYxYlODVRBZIzpAN4iJFM3Y5DEMIBWgGEDIdmzq4AboVXgQpRldPU4vqKgoEGUQI7JpfCJ8RLvg05tPDHhdQCxAMQBmKjaA7CVkdUS74M6dB4RdQMgV2ORZ8ClCDlRcBsPTNanpgIGBgeFSxw5G6sXCpY4dWHMmPttRDCDFEGR1ODVgCxNsFuC1Mc/PCG7IpE3nsKqlblIemgZQDADERUIq8ctazwAAAABJRU5ErkJggg==", "bush": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAZklEQVR4nGNgGAWMxCiy6gn7j8w/VrIKrg/DAKMGPxTFHDwcWA2FGcJEjmZkV8ENQNdMLGDEpRmf7ciAibCSIWvAjy8/CGo+VrKKkYmBgYHhXMMmohIUXhdgMwSfK7AmJGINQU7KAPtsJMTCCLJkAAAAAElFTkSuQmCC", "lamp": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAcCAYAAABoMT8aAAAAaElEQVR4nGNgoBAw4pP8st3hP4zN43kAq1qsgsga0QG6QSz4XMCtGQZnf72+CqsaJly2I2tG5qO7DsMAUgH1DYAFErqfYXySAhFXwCEDitMBXhd4dLMRdMEgjIVRA0YNGDVggAygGAAAERggh1eV/RMAAAAASUVORK5CYII=", "flower": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcklEQVR4nGNgGAW0Ac+i8v4/i8r7T4xaJmyasbEZGBgYPpxw+//hhBuKGIYBuACyRmQ2hgFSyyYxYmOTBWx6Av5fqjjx/1LFif8wm9G9gNcGmEYY0OuwwFBPdBjgAngNyBLpwGs7US7IEunAqZkoA2gOAMrqL3twtxDMAAAAAElFTkSuQmCC", "b_phone": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAsCAYAAAAjFjtnAAABNUlEQVR4nGNgGAUDCxiRORoV0/4PlENIATc6suDuZkGXlJOTo69rSASPHj1C4TPBGBoV0/4PdsczMEACGDmlMOFTPBTA8PDAUEk+2MCQjAHkfDAkPYAMhrwHGIdy+n/06BGkIisXvcjgFFIVPdAOIgXsW9O2NPuRIAMTcrU81MCNjizGIZ8HhrwH4I25h+dXLr179y6GAmVlZbo6CBvA5i4YwGiN/jWtgrOZT7fRxkVkAFzuGvJJaMh7ACMJDaZkgwxwuQvFA4Mhw2ID2NwFy9hDPgmNemCgwagHBhqMemCgwagHBhqMemCgwZD3AEZrlBoAXw+K2g1GmniAgYGBYfHE+RhisfmJVLdnyCehUQ8QAyYsqKGZ2XTxQEFCC83MHk1CAw2GvAfg9QC+yoccgKvMp7Y9ALvSRShPn8b5AAAAAElFTkSuQmCC", "b_market": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAsCAYAAAAjFjtnAAABMklEQVR4nO2XIRKCQBSGH4zNE1goFC5ixiJBi5ngeACj1RnHQLZAwCLB5DEsFMoWT2DGwMAs7sIIAzyes1/ahZ3d/4d/2QeAAheN74QrK8US0gQniAvdk++bhmEMq6YhjLFSX88b4cpKxy4eIHvAfFL0usEU+A8DVOIjg+Qb4PcBSQM85A1olPPPGMsOstfMhMXWW2MLasLt7PrAGOj8sUwNJ4g18nuAvIGimHvej36SJMIA0zQHFSRDpitHqEantle035Hbj6IWVOkiHyHyBoQIjSk2PFW6SgbGsGFlyHTlG5t8hJQBbJQBbJQBbJQBbJQBbMgbEKrRLqj7g+q6YOzFAABAdH0I1+zlvPN1yEdIGfiF02Xf29yDGNhtDr3NrSKEDXkDxTlQd/i0oeqb3/U6H27HRiaTFFNyAAAAAElFTkSuQmCC", "b_employer": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAsCAYAAADVX77/AAABU0lEQVR4nO2aP2oCQRTGv1lscwPZZmsb75BOQRJstPEGCaRIExDBJkUgFxDSrJ0i6CVshGBhtc3gDXIAU8guo7PaOZ/se79q/8F+77fzhp1lAUU2xt2pd5oHVpCQ7Bebou7a+ck4jsOmCYy19mQ/yjfqneah6sUDxwfsjvTo2sUSUAGAnOFfhsgR4M4DIgW4iBdgJPe/tfb4IvT22MVTq9dnBwrJfDVNXyZfiNzXQmnsFxsjfg4QL6BYDP3u1mmWZd4FSZIEDXQLyurK8VaDD41esf23nd4mEYFLdYlvAfECvBao0rB3uVTXiYAqTHhllNWVT4ziW0AFsAOwUQHsAGxUADsAGxXADsBGBbADsBEvwFsNhuDaF5rQCzKKAABYfg69Y+33UfAc4ltABbADAMD3zwft3nch4HUwpt37LgQwUQHsAGwMAMyWqYgfJM95bvfNP8mnQzUUwo5tAAAAAElFTkSuQmCC", "b_bank": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA8CAYAAAAgwDn8AAABUElEQVR4nO2av26CUBTGzyV9jrvwACY+RLvZWV3aRPcuTZc6NHExLu46uEjndmuXvoFJh44s50XoYCBX79WIAT6OOb+Jf4HvB98NBCBSsBh3xnYHGSpIGXibFLlvDldaa5tNUxJm3puP8gnbHWRtD0+0O8FuU6JTG0vgOgSk1CeEyCvgjgORAi7iBYzk/jPz7kY2eYzptjcaogOV4ftztRm/MUXubVkavE2M+DEgXqB4mEv/fjZpmnobxHHcaKAQoVw53tOo6YyK6ex3VU+iCziWS3yFxAt4FWpTbVyO5doTaMOADRHKlQ9s8RVSATQqgEYF0KgAGhVAowJoVACNCqBRATQqgEYF0KgAGhVAI17AeztdBae+qFT9ArkWASKi9/nMW9Z/fqn8OOIrpALnsFi/1rbvRgSeHqa17VsrhEa8gCEi+vpYivjh9ZC7+7H5B18fQ5xV5ltXAAAAAElFTkSuQmCC", "b_zimra": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA8CAYAAAAgwDn8AAABTklEQVR4nO2aPXKCUBSF72Pcgg2FDUV696BZgRahsU3n2OlolUwamyzBBgtZgWYFaegtaChoXIQWKvPwPR3JAIebuV/F38D54LyBAYgELCo313WPoBzFiNIsd+t2ndvp1BumIGmS5OadbKrrHpsenuhygrWmOI825sA/EWBSHxssr4A+DlgK6LAXUJz7nybJ+Ua2fJ/QW3/gowMVYb0LA386Jke/LbMjShX7McBeIHuY+42jII5jYwPP82oNZMOW64rxNNp+GWTTh31YTaI/cC8X+wqxFzAq1KTa6NzLlRNowoC1Yct1HdjsKyQCaEQAjQigEQE0IoBGBNCIABoRQCMCaEQAjQigEQE0IoCGvYDxdroMHn1RKfsFciUCREQ/HzNjWW/xVfpx2FdIBJ7hezWvbN+1CIxHn5XtWyqEhr2AIiIKthseP7ze4L8O1QkimT9cD9jTIgAAAABJRU5ErkJggg==", "b_hr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAsCAYAAADVX77/AAABSUlEQVR4nO2aPW7CQBCF35o0XMKND0EBVShpqG1FooWKA0SKIuUAVNBGiuyaC5AKCg7hgr0HggLZWlhDxz7kma/yn+Q3n3dWXsuAIhvj7iwH4xMrSEhm23Vd99vtyTiOw6YJjLX2aj+qNpaD8antxQOXB+yO9OjRxRJQAYCc4d+EyBHgzgMiBbiIF2Ak97+19vIi1B318J6mGTtQSP6LIsfKInJfC6Ux266N+DlAvIB6MXTY7/OyLL0LkiQJGugZNNVV4a0Gj/203u7siuckInCvLvEtIF6A1wJtGvYu9+q6EtCGCa+JprqqiVF8C6gAdgA2KoAdgI0KYAdgowLYAdioAHYANuIFeKvBEDz6QhN6QUYRAAB/qy/v2Mf0O3gO8S2gAtgBAGDx+0m790sImE9+aPd+CQFMVAA7ABsDAJs8F/GD5C3DLDNnMxVCJTQ6ivIAAAAASUVORK5CYII=", "c_player": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABQUlEQVR4nO2ZIQ7CQBBFF4KsQiE4QA9AUCsIDs8B0D0CB+AAiJ4CjyOISg6AJoSgUAQLCsJuZ9uZtjAV/yt2s3/nZXYLP9QYZXWoSRsPn9R8djyT6+v4u5wNfyl1ALKl111KtnAwTVhHIPEHOzBerMnPXHH97e3Av+QQ3bcTktxXNNuTnajiV+8AAADgAIRuN3dNFX+PWhDb0edxOmYHZ8wpIPG36wgCsjVrFPr9I7DGGNO/XZxJb/zeMAsVk/hDl6aImirctP9/QiZUB8h9EX1rky6d8WCaiDbn+IMdOD0iUbGqfrIDPrlUEr/6Hcg9FmW5ruwXT+pX7wAAAKAOgEyITIhMiEyoDsBKRPNkJdpU4md14Jf5EP8TIhMCAADqAMiEyITIhMiEAFAHQCbEu2MAAADvjtt1BAEhE/pqNBO+ANRT63//82A2AAAAAElFTkSuQmCC", "c_rudo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABPUlEQVR4nO2ZvQ3CMBCFCUIMgFJQRNQIMUHECJmAmoo6RUZIwQipmYARIiZAiIoCUVAwA1CBZHNO7vJ3Kd6rsOXn+3SOxVMyGCjLoyZnU/9Nzd8eT3J9Hf+Qs2GbUgcgW3o/7MgWBlHMOgKJ39mBcJuRv7ni+vvbga5kEJ3XCUlua7FPyU5U8at3AAAAMABcTzd3TRU/aZgvV7/rdDnlnj0uKyLx9+sIHFrVrFHoH1GLJ6+rMWmNvxvmrmISv+s8i6ipwk37uxMyoTqAfQsMHbPEGAdRLNqc43d3YOyLilX1kx2wyaWS+NWfgb9rUZbryv7xpH71DgAAAOoAyITIhMiEyITqAKxEFG5S0aYSP68DLeZDvCdEJgQAANQBkAmRCZEJkQkBoA6ATIhvxwAAAL4d9+sIHEImtNVoJvwA/Snyg9EJOW8AAAAASUVORK5CYII=", "c_tendai": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABOklEQVR4nO2ZLQ7CQBCFKUEhGgSKE6Aq0FUIFIeorkKi0JWoao6ARqCqESgOgSANAgcKkl1m25n+TcV7it3s2/ky2w0v7WCgLI+anE78NzV/f+Tk+jr+IWfDNqUOQLb0etiSLQyihHUEEr+zA+vdkfzNFdff3w50JYMoTGlyW1lMd6KKX70DAACAAeB6urlrqvhJw2ox/12n0+Xm2eOyIhJ/v47AobBmjUL/iFr8fOXGpDX+bpi5ikn8rvMsoqYKN+3vTsiE6gD2LTB03sfGOIgS0eYcv7MDY38mKlbVT3bAJpdK4ld/Bv6uRVmuK/vHk/rVOwAAAKgDIBMiEyITIhOqA7AS0XKTijaV+FkdaDMf4j0hMiEAAKAOgEyITIhMiEwIAHUAZEJ8OwYAAPDtuF9H4BAyoa1GM+EHyRIFtsDl55UAAAAASUVORK5CYII=", "c_banda": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABNklEQVR4nO2ZLQ7CQBCF2waNQDWEoKuQVdWcgVT1HByAcAwU4QzoKiSqmhCC4A6gINlltjvTv6l4T7GbfTtfZrvhpQ0CZYXU5HIxf1Pzt/uDXN/GH3E27FPqAGRLn+WBbGGcFawjkPidHUjzPfmbK65/vB0YSgbROqfJbZ2PdCea+NU7AAAAGACup5u7pomfNCTJ6nedquoa2mNfEYl/XEfgUNayRq1/Qi2eRS9j0hp/NyxdxSR+13nWUVOFu/YPJ2RCdQD7Fhi6nHbGOM4K0eYcv7sD0VRUrKmf7IBNLpXEr/4M/F0LX67z/eNJ/eodAAAA1AGQCZEJkQmRCdUBWIko3WxFm0r8vA70mA/xnhCZEAAAUAdAJkQmRCZEJgSAOgAyIb4dAwAA+HY8riNwCJnQVqeZ8AOyIuZDwSQd7wAAAABJRU5ErkJggg==", "c_farai": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABQElEQVR4nO2ZLQ7CQBCFKSEIgiKEcISqKiQCxREqOAIKgUBVoJAojlDBKRBIVBUnIAjCCUhAQbLLbDvTv6l4T7GbfTtfZrvhpW21lOVRk+Ph4E3N3x9Pcn0Rf5uzYZVSByBbej1uyRb6YcQ6Aonf2YH5OiZ/c8X1N7cDdckg2iyOJLmtXRySncjjV+8AAABgALiebu6aPH7SEAST33VKkotnj7OKSPzNOgKHpgVrpPo71OL+62ZMWuPvhmdXMYnfdZ5p1FThsv31CZlQHcC+BYZOh5Ux9sNItDnH7+xAtzcSFcvrJztgk0sl8as/A3/XIivXZf3jSf3qHQAAANQBkAmRCZEJkQnVAViJaLbcizaV+FkdqDIf4j0hMiEAAKAOgEyITIhMiEwIAHUAZEJ8OwYAAPDtuFlH4BAyoa1SM+EHpX/0g6iAkdgAAAAASUVORK5CYII=", "c_moyo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABPElEQVR4nO2ZPQ6CQBCFgVhQW1ARCivOYKg5haUVJ7CwtLC28ASegtp4BioLYmVh4QW0koRlVmb4G4r3Knezb+fLLBtfwHGU5VKTYbD8UPOP54tc38fvcTYcU+oAZEvL/Ey2MEoz1hFI/NYOJNsT+Zsrrn++HZhKNaI43ZHkpor8SHaii1+9AwAAQA3A9nRz13Txk4ZoFVfXqbwXrjluKyLxz+sILEp61vjrX1CLQ/9dTZTN8W/Dq62YxG87z3/UVOGh/dMJmVAdwLwFNd0uh9o4SjPR5hy/tQOeH4iKdfWTHTDJpZL41Z+BxrVoy3Vt/3hSv3oHAAAAdQBkQmRCZEJkQnUAViJab/aiTSV+VgfGzId4T4hMCAAAqAMgEyITIhMiEwJAHQCZEN+OAQAAfDue1xFYhExoatBM+AVOlPlHZDI7NQAAAABJRU5ErkJggg==", "c_chipo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAABQCAYAAAB4WHc1AAABPUlEQVR4nO2ZIQ7CQBBFW9IjNBWVaBRBIEglZ0CgKjkAh+AASDRnQJIKFAqNrCAEjSCAgmSX2XamLZ2K/1W72b/zMttNf1rPU5ZPDfbj8EWNn/MrOb+Ov8dZ8J9SByBbetlvyBZGScraAonf2YHRfEVec8X1d7cDbckgytdTktxWvNiRnajiV+8AAABgALiebu6cKn7SMBkOvscpO558+76siMTfrS1waFKzRqE/oCY/7zdj0Lr/LJi5ikn8rv0soqYKN+1vT8iE6gD2KTB02JpRKkpS0eIcv7MDjyAUFavqJztgk0sl8as/Az/HoizXlb3xpH71DgAAAOoAyITIhMiEyITqAKxENJ4tRYtK/KwO/DMf4jshMiEAAKAOgEyITIhMiEwIAHUAZEL8OwYAAPDvuFtb4BAyoa1GM+Eb1fwEpl9rZmAAAAAASUVORK5CYII="};
+const QUESTIONS = [{"id": "GAME-VAT-RUDO", "lesson": "vatimposition", "topic": "VAT", "npc": "Rudo", "emoji": "\ud83d\udcf1", "place": "Phone Shop", "story": "Rudo walks into the Phone Shop. The price tag reads US$230, VAT inclusive, at the 15% standard rate.", "stem": "How much VAT is included in Rudo's US$230 VAT-inclusive price?", "options": {"A": "US$34.50 (15% of 230)", "B": "US$30.00 (230 \u00d7 15/115)", "C": "US$0 \u2014 VAT is added on top, not included"}, "correct": "B", "expl": "On a VAT-inclusive price the tax is the tax fraction 15/115 of the total: 230 \u00d7 15/115 = US$30. Taking 15% of the inclusive price over-states it (A); a 'VAT inclusive' price already contains the VAT (so C is wrong).", "src": "VAT Act [Chapter 23:12] Section 6; tax-fraction method"}, {"id": "TT-000171", "lesson": "itccorporate", "topic": "Income Tax", "npc": "Tendai", "emoji": "\ud83e\uddfa", "place": "Market Stall", "story": "Tendai runs a registered company selling produce and asks how her company is taxed.", "stem": "For income tax purposes, a company is treated as:", "options": {"A": "Transparent, so shareholders are taxed directly on its profits as earned", "B": "A separate taxable person that computes its own taxable income and pays at the company rate", "C": "Exempt from income tax until it distributes a dividend"}, "correct": "B", "expl": "A company is a 'person' (Section 2) and is opaque: it computes its own taxable income, files its own return and pays at the company rate, separately from its members. A partnership is transparent (A); there is no 'tax only on distribution' rule (C).", "src": "Income Tax Act [Chapter 23:06] Section 2"}, {"id": "TT-000287", "lesson": "itcemploymenttax", "topic": "PAYE", "npc": "Mr Banda", "emoji": "\ud83d\udcbc", "place": "Employer's Office", "story": "Mr Banda's company withheld PAYE from staff salaries this month. When must he pay it over?", "stem": "By when must an employer remit the PAYE withheld in a month?", "options": {"A": "By the 10th day of the following month", "B": "By the last day of the same month", "C": "Within four months of year-end"}, "correct": "A", "expl": "Paragraph 3(1) of the Thirteenth Schedule requires remittance by the 10th of the month following withholding. Not the same month-end (B); four months (C) is the self-assessment return deadline.", "src": "Income Tax Act, Thirteenth Schedule para 3(1)"}, {"id": "TT-000973", "lesson": "itcwithholding", "topic": "Withholding", "npc": "Farai", "emoji": "\ud83c\udfe6", "place": "Bank", "story": "Farai earns interest at the Bank. Someone must deduct the withholding tax and send it to ZIMRA.", "stem": "In a withholding-tax system, who deducts the tax and remits it to ZIMRA?", "options": {"A": "The payer (withholding agent)", "B": "The payee/recipient", "C": "The Reserve Bank"}, "correct": "A", "expl": "Withholding tax is collected at the point of payment: the payer deducts it from the gross amount and remits it. The payee bears the tax economically but does not remit it (B); the Reserve Bank is not the agent (C).", "src": "Income Tax Act [Chapter 23:06] \u2014 withholding provisions"}, {"id": "TT-000498", "lesson": "itcliablepersons", "topic": "Income Tax", "npc": "Officer Moyo", "emoji": "\ud83d\udec2", "place": "ZIMRA Office", "story": "Officer Moyo tests whether you know exactly who the income tax charge falls on.", "stem": "Section 6 levies income tax on the taxable income of:", "options": {"A": "Any person during the year of assessment", "B": "Any resident of Zimbabwe", "C": "Any registered company"}, "correct": "A", "expl": "Section 6 charges the taxable income of 'any person' in the year of assessment. It is not limited to residents (B) or companies (C); source, not residence, drives the charge.", "src": "Income Tax Act [Chapter 23:06] Section 6"}, {"id": "TT-000405", "lesson": "itcfringebenefits", "topic": "Income Tax", "npc": "Chipo", "emoji": "\ud83e\uddfe", "place": "HR Desk", "story": "Chipo gives staff a company car and housing and wonders how those perks are taxed.", "stem": "How are fringe benefits taxed in Zimbabwe?", "options": {"A": "By a separate employer-level Fringe Benefits Tax with its own rate", "B": "In the employee's hands as gross income under Section 8(1)(f), collected through PAYE", "C": "They are exempt from tax"}, "correct": "B", "expl": "Zimbabwe has no free-standing FBT; benefits are taxed in the employee's hands under Section 8(1)(f) and collected via PAYE. The employer is a withholding agent, not an FBT principal (A); perks are not exempt (C).", "src": "Income Tax Act [Chapter 23:06] Section 8(1)(f)"}];
+const SC=3, TS=16*SC, COLS=16, ROWS=11;
+const cv=document.getElementById('game'), ctx=cv.getContext('2d'); ctx.imageSmoothingEnabled=false;
+// preload
+const IMG={}; let toLoad=Object.keys(ASSETS).length, ready=false;
+for(const k in ASSETS){const im=new Image();im.onload=()=>{if(--toLoad===0){ready=true;loop();}};im.src=ASSETS[k];IMG[k]=im;}
+const BUILDINGS=[
+ {x:1,y:1,w:3,h:2,label:"PHONE SHOP",img:"b_phone"},
+ {x:12,y:1,w:3,h:2,label:"MARKET",img:"b_market"},
+ {x:6,y:0,w:4,h:2,label:"EMPLOYER",img:"b_employer"},
+ {x:1,y:7,w:3,h:3,label:"BANK",img:"b_bank"},
+ {x:12,y:7,w:3,h:3,label:"ZIMRA",img:"b_zimra"},
+ {x:6,y:8,w:4,h:2,label:"HR DESK",img:"b_hr"}];
+const NPC_POS=[{x:2.5,y:3.3},{x:13.5,y:3.3},{x:8,y:2.5},{x:2.5,y:6.3},{x:13.5,y:6.3},{x:8,y:7.3}];
+const SPR=["c_rudo","c_tendai","c_banda","c_farai","c_moyo","c_chipo"];
+const NPCS=QUESTIONS.map((q,i)=>Object.assign({},q,{px:NPC_POS[i].x*TS,py:NPC_POS[i].y*TS,spr:SPR[i],answered:false,bob:Math.random()*6}));
+const PROPS=[["tree",0.4,0.3],["tree",15.0,0.3],["tree",0.4,9.4],["tree",15.0,9.4],["bush",4.6,3.0],["bush",10.6,3.0],["lamp",5.4,5.0],["lamp",10.0,5.0],["flower",3.4,5.2],["flower",12.0,5.2]];
+const player={x:8*TS,y:5*TS,r:13,spd:3.2,dir:'down',frame:0,ft:0,moving:false};
+const keys={},press={}; let near=null,dialogOpen=false,coins=0,answered=0,correctCount=0,streak=0;
+document.getElementById('total').textContent=NPCS.length;
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();keys[k]=true;if(k==='e'&&near&&!dialogOpen)openDialog(near);if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();});
+addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false;});
+document.querySelectorAll('#dpad button').forEach(b=>{const d=b.dataset.dir;const on=e=>{e.preventDefault();press[d]=true;},off=e=>{e.preventDefault();press[d]=false;};
+ b.addEventListener('touchstart',on);b.addEventListener('touchend',off);b.addEventListener('touchcancel',off);b.addEventListener('mousedown',on);b.addEventListener('mouseup',off);b.addEventListener('mouseleave',off);});
+document.getElementById('talkBtn').addEventListener('click',()=>{if(near&&!dialogOpen)openDialog(near);});
+if('ontouchstart' in window)document.getElementById('dpad').style.display='grid';
+function rectsOverlap(px,py){const r=player.r-3;for(const b of BUILDINGS){const bx=b.x*TS,by=b.y*TS,bw=b.w*TS,bh=b.h*TS;if(px+r>bx&&px-r<bx+bw&&py+r>by&&py-r<by+bh)return true;}return false;}
+function update(dt){if(dialogOpen){player.moving=false;return;}
+ let dx=0,dy=0;
+ if(keys['arrowup']||keys['w']||press.up)dy-=1;if(keys['arrowdown']||keys['s']||press.down)dy+=1;
+ if(keys['arrowleft']||keys['a']||press.left)dx-=1;if(keys['arrowright']||keys['d']||press.right)dx+=1;
+ player.moving=!!(dx||dy);
+ if(player.moving){const m=Math.hypot(dx,dy);dx/=m;dy/=m;
+  player.dir=Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up');
+  const nx=player.x+dx*player.spd,ny=player.y+dy*player.spd;
+  if(!rectsOverlap(nx,player.y)&&nx>player.r&&nx<cv.width-player.r)player.x=nx;
+  if(!rectsOverlap(player.x,ny)&&ny>player.r&&ny<cv.height-player.r)player.y=ny;
+  player.ft+=dt; if(player.ft>140){player.ft=0;player.frame^=1;}
+ } else player.frame=0;
+ near=null;let best=1e9;for(const n of NPCS){if(n.answered)continue;const d=Math.hypot(n.px-player.x,n.py-player.y);if(d<60&&d<best){best=d;near=n;}}
+ const pr=document.getElementById('prompt'),tb=document.getElementById('talkBtn');
+ if(near){pr.classList.add('show');pr.innerHTML='Talk to <b>'+near.npc+'</b> — press <b>E</b>';tb.style.display=('ontouchstart' in window)?'block':'none';}
+ else{pr.classList.remove('show');tb.style.display='none';}
+}
+const DIRROW={down:0,left:1,right:2,up:3};
+function drawChar(name,cx,feetY,dir,frame){const im=IMG[name];if(!im)return;const sx=frame*16,sy=DIRROW[dir]*20;ctx.drawImage(im,sx,sy,16,20,Math.round(cx-8*SC),Math.round(feetY-20*SC),16*SC,20*SC);}
+function draw(){
+ for(let y=0;y<ROWS;y++)for(let x=0;x<COLS;x++)ctx.drawImage(IMG[(x+y)%2?'grass':'grass2'],x*TS,y*TS,TS,TS);
+ // plaza paths
+ for(let x=0;x<COLS;x++)ctx.drawImage(IMG['path'],x*TS,5*TS,TS,TS);
+ for(let y=0;y<ROWS;y++)ctx.drawImage(IMG['path'],8*TS,y*TS,TS,TS);
+ // props behind
+ for(const[p,tx,ty] of PROPS){const im=IMG[p];ctx.drawImage(im,tx*TS,ty*TS - (im.height-16)*SC,im.width*SC,im.height*SC);}
+ // buildings
+ for(const b of BUILDINGS){const im=IMG[b.img];ctx.drawImage(im,b.x*TS,b.y*TS-12*SC,im.width*SC,im.height*SC);
+  ctx.fillStyle='#16302360';ctx.font='bold 11px sans-serif';ctx.textAlign='center';ctx.fillText(b.label,b.x*TS+b.w*TS/2,b.y*TS+6);
+  ctx.fillStyle='#10231a';ctx.fillText(b.label,b.x*TS+b.w*TS/2,b.y*TS+5);}
+ // entities sorted by y for depth
+ const ents=[{t:'p'}].concat(NPCS.map(n=>({t:'n',n})));
+ ents.sort((a,b)=>(a.t==='p'?player.y:a.n.py)-(b.t==='p'?player.y:b.n.py));
+ const tb=performance.now()/300;
+ for(const e of ents){
+  if(e.t==='p'){drawChar('c_player',player.x,player.y+10,player.dir,player.frame);}
+  else{const n=e.n;const yo=Math.sin(tb+n.bob)*2;
+   drawChar(n.spr,n.px,n.py+10+yo,'down',0);
+   if(!n.answered){ctx.fillStyle='#f4b740';ctx.beginPath();ctx.arc(n.px,n.py-22+yo,8,0,7);ctx.fill();ctx.fillStyle='#1a5038';ctx.font='bold 13px sans-serif';ctx.textAlign='center';ctx.fillText('!',n.px,n.py-18+yo);}
+   ctx.fillStyle=n.answered?'#2c9e5e':'#10231a';ctx.font='bold 11px sans-serif';ctx.textAlign='center';ctx.fillText(n.npc+(n.answered?' ✓':''),n.px,n.py+18+yo);}
+ }
+}
+let last=performance.now();
+function loop(){const now=performance.now(),dt=now-last;last=now;if(ready){update(dt);draw();}requestAnimationFrame(loop);}
+// ---- dialog ----
+function spriteThumb(name){const c=document.createElement('canvas');c.width=48;c.height=60;const x=c.getContext('2d');x.imageSmoothingEnabled=false;const im=IMG[name];if(im)x.drawImage(im,0,0,16,20,4,2,40,50);return c;}
+function openDialog(n){dialogOpen=true;const av=document.getElementById('dAv');av.innerHTML='';av.appendChild(spriteThumb(n.spr));
+ document.getElementById('dName').textContent=n.npc+" · "+n.place;document.getElementById('dTopic').textContent=n.topic;
+ document.getElementById('dStory').textContent=n.story;document.getElementById('dStem').textContent=n.stem;
+ const opts=document.getElementById('dOpts');opts.innerHTML='';n._done=false;
+ ['A','B','C'].forEach(k=>{const el=document.createElement('button');el.className='opt';el.innerHTML='<span class="k">'+k+'</span><span>'+n.options[k]+'</span>';el.onclick=()=>choose(n,k);opts.appendChild(el);});
+ document.getElementById('dExpl').classList.remove('show');document.getElementById('dBtns').innerHTML='';document.getElementById('overlay').classList.add('show');}
+function choose(n,k){if(n._done)return;n._done=true;const right=k===n.correct;
+ [...document.querySelectorAll('#dOpts .opt')].forEach((o,i)=>{const key=['A','B','C'][i];o.classList.add('dim');o.onclick=null;if(key===n.correct)o.classList.add('correct');if(key===k&&!right)o.classList.add('wrong');});
+ answered++;n.answered=true;
+ if(right){correctCount++;streak++;const g=10+Math.min(streak,5)*2;coins+=g;toast('+'+g+' 🪙'+(streak>1?'  🔥'+streak:''));}else{streak=0;toast('Correct answer shown');}
+ const ex=document.getElementById('dExpl');document.getElementById('dVerdict').textContent=right?'✅ Correct':'❌ Not quite';document.getElementById('dVerdict').style.color=right?'#2c9e5e':'#d65745';
+ document.getElementById('dExplText').textContent=n.expl;document.getElementById('dSrc').textContent='Source: '+n.src+'   ·   ID '+n.id;ex.classList.add('show');
+ const btns=document.getElementById('dBtns');btns.innerHTML='';const c=document.createElement('button');c.className='btn go';c.textContent='Continue';c.onclick=closeDialog;btns.appendChild(c);updateHUD();}
+function closeDialog(){document.getElementById('overlay').classList.remove('show');dialogOpen=false;if(answered>=NPCS.length)setTimeout(showWin,250);}
+function updateHUD(){document.getElementById('coins').textContent=coins;document.getElementById('streak').textContent=streak;document.getElementById('cleared').textContent=NPCS.filter(n=>n.answered).length;document.getElementById('acc').textContent=(answered?Math.round(correctCount/answered*100):100)+'%';}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1300);}
+function showWin(){document.getElementById('winStats').textContent='Coins: '+coins+'   ·   Accuracy: '+Math.round(correctCount/answered*100)+'%   ·   '+correctCount+'/'+answered+' correct';document.getElementById('win').classList.add('show');}
+updateHUD();
+</script></body></html>

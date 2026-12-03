@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<title>Lesson 9.1: Employee Management — Employees and Earnings | TaxTami - Tax Training Zimbabwe</title>
+<meta charset="utf-8"/>
+<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://gmpg.org/xfn/11" rel="profile"/>
+<link href="https://www.taxtami.com/tarmsemployees.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/themify-icons.css" rel="stylesheet"/>
+<link href="css/globe-hero.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<style>.mermaid { background:#f4f8f6; border:1px solid #c5ddd0; border-radius:10px; padding:28px 20px; margin:24px 0; overflow-x:auto; text-align:center; }.mermaid svg { max-width:100%; height:auto; }
+	</style>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () { mermaid.initialize({ startOnLoad: true, theme: "base", themeVariables: { primaryColor: "#d6ede2", primaryBorderColor: "#2c724f", primaryTextColor: "#1a3a2a", lineColor: "#2c724f", secondaryColor: "#e9f5ee", tertiaryColor: "#f4faf7", edgeLabelBackground: "#ffffff", fontFamily: "Work Sans, Heebo, sans-serif", fontSize: "14px" } }); });</script>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/legal-ref.css" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<style>.section-heading-toggle { cursor:pointer; user-select:none; display:flex; align-items:baseline; justify-content:space-between; gap:10px; padding-right:4px; }.section-heading-toggle:hover { color:#2c724f; }.section-toggle-icon { flex-shrink:0; width:22px; height:22px; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:#e9f5ee; border:1.5px solid #b8d9c8; color:#2c724f; font-size:0.65rem; transition:transform 0.3s ease, background 0.2s; margin-top:2px; font-style:normal; }.section-heading-toggle.collapsed-state.section-toggle-icon { transform:rotate(-90deg); background:#f4faf7; }.section-body { overflow:hidden; transition:max-height 0.42s cubic-bezier(0.4,0,0.2,1), opacity 0.35s ease; max-height:99999px; opacity:1; }.section-body.is-collapsed { max-height:0 !important; opacity:0; }.lesson-section>h1.section-heading-toggle { cursor:default; }.lesson-section>h1.section-toggle-icon { display:none; }.tarms-figure { margin:22px 0; padding:14px; background:#fafdfb; border:1px solid #d6ede2; border-radius:10px; text-align:center; }.tarms-figure img { max-width:100%; height:auto; border:1px solid #c5ddd0; border-radius:6px; box-shadow:0 2px 8px rgba(44,114,79,.08); }.tarms-figure figcaption { margin-top:10px; font-size:0.92rem; color:#4a5d52; font-style:italic; }.callout-tip { background:#eef7f1; border-left:4px solid #2c724f; padding:14px 18px; margin:18px 0; border-radius:4px; }.callout-warn { background:#fdf3eb; border-left:4px solid #c97a37; padding:14px 18px; margin:18px 0; border-radius:4px; }.callout-law { background:#eef3fb; border-left:4px solid #36568f; padding:14px 18px; margin:18px 0; border-radius:4px; }.checklist { list-style:none; padding-left:0; }.checklist li { padding:6px 0 6px 30px; position:relative; }.checklist li::before { content:"\2611"; position:absolute; left:0; color:#2c724f; font-size:1.15rem; line-height:1; top:6px; }.path-pill { display:inline-block; background:#f0f6f3; border:1px solid #c5ddd0; border-radius:999px; padding:3px 10px; margin:2px 4px 2px 0; font-size:0.86rem; color:#1a3a2a; }.path-pill code { background:transparent; color:#1a3a2a; padding:0; }
+	</style>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<style>.tarms-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; margin-top: 18px; }
+ @media (max-width: 991px) {.tarms-layout-row { grid-template-columns: 1fr; } }.tarms-main { min-width: 0; }.tarms-main.auto-container,.tarms-main.container,.tarms-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.tarms-main section { padding-left: 0 !important; padding-right: 0 !important; }.tarms-main.row { margin-left: 0 !important; margin-right: 0 !important; }.tarms-main.content-side,.tarms-main [class*="col-lg-9"],.tarms-main [class*="col-lg-12"],.tarms-main [class*="col-md-12"],.tarms-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.tarms-main img { max-width: 100%; height: auto; }.tarms-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.tarms-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.tarms-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.tarms-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.tarms-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.tarms-sidebar-header a:hover { color: #1a5038; }.tarms-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.tarms-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.tarms-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.tarms-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.tarms-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.tarms-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.tarms-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.tarms-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.tarms-sidebar-item.active.icon { color: #ffffff; }.tarms-sidebar-item.lesson-text { flex: 1; }.tarms-sidebar::-webkit-scrollbar { width: 6px; }.tarms-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs/tarms/dom pages) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- tt-lead-para-css -->
+<style>
+  /* === Lead paragraph (v4.2.1 — sized to match body, green tint) === */
+  p.tt-lead-para {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #1a3a2a;
+    margin: 0 0 18px;
+    padding: 12px 16px;
+    background: #e8f3ec;
+    border-left: 3px solid #2c724f;
+    border-radius: 0 6px 6px 0;
+  }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul { margin: 0; padding-left: 18px; }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top"><div class="auto-container"><div class="inner-container clearfix">
+<div class="top-left"><ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226 466</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul></div>
+</div></div></div>
+<div class="header-upper"><div class="auto-container"><div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a></div></div>
+<div class="nav-outer pull-left clearfix"><nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown current"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav></div>
+</div></div></div>
+</header>
+<div class="auto-container" style="max-width:1320px;padding:20px;">
+<div class="tarms-layout-row">
+<div class="tarms-main">
+<div class="sidebar-page-container">
+<div class="auto-container">
+<div class="lesson-page-header">
+<span class="lesson-number"><span class="key-term">TaRMS Essentials</span> · Lesson 9.1</span>
+<span class="lesson-name">Employee Management — Employees and Earnings</span>
+<span class="lesson-excerpt">The procedural heart of the employer's obligation, upstream of the return.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>Employee Status Flow Each transition affects PAYE computation Active currently paid Inactive unpaid leave Former relationship ended Temporary fixed term Contractor no PAYE Casual irregular work pause cessation reclassify convert Figure 9.1 …</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislative</h3>
+<p>1. <span class="leg-ref" data-act="ITA">Sections 73–79</span> <span class="leg-ref" data-act="ITA">Income Tax Act</span>: the PAYE system The PAYE system in the <span class="leg-ref" data-act="ITA">Income Tax Act</span> <span class="leg-ref" data-act="ITA">[Chapter 23:06]</span> imposes a chain of duties on every employer: <span class="leg-ref" data-act="ITA">Section 73</span> — the duty to deduct PAYE from each employee’ s remunera….</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Conceptual</h3>
+<p>1. Workflow to access the module The Employee Management module is taxpayer-context-bound: it appears only when the SSP user has shifted to a TIN that holds a PAYE registration. Workflow: Login to the SSP. Switch to the employer’s TIN…</p>
+</div>
+</div>
+</section>
+<div class="lower-content">
+<nav class="lesson-nav" data-navlabel="TaRMS Essentials Lesson 9.1, Employee Management — Section Navigation" style="flex-wrap:wrap;gap:10px;">
+<a href="#a-lesson-context-where-payroll-actually-lives-in-tarms">A. Lesson context</a>
+<a href="#b-legislative-framework-the-thirteenth-schedule-to-the-income-tax-act-chapter-23-06">B. Legislative framework</a>
+<a href="#c-detailed-conceptual-explanation-the-three-pages-and-the-data-flow">C. Detailed conceptual explanation</a>
+<a href="#d-real-world-applicability">D. Real-world applicability</a>
+<a href="#e-case-law-integration">E. Case law integration</a>
+<a href="#f-common-pitfalls">F. Common pitfalls</a>
+<a href="#g-knowledge-check">G. Practice Questions</a>
+<a href="#h-key-takeaways">H. Key takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">The procedural heart of the employer's obligation, upstream of the return.</p></div>
+</summary>
+<div class="section-content">
+<p>This lesson is the procedural heart of the employer's PAYE obligation as it is operated inside ZIMRA's Self-Service Portal (SSP): the <strong>Employee Management module</strong>. Every figure that later appears on the monthly <strong>P2</strong> remittance <span class="def-ref">return</span> is <em>manufactured here first</em> — the P2 is merely a total of what the Employee Management pages already hold. Master this module and the P2 fills itself; neglect it and every downstream number is wrong.</p>
+<p>The module has <strong>two pages</strong>: <strong>Employees</strong> (register and maintain each worker's record regardless of status — active, inactive, former, temporary, contractor — and initiate generation of their incomes with the <strong>Generate Employee Incomes</strong> button) and <strong>Earnings</strong> (set the calculation method, upload or capture the period's income data, and generate the employees' tax for each worker). The <strong><span class="def-ref">assessment</span> of employee earnings</strong> is not a separate page: it is done on the Earnings page by clicking the <strong>Edit</strong> icon on an employee's generated-income row, completing and calculating the Earnings form, and clicking <strong>Save</strong> — the review that must be clean <em>before</em> the P2 is submitted. The Employees and Earnings pages feed the P2 directly; the P2 totals are derived from the per-employee earnings recorded here. <em>(Screen-level steps follow the ZIMRA SSP online help, Employee Management, checked 5 November 2026; the local SSP External Guide's description of a third "Assessment of Employee Earnings" page is superseded.)</em></p>
+<p>The governing law is the <strong><span class="tt-key">Thirteenth Schedule</span> to the Income Tax Act [Chapter 23:06]</strong> (made under <strong><span class="leg-ref" data-act="ITA">Sections 71, 72 and 73</span></strong>), the "Employees' Tax" schedule — what practitioners call PAYE. Its load-bearing paragraphs are: <strong>paragraph 1</strong> (the definitions of <em>employee</em>, <em>employer</em>, <em>remuneration</em>, <em>employees' tax</em> and <em>employees' tax certificate</em>); <strong>paragraph 2</strong> (an employer must register <strong>within 14 days</strong> of becoming an employer, and notify ZIMRA within 14 days of an address change or cessation); <strong>paragraph 3</strong> (the duty to withhold per the <span class="def-ref">prescribed</span> tax-deduction tables and remit <strong>by the 10th day of the following month</strong>, with foreign-currency remuneration computed and paid <strong>separately</strong> under para 3(1b)); <strong>paragraph 4</strong> (keep a per-employee record and furnish annual returns <strong>within 30 days</strong> of year-end); <strong>paragraph 14</strong> (deliver an <strong>employees' tax certificate</strong> — the <strong>ITF 16</strong> — to each employee and a copy to ZIMRA); and <strong>paragraphs 10–11</strong> (personal liability for tax not withheld plus a further <strong>equal <span class="def-ref">amount</span></strong>, remissible only where there was no intent to evade).</p>
+<p>Three rules from paragraph 1 do most of the analytical work. First, an "<strong>employee</strong>" is an <span class="def-ref">individual</span> paid remuneration <strong>at an annual rate above the tax-free threshold</strong> in <strong><span class="leg-ref" data-act="FA">Section 14(2)(a)(i)</span> of the Finance Act [Chapter 23:04]</strong> — for 2025, <strong>ZiG 33,600 / USD 1,200 per year</strong> (confirmed in the prior PAYE lessons). Second, "<strong>remuneration</strong>" expressly <strong>excludes</strong> amounts paid to a <span class="def-ref">person</span> acting in an <strong>independent <span class="def-ref">trade</span></strong> (para 1(a)) — so a <strong>contractor is not an employee</strong>, does not belong in a P2, and is instead exposed to the <strong>30% <span class="leg-ref" data-act="ITA">Section 80</span> withholding on a REV 5</strong> where no valid tax clearance exists. Third, foreign-currency and local-currency pay are kept on <strong>separate rails</strong>: under <strong><span class="leg-ref" data-act="ITA">Section 37AA</span></strong> and para 3(1b), USD payroll generates a <strong>USD P2</strong> and ZiG payroll a <strong>ZiG P2</strong>, never netted.</p>
+<p>The economic stakes are personal and immediate. Under <strong>paragraph 10</strong>, an employer who fails to withhold or to remit is <strong>personally liable</strong> for the tax <em>and</em> a <strong>further amount equal to it</strong> (a 100% penalty), recoverable as a debt due to the State; the tax (but <strong>not</strong> the penalty) may be recovered from the employee under paragraph 12; and remission under <strong>paragraph 11</strong> is available only where the <span class="def-ref">Commissioner</span> is satisfied there was <strong>no intent to evade</strong> — the principle settled in <em>The Endeavour Foundation and UDC Ltd v COT</em> (95-SC-095). Add <strong><span class="leg-ref" data-act="ITA">Section 71</span>/SI 212 of 2022</strong> interest, the <strong>3% AIDS Levy</strong> on the tax (National AIDS Council Act [Chapter 15:14] read with the Finance Act), and the fact that a single PAYE default <strong>disables tax clearance across every head</strong> (<span class="leg-ref" data-act="ITA">Section 80A</span>/ITF 263), and the discipline of keeping the Employee Management module clean each month is one of the highest-leverage routines in the whole TaRMS course. This lesson builds directly on <em>tarmspayereturn</em> and <em>tarmspayeworkflow</em> (which established the P2 and its rate tables verbatim) and feeds the monthly-routine and pitfalls capstones.</p>
+<blockquote class="tt-proposed-pointer" data-status="proposed-2027-budget" style="border-left:4px solid #c8a13a;background:#fff8e6;padding:12px 16px;margin:16px 0;border-radius:6px;"><p><strong>Proposed &mdash; 2027 Budget (not law).</strong> The 2027 Budget Statement of 19 November 2026 proposes changes to the PAYE tax-free threshold (US$100 to US$150 a month) and the tax bands (see <a class="lesson-link" href="itcemploymenttax.html#proposed-2027-budget">Taxation of Employment Income and PAYE</a>). Nothing is law until the Finance Act is gazetted; this page states the law for 2026.</p></blockquote>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-where-payroll-actually-lives-in-tarms">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context: where payroll actually lives in TaRMS</h2><p class="lesson-section-desc">Most people meet PAYE as a form. It starts earlier than that.</p></div>
+</summary>
+<div class="section-content">
+<p>Almost everyone who meets PAYE for the first time meets it as the <strong>P2 <span class="def-ref">return</span></strong> — the one-page monthly remittance an employer files and pays by the 10th. That is the <em>visible</em> end of the process. But the P2 is a <strong>summary document</strong>: its five lines are arithmetic totals. The place where the underlying facts are recorded — who your people are, what each was paid this month, what tax each attracts, and whether any of them is in fact a contractor who should never have been on the payroll — is the <strong>Employee Management module</strong> of the SSP. As the ZIMRA SSP External Guide puts it, "<em>The Employees and Earnings pages feed directly into the monthly P2 PAYE remittance return … The P2 totals are derived from the per-employee earnings recorded here.</em>"</p>
+<p>That single sentence reorders the whole employer workflow. In the legacy world (paper schedules, spreadsheets, the retired e-services platform), the employer computed PAYE <em>off-system</em> and typed a total onto a return. In TaRMS, the system itself holds the employee register and computes the per-person tax; the return is generated <em>from</em> that register. The implication is that <strong>data hygiene in Employee Management is now the control point</strong>. If an employee is misclassified, paid in the wrong <span class="def-ref">currency</span> stream, has stale registration details, or is omitted entirely, the error is <em>built into</em> the P2 before you ever open the Tax Return Management module.</p>
+<p>This module sits at position <strong>8</strong> in the SSP's sixteen-module map (introduced in <em>tarmsintroduction</em>): after <span class="def-ref">Taxpayer</span> Registration, Taxpayer Information, Assignee Management and Certificates, and immediately before <strong>Tax Return Management</strong> (where the P2 is filed) and <strong>Taxpayer Accounting</strong> (where the resulting liability appears). The ordering is not accidental — it mirrors the real-life sequence: <em>first know your workforce, then declare what you withheld from them.</em></p>
+<p>Why does this matter so much in Zimbabwe specifically? Three reasons. <strong>First</strong>, PAYE is the State's single most reliable revenue stream because it is collected at source by thousands of employers acting, in effect, as <strong>unpaid tax agents</strong> for ZIMRA — and the law makes them <em>personally</em> liable when they get it wrong (paragraph 10). <strong>Second</strong>, the <strong>dual-currency economy</strong> means almost every Zimbabwean employer of any size runs <strong>two payrolls</strong> — USD and ZiG — that must be kept rigorously apart (<span class="leg-ref" data-act="ITA">Section 37AA</span>). The Employee Management module is where that separation is either respected or quietly violated. <strong>Third</strong>, ZIMRA audit interest in payroll is high precisely because the common errors — disguising employees as "<span class="tt-key">contractors</span>", under-stating taxable benefits, dropping low-paid staff off the register, netting the two currencies — are both frequent and lucrative to assess. An auditor who reconstructs your true workforce from bank records and finds it does not match your Employee Management register has an immediate, quantifiable <span class="def-ref">assessment</span>.</p>
+<p>For the beginner, the orientation is this: <strong>the P2 is the report; Employee Management is the source.</strong> Everything in this lesson is about keeping the source clean so the report is correct, on time, and in the right currency.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-framework-the-thirteenth-schedule-to-the-income-tax-act-chapter-23-06">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative framework: the Thirteenth Schedule to the Income Tax Act [Chapter 23:06]</h2><p class="lesson-section-desc">Not a free-standing Act — a Schedule, and everything follows from it.</p></div>
+</summary>
+<div class="section-content">
+<p>PAYE is not a free-standing Act. It is the <strong>Thirteenth Schedule</strong> to the Income Tax Act <strong>[Chapter 23:06]</strong>, expressly made under <strong><span class="leg-ref" data-act="ITA">Sections 71, 72 and 73</span></strong> and headed "<strong>Employees' Tax</strong>". <span class="leg-ref" data-act="ITA">Section <strong>73</strong></span> ("Payment of employees' tax") is the charging hook: "<em>Employees' tax shall be payable in terms of the Thirteenth Schedule in respect of the remuneration liable to employees' tax … paid or payable.</em>" Everything the Employee Management module does is an electronic expression of the duties this Schedule places on the <strong>employer</strong>. We walk it paragraph by paragraph, because each paragraph maps onto something you do — or must avoid — inside the module.</p>
+<h4>Paragraph 1 — the definitions that decide who goes in the register</h4>
+<p><strong>"Employee"</strong> means "<em>an <span class="def-ref">individual</span> to whom remuneration is paid or payable at an annual rate that is more than the <span class="def-ref">amount</span> specified in subparagraph (i) of paragraph (a) of subsection (2) of <span class="leg-ref" data-act="FA">Section 14</span> of the Finance Act [Chapter 23:04] in respect of the <span class="def-ref">year of assessment</span> concerned</em>." Read that carefully: the definition is <strong>pegged to the tax-free threshold</strong>. For the <strong>2025</strong> year of <span class="def-ref">assessment</span> that threshold is <strong>ZiG 33,600 / USD 1,200 per annum</strong> (i.e. ZiG 2,800 / USD 100 per month), confirmed from the Finance Act and the 2025 tax tables in the prior PAYE lessons. A worker paid <em>at or below</em> that rate is, strictly, not an "employee" for the Schedule's withholding purpose — there is no tax to withhold — even though, as we will see, the SSP still expects them in the <strong>Employees</strong> register.</p>
+<p><strong>"Employees' tax"</strong> means "<em>any amount required to be withheld by an employer in terms of paragraph 3</em>" — i.e. PAYE itself. <strong>"Employees' tax certificate"</strong> means "<em>a certificate required to be issued by an employer in terms of paragraph 14</em>" — this is the <strong>ITF 16</strong> (historically the "P.6"), the year-end certificate the module generates.</p>
+<p><strong>"Employer"</strong> is defined broadly: "<em>any <span class="def-ref">person</span> … who pays or is liable to pay to any employee any amount by way of remuneration</em>", expressly including persons acting in a <strong>fiduciary capacity</strong> (trustees of insolvent or deceased estates, administrators of pension/provident/benefit funds) and including a <strong>representative of the employer</strong>. A <strong>"non-resident employer"</strong> (an individual not ordinarily resident, or a <span class="def-ref">company</span>/partnership without its head office or principal place of business in Zimbabwe) is caught too — and <strong>paragraph 2(4)–(6)</strong> forces it to appoint a <strong>resident representative</strong> to register and act as its <span class="def-ref">agent</span>.</p>
+<p><strong>"Remuneration"</strong> is the engine of the whole Schedule and the source of the most expensive classification errors. It means "<em>any amount of income … paid or payable … by way of any salary, leave pay, allowance, wage, overtime pay, bonus, gratuity, commission, fee, emolument, pension … whether in cash or otherwise and whether or not in respect of <span class="def-ref">services</span> rendered</em>", <strong>including</strong> the gross-income <span class="leg-ref" data-act="ITA">Sections 8(1)(a), 8(1)(b), 8(1)(c) and 8(1)(f)</span> (which sweep in <strong>taxable benefits</strong>). It then <strong>excludes</strong>, among others:
+- <strong>(a)</strong> amounts paid to a person for services rendered <strong>in the course of a <span class="def-ref">trade</span> conducted independently</strong> of the payer — <em>the contractor carve-out</em> (with a proviso that <span class="def-ref">insurance</span> and estate-agency commissions are nonetheless remuneration);
+- <strong>(b)</strong> and <strong>(j)</strong> <strong>non-executive directors' fees</strong> (now taxed under the <strong>Thirty-Third Schedule</strong> withholding, FA 7/2021 w.e.f. 1 Jan 2022);
+- <strong>(d)</strong> amounts <strong>exempt</strong> under the <strong>Third Schedule</strong>;
+- <strong>(e)</strong> partnership drawings paid to a partner;
+- <strong>(f)</strong> <strong>reimbursements</strong> of expenditure actually incurred in employment;
+- <strong>(k)</strong> anything the Commissioner-General directs is not remuneration.</p>
+<p>Finally, "<strong>remuneration liable to employees' tax</strong>" is the remuneration that <strong>remains after deducting Sixth-Schedule ordinary pension contributions</strong> (excluding benefit-fund contributions) — the base on which the deduction tables actually operate.</p>
+<p>The practical upshot for the module: the <strong>Employees</strong> page is where you decide, person by person, <em>whether someone is even within these definitions</em>. Misclassify a genuine employee as a "contractor" to dodge PAYE and you have not avoided tax — you have created an under-withholding that paragraph 10 makes your <strong>personal</strong> liability.</p>
+<h4>Paragraph 2 — registration of employers (the 14-day clock)</h4>
+<p>"<em>Every person who becomes an employer shall apply to the <span class="def-ref">Commissioner</span> … for registration as an employer, within 14 days of his becoming an employer</em>" (para 2(1)). Para 2(2) adds a <strong>second 14-day duty</strong>: notify ZIMRA within 14 days of <strong>changing address</strong> or <strong>ceasing to be an employer</strong>. Para <strong>2A</strong> requires a <strong>principal</strong> to register <strong>in lieu of</strong> any <strong>subordinate person</strong> (subsidiary, branch, controlled entity). In TaRMS terms, employer registration is part of <strong><span class="def-ref">Taxpayer</span> Registration</strong> (adding the PAYE/employees'-tax revenue head to the taxpayer profile); only once the head is active does the <strong>Employee Management</strong> module become live for that taxpayer.</p>
+<h4>Paragraph 3 — the duty to withhold and the 10th-day deadline</h4>
+<p>Para 3(1) is the operative command: "<em>Every employer (whether or not he has registered … in terms of … paragraph 2) who pays or becomes liable to pay any amount by way of remuneration … shall … withhold … an amount … determined in accordance with such tax deduction tables as may be <span class="def-ref">prescribed</span> … and shall pay the amount so withheld to the Commissioner on the </em><em>10th day of the month following</em><em> … or within such longer period </em><em>not exceeding 7 days</em><em> as the Commissioner may for good cause allow … or, in the case of a person who ceases to be an employer before the end of such month, on the following day after the day on which he or she ceases to be an employer.</em>"</p>
+<p>Three things to lock in. <strong>(i)</strong> The duty bites <strong>whether or not</strong> you registered — non-registration is no escape. <strong>(ii)</strong> The deadline is the <strong>10th</strong> — distinct from VAT's 15th; conflating the two is a named pitfall (see <em>tarmspitfalls</em>). <strong>(iii)</strong> Para 3(1b) requires <strong>foreign-currency remuneration</strong> to be "<em>determined … separately from the other remuneration</em>" and the appropriate amounts paid within the same period — the statutory root of the <strong>two-P2, two-currency</strong> rule and of <strong><span class="leg-ref" data-act="ITA">Section 37AA</span></strong>. This is precisely what the <strong>Earnings</strong> page operationalises by computing each employee's tax against the <strong>USD table</strong> or the <strong>ZiG table</strong> as appropriate.</p>
+<h4>Paragraph 4 — records and annual returns (the ITF 16 reconciliation)</h4>
+<p>Para 4(1): "<em>Every employer shall, in respect of each employee, maintain a record showing the amounts of remuneration paid … and the amount of employees' tax withheld …</em>" — retained and available for scrutiny. Para 4(2): furnish annual <strong>returns</strong> showing each employee's name and address, total remuneration, and total tax withheld, <strong>plus a copy of each employees' tax certificate</strong> delivered under paragraph 14. Para 4(3): submit <strong>within 30 days</strong> after the end of the year of assessment (on <strong>cessation</strong>, within 14 days). This is the statutory basis of the <strong>year-end reconciliation</strong>: the twelve monthly P2s must agree, in aggregate, with the sum of the <strong>ITF 16</strong> certificates the module generates.</p>
+<h4>Paragraphs 5–9 — accrual, protection, anti-avoidance, deceased estates</h4>
+<p>Para 5 deems withheld tax to have <strong><span class="def-ref">accrued</span> to the employee</strong> on the date withheld. Para 6 protects an employer who withholds in good faith from any action by the employee. Para 7 makes <strong>void</strong> any agreement that an employer will <em>not</em> withhold. Para 8 makes paragraph 3 operate <strong>in derogation of any other law, instrument or agreement</strong> governing deductions from pay — so PAYE comes off <em>before</em> any garnishee or attachment, which only ever bites the <strong>net</strong>. Para 9 requires the employer to seek a <strong>directive</strong> before paying remuneration to a deceased employee's estate.</p>
+<h4>Paragraphs 10–13 — the consequences of getting it wrong</h4>
+<p>This is where the personal stakes live. Para 10(1): an employer who <strong>fails to withhold or to remit</strong> is <strong>personally liable</strong> for "(a) the amount of employees' tax which he failed to withhold or to pay" <strong>and</strong> "(b) <strong>a further amount equal to such employees' tax</strong>" — i.e. a <strong>100% penalty</strong>. Para 10(2): these are <strong>debts due to the State</strong>, suable in any competent court. Para 10(3): the Commissioner may <strong>estimate</strong> the under-withheld tax, with <strong><span class="leg-ref" data-act="ITA">Section 45</span></strong> applying. Para 10(4)'s additional penalty was <strong>repealed by the Finance Act 1 of 2018</strong>. Para <strong>11</strong>: the Commissioner may <strong>remit</strong> the further amount (the 10(1)(b) penalty) where satisfied the failure "<em>was not due to an intent to evade</em>". Para <strong>12</strong>: the employer may <strong>recover the tax</strong> (but <strong>not</strong> the para 10(1)(b) further amount) from the employee. Para 13: <span class="def-ref">insolvency</span> priority.</p>
+<h4>Paragraphs 14–15 — the employees' tax certificate (ITF 16)</h4>
+<p>Para 14(1)–(3): every employer who withholds must <strong>deliver to each employee</strong> an <strong>employees' tax certificate</strong> showing total remuneration and total tax withheld, <strong>within 30 days after the end of the period</strong> to which it relates (on cessation in relation to that employee, within 14 days), and furnish a <strong>copy to the Commissioner</strong> within 30 days of year-end (14 days on cessation). Para 15(9) requires retention of certificates and copies, with a <strong>6-year</strong> destruction proviso. In the SSP, this is the <strong>Year-end → ITF 16 generation</strong> function noted in the SSP guide ("<em>generate ITF 16 employee tax certificates from Employee Management; reconcile sum of P2s for the year against sum of ITF 16s</em>").</p>
+<h4>Paragraphs 16–20A — the employee's side and the Final Deduction System</h4>
+<p>Para 16: every individual must give the employer a <strong>tax code declaration within 7 days</strong> of becoming an employee (and a fresh one within 7 days of any change). Para 17: the employee forwards the certificate with any assessment <span class="def-ref">return</span>. Para 18: PAYE is <strong>credited</strong> against the employee's final income-tax liability, with excess of <strong>US$0.05 or more</strong> refunded (FA 13/2023) and a joint-and-several liability where a certificate over-states tax not actually withheld. Para 19: refunds only via para 18. Para 20: the Commissioner's <strong>directives</strong>. Para <strong>20A</strong>: the <strong>Final Deduction System (FDS)</strong> — the Commissioner may direct withholding so that the tax withheld over the year is "<em>as nearly as possible the same as the income tax payable</em>". The FDS is the reason most Zimbabwean employees <strong>do not file an ITF 1</strong> at all — their PAYE <em>is</em> their final tax (paragraph 20A also underpins the <strong><span class="leg-ref" data-act="ITA">Section 37A(8)</span>/para 20A</strong> filing exemption referenced in <em>tarmsassessments</em>). The Employee Management module, by computing each person's tax to the table month by month, is the FDS in software.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-the-three-pages-and-the-data-flow">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation: the two pages and the data flow</h2><p class="lesson-section-desc">Building and maintaining the register that everything else derives from.</p></div>
+</summary>
+<div class="section-content">
+<h4>C.1 The "Employees" page — building and maintaining the register</h4>
+<p>The <strong>Employees</strong> page does three jobs (SSP guide §8): you "<em>register the organisation's employees; manage their registration details regardless of status (active, inactive, former, temporary, contractor); initiate generation of all employee incomes for further submission of PAYE tax reports.</em>"</p>
+<p><strong>Registering an employee.</strong> For each worker you capture the identifying and tax data the system needs to compute and report PAYE. At minimum this is the worker's identity (name, national ID or passport for a foreign national), their <strong>TIN</strong> if they have one, engagement date, employment <strong>status</strong>, the <strong><span class="def-ref">currency</span></strong> in which they are paid, and the pay particulars that drive the deduction tables. The ZIMRA SSP online help (Employee Registration) gives three ways to register, each started from a button in the top right of the Employees page:</p>
+<ol>
+<li><strong>Add Employee</strong> — opens the Employee(s) Registration Application, with four expandable sections: Personal Details, Address Details, Contact Details and Additional Questions. State the residency status (Resident or Non-Resident), then the name, surname, title, gender, nationality, date of birth, position and employment start date; finish with <strong>Save as Draft</strong> (incomplete) or <strong>Submit</strong> (final).</li>
+<li><strong>Add Employee by TIN</strong> — for a worker who already holds a TIN: state the residency status, enter the TIN (the employee's name fills in automatically), add the position, employment start date (and end date if applicable), marital status and other mandatory details, and click <strong>Submit</strong>.</li>
+<li><strong>Upload</strong> — opens the Upload Employees window; click <strong>Download Employees Template</strong>, complete the template in MS Excel, then upload the file and submit it.</li>
+</ol>
+<p>Registered employees can be searched by TIN, Personal ID, Taxpayer Name, Position, Employment Start Date or Employment End Date. The <strong>Edit</strong> icon on a row opens the <strong>Edit Employee Data</strong> window, where the position, employment start and end dates, disability and marital status (with spouse details) are updated.</p>
+<p><strong>Status management — and why you keep everyone.</strong> The guide is explicit that you manage details "<em>regardless of status (active, inactive, former, temporary, contractor)</em>." The teaching point is subtle: the <strong>register is the whole workforce</strong>, but the <strong>tax treatment differs by who they are</strong>:
+- <strong>Active employees above the threshold</strong> → full PAYE, into the relevant currency P2.
+- <strong>Low-paid employees at/below the <span class="leg-ref" data-act="ITA">Section 14(2)(a)(i)</span> threshold</strong> → recorded, but <strong>no tax to withhold</strong> (they fall outside the para 1 "employee" definition for withholding); keeping them on the register is what lets the year-end reconciliation and any later threshold-crossing work correctly.
+- <strong>Former/inactive employees</strong> → retained on the register so their part-year earnings and their <strong>ITF 16</strong> are captured; never simply deleted mid-year.
+- <strong>Temporary/casual</strong> → still employees if paid above the threshold; para 14(5) lets the <span class="def-ref">Commissioner</span> treat a casual employer as not having "ceased" in relation to re-employable casuals.
+- <strong>Contractors</strong> → the dangerous category. A genuine <strong>independent contractor</strong> is <strong>carved out of "remuneration"</strong> by para 1(a) and <strong>does not generate PAYE</strong>. Their fees are instead within <strong><span class="leg-ref" data-act="ITA">Section 80</span></strong> (the 30% withholding on a <strong>REV 5</strong> where there is no valid ITF 263). Listing a true contractor in the module is for record completeness — <em>their income must not be pushed into the P2.</em> Conversely, calling a real employee a "contractor" to avoid PAYE is the classic mis-classification that paragraph 10 turns into your personal liability.</p>
+<p>"<strong>Initiate generation of all employee incomes</strong>" is the bridge to the next page: once the register is current, you trigger the system to create, for the period, an income record for each employee that the <strong>Earnings</strong> page will then value. In the portal:</p>
+<ol>
+<li>Click <strong>Generate Employee Incomes</strong> in the top right of the Employees page. The <strong>PAYE Tax Return</strong> window opens.</li>
+<li>Select the <strong>Tax Year</strong>, then the <strong>Tax Period</strong> (month).</li>
+<li>Click <strong>Submit</strong>. The system generates the employee incomes for that period and takes you to the Earnings page.</li>
+</ol>
+<h4>C.2 The "Earnings" page — valuing the period and computing the tax</h4>
+<p>The <strong>Earnings</strong> page lets you "<em>change the calculation methods used for employee incomes; upload employee-income data; generate earnings for each employee</em>" (SSP guide §8).</p>
+<p><strong>Calculation method.</strong> PAYE in Zimbabwe is computed on the <strong><span class="def-ref">prescribed</span> tax-deduction tables</strong> (para 3(1)), and the tables differ by <strong>currency</strong> and by <strong>pay period</strong> (monthly, weekly, etc.). Setting the calculation method tells the system which table and periodicity to apply. <em>(Exact method options and labels: `)</em></p>
+<p><strong>Capturing the income.</strong> For each employee and each period you record the components of <strong>remuneration</strong> — cash salary/wages, overtime, allowances, commissions, <strong>and taxable benefits</strong> (motoring, housing, school-fees, low-interest loans, etc., valued under the Schedule's benefit rules). You may <strong>upload</strong> income data in bulk (useful for a large payroll) or capture it employee-by-employee. <strong>Sixth-Schedule ordinary pension contributions</strong> are stripped out to reach "remuneration liable to employees' tax" before the table is applied. To upload:</p>
+<ol>
+<li>On the Earnings page, click <strong>Upload</strong> in the top right. The <strong>Upload Earning Data</strong> window opens.</li>
+<li>Select the <strong>Tax Year</strong> and the <strong>Tax Period</strong> (month), then click <strong>Download PAYE</strong> to obtain the template.</li>
+<li>Complete the template with the employees' earnings, return to the window, upload the file and submit it.</li>
+</ol>
+<p><strong>Generating the tax.</strong> The system then computes each employee's PAYE against the correct table, and the <strong>AIDS Levy at 3% of the tax</strong> (not of remuneration — the single most-mis-computed figure, see <em>tarmspitfalls</em>). Crucially, it does this <strong>per currency</strong>: USD-paid staff are valued on the <strong>USD table</strong> and roll into the <strong>USD P2</strong>; ZiG-paid staff on the <strong>ZiG table</strong> into the <strong>ZiG P2</strong> — the para 3(1b)/<span class="leg-ref" data-act="ITA">Section 37AA</span> separation, enforced in software.</p>
+<p>The confirmed <strong>2025 monthly table reference points</strong> (from the Form P2 External Guide via <em>tarmspayereturn</em>/<em>tarmspayeworkflow</em>) are: <strong>USD 1,800 → tax 455</strong> (band 30%, deduct 85); <strong>USD 800 → tax 165</strong>; <strong>ZiG 18,000 → tax 3,520</strong> (band 25%, deduct 980); <strong>ZiG 5,000 → tax 440</strong>. Tax-free threshold <strong>USD 1,200 / ZiG 33,600 per annum</strong> (FA <span class="leg-ref" data-act="FA">Section 14(2)(a)</span>). The bands themselves were substituted by <strong>Finance (No.2) Act 7 of 2024</strong> for 2025.</p>
+<h4>C.3 Assessing employee earnings — the pre-submission review (Edit icon on the Earnings page)</h4>
+<p><span class="def-ref">Assessment</span> is <strong>not a separate page</strong>. The ZIMRA SSP online help (Assessment of Employee Earnings) describes it as a function of the <strong>Earnings</strong> page, which lets you calculate each employee's generated income and save the processed assessment:</p>
+<ol>
+<li>On the <strong>Earnings</strong> page, locate the employee's generated-income row in the search results.</li>
+<li>Click the <strong>Edit</strong> icon on that row. The Earnings web form opens.</li>
+<li>Complete the form and calculate the amounts for each section.</li>
+<li>Click <strong>Save</strong> at the very bottom of the form.</li>
+</ol>
+<p>This is the <strong>control gate</strong>: a per-employee statement of computed remuneration, PAYE and AIDS Levy that you check <em>before</em> the totals harden into a <span class="def-ref">return</span>. Use it to catch the predictable problems — a benefit omitted, a contractor wrongly swept in, an employee in the wrong currency stream, a stale tax code — while they are still cheap to fix. Only once this review is clean do you proceed to <strong>Tax Return Management → Pending Tax Returns</strong>, open the <strong>P2</strong> for the period, and submit (the P2 filing flow itself is the subject of <em>tarmspayereturn</em>).</p>
+<h4>C.4 The end-to-end data flow</h4>
+<p>The module is one directional <span class="tt-key">pipeline</span>: <strong>Employees (who) → Earnings (how much, what tax, which currency) → <span class="def-ref">assessment</span> via the Edit icon on each Earnings row (review, calculate, Save) → P2 (declare and pay by the 10th) → year-end ITF 16 + reconciliation (para 4/para 14).</strong> Each arrow is a statutory duty, and each is a place an error can enter. The discipline the lesson teaches is to treat the first three stages as the real work and the P2 as a printout.</p>
+</div>
+</details><details class="lesson-details" id="d-real-world-applicability">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Real-world applicability</h2><p class="lesson-section-desc">A household employer with two staff and no payroll department.</p></div>
+</summary>
+<div class="section-content">
+<h4>D.1 The individual / sole-trader employer — a domestic and a gardener</h4>
+<p><strong>Scenario.</strong> Mrs Chari, a sole trader, employs a domestic worker (ZiG 4,000/month) and a part-time gardener (ZiG 2,500/month), both paid in ZiG. She became an employer when she first paid them.</p>
+<p><strong>Treatment.</strong> Para 2(1) obliges her to register as an employer <strong>within 14 days</strong>. Both workers go on the <strong>Employees</strong> register. But note the threshold: the 2025 monthly tax-free figure is <strong>ZiG 2,800</strong>. The gardener at <strong>ZiG 2,500</strong> is <strong>below</strong> it — recorded, but <strong>no PAYE</strong>. The domestic at <strong>ZiG 4,000</strong> is <strong>above</strong> it, so PAYE is computed on the ZiG table. If, mid-year, the gardener's pay rises above ZiG 2,800, the register already holds him and the Earnings page simply begins generating tax. Mrs Chari files a <strong>ZiG P2</strong> by the 10th and, at year-end, issues each an <strong>ITF 16</strong> and reconciles. The lesson for the smallest employer: <em>you are inside the Thirteenth Schedule the moment you pay a wage above the threshold — informality is not an exemption.</em></p>
+<h4>D.2 The SME — a Harare hardware shop with a mixed-currency payroll</h4>
+<p><strong>Scenario.</strong> Mbare Hardware (Pvt) Ltd has 8 staff: 3 paid in <strong>USD</strong> (a manager on USD 1,800 and two sales staff on USD 800 each) and 5 paid in <strong>ZiG</strong> (two supervisors on ZiG 18,000, three assistants on ZiG 5,000). It also pays a self-employed <strong>bookkeeper</strong> USD 600/month who works for several clients.</p>
+<p><strong>Treatment in the module.</strong>
+- <strong>Register all 8 staff</strong> on the <strong>Employees</strong> page in their correct <strong><span class="def-ref">currency</span></strong> streams. The <strong>bookkeeper is a contractor</strong> (para 1(a) carve-out): if listed at all, <em>not</em> pushed into the P2 — instead, because the contracts are commercial, ZIMRA's <span class="leg-ref" data-act="ITA">Section 80</span> 30% withholding on a <strong>REV 5</strong> applies absent a valid ITF 263.
+- <strong>Earnings page, USD stream:</strong> manager USD 1,800 → 455; two sales USD 800 → 165 each. USD PAYE = 455 + 165 + 165 = <strong>USD 785</strong>; AIDS Levy 3% = <strong>USD 23.55</strong>; <strong>USD P2 total = USD 808.55</strong>.
+- <strong>Earnings page, ZiG stream:</strong> two supervisors ZiG 18,000 → 3,520 each; three assistants ZiG 5,000 → 440 each. ZiG PAYE = 7,040 + 1,320 = <strong>ZiG 8,360</strong>; AIDS Levy 3% = <strong>ZiG 250.80</strong>; <strong>ZiG P2 total = ZiG 8,610.80</strong>.
+- <strong>Two P2s, two payments</strong>, both by the <strong>10th</strong>, never netted (para 3(1b)/<span class="leg-ref" data-act="ITA">Section 37AA</span>).</p>
+<p>The SME lesson: the currency split is not a formality — a single ZiG P2 lumping the USD staff in would be wrong on its face, expose the <span class="def-ref">company</span> to a <strong><span class="leg-ref" data-act="ITA">Section 38</span>-style currency mismatch logic</strong> (mirrored for PAYE by <span class="leg-ref" data-act="ITA">Section 37AA</span>), and break the year-end reconciliation.</p>
+<h4>D.3 The large corporate / multinational — benefits, FDS and a non-resident parent</h4>
+<p><strong>Scenario.</strong> A manufacturer with 600 employees, a bulk payroll system, generous <strong>taxable benefits</strong> (company cars, housing, staff loans), and a <strong>non-resident <span class="def-ref">parent</span></strong> that pays three seconded expatriates.</p>
+<p><strong>Treatment.</strong> At scale, the <strong>Earnings upload</strong> is essential — per-employee capture of 600 records by hand is impractical, so the payroll system's output is uploaded and the module computes tax against the tables. <strong>Taxable benefits</strong> must be valued and included in remuneration (omitting them is the audit flag of choice). The employer is almost certainly under a <strong>paragraph 20A Final Deduction System</strong> directive, so the monthly withholding is engineered to land close to each employee's annual liability — which is why those 600 employees generally <strong>do not file ITF 1s</strong>. For the <strong>seconded expatriates</strong> paid by the <strong>non-resident parent</strong>, para 2(4)–(6) requires a <strong>resident representative</strong> to register and operate PAYE on the parent's behalf; the expatriates still go on the Zimbabwean entity's Employee Management register. The corporate's compliance differences are about <strong>volume, benefit valuation, and FDS calibration</strong>, not about a different legal rule.</p>
+</div>
+</details><details class="lesson-details" id="e-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Case law integration</h2><p class="lesson-section-desc">Overwhelmingly statute-driven, with no reported authority on the screens.</p></div>
+</summary>
+<div class="section-content">
+<p>PAYE administration is overwhelmingly <strong>statute-driven</strong>, and there is <strong>no reported Zimbabwean case on the Employee Management screens themselves</strong> — say so honestly rather than padding. The genuinely load-bearing <span class="def-ref">authority</span> is on the <strong>personal-liability/remission machinery</strong>:</p>
+<ul>
+<li><strong><em>The Endeavour Foundation and UDC Ltd v COT</em> (95-SC-095)</strong> — annotated to <strong>paragraph 10</strong> in the Act itself. It is the anchor for the <strong>paragraph 11 remission</strong> discretion: the further <span class="def-ref">amount</span> (the 100% penalty) for failing to withhold or remit is <strong>remissible only where the failure was not due to an intent to evade</strong>. An employer who under-withholds through genuine error, comes forward, and corrects it stands in a very different position from one who concealed — the case is the doctrinal hinge between the two.</li>
+</ul>
+<p>Two further, contextual authorities already in the course remain relevant by analogy. <strong><em>PIL v ZIMRA</em> (17-HH-213)</strong> (records and computer evidence) supports the practical point that the <strong>Employee Management register and Earnings data are the records</strong> ZIMRA may scrutinise under para 4(1) — and that an auditor reads them, not your spreadsheets, as the primary source. On the <strong>employee-vs-contractor</strong> line, Zimbabwe applies the common-law "contract <em>of</em> service vs contract <em>for</em> <span class="def-ref">services</span>" tests; where no on-point local PAYE case is in the source folder, the South African and English authority on that distinction is <strong>persuasive only, not binding</strong> (`). The honest position to teach is that mis-classification is policed mainly through <strong><span class="leg-ref" data-act="ITA">Section 44</span> audit powers</strong> and the <strong>paragraph 10 liability</strong>, not through a rich domestic case law.</p>
+</div>
+</details><details class="lesson-details" id="f-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Common pitfalls</h2><p class="lesson-section-desc">Treating the return as the source rather than the report.</p></div>
+</summary>
+<div class="section-content">
+<ol>
+<li><strong>Treating the P2 as the source instead of the report.</strong> Computing PAYE off-system and typing a total ignores that TaRMS derives the P2 <em>from</em> the Employee Management pages. Capture in the module first; let the P2 total itself.</li>
+<li><strong>Mis-classifying employees as "contractors."</strong> The para 1(a) carve-out is for <strong>genuinely independent</strong> trades. Dressing an employee as a contractor does not avoid tax — it converts an under-withholding into the employer's <strong>personal liability plus 100%</strong> under paragraph 10. Conversely, pushing a <em>true</em> contractor's fee into the P2 over-states PAYE and mishandles the <strong><span class="leg-ref" data-act="ITA">Section 80</span> / REV 5</strong> 30% withholding that actually applies.</li>
+<li><strong>Omitting taxable benefits from Earnings.</strong> Cars, housing, school fees and cheap loans are <strong>remuneration</strong> (para 1, via <span class="leg-ref" data-act="ITA">Sections 8(1)(b)/8(1)(c)/8(1)(f)</span>). Leaving them out under-withholds; the employer, not the employee, bears the shortfall (para 10) and <strong>cannot recover the 10(1)(b) penalty</strong> from staff (para 12(4)).</li>
+<li><strong>Computing the AIDS Levy on remuneration instead of on the tax.</strong> The Levy is <strong>3% of the PAYE</strong>, not 3% of pay. On the Earnings page the base is the <em>tax</em>. (See the worked figures in D.2.)</li>
+<li><strong>Netting or mixing the two <span class="def-ref">currency</span> streams.</strong> Para 3(1b)/<span class="leg-ref" data-act="ITA">Section 37AA</span> require USD and ZiG to be <strong>determined and paid separately</strong> — two P2s, two payments. The Earnings page must value each employee in their pay currency.</li>
+<li><strong>Deleting leavers mid-year.</strong> Former and inactive employees must stay on the register so their part-year earnings and <strong>ITF 16</strong> are captured and the year-end reconciliation (para 4) balances. Manage status; do not delete.</li>
+<li><strong>Dropping below-threshold staff off the register entirely.</strong> They carry no tax now, but they belong on the register so a mid-year raise above the threshold is captured and the workforce reconciles to the auditor's reconstruction.</li>
+<li><strong>Missing the 14-day registration / change-of-status notices.</strong> Para 2(1) (register within 14 days of becoming an employer) and para 2(2) (notify address change/cessation within 14 days) are easy to overlook for a new or closing business.</li>
+<li><strong>Confusing the 10th (PAYE) with the 15th (VAT).</strong> Different taxes, different deadlines — pacing payroll to the VAT date files PAYE five days late every month (named pitfall in <em>tarmspitfalls</em>).</li>
+<li><strong>Skipping the <span class="def-ref">assessment</span> of employee earnings.</strong> The Edit-icon assessment on each Earnings row exists precisely to catch the above <em>before</em> submission. Submitting straight from Earnings forfeits the cheapest correction point.</li>
+<li><strong>Ignoring the tax-code declaration (para 16).</strong> Without a current declaration the employer must withhold on the <span class="def-ref">prescribed</span> tables (para 3(3)); a stale declaration produces wrong withholding that surfaces only at the employee's year-end.</li>
+<li><strong>Forgetting year-end ITF 16 + reconciliation (para 4/14).</strong> Twelve P2s must agree with the sum of ITF 16s; a mismatch is an audit invitation and may signal an omitted month, a netting error, or an unrecorded benefit.</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="g-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="tarmsemployees"></div>
+</div>
+</details><details class="lesson-details" id="h-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Key takeaways</h2><p class="lesson-section-desc">The register is the source; the return is derived from it.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Employee Management is the source; the P2 is the report.</strong> The SSP derives the P2 totals from the per-employee <strong>Employees</strong> and <strong>Earnings</strong> data — clean the source and the <span class="def-ref">return</span> is correct by construction.</li>
+<li><strong>Two pages, one pipeline:</strong> <strong>Employees</strong> (who, status, <span class="def-ref">currency</span>), <strong>Earnings</strong> (value, tax, AIDS Levy, currency) — with each employee's <strong><span class="def-ref">assessment</span></strong> done through the <strong>Edit</strong> icon on an Earnings row (calculate, review and <strong>Save</strong> before submission).</li>
+<li><strong>The Thirteenth Schedule to the Income Tax Act [Chapter 23:06]</strong> governs throughout: <strong>para 1</strong> definitions (employee is pegged to the <strong><span class="leg-ref" data-act="ITA">Section 14(2)(a)(i)</span></strong> threshold — <strong>USD 1,200 / ZiG 33,600</strong> p.a. for 2025; <strong>contractors are carved out</strong> of "remuneration"); <strong>para 2</strong> 14-day registration; <strong>para 3</strong> withhold to the tables and remit by the <strong>10th</strong>, currencies <strong>separate</strong> (para 3(1b)/<strong><span class="leg-ref" data-act="ITA">Section 37AA</span></strong>); <strong>para 4/14</strong> records, annual returns and the <strong>ITF 16</strong> within 30 days of year-end.</li>
+<li><strong>Get it wrong and it is personal:</strong> <strong>para 10</strong> — the employer is personally liable for tax not withheld <strong>plus a further equal <span class="def-ref">amount</span></strong>; <strong>para 12(4)</strong> — the penalty cannot be passed to staff; <strong>para 11</strong>/<em>Endeavour Foundation 95-SC-095</em> — remission only where there was no intent to evade.</li>
+<li><strong>The AIDS Levy is 3% of the tax, not of pay</strong>, and the <strong>two currency streams never net</strong> — the two most expensive Earnings-page errors.</li>
+<li><strong>Keep everyone on the register</strong> (leavers, casuals, below-threshold staff) so part-year earnings, ITF 16s and the <strong>year-end reconciliation</strong> (twelve P2s = sum of ITF 16s) balance.</li>
+<li><strong>The Final Deduction System (para 20A)</strong> is why most employees never file an ITF 1 — the module, by computing each <span class="def-ref">person</span>'s tax monthly, makes PAYE their final tax.</li>
+<li>A PAYE default <strong>disables tax clearance across every head</strong> (<span class="leg-ref" data-act="ITA">Section 80A</span>/ITF 263) — payroll discipline protects the whole business, not just the P2.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">The module mapped to the Schedule.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Table 1 — The Employee Management module mapped to the Thirteenth Schedule</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">SSP page / function</th>
+<th style="text-align: left;">What it does (ZIMRA SSP online help)</th>
+<th style="text-align: left;">Statutory hook</th>
+<th style="text-align: left;">Watch-point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Employees</strong></td>
+<td style="text-align: left;">Register workers (Add Employee, Add Employee by TIN, Upload); manage details for every status (Edit icon); initiate income generation (Generate Employee Incomes)</td>
+<td style="text-align: left;">Para 1 definitions; para 2 registration; para 16 tax code</td>
+<td style="text-align: left;">Classify employee vs contractor correctly; keep leavers/below-threshold on register</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Earnings</strong></td>
+<td style="text-align: left;">Set calculation method; upload/capture income (Upload → Download PAYE template); generate per-employee tax</td>
+<td style="text-align: left;">Para 3 withhold to tables; para 3(1b)/<span class="leg-ref" data-act="ITA">Section 37AA</span> <span class="def-ref">currency</span>; benefits via para 1</td>
+<td style="text-align: left;">AIDS Levy = 3% of <strong>tax</strong>; value benefits; correct currency table</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Earnings → Edit icon (<span class="def-ref">assessment</span>)</strong></td>
+<td style="text-align: left;">Open a generated-income row, complete and calculate the Earnings form, Save — review before the P2</td>
+<td style="text-align: left;">Para 3; para 20A FDS calibration</td>
+<td style="text-align: left;">Last cheap correction point — never skip</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>(Year-end) ITF 16</strong></td>
+<td style="text-align: left;">Generate certificates; reconcile P2s to ITF 16s</td>
+<td style="text-align: left;">Para 4 returns; para 14 certificates; para 15(9) 6-yr retention</td>
+<td style="text-align: left;">12 P2s must equal sum of ITF 16s</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table 2 — Employee vs contractor (the classification that decides everything)</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">Employee</th>
+<th style="text-align: left;">Independent contractor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Within "remuneration"?</td>
+<td style="text-align: left;"><strong>Yes</strong> (para 1)</td>
+<td style="text-align: left;"><strong>No</strong> — carved out by <strong>para 1(a)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Goes on the P2?</td>
+<td style="text-align: left;"><strong>Yes</strong>, via Employee Management</td>
+<td style="text-align: left;"><strong>No</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Withholding regime</td>
+<td style="text-align: left;"><strong>PAYE</strong> to the deduction tables (para 3)</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="ITA">Section 80</span></strong> 30% on a <strong>REV 5</strong> if no valid ITF 263</td>
+</tr>
+<tr>
+<td style="text-align: left;">Currency rule</td>
+<td style="text-align: left;">USD/ZiG separate (<span class="leg-ref" data-act="ITA">Section 37AA</span>)</td>
+<td style="text-align: left;">Per the <span class="leg-ref" data-act="ITA">Section 80</span> rules</td>
+</tr>
+<tr>
+<td style="text-align: left;">Employer's exposure if wrong</td>
+<td style="text-align: left;"><strong>Personal liability + 100%</strong> (para 10)</td>
+<td style="text-align: left;">Over-statement of PAYE; mishandled <span class="leg-ref" data-act="ITA">Section 80</span> <span class="def-ref">credit</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table 3 — The two deadlines an employer must never confuse</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Obligation</th>
+<th style="text-align: left;">Deadline</th>
+<th style="text-align: left;">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>P2 (PAYE) filing + payment</strong></td>
+<td style="text-align: left;"><strong>10th</strong> of the following month</td>
+<td style="text-align: left;"><strong>Para 3(1)</strong>, Thirteenth Schedule</td>
+</tr>
+<tr>
+<td style="text-align: left;">VAT 7 filing + payment</td>
+<td style="text-align: left;">15th of the following month</td>
+<td style="text-align: left;">VAT Act <span class="leg-ref" data-act="VAT">Section 28(1)</span> (shortened 25th→15th, FA(No.2) 7/2024)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Employer registration</td>
+<td style="text-align: left;">within <strong>14 days</strong> of becoming an employer</td>
+<td style="text-align: left;">Para 2(1)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Annual returns / ITF 16 to ZIMRA</td>
+<td style="text-align: left;">within <strong>30 days</strong> of year-end</td>
+<td style="text-align: left;">Para 4(3) / para 14(4)</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">
+flowchart TD
+ A[New worker engaged] --&gt; B{Independent trade?<br/>para 1 a}
+ B --&gt;|Yes contractor| C[Not on P2<br/>Section 80 / REV 5 30% if no ITF 263]
+ B --&gt;|No employee| D{Paid above<br/>Section 14 2 a i threshold?}
+ D --&gt;|No| E[Record on Employees page<br/>no tax to withhold yet]
+ D --&gt;|Yes| F[Earnings page:<br/>value pay + benefits, strip 6th Sched pension]
+ F --&gt; G{Pay currency?}
+ G --&gt;|USD| H[USD table -&gt; USD stream]
+ G --&gt;|ZiG| I[ZiG table -&gt; ZiG stream]
+ H --&gt; J[Add AIDS Levy 3% of tax]
+ I --&gt; J
+ J --&gt; K[Earnings page: Edit icon on each row - assess, calculate, Save]
+ K --&gt; L[P2 per currency -&gt; file + pay by 10th]
+ L --&gt; M[Year-end: ITF 16 + reconcile 12 P2s = sum ITF 16]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The Schedule and its definitions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes &amp; sections</strong>
+- <strong>Income Tax Act [Chapter 23:06], Thirteenth Schedule ("Employees' Tax", <span class="leg-ref" data-act="ITA">Sections 71–73</span>):</strong> <strong>para 1</strong> (definitions — employee, employer, remuneration and its carve-outs, employees' tax certificate, non-resident employer, remuneration liable to employees' tax); <strong>para 2</strong> (employer registration within 14 days; address-change/cessation notice); <strong>para 2A</strong> (principals register for subordinate persons); <strong>para 3</strong> (duty to withhold to the <span class="def-ref">prescribed</span> tables; remit by the <strong>10th</strong>; para 3(1b) separate foreign-currency determination); <strong>para 4</strong> (per-employee records; annual returns within 30 days); <strong>para 5</strong> (accrual); <strong>paras 6–8</strong> (protection; void no-withholding agreement; derogation over other deduction laws); <strong>para 9</strong> (deceased estates directive); <strong>para 10</strong> (personal liability for tax + further equal <span class="def-ref">amount</span>; estimation under <span class="leg-ref" data-act="ITA">Section 45</span>); <strong>para 11</strong> (remission absent intent to evade); <strong>para 12</strong> (recovery from employee, but not the penalty); <strong>para 13</strong> (<span class="def-ref">insolvency</span> priority); <strong>paras 14–15</strong> (employees' tax certificate / ITF 16; forms; 6-year retention); <strong>para 16</strong> (employee tax-code declaration within 7 days); <strong>paras 17–19</strong> (crediting/refund of employees' tax); <strong>para 20</strong> (<span class="def-ref">Commissioner</span>'s directives); <strong>para 20A</strong> (Final Deduction System).
+- <strong>Income Tax Act [Chapter 23:06] <span class="leg-ref" data-act="ITA">Section 8(1)</span></strong> — gross-income <span class="leg-ref" data-act="ITA">Sections 8(1)(a)/8(1)(b)/8(1)(c)/8(1)(f)</span> drawn into "remuneration" (taxable benefits); <strong><span class="leg-ref" data-act="ITA">Section 37A(8)</span>/para 20A</strong> filing exemption; <strong><span class="leg-ref" data-act="ITA">Section 37AA</span></strong> (separate-currency returns/accounting); <strong><span class="leg-ref" data-act="ITA">Section 80</span></strong> (30% withholding on contracts absent ITF 263); <strong><span class="leg-ref" data-act="ITA">Section 80A</span></strong> (clearance/ITF 263); <strong><span class="leg-ref" data-act="ITA">Section 45</span></strong> (estimated assessments, applied by para 10(3)); <strong><span class="leg-ref" data-act="ITA">Section 71</span>/<span class="leg-ref" data-act="ITA">Section 73</span></strong> (payment of employees' tax; interest, SI 212 of 2022).
+- <strong>Finance Act [Chapter 23:04] <span class="leg-ref" data-act="FA">Section 14(2)(a)(i)</span></strong> — annual tax-free threshold defining "employee" (2025: <strong>USD 1,200 / ZiG 33,600</strong>); <strong>Finance (No.2) Act 7 of 2024</strong> — 2025 PAYE bands.
+- <strong>National AIDS Council Act [Chapter 15:14]</strong> read with the Finance Act — <strong>AIDS Levy at 3% of the income tax</strong>.
+- <strong>VAT Act [Chapter 23:12] <span class="leg-ref" data-act="VAT">Section 28(1)</span></strong> — referenced only to contrast the 15th VAT deadline with the 10th PAYE deadline.</p>
+<p><strong>Case law</strong>
+- <strong><em>The Endeavour Foundation and UDC Ltd v COT</em> (95-SC-095)</strong> — annotated to para 10/11; remission of the failure-to-withhold penalty available only where there was no intent to evade. <em>(Confirmed in the Act's own annotation.)</em>
+- <strong><em>PIL v ZIMRA</em> (17-HH-213)</strong> — contextual; the employer's records (here the Employee Management register and Earnings data) are the records ZIMRA scrutinises; no computer/laptop seizure.
+- <em>No reported Zimbabwean case exists on the SSP Employee Management screens themselves (stated honestly). Employee-vs-contractor classification turns on the common-law contract-of/for-service tests; any foreign <span class="def-ref">authority</span> is persuasive only.</em> `</p>
+<p><strong>ZIMRA guidance</strong>
+- <strong>Comprehensive Guide to the ZIMRA Self-Service Portal — ZIMRA External Guide</strong> (§8 Employee Management: Employees, Earnings; year-end ITF 16 reconciliation). Supporting procedural source; its treatment of <span class="def-ref">Assessment</span> of Employee Earnings as a third page is superseded by the ZIMRA SSP online help.
+- <strong>Comprehensive Guide to Form P2 — ZIMRA External Guide</strong> and the <strong>2025 USD/ZiG tax tables</strong> — confirmed P2 structure and the table reference points reused here (via <em>tarmspayereturn</em>/<em>tarmspayeworkflow</em>).
+- <strong>Zimbabwe Tax Compliance Calendar</strong> — monthly PAYE/P2 cadence.
+- <strong>ZIMRA SSP online help</strong>, https://mytaxselfservice.zimra.co.zw/help/ssp/en/default.htm — checked 5 November 2026 (Employee Management: Employees; Employee Registration; Generation of Employee Incomes; Earnings; Assessment of Employee Earnings — two pages, assessment via the Edit icon on an Earnings row). Primary procedural source for the screens.</p>
+</div>
+</details></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item active" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			var wrapper = document.querySelector('.lesson-content-wrapper');
+			if (!wrapper) return;
+			var sections = wrapper.querySelectorAll('details.lesson-details');
+		});
+	</script>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<script src="js/vendor/modernizr-3.6.0.min.js"></script>
+<script src="js/vendor/jquery-3.6.0.min.js"></script>
+<script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/script.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body>
+</html>

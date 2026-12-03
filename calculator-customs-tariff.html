@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Zimbabwe Customs Tariff Tool | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Search the Zimbabwe customs tariff by code or description and estimate customs duty, excise, surtax and VAT, with the statutory instrument behind every rate." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/calculator-customs-tariff.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <link href="css/tariff-tool.css?v=1" rel="stylesheet" />
+  <link href="css/account-nav.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Zimbabwe Customs Tariff Tool | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/calculator-customs-tariff.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Search the Zimbabwe customs tariff by code or description and estimate customs duty, excise, surtax and VAT, with the statutory instrument behind every rate." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Zimbabwe Customs Tariff Tool</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown current"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+        <section class="calc-hero">
+      <div class="auto-container">
+        <span class="crumb"><a href="calculators.html">Zimbabwe Tax Calculators</a> &middot; Customs Tariff Tool</span>
+        <h1>Customs Tariff Tool</h1>
+        <p class="lede">Find a tariff line by code or by words, see its rate and the statutory instrument behind it, then estimate customs duty, excise, surtax and VAT.</p>
+        <p class="tt-tariff-meta" id="tf-asAt"></p>
+      </div>
+    </section>
+    <section class="calc-section">
+      <div class="auto-container">
+        <div class="tt-tariff">
+        <div class="tt-tariff-notice"><strong>Teaching tool, not official.</strong> Rates are read from the gazetted Tariff Notice and the amending instruments named on each line. For a binding rate use <a href="https://etariff.zimra.co.zw/" target="_blank" rel="noopener">ZIMRA e-Tariff</a> or ask ZIMRA.</div>
+        <div class="tt-tariff-tabs" role="tablist" aria-label="Tariff tool sections">
+          <button type="button" role="tab" data-tab="search" aria-selected="true">Tariff search</button>
+          <button type="button" role="tab" data-tab="browse" aria-selected="false">Browse chapters</button>
+          <button type="button" role="tab" data-tab="estimate" aria-selected="false">Duty estimator</button>
+          <button type="button" role="tab" data-tab="law" aria-selected="false">Instruments used</button>
+          <button type="button" role="tab" data-tab="help" aria-selected="false">Abbreviations</button>
+        </div>
+
+  <div class="tt-pane on" data-pane="search" role="tabpanel">
+    <div class="calc-card">
+      <label for="tf-q">Tariff code or words from the description</label>
+      <input id="tf-q" placeholder='For example 8517, 8703.80 or "electric motor"' autocomplete="off">
+      <p class="mute" id="tf-count"></p>
+    </div>
+    <div class="calc-card"><div class="tt-scroll"><table><thead><tr><th>Code</th><th>Description</th><th>Unit</th><th class="r">General</th><th class="r">M.F.N.</th></tr></thead><tbody id="tf-results"></tbody></table></div></div>
+  </div>
+  <div class="tt-pane" data-pane="browse" role="tabpanel">
+    <div class="calc-card"><h2>Chapters</h2><p class="mute">Chapter number and number of tariff lines. Pick one to list its lines.</p><div class="chap" id="tf-chapters"></div></div>
+  </div>
+  <div class="tt-pane" data-pane="estimate" role="tabpanel">
+    <div class="calc-card">
+      <h2>Duty estimator</h2>
+      <div class="grid">
+        <div><label for="tf-eCode">Tariff code</label><input id="tf-eCode" placeholder="8703.80.00"></div>
+        <div><label for="tf-eFob">Invoice (FOB) value, US$</label><input id="tf-eFob" type="number" min="0" step="0.01"></div>
+        <div><label for="tf-eFreight">Freight, US$</label><input id="tf-eFreight" type="number" min="0" step="0.01"></div>
+        <div><label for="tf-eIns">Insurance, US$</label><input id="tf-eIns" type="number" min="0" step="0.01"></div>
+        <div><label for="tf-eOther">Other charges, US$</label><input id="tf-eOther" type="number" min="0" step="0.01"></div>
+        <div><label for="tf-eQty">Quantity (kg, litres, pairs or units, as the rate needs)</label><input id="tf-eQty" type="number" min="0" step="0.001"></div>
+        <div><label for="tf-eLaa">Litres of absolute alcohol (spirits only: litres x strength)</label><input id="tf-eLaa" type="number" min="0" step="0.001"></div>
+        <div><label for="tf-eSurtax">Surtax rate, % (leave blank to use the rate on the line, if one is shown)</label><input id="tf-eSurtax" type="number" min="0" step="0.1" placeholder="from line"></div>
+        <div><label for="tf-eVeh">Motor vehicle surcharge</label><select id="tf-eVeh"><option value="no">Not a private motor vehicle</option><option value="yes">Private motor vehicle (surcharge by FOB value)</option></select></div>
+        <div><label for="tf-eOld">Second-hand passenger vehicle of heading 87.03</label><select id="tf-eOld"><option value="no">New, or not more than five years old</option><option value="yes">More than five years old (surtax 35%)</option></select></div>
+      </div>
+      <div class="tt-actions"><button type="button" class="calc-btn" id="tf-eGo">Estimate</button><button type="button" class="calc-btn secondary" id="tf-eClear">Clear</button></div>
+      <div id="tf-eOut"></div>
+    </div>
+  </div>
+  <div class="tt-pane" data-pane="law" role="tabpanel">
+    <div class="calc-card"><h2>Instruments used</h2><p class="mute">Base tariff and every amending instrument read so far, applied in date order. "Applied" means its changes are in the rates shown. "Noted" means it is listed for reference and changes no rate here. Where a notice gives no commencement date, the gazette date is shown.</p>
+      <div class="tt-scroll"><table><thead><tr><th>Instrument</th><th>Title</th><th>Effective</th><th class="r">Lines named</th><th>Status</th></tr></thead><tbody id="tf-lawRows"></tbody></table></div></div>
+    <div class="calc-card"><h2>Not yet covered</h2><ul>
+      <li>Tariff Amendment Notice No. 14 is not yet in hand. No 2024 notice numbered 7 has been found; S.I. 162 of 2024, printed as No. 6, may be it.</li>
+      <li>Surtax: the 25% list of S.I. 112 of 2012 with its amendments No. 2 (S.I. 149 of 2014) and No. 5 (S.I. 239 of 2019), and the 30% list of S.I. 50A of 2025 (as cut back by S.I. 84 of 2026), are applied. Amendments No. 1, 3 and 4 are not in hand, so a line with no surtax tag may still carry surtax. Two 2012 codes no longer exist and are not carried over: 0403.10.00 and 2202.90.00. Surtax on second-hand passenger vehicles of heading 87.03 over five years old is worked at 35% (in force from 1 September 2015 per ZIMRA guidance; amending notice, reported as S.I. 91 of 2015, not in hand).</li>
+      <li>Excise (Second Schedule, Part II): all 115 lines of S.I. 203 of 2022 are read in and the amending notices in hand are applied. Fuel excise is changed often; a notice not in hand would not show here. Part III (conditional entry free of excise) is not applied.</li>
+      <li>Preferential rates (COMESA, SADC, EU and UK agreements), chapter and heading titles, and rates of exchange.</li>
+      <li>Foreign-currency duty: the list of S.I. 252A of 2018 is applied with S.I. 270 of 2018, S.I. 72A of 2022, S.I. 91 of 2023, S.I. 161 of 2024 and S.I. 138 of 2024. Its amendments No. 2 and No. 3, and S.I. 170 of 2019, are not in hand, so the marking may be incomplete.</li>
+      <li>VAT exemptions and zero-rating by tariff line; the estimator uses the standard rate.</li>
+      <li>Suspensions and rebates for named importers.</li></ul></div>
+  </div>
+  <div class="tt-pane" data-pane="help" role="tabpanel">
+    <div class="calc-card"><h2>Abbreviations</h2><div class="tt-scroll"><table><tbody>
+      <tr><td class="code">FOB</td><td>Free on board: price of the goods at the port of export.</td></tr>
+      <tr><td class="code">VDP</td><td>Value for duty purposes: FOB value plus freight, insurance and other charges to the place of importation.</td></tr>
+      <tr><td class="code">M.F.N.</td><td>Most-favoured-nation rate, for goods from countries with which Zimbabwe has such an agreement.</td></tr>
+      <tr><td class="code">Kg, L, u, pr</td><td>Kilogram, litre, pieces or items, pair.</td></tr>
+      <tr><td class="code">%</td><td>Ad valorem duty: a percentage of the value for duty purposes.</td></tr>
+      <tr><td class="code">LAA</td><td>Litre of absolute alcohol.</td></tr>
+      <tr><td class="code">Excise</td><td>Excise duty under the Second Schedule, charged as well as customs duty.</td></tr>
+      <tr><td class="code">Surtax</td><td>Additional duty under the Surtax Tariff notice on listed goods.</td></tr>
+      <tr><td class="code">A or B</td><td>Two rates joined by "or": the one giving the higher duty applies (Tariff Notice, Part I).</td></tr>
+    </tbody></table></div></div>
+  </div>
+
+        </div>
+      </div>
+    </section>
+<footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+
+  <script src="js/tariff-data.js?v=1"></script>
+  <script>
+(function(){
+  const T = window.TT_TARIFF, L = T.lines, I = T.instruments, $ = id => document.getElementById("tf-" + id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const money = n => "US$" + n.toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2});
+  const VAT = 15.5;
+  const live = L.filter(l => l.x === undefined);
+  const cite = i => esc(I[i].si) + " (" + (I[i].basis === "gazetted" ? "gazetted " : "with effect from ") + esc(I[i].from) + ")";
+  const changed = l => (l.h || []).some(h => h.k === "rate" || h.k === "mfn");
+  $("asAt").textContent = "Base: " + T.base + ", " + T.baseTitle + ", with " + I.filter(i => i.status === "applied").length + " amending instruments applied. " + live.length.toLocaleString() + " tariff lines in force. Data built " + T.built + ".";
+
+  document.querySelectorAll(".tt-tariff-tabs button").forEach(b => b.onclick = () => show(b.dataset.tab));
+  function show(tab){ document.querySelectorAll(".tt-tariff-tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
+    document.querySelectorAll(".tt-tariff .tt-pane").forEach(s => s.classList.toggle("on", s.dataset.pane === tab));
+    const top = document.querySelector(".tt-tariff-tabs"); if (top && top.getBoundingClientRect().top < 0) top.scrollIntoView({block: "start"}); }
+
+  function tags(l){ let t = "";
+    if (l.x !== undefined) t += '<span class="tag flag">Repealed</span>';
+    if (l.nw !== undefined) t += '<span class="tag ok">New line</span>';
+    if (changed(l)) t += '<span class="tag ok">Amended</span>';
+    if (l.st) t += '<span class="tag warn">Surtax '+l.st.r+'%</span>';
+    if (l.sl !== undefined) t += '<span class="tag warn">Surtax listed</span>';
+    if (l.ss) t += '<span class="tag warn">Sugar surtax</span>';
+    if (l.e) t += '<span class="tag warn">Excise</span>';
+    if (l.f || l.ck) t += '<span class="tag flag">Check source page</span>';
+    return t; }
+  function row(l){ return '<tr class="row'+(l.x !== undefined ? ' gone' : '')+'" data-c="'+l.c+'"><td class="code">'+l.c+'</td><td>'+esc(l.d)+tags(l)+'</td><td>'+esc(l.u)+'</td><td class="r">'+esc(l.g||"see page")+'</td><td class="r">'+esc(l.m||"see page")+'</td></tr>'; }
+  function detail(l){ let h = '<tr><td colspan="5" style="background:#f8faf9"><strong>'+l.c+'</strong> '+esc(l.d)+
+      '<br><span class="mute">Source: '+source(l)+'</span>';
+    (l.h || []).forEach(x => {
+      if (x.k === "rate") h += '<br>General rate changed from '+esc(x.w)+' to <strong>'+esc(x.n)+'</strong> by '+cite(x.i)+', '+esc(I[x.i].title)+'.';
+      if (x.k === "mfn") h += '<br>M.F.N. rate changed from '+esc(x.w)+' to <strong>'+esc(x.n)+'</strong> by '+cite(x.i)+'. The General column was left as it was in the notice as gazetted.';
+      if (x.k === "repealed") h += '<br><strong>Repealed</strong> by '+cite(x.i)+', '+esc(I[x.i].title)+'. Shown for reference only.';
+      if (x.k === "sugar") h += '<br>Made liable to the special surtax on sugar content by '+cite(x.i)+'.'; });
+    if (l.ss) h += '<br>Special surtax on sugar content: <strong>'+esc(l.ss.r)+'</strong> of added sugar (Third Schedule, '+cite(l.ss.i)+').';
+    if (l.e) h += '<br>Excise duty (Second Schedule): <strong>'+esc(l.e.r)+'</strong>, '+exSrc(l)+'.'+(l.e.w ? ' Earlier rate: '+esc(l.e.w)+'.' : '')+(l.e.n ? ' '+esc(l.e.n) : '');
+    else if (/excise/i.test(l.g || "")) h += '<br>The rate column says "+ Excise", but no line for this code was found in the Second Schedule.';
+    if (l.st) h += '<br>Surtax: <strong>'+l.st.r+'%</strong> ad valorem, '+cite(l.st.i)+'.'+(l.st.r === 25 ? ' Not charged on goods entered under the trade agreements with Malawi, Namibia and Botswana (S.I. 112 of 2012, section 3).' : '')+
+      (l.sb !== undefined ? ' The line is also still listed in the First Schedule (25%) by '+cite(l.sb)+'; the notices as gazetted do not say which prevails, and the 30% is shown.' : '');
+    if (l.sx) h += '<br>Surtax of 30% was imposed by '+cite(l.sx[0])+' and removed by '+cite(l.sx[1])+'.';
+    if (l.fx !== undefined) h += '<br>Duty on this line is payable in foreign currency: '+cite(l.fx)+'.'+(I[l.fx].note && /not in hand/.test(I[l.fx].note) ? ' <span class="mute">'+esc(I[l.fx].note)+'</span>' : '');
+    if (l.fh !== undefined) h += '<br>Half of the duty is payable in foreign currency and the rest in local currency: '+cite(l.fh)+'.';
+    if (l.fr) h += '<br>Duty was payable in foreign currency under '+cite(l.fr[0])+'; the line was removed from that list by '+cite(l.fr[1])+'.';
+    if (l.sl !== undefined) h += '<br>Listed in the Surtax Tariff by '+cite(l.sl)+'. The rate is set by the principal notice (S.I. 112 of 2012), which is not in hand, and later amendments may have removed the line. No surtax is added unless you enter a rate in the estimator.';
+    if (l.ck) h += '<br><strong>Sources differ:</strong> '+esc(l.ck);
+    if (l.t) h += '<br><span class="mute">Also named in '+l.t.map(i => esc(I[i].si)+' ('+esc(I[i].kind)+')').join('; ')+'. No rate change for this line is entered from it.</span>';
+    if (l.f) h += '<br><strong>Check the source page:</strong> the rate could not be read cleanly'+(l.r?' ("'+esc(l.r)+'")':'')+'.';
+    h += '<br><button type="button" class="calc-btn secondary" style="margin-top:10px" data-est="'+l.c+'">Estimate duty on this line</button></td></tr>';
+    return h; }
+  function exSrc(l){ return l.e.i !== undefined ? cite(l.e.i) : T.base+', Second Schedule, page '+l.e.p; }
+  function source(l){
+    if (l.nw !== undefined) return 'line inserted by '+cite(l.nw)+', '+esc(I[l.nw].title)+'.';
+    if (l.p == null) return 'line as quoted in '+cite(l.q)+'. Its page in '+T.base+' has not been matched yet.';
+    return T.base+', page '+l.p+' of the gazetted notice.'; }
+  function render(list, note){ $("results").innerHTML = list.slice(0,200).map(row).join("");
+    $("count").textContent = note || (list.length + " line" + (list.length===1?"":"s") + (list.length>200?" (first 200 shown)":"")); }
+  function search(q){ q = q.trim().toLowerCase(); if (!q) { render([], "Type a code or words to search."); return; }
+    const digits = q.replace(/[.\s]/g,""); let list;
+    if (/^\d+$/.test(digits)) list = L.filter(l => l.c.replace(/\./g,"").startsWith(digits));
+    else { const exact = q.match(/^"(.+)"$/); const words = exact ? [exact[1]] : q.split(/\s+/);
+      list = L.filter(l => { const d = l.d.toLowerCase(); return words.every(w => d.includes(w)); }); }
+    render(list); }
+  $("q").addEventListener("input", e => search(e.target.value));
+  $("results").addEventListener("click", e => { const b = e.target.closest("[data-est]");
+    if (b) { $("eCode").value = b.dataset.est; show("estimate"); return; }
+    const tr = e.target.closest("tr.row"); if (!tr) return;
+    const nx = tr.nextElementSibling; if (nx && !nx.classList.contains("row")) { nx.remove(); return; }
+    tr.insertAdjacentHTML("afterend", detail(L.find(l => l.c === tr.dataset.c))); });
+
+  const chap = {}; live.forEach(l => { const k = l.c.slice(0,2); chap[k] = (chap[k]||0)+1; });
+  $("chapters").innerHTML = Object.keys(chap).sort().map(k => '<button data-ch="'+k+'"><b>'+k+'</b>'+chap[k]+' lines</button>').join("");
+  $("chapters").addEventListener("click", e => { const b = e.target.closest("[data-ch]"); if (!b) return;
+    $("q").value = b.dataset.ch; show("search"); const list = L.filter(l => l.c.startsWith(b.dataset.ch));
+    $("results").innerHTML = list.map(row).join(""); $("count").textContent = "Chapter "+b.dataset.ch+": "+list.length+" lines"; });
+
+  $("lawRows").innerHTML = '<tr><td class="code">'+T.base+'</td><td>'+T.baseTitle+'</td><td>as gazetted</td><td class="r">'+L.filter(l => l.p != null).length.toLocaleString()+'</td><td><span class="tag ok">Base</span></td></tr>' +
+    I.map(i => '<tr><td class="code">'+esc(i.si)+'</td><td>'+esc(i.title)+'</td><td>'+esc(i.from)+(i.basis === "gazetted" ? ' <span class="mute">(gazette date)</span>' : '')+'</td><td class="r">'+i.codes+'</td><td>'+
+      (i.status === "applied" ? '<span class="tag ok">Applied</span>' : '<span class="tag warn">Noted</span>')+(i.note ? '<br><span class="mute">'+esc(i.note)+'</span>' : '')+'</td></tr>').join("");
+
+  // "40%", "40% + US$3.00/Kg", "25% or US$5.00/kg" (higher applies), "US$0.50/L"
+  // q = {qty, laa}: a rate per LAA (litre of absolute alcohol) uses q.laa, every other specific rate uses q.qty
+  function duty(rate, vdp, q){ if (!rate) return null;
+    const part = p => { p = p.trim(); let m;
+      if ((m = p.match(/^([\d.]+)\s?%$/))) { const v = vdp * m[1] / 100; return {v, s: m[1]+"% of "+money(vdp)}; }
+      if (/^excise$/i.test(p)) return {v: 0, s: "", ex: true};
+      if ((m = p.match(/^(?:US)?\$\s?([\d.]+)\s+each$/i))) m = [0, m[1], null, "unit"];
+      else m = p.match(/^(?:US)?\$\s?([\d.]+)\s?\/\s?(?:(\d+)\s+)?(\w+)$/i);   // "US$0.1/ml/unit" is not matched: two quantities
+      if (m) { const per = m[2] ? +m[2] : 1, unit = m[3], n = /^laa$/i.test(unit) ? q.laa : q.qty;
+        if (!(n > 0)) return {need: unit, unit}; const v = n / per * m[1]; return {v, unit, s: "US$"+m[1]+(per > 1 ? " per "+per+" x" : " x")+" "+n+" "+unit}; }
+      return null; };
+    const units = new Set(); rate.split(/\s+or\s+/i).forEach(a => a.split("+").forEach(x => { const r = part(x); if (r && r.unit && !/^laa$/i.test(r.unit)) units.add(r.unit.toLowerCase()); }));
+    if (units.size > 1) return {bad: true, why: "its alternatives use different quantities ("+[...units].join(", ")+")"};
+    const alt = rate.split(/\s+or\s+/i).map(a => { const ps = a.split("+").map(part); if (ps.some(x => !x)) return null;
+      const need = ps.find(x => x.need); if (need) return {need: need.need};
+      return {v: ps.reduce((s,x) => s + x.v, 0), s: ps.map(x => x.s).filter(Boolean).join(" + ") || "customs duty nil"}; });
+    if (alt.some(a => !a)) return {bad: true}; const need = alt.find(a => a.need); if (need) return need;
+    const best = alt.reduce((a,b) => b.v > a.v ? b : a); return {v: best.v, s: best.s + (alt.length > 1 ? " (higher of the two rates)" : "")}; }
+  function surcharge(fob){ if (fob >= 120000 && fob <= 300000) return 30; if (fob > 300000 && fob <= 700000) return 40; if (fob > 700000) return 50; return 0; }
+
+  $("eGo").onclick = () => { const num = id => parseFloat($(id).value) || 0; const code = $("eCode").value.trim();
+    const l = L.find(x => x.c === code) || L.find(x => x.c.replace(/\./g,"") === code.replace(/\./g,""));
+    const out = $("eOut"); if (!l) { out.innerHTML = '<p class="mute">No tariff line with that code. Use Tariff search to find it.</p>'; return; }
+    if (l.x !== undefined) { out.innerHTML = '<p class="mute">'+l.c+' was repealed by '+cite(l.x)+'. Search for the line that replaced it.</p>'; return; }
+    const fob = num("eFob"), vdp = fob + num("eFreight") + num("eIns") + num("eOther"), q = {qty: num("eQty"), laa: num("eLaa")};
+    if (!(vdp > 0)) { out.innerHTML = '<p class="mute">Enter the invoice value.</p>'; return; }
+    const ask = (u, r, what) => /^laa$/i.test(u) ? what+' has a rate per litre of absolute alcohol ("'+esc(r)+'"). Enter the litres of absolute alcohol.' : what+' has a rate per '+esc(u)+' ("'+esc(r)+'"). Enter the quantity.';
+    const d = duty(l.g, vdp, q);
+    if (!d || d.bad) { out.innerHTML = '<p class="mute">The rate on this line ("'+esc(l.g||l.r||"not read")+'") cannot be worked out automatically'+(d && d.why ? ' because '+esc(d.why) : '')+'. Source: '+source(l)+'</p>'; return; }
+    if (d.need) { out.innerHTML = '<p class="mute">'+ask(d.need, l.g, 'Customs duty on this line')+'</p>'; return; }
+    // excise: Second Schedule rate for the same commodity code
+    const ex = l.e ? duty(l.e.r, vdp, q) : null, exOk = ex && !ex.bad && !ex.need;
+    if (ex && ex.need) { out.innerHTML = '<p class="mute">'+ask(ex.need, l.e.r, 'Excise duty on this line')+'</p>'; return; }
+    const exV = exOk ? ex.v : 0;
+    const typed = $("eSurtax").value.trim() !== "", oldAsk = $("eOld").value === "yes", old = oldAsk && /^8703/.test(l.c), sr = typed ? num("eSurtax") : old ? 35 : (l.st ? l.st.r : 0), st = vdp * sr / 100, scRate = $("eVeh").value === "yes" ? surcharge(fob) : 0, sc = fob * scRate / 100;
+    const vatBase = vdp + d.v + exV + st + sc, vat = vatBase * VAT / 100, total = d.v + exV + st + sc + vat;
+    let h = '<h3>'+l.c+' '+esc(l.d)+'</h3><div class="tt-scroll"><table class="steps"><tbody>'+
+      '<tr><td>Value for duty purposes (FOB + freight + insurance + other)</td><td class="r">'+money(vdp)+'</td></tr>'+
+      '<tr><td>Customs duty, general rate '+esc(l.g)+': '+esc(d.s)+'</td><td class="r">'+money(d.v)+'</td></tr>';
+    if (exOk) h += '<tr><td>Excise duty, '+esc(l.e.r)+': '+esc(ex.s)+' ('+exSrc(l)+')</td><td class="r">'+money(exV)+'</td></tr>';
+    if (sr) h += '<tr><td>Surtax '+sr+'% of value for duty purposes'+(typed ? ' (rate you entered)' : old ? ' (second-hand passenger vehicle over five years old)' : ' ('+esc(I[l.st.i].si)+')')+'</td><td class="r">'+money(st)+'</td></tr>';
+    if ($("eVeh").value === "yes") h += '<tr><td>Motor vehicle surcharge '+scRate+'% of FOB value (S.I. 239A of 2023)</td><td class="r">'+money(sc)+'</td></tr>';
+    h += '<tr><td>VAT '+VAT+'% of (value for duty purposes + duties): '+money(vatBase)+'</td><td class="r">'+money(vat)+'</td></tr>'+
+      '<tr class="total"><td>Estimated total payable to ZIMRA</td><td class="r">'+money(total)+'</td></tr>'+
+      '<tr><td>Landed cost (value + taxes)</td><td class="r">'+money(vdp + total)+'</td></tr></tbody></table></div><ul class="mute">'+
+      '<li>Rate source: '+source(l)+((l.h||[]).filter(x => x.k === "rate").map(x => ' Changed to '+esc(x.n)+' by '+cite(x.i)+'.').join(""))+'</li>'+
+      (exOk ? '<li>Excise duty is in this total. Rate source: '+exSrc(l)+'.'+(/%/.test(l.e.r) ? ' The percentage is worked on the value for duty purposes, reading section 105(1) of the Customs and Excise Act [Chapter 23:02], which sets that value for "any duty payable on any imported goods".' : '')+(/produced in Zimbabwe|distilled in Zimbabwe/i.test(l.d) ? ' This line describes goods made in Zimbabwe; check that it is the right line for an import.' : '')+'</li>' : '')+
+      (l.e && !exOk ? '<li><strong>Excise duty is not in this total.</strong> Its rate ('+esc(l.e.r)+', '+exSrc(l)+') cannot be worked out from one quantity.</li>' : '')+
+      (!l.e && /excise/i.test(l.g) ? '<li><strong>Excise duty is not in this total.</strong> The rate column says "+ Excise", but no line for this code was found in the Second Schedule.</li>' : '')+
+      (l.e && !/excise/i.test(l.g || "") ? '<li>The First Schedule rate for this line does not say "+ Excise", but the Second Schedule lists this code.</li>' : '')+
+      (l.ss ? '<li><strong>Special surtax on sugar content is not in this total:</strong> '+esc(l.ss.r)+' of added sugar, '+cite(l.ss.i)+'.</li>' : '')+
+      (l.fx !== undefined ? '<li>Duty on this line is payable in foreign currency: '+cite(l.fx)+'.</li>' : '')+
+      (l.sl !== undefined && !sr ? '<li><strong>Surtax is not in this total.</strong> The line is listed in the Surtax Tariff by '+cite(l.sl)+', but the rate is in the principal notice (S.I. 112 of 2012), which is not in hand. Enter the rate above if you know it.</li>' : '')+
+      (old && !typed ? '<li>Surtax on second-hand light passenger vehicles of heading 87.03 more than five years old from the date of manufacture: the Surtax Tariff Notice (S.I. 112 of 2012) first set 25%. The rate has been 35% since 1 September 2015, as ZIMRA guidance states; the amending notice is reported as S.I. 91 of 2015 and a gazetted copy has not yet been read for this tool.</li>' : '')+
+      (oldAsk && !old ? '<li>No vehicle surtax added: it applies to passenger vehicles of heading 87.03 only, and this line is in another heading.</li>' : '')+
+      (l.ck ? '<li><strong>Sources differ:</strong> '+esc(l.ck)+'</li>' : '')+
+      '<li>General rate used. Preferential rates, suspensions and rebates are not applied.</li>'+
+      '<li>VAT at the standard rate; exemptions and zero-rating are not checked.</li>'+
+      (sr ? '<li>Surtax is charged ad valorem (S.I. 112 of 2012, section 2), worked here on the value for duty purposes. It is not charged on goods entered under the trade agreements with Malawi, Namibia and Botswana.</li>' : '')+
+      ($("eVeh").value === "yes" ? '<li>Surcharge does not apply to commercial vehicles or Government imports.</li>' : '')+'</ul>';
+    out.innerHTML = h; };
+  $("eClear").onclick = () => { ["eCode","eFob","eFreight","eIns","eOther","eQty","eLaa","eSurtax"].forEach(i => $(i).value = ""); $("eVeh").value = "no"; $("eOld").value = "no"; $("eOut").innerHTML = ""; };
+  render([], "Type a code or words to search.");
+})();
+  </script>
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+</body>
+</html>

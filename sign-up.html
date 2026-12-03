@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Sign Up | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Create a free TaxTami account to track your Zimbabwean tax course progress and earn certificates." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/sign-up.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Sign Up | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/sign-up.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Create a free TaxTami account to track your Zimbabwean tax course progress and earn certificates." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+
+  <style>
+    .auth-section {
+      min-height: calc(100vh - 240px);
+      background: linear-gradient(135deg, #2c724f 0%, #1a5038 100%);
+      display: flex; align-items: center; justify-content: center;
+      padding: 60px 20px;
+    }
+    .auth-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 44px 40px;
+      max-width: 460px; width: 100%;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+    }
+    .auth-card h1 {
+      color: #1a5038; font-size: 28px; font-weight: 700;
+      margin: 0 0 8px;
+    }
+    .auth-card .auth-sub {
+      color: #6b7670; font-size: 14px; margin: 0 0 26px;
+    }
+    .auth-field {
+      margin-bottom: 16px;
+    }
+    .auth-field label {
+      display: block; color: #1a5038; font-weight: 600;
+      font-size: 13px; margin-bottom: 6px;
+    }
+    .auth-field input {
+      width: 100%; padding: 12px 14px;
+      border: 1px solid #cfd8d3; border-radius: 8px;
+      font-size: 15px; color: #2a3530; box-sizing: border-box;
+      font-family: inherit; transition: border-color .15s, box-shadow .15s;
+    }
+    .auth-field input:focus {
+      outline: none; border-color: #2c724f;
+      box-shadow: 0 0 0 3px rgba(44,114,79,0.12);
+    }
+    .auth-btn {
+      width: 100%; padding: 13px; background: #2c724f;
+      color: #ffffff; border: 0; border-radius: 8px;
+      font-size: 15px; font-weight: 700; cursor: pointer;
+      transition: background .15s; margin-top: 6px;
+    }
+    .auth-btn:hover { background: #1a5038; }
+    .auth-btn:disabled { background: #6b7670; cursor: not-allowed; }
+    .auth-divider {
+      display: flex; align-items: center; gap: 12px;
+      color: #9aa39e; font-size: 12px; margin: 22px 0 18px;
+      text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .auth-divider::before, .auth-divider::after {
+      content: ""; flex: 1; height: 1px; background: #e6ebe8;
+    }
+    .auth-google-btn {
+      width: 100%; padding: 12px; background: #ffffff;
+      color: #2a3530; border: 1px solid #cfd8d3; border-radius: 8px;
+      font-size: 14px; font-weight: 600; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      transition: all .15s;
+    }
+    .auth-google-btn:hover { background: #f8faf9; border-color: #2c724f; }
+    .auth-google-btn .gico { width: 18px; height: 18px; }
+    .auth-meta {
+      text-align: center; margin-top: 20px;
+      font-size: 13px; color: #6b7670;
+    }
+    .auth-meta a { color: #2c724f; font-weight: 600; text-decoration: none; }
+    .auth-meta a:hover { text-decoration: underline; }
+    .auth-error {
+      background: #fef0f0; border-left: 3px solid #b14040;
+      color: #761f1f; padding: 10px 14px; border-radius: 6px;
+      font-size: 13px; margin: 12px 0; display: none;
+    }
+    .auth-success {
+      background: #f0f7f3; border-left: 3px solid #2c724f;
+      color: #1a5038; padding: 10px 14px; border-radius: 6px;
+      font-size: 13px; margin: 12px 0; display: none;
+    }
+  </style>
+
+  <!-- TaxTami account nav state -->
+  <script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+  <link href="css/account-nav.css" rel="stylesheet" />
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Sign Up</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+                <li class="lang-toggle-li">
+                  <div class="lang-toggle" id="lang-toggle">
+                    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+                  </div>
+                  <div id="google_translate_element" style="display:none;"></div>
+                </li>
+              </ul>
+            </div>
+            <div class="top-right pull-right">
+              <ul class="social-box">
+                <li class="share">Our Social</li>
+                <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+                <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+                <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+            <div class="outer-box">
+              <div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+              <div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+        <nav class="menu-box">
+          <div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+          <div class="menu-outer"></div>
+        </nav>
+      </div>
+    </header>
+    <section class="auth-section">
+      <div class="auth-card">
+        <h1>Create your account</h1>
+        <p class="auth-sub">Free TaxTami account &mdash; track lessons, save quiz scores, earn certificates.</p>
+        <div class="auth-error" id="errBox"></div>
+        <button class="auth-google-btn" id="googleBtn" type="button"><svg class="gico" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.13 4.13 0 0 1-1.79 2.7v2.26h2.9c1.7-1.57 2.69-3.88 2.69-6.6z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.81 5.96-2.18l-2.9-2.26c-.81.54-1.84.86-3.06.86-2.36 0-4.36-1.6-5.07-3.74H.97v2.34A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.93 10.68A5.4 5.4 0 0 1 3.65 9c0-.58.1-1.15.28-1.68V4.96H.97A8.99 8.99 0 0 0 0 9c0 1.45.35 2.83.97 4.04l2.96-2.36z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.46 3.44 1.35l2.58-2.58A8.97 8.97 0 0 0 9 0 9 9 0 0 0 .97 4.96l2.96 2.36C4.64 5.18 6.64 3.58 9 3.58z"/></svg><span>Sign up with Google</span></button>
+        <div class="auth-divider">or use email</div>
+        <form id="signUpForm">
+          <div class="auth-field">
+            <label for="name">Full name</label>
+            <input id="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="auth-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="auth-field">
+            <label for="password">Password (min. 8 characters)</label>
+            <input id="password" type="password" autocomplete="new-password" required minlength="8" />
+          </div>
+          <button class="auth-btn" id="submitBtn" type="submit">Create account</button>
+        </form>
+        <p class="auth-meta">By signing up you agree to our <a href="ai-use-policy.html">AI Use Policy</a>.</p>
+        <p class="auth-meta">Already have an account? <a href="sign-in.html">Sign in</a></p>
+      </div>
+    </section>
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+  <div class="search-popup">
+    <button class="close-search style-two"><span class="icofont-brand-nexus"></span></button>
+    <button class="close-search"><span class="icofont-arrow-up"></span></button>
+    <form action="#" method="post">
+      <div class="form-group">
+        <input name="search-field" placeholder="Search Here" required="" type="search" value="" />
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </div>
+    </form>
+  </div>
+  <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+  <script src="js/vendor/modernizr-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="js/jquery.fancybox.js"></script>
+  <script src="js/appear.js"></script>
+  <script src="js/owl.js"></script>
+  <script src="js/wow.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/lang-toggle.js"></script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+  <script src="js/script.js"></script>
+
+<script>
+  // Sign-up now uses /register.php (no Firebase). Google sign-up uses the
+  // server-side OAuth flow rooted at /google-signin/google-start.php.
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(window.location.search);
+  const returnTo = params.get("returnTo") || "/dashboard.html";
+
+  function showError(msg) { const b=$("errBox"); b.textContent=msg; b.style.display="block"; }
+  function clearError() { $("errBox").style.display="none"; }
+
+  $("signUpForm").addEventListener("submit", async (e) => {
+    e.preventDefault(); clearError();
+    const email = ($("email").value || "").trim();
+    const password = $("password").value || "";
+    const display_name = ($("name").value || "").trim();
+    if (!email || !password || !display_name) {
+      showError("Please fill in your name, email, and password."); return;
+    }
+    if (password.length < 8) {
+      showError("Password must be at least 8 characters."); return;
+    }
+    const btn = $("submitBtn"); btn.disabled = true; btn.textContent = "Creating account…";
+    try {
+      const r = await fetch("/register.php", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ email, password, display_name })
+      });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        showError(data.error || "Could not create your account.");
+        btn.disabled = false; btn.textContent = "Create account";
+        return;
+      }
+      window.location.replace(returnTo);
+    } catch (err) {
+      showError("Network error — please try again.");
+      btn.disabled = false; btn.textContent = "Create account";
+    }
+  });
+
+  // Google sign-up: same OAuth flow as sign-in. The callback auto-creates
+  // the account if the email is new, or links to an existing local account
+  // if one already exists with the same email address.
+  $("googleBtn").addEventListener("click", () => {
+    clearError();
+    const btn = $("googleBtn");
+    btn.disabled = true;
+    const next = encodeURIComponent(returnTo || "/dashboard.html");
+    window.location.href = "/google-signin/google-start.php?next=" + next;
+  });
+
+  // If the OAuth callback bounced back with ?error=..., show it.
+  (() => {
+    const q = new URLSearchParams(window.location.search);
+    const err = q.get("error");
+    if (err) showError(err);
+  })();
+</script>
+
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+</body>
+</html>

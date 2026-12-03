@@ -5,22 +5,26 @@
 <meta charset="utf-8"/>
 <title>VAT Adjustments and Change-in-Use - TaxTami</title>
 <meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description"/>
-<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://gmpg.org/xfn/11" rel="profile"/>
-<link href="replace_with_your_PAGE_URL" rel="canonical"/>
+<link href="https://www.taxtami.com/vatadjustments.html" rel="canonical"/>
 <!-- Stylesheets -->
-<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
 <link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
 <link href="css/responsive.css" rel="stylesheet"/>
-<link href="css/lessons.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/themify-icons.css" rel="stylesheet"/>
 <link href="css/globe-hero.css" rel="stylesheet"/>
 <!-- OG tags -->
 <meta content="en_US" property="og:locale"/>
-<meta content="website" property="og:type">
+<meta content="website" property="og:type"/>
 <meta content="TaxTami" property="og:title"/>
-<meta content="PAGE_URL" property="og:url"/>
+<meta content="https://www.taxtami.com/vatadjustments.html" property="og:url"/>
 <meta content="TaxTami" property="og:site_name"/>
-<meta content="#" property="og:image"/>
+<meta content="https://www.taxtami.com/images/logotami.png" property="og:image"/>
 <meta content="Zimbabwe-focused tax education, consulting and digital tools for taxpayers, SMEs and professionals." property="og:description"/>
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -33,8 +37,136 @@
 <script type="application/ld+json">
 {"@context":"http://schema.org","@type":"WebSite","name":"TaxTami - Tax Training Zimbabwe","url":"www.taxtami.com"}
 	</script>
-</meta></link></meta></head>
+<style class="mermaid-style">.mermaid {
+			background: #f4f8f6;
+			border: 1px solid #c5ddd0;
+			border-radius: 10px;
+			padding: 28px 20px;
+			margin: 24px 0;
+			overflow-x: auto;
+			text-align: center;
+		}.mermaid svg {
+			max-width: 100%;
+			height: auto;
+		}
+	</style>
+<!-- Mermaid.js flowchart renderer -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () { mermaid.initialize({ startOnLoad: true, theme: "base", themeVariables: { primaryColor: "#d6ede2", primaryBorderColor: "#2c724f", primaryTextColor: "#1a3a2a", lineColor: "#2c724f", secondaryColor: "#e9f5ee", tertiaryColor: "#f4faf7", edgeLabelBackground: "#ffffff", fontFamily: "Work Sans, Heebo, sans-serif", fontSize: "14px" } }); });</script>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/legal-ref.css?v=43" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<style>.dom-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; margin-top: 18px; }
+ @media (max-width: 991px) {.dom-layout-row { grid-template-columns: 1fr; } }.dom-main { min-width: 0; }.dom-main.auto-container,.dom-main.container,.dom-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.dom-main section { padding-left: 0 !important; padding-right: 0 !important; }.dom-main.row { margin-left: 0 !important; margin-right: 0 !important; }.dom-main.content-side,.dom-main [class*="col-lg-9"],.dom-main [class*="col-lg-12"],.dom-main [class*="col-md-12"],.dom-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.dom-main img { max-width: 100%; height: auto; }.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }
+
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
 <body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Vatadjustments</h1>
 <div class="page-wrapper">
 <!-- Main Header-->
 <header class="main-header style-three">
@@ -44,24 +176,30 @@
 <div class="inner-container clearfix">
 <div class="top-left">
 <ul class="info-list">
-<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
-<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226 466</a></li>
-<li class="language-switcher-li" style="margin-left: 15px;">
-<select class="custom-select-box" id="language-switcher" style="padding: 2px 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 13px;">
-<option value="en">English</option>
-<option value="sn">Shona</option>
-</select>
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span>
+										info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226
+										466</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
 </li>
 </ul>
 </div>
 <div class="top-right pull-right">
 <ul class="social-box">
 <li class="share">Our Social</li>
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-<li><a class="icofont-rss" href="https://rss.com/"></a></li>
-<li><a class="icofont-play-alt-1" href="https://www.youtube.com/"></a></li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
 </ul>
 </div>
 </div>
@@ -72,35 +210,84 @@
 <div class="auto-container">
 <div class="inner-container clearfix">
 <div class="pull-left logo-box">
-<div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a></div>
+<div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a>
+</div>
 </div>
 <div class="nav-outer pull-left clearfix">
 <nav class="main-menu navbar-expand-md">
 <div class="navbar-header">
 <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
-<span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
 </button>
 </div>
 <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
 <ul class="navigation clearfix">
-<li class="dropdown"><a data-i18n="nav-domestic" href="#">Domestic Tax Courses</a>
-<ul>
-<li><a data-i18n="nav-income" href="itcmenu.html">Income Tax Courses</a></li>
-<li><a data-i18n="nav-vat" href="vatmenu.html">Value Added Tax Courses (VAT)</a></li>
-<li><a data-i18n="nav-cgt" href="cgtmenu.html">Capital Gains Tax (CGT)</a></li>
-<li><a data-i18n="nav-debt" href="debtmenu.html">ZIMRA Debt Management Courses</a></li>
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown current"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
 </ul>
 </li>
-<li class="dropdown"><a data-i18n="nav-news" href="#">Rev-News</a>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
 <ul class="from-right">
-<li><a data-i18n="nav-tax-news" href="taxnews.html">Public Notice Updates</a></li>
-<li><a data-i18n="nav-insights" href="taxinsights.html">Tax Deep Dive</a></li>
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
 </ul>
 </li>
-<li><a data-i18n="nav-about" href="about.html">About Us</a></li>
-<li><a data-i18n="nav-contact" href="contact.html">Contact</a></li>
-</ul>
-</div>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
 </nav>
 </div>
 <div class="outer-box">
@@ -115,18 +302,24 @@
 <div class="menu-backdrop"></div>
 <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
 <nav class="menu-box">
-<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a></div>
+<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a>
+</div>
 <div class="menu-outer"></div>
 </nav>
 </div>
 </header>
+<div class="auto-container" style="max-width:1320px;padding:20px;">
+<div class="dom-layout-row">
+<div class="dom-main">
 <!--End Main Header -->
 <!--Sidebar Page Container-->
 <div class="sidebar-page-container">
 <div class="auto-container">
 <!-- Service Title Box -->
-<div class="service-title-box">
-<h2>VAT Adjustments and Change-in-Use</h2>
+<div class="lesson-page-header">
+<span class="lesson-number">Value Added Tax · Lesson 12</span>
+<span class="lesson-name">VAT Adjustments and Change-in-Use</span>
+<span class="lesson-excerpt">An examination of the VAT adjustment provisions, covering change-in-use adjustments, credit and debit notes, bad-debt relief, and the treatment of adjustments arising from errors or changes in taxable use under Zimbabwean VAT law.</span>
 </div>
 <div class="row clearfix">
 <!-- Content Side -->
@@ -134,469 +327,897 @@
 <div class="service-detail lesson-container">
 <div class="inner-box">
 <!-- Featured Image -->
-<div class="globe-hero" id="globe-vatadjustments">
-<div class="globe-hero-content">
-<span class="hero-label">TaxTami Lesson</span>
-<h1 class="hero-title">VAT Adjustments and Change-in-Use</h1>
-<p class="hero-subtitle">TaxTami - Zimbabwe Tax Training</p>
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>VAT amounts previously declared are not always final. Credits, debts written off, and changes in the use of assets all require VAT adjustments in subsequent returns, inaccuracy here distorts the entire VAT account.</p>
 </div>
-<div class="globe-hero-canvas-wrap">
-<canvas></canvas>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p>Change-in-use adjustments are governed by <span class="leg-ref" data-act="VAT">Section 15</span> and <span class="leg-ref" data-act="VAT">Section 16</span> of the <span class="leg-ref" data-act="VAT">VAT Act</span>. Credit and debit notes are addressed in <span class="leg-ref" data-act="VAT">Section 21</span> and <span class="leg-ref" data-act="VAT">Section 22</span>. <span class="leg-ref" data-act="VAT">Section 20</span> governs bad-debt relief for unpaid consideration.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>This lesson covers change-in-use adjustments, credit and debit notes, bad-debt relief conditions and recovery, error correction procedures, and adjustments on cessation of a taxable activity.</p>
 </div>
 </div>
+</section>
 <div class="lower-content">
 <!-- Lesson Navigation -->
-<nav class="lesson-nav">
-<a href="#context">A. Context</a>
-<a href="#legislation">B. Legislation</a>
-<a href="#explanation">C. Explanation</a>
-<a href="#applicability">D. Applicability</a>
-<a href="#caselaw">E. Case Law</a>
-<a href="#pitfalls">F. Pitfalls</a>
-<a href="#quiz">G. Quiz</a>
-<a href="#answers">H. Answers</a>
-<a href="#takeaways">I. Takeaways</a>
+<nav class="lesson-nav" data-navlabel="Value Added Tax Lesson 12, VAT Adjustments — Section Navigation">
+<a href="#a-lesson-context-why-a-tax-on-use-must-be-able-to-change-its-mind">A. Lesson Context</a>
+<a href="#b-legislative-framework-the-adjustment-provisions">B. Legislative Framework</a>
+<a href="#c-detailed-conceptual-explanation-building-the-adjustment-from-first-principles">C. Detailed Conceptual Explanation</a>
+<a href="#d-real-world-applicability-individuals-smes-and-large-corporates">D. Real-World Applicability</a>
+<a href="#e-case-law-integration">E. Case Law Integration</a>
+<a href="#f-common-pitfalls">F. Common Pitfalls</a>
+<a href="#g-knowledge-check">G. Practice Questions</a>
+<a href="#h-key-takeaways">H. Key Takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
 </nav>
 <!-- A. Lesson Context -->
-<section class="lesson-section" id="context">
-<h3><span class="section-letter">A</span> Lesson Context</h3>
-<p><strong>Topic Relevance &amp; First Principles:</strong> Introduce the topic
-											here. Define the fundamental concepts and explain why this matters in
-											Zimbabwe’s tax system. How does it fit into the broader tax law framework or
-											your current chapter?</p>
-<p><em>(Tip: Assume no background for beginners, but keep it engaging for
-												experts.)</em></p>
-</section>
-<!-- B. Legislative Framework -->
-<section class="lesson-section" id="legislation">
-<h3><span class="section-letter">B</span> Legislative Framework</h3>
-<div class="framework-box">
-<p><strong>Governing Laws:</strong> Detail the Zimbabwean statutes here
-												(e.g., <span class="leg-ref">Income Tax Act [Chapter 23:06]</span>, <span class="leg-ref">VAT Act [Chapter 23:12]</span>).</p>
-<ul class="list-style-one">
-<li>Relevant Section Numbers: [Insert Sections]</li>
-<li>Key Definitions from the Acts.</li>
-<li><span class="key-term">ZIMRA</span> Guidance interpretation.</li>
-</ul>
+<details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">How VAT corrects itself when goods or services stop being used the way the deduction assumed.</p></div>
+</summary>
+<div class="section-content">
+<p>This lesson examines the <strong>adjustment</strong> machinery of Zimbabwe's Value Added Tax system — the rules that correct an input-tax deduction (or impose an output charge) when the <strong>use</strong> to which <span class="def-ref">goods</span> or <span class="def-ref">services</span> are put <strong>changes</strong> after they were acquired. The governing provision is <strong><span class="leg-ref" data-act="VAT">Section 17</span> of the Value Added Tax Act [Chapter 23:12]</strong> ("the VAT Act"), titled simply "<strong>Adjustments</strong>", read with the <strong>deemed-supply-on-cessation</strong> rule in <strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong>, the <strong>going-concern</strong> adjustment in <strong><span class="leg-ref" data-act="VAT">Section 18</span></strong>, the <strong><span class="def-ref">credit</span> and debit note</strong> rules in <strong><span class="leg-ref" data-act="VAT">Section 21</span></strong>, the input-tax engine in <strong><span class="leg-ref" data-act="VAT">Sections 15 and 16</span></strong>, and the valuation rules in <strong><span class="leg-ref" data-act="VAT">Section 9</span></strong>. Together these provisions ensure that VAT is ultimately borne in proportion to a thing's <strong>actual</strong> use in making <strong>taxable supplies</strong>, not merely its intended use at the moment of purchase.</p>
+<p>The core idea is <strong>symmetry</strong>. When a <span class="def-ref">registered operator</span> buys goods or services to make <strong>taxable supplies</strong>, it claims an <strong>input-tax deduction</strong> under <strong><span class="leg-ref" data-act="VAT">Section 15(3)</span></strong>. If the operator later <strong>diverts</strong> those goods to a <strong>non-taxable</strong> use (private consumption, exempt supplies, or a purpose for which <span class="def-ref">input tax</span> is denied under <strong><span class="leg-ref" data-act="VAT">Section 16(2)</span></strong>), it has enjoyed a deduction it should not keep. <strong><span class="leg-ref" data-act="VAT">Section 17</span> claws that back</strong> by <strong>deeming a <span class="def-ref">taxable supply</span></strong> to have been made — an <strong><span class="tt-key">output adjustment</span></strong> that reverses the earlier credit. Conversely, where goods originally acquired for a <strong>non-taxable</strong> purpose are later <strong>applied to taxable</strong> supplies, the operator was denied a deduction it should now receive; <strong><span class="leg-ref" data-act="VAT">Sections 17(4) and 17(5)</span></strong> allow a <strong>deduction adjustment</strong> in its favour, computed by a statutory formula <strong>A × B × C</strong>. The provision thus runs in <strong>both directions</strong> — <span class="tt-key">clawback</span> when taxable use falls, credit when taxable use rises.</p>
+<p>The lesson distinguishes the <strong>full-change</strong> adjustments from the <strong>partial-change</strong> (<span class="tt-key">apportionment</span>) adjustments. Under <strong><span class="leg-ref" data-act="VAT">Section 17(1)</span></strong>, where goods or services acquired for taxable use are <strong>wholly</strong> applied to a non-taxable purpose, a <strong>full deemed taxable <span class="def-ref">supply</span></strong> arises. Under <strong><span class="leg-ref" data-act="VAT">Section 17(2)</span></strong> (clawback) and <strong>17(5)</strong> (credit), where <strong>capital</strong> goods or services experience a <strong>change in the extent</strong> (the percentage) of their taxable use, a <strong>proportionate</strong> adjustment is made — but only for capital items above a <strong><span class="tt-key">de minimis</span></strong> cost threshold and measured over a <strong>12-month</strong> period. <strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong> separately deems the grant of an <strong>employee fringe benefit</strong> consisting of goods or services to be a taxable supply, integrating VAT with the <strong>Thirteenth Schedule</strong> fringe-benefit rules of the Income Tax Act. <strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong> corrects <strong>second-hand-goods</strong> input claims when the underlying <span class="def-ref">sale</span> is cancelled, varied, reduced, or the goods returned.</p>
+<p>Two timing rules are decisive. By <strong><span class="leg-ref" data-act="VAT">Section 17(6)</span></strong>, a reduction or increase in the extent of use is <strong>deemed to occur on the last day of the operator's <span class="def-ref">year of assessment</span></strong> (or, for a non-income-tax payer, the <strong>last day of December</strong>, or its financial-year-end). By <strong><span class="leg-ref" data-act="VAT">Section 17(7)</span></strong>, the extent of taxable use is <strong>measured over the 12-month period</strong> ending on that day. The <strong>value</strong> on which a clawback is charged, and the base of a credit, is the <strong>lesser of cost (including tax) or <span class="tt-key">open-market value</span></strong> of the goods (the "<strong>B</strong>" in the formula), and where the goods were acquired below market between <strong><span class="def-ref">connected persons</span></strong>, "B" is increased to the <strong>open-market value</strong> under <strong><span class="leg-ref" data-act="VAT">Section 9(4)</span></strong> (the rule developed in the <strong>Anti-Avoidance</strong> lesson).</p>
+<p>The single most consequential adjustment in practice is the <strong><span class="tt-key">deregistration exit charge</span></strong> in <strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong>: when a <span class="def-ref">person</span> <strong>ceases to be a registered operator</strong>, every asset of the <span class="def-ref">trade</span> on which input tax was (or could have been) claimed is <strong>deemed to be supplied</strong> immediately before cessation, producing a final <strong>output-tax</strong> liability on the business's remaining stock and assets — unless a <strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> successor (a deceased/insolvent estate continuing the trade) carries it on. <strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> handles the mirror situation on <strong>acquisition</strong>: where a <strong>going concern</strong> was bought <strong>zero-rated</strong> under <strong><span class="leg-ref" data-act="VAT">Section 10(1)(e)</span></strong> but is then used <strong>partly for non-taxable</strong> purposes, a proportionate <strong>output adjustment</strong> recoups the VAT that zero-rating deferred.</p>
+<p>The rate to apply to every adjustment computed for a 2026 period is the <strong>standard rate of 15.5%</strong>, increased from <strong>15%</strong> with effect from <strong>1 January 2026</strong> by the <strong>Finance Act, 2025 (Act No. 7 of 2025)</strong>; the <strong>VAT fraction</strong> for extracting tax from an inclusive value is <strong>15.5/115.5</strong>, and the <strong><span class="def-ref">tax fraction</span></strong> "<strong>A</strong>" in the <span class="leg-ref" data-act="VAT">Section 17</span> formulae is the same 15.5/115.5 for current periods. The de minimis cost thresholds in <span class="leg-ref" data-act="VAT">Section 17</span> have been repeatedly amended and are not cleanly stated in the consolidated source, so this lesson states the <strong>principle</strong> and flags the <strong>figures</strong> for verification rather than risk an outdated number. The lesson walks <strong><span class="leg-ref" data-act="VAT">Section 17</span> subsection by subsection</strong>, works full computations of both clawback and credit at <strong>15.5%</strong>, integrates the going-concern and cessation rules, and connects to <strong>Input Tax Deductions</strong>, <strong>Value of Supply</strong>, <strong>VAT Foundations</strong>, <strong>VAT Registration</strong>, and <strong>VAT Anti-Avoidance</strong>.</p>
 </div>
-<div class="legal-update">
-<strong>Recent Changes:</strong> Prior to 2025, the rule was... However, the
-											<span class="leg-ref">Finance Act 2025</span> introduced..., which now...
-										</div>
-</section>
-<!-- C. Detailed Conceptual Explanation -->
-<section class="lesson-section" id="explanation">
-<h3><span class="section-letter">C</span> Detailed Conceptual Explanation</h3>
-<p>Break down the topic into sub-concepts. Start from the basics and build up to
-											advanced nuances.</p>
+</details><details class="lesson-details" id="a-lesson-context-why-a-tax-on-use-must-be-able-to-change-its-mind">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson Context: why a tax on "use" must be able to change its mind</h2><p class="lesson-section-desc">Input tax makes VAT a tax on consumption rather than on business — adjustments keep that true when use changes.</p></div>
+</summary>
+<div class="section-content">
+<p>The deduction of <span class="def-ref">input tax</span> is the mechanism that makes VAT a tax on <strong>consumption</strong> rather than a tax on <strong>business</strong>. As established in the lesson on <strong>Input Tax Deductions</strong>, a <span class="def-ref">registered operator</span> recovers the VAT on its purchases <strong>to the extent</strong> those purchases are used to make <strong>taxable supplies</strong>. That phrase — "<strong>to the extent</strong>" — is the seed of this entire lesson, because the <strong>extent</strong> of taxable use is not fixed at the moment of purchase. A delivery van bought for a taxable courier business might later be diverted to the owner's exempt residential-letting venture; a building bought to make exempt supplies might later be converted into taxable commercial premises. If the law allowed the original deduction to stand unchanged regardless of later use, VAT would either <strong>over-relieve</strong> business (a <span class="def-ref">credit</span> kept for <span class="def-ref">goods</span> that ended up in private or exempt use) or <strong>over-tax</strong> it (a deduction permanently denied for goods that ended up in taxable use).</p>
+<p>The <strong>adjustment</strong> rules in <strong><span class="leg-ref" data-act="VAT">Section 17</span></strong> are the system's way of <strong>keeping the deduction honest over time</strong>. They are, in effect, a <strong>true-up</strong>: at defined moments, the law re-examines how the goods or <span class="def-ref">services</span> were <strong>actually</strong> used and corrects the earlier deduction up or down. This is why the provision is titled simply "<strong>Adjustments</strong>" and why it operates in <strong>both directions</strong>. It is the VAT analogue of the income-tax concept of <strong>recoupment</strong> — a claw-back of a benefit previously allowed when the facts that justified it change — but it also has a <strong>taxpayer-favourable</strong> limb absent from a pure recoupment, allowing a <strong>fresh deduction</strong> when taxable use <strong>increases</strong>.</p>
+<p>Three life-events drive adjustments and frame the whole topic. The first is a <strong>change in the purpose</strong> of holding goods already on hand — the classic "<strong><span class="tt-key">change in use</span></strong>", governed by <strong><span class="leg-ref" data-act="VAT">Sections 17(1), 17(2), 17(4), 17(5)</span></strong>. The second is <strong>leaving the VAT system</strong> — <strong>deregistration</strong>, where <strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> imposes an <strong>exit charge</strong> on the assets the departing operator carries out of the net. The third is <strong>entering or acquiring a business</strong> — the <strong>going-concern</strong> acquisition, where <strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> corrects a zero-rated purchase that turns out to be partly for non-taxable use. Around these sit the smaller corrective rules: <strong>fringe-benefit</strong> supplies (<strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong>), <strong>second-hand-goods</strong> reversals (<strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong>), and <strong>credit/debit notes</strong> (<strong><span class="leg-ref" data-act="VAT">Section 21</span></strong>) that adjust the tax on a <span class="def-ref">supply</span> when its price or nature later changes.</p>
+<p>This is a <strong>technically demanding</strong> and <strong>heavily examined</strong> topic, and a <strong>prime ZIMRA audit target</strong>, precisely because it is where taxpayers most often fail to act. A deduction claimed years ago is easy to forget; a diversion of an asset to private or exempt use rarely prompts the operator to volunteer an output adjustment; and a deregistering business almost never expects a final VAT charge on its remaining stock and plant. ZIMRA auditors, by contrast, look directly for these unmade adjustments, and the <strong>Fiscalisation Data Management System (FDMS)</strong> makes the original input claim and the asset register easy to reconcile. Mastering <span class="leg-ref" data-act="VAT">Section 17</span> is therefore both an exam necessity and a real protection against <span class="def-ref">assessment</span>.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-framework-the-adjustment-provisions">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative Framework: the adjustment provisions</h2><p class="lesson-section-desc">The deemed-supply gateway that lets the Act charge tax where no ordinary sale ever happened.</p></div>
+</summary>
+<div class="section-content">
+<h4>B.1 The deemed-supply gateway — <span class="leg-ref" data-act="VAT">Sections 7(2) and 17</span></h4>
+<p>Adjustments work by <strong>deeming a <span class="def-ref">supply</span></strong>. A "<span class="tt-key">deemed supply</span>" is a transaction that VAT treats <strong>as if</strong> it were an ordinary supply even though no <span class="def-ref">sale</span> to a third party has occurred — the operator is treated as having supplied the <span class="def-ref">goods</span> <strong>to itself</strong> (on a clawback) or as having <strong>received</strong> a supply (on a <span class="def-ref">credit</span>). <strong><span class="leg-ref" data-act="VAT">Section 7</span></strong> is the general deeming provision ("Certain supplies… deemed to be made or not made"), and <strong><span class="leg-ref" data-act="VAT">Section 17</span></strong> contains the specific change-in-use deemings. The <strong>value</strong> of these deemed supplies is fixed by <strong><span class="leg-ref" data-act="VAT">Section 9</span></strong> (principally the <strong>lesser of cost or open-market value</strong>), and the <strong>time</strong> of the deemed supply is fixed by <strong><span class="leg-ref" data-act="VAT">Section 17(6)</span></strong>.</p>
+<h4>B.2 Full diversion to a non-taxable purpose — <span class="leg-ref" data-act="VAT">Section 17(1)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(1)</span></strong> is the <strong>full clawback</strong>. Where goods or <span class="def-ref">services</span> were "<strong>supplied to or imported by</strong>", "<strong>manufactured… by</strong>", or "<strong>deemed… to have been supplied to</strong>" a <span class="def-ref">registered operator</span>, and were "<strong>acquired… wholly or partly for the purpose of consumption, use or supply in the course of making taxable supplies</strong>", and are <strong>subsequently applied</strong> —
+- <strong>(i)</strong> "<strong>wholly for a purpose other than the said purpose</strong>" (i.e. wholly to a non-taxable use); or
+- <strong>(ii)</strong> "<strong>wholly for a purpose in respect of which… a deduction of <span class="def-ref">input tax</span> would be denied in terms of <span class="leg-ref" data-act="VAT">Section 16(2)</span></strong>" (e.g. <span class="def-ref">entertainment</span>, passenger motor vehicles);</p>
+<p>— the goods or services are "<strong>deemed to have been supplied by him by way of a <span class="def-ref">taxable supply</span>… in the course of his <span class="def-ref">trade</span></strong>". Goods on which input tax was <strong>denied</strong> under <strong><span class="leg-ref" data-act="VAT">Section 16(2)</span></strong> are <strong>excluded</strong> from the outset (you cannot claw back a deduction that was never available). A <strong>proviso</strong> disapplies the subsection where taxable supplies become exempt <strong>by virtue of an amendment of the Act</strong> — a policy change should not trigger a <span class="def-ref">taxpayer</span> clawback.</p>
+<h4>B.3 Partial reduction in taxable use of capital items — <span class="leg-ref" data-act="VAT">Section 17(2)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(2)</span></strong> is the <strong>proportionate clawback</strong> for <strong>capital</strong> goods or services. Where <span class="def-ref">capital goods</span>/services acquired wholly or partly for taxable use have the <strong>extent of their taxable application subsequently reduced</strong> relative to total use, they are "<strong>deemed to have been supplied… by way of a taxable supply</strong>" at the time the reduction is deemed (under <span class="leg-ref" data-act="VAT">Section 17(6)</span>) to take place. The provisos exclude <strong>low-cost</strong> capital items (below a <span class="def-ref">prescribed</span> de minimis), items whose original "B" value fell below a threshold, and amendment-driven exemptions.</p>
+<h4>B.4 Fringe benefits as deemed supplies — <span class="leg-ref" data-act="VAT">Section 17(3)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong> deems the grant of an <strong>employee benefit or advantage</strong> consisting of a <strong>supply of goods or services</strong> — a benefit taxed as part of "<strong>gross income</strong>" under <strong><span class="leg-ref" data-act="ITA">Section 8(1)(f)</span></strong> of the Income Tax Act, read with the <strong>Thirteenth Schedule</strong> — to be "<strong>a supply of goods or services made by the registered operator in the course of a trade</strong>". A proviso excludes benefits arising from <strong>exempt</strong> supplies (<span class="leg-ref" data-act="VAT">Section 11</span>), <strong>zero-rated</strong> supplies (<span class="leg-ref" data-act="VAT">Section 10</span>), supplies of <strong>entertainment</strong>, and benefits granted <strong>in the course of making exempt supplies</strong>. This is the bridge between the <strong>PAYE/fringe-benefit</strong> rules and VAT: a taxable benefit in kind generally carries an <strong>output-VAT</strong> consequence for the employer.</p>
+<h4>B.5 Conversion to taxable use — <span class="leg-ref" data-act="VAT">Sections 17(4) and 17(5)</span> (the deduction limbs)</h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(4)</span></strong> is the <strong>taxpayer-favourable</strong> mirror of 17(1). Where goods or services were originally acquired for a <strong>non-taxable</strong> purpose (or before the <span class="def-ref">fixed date</span>, or as <span class="def-ref">second-hand goods</span> bought otherwise than under a taxable supply) and <strong>no input deduction was made</strong>, and they are <strong>subsequently applied</strong> wholly or partly to <strong>taxable supplies</strong>, they are "<strong>deemed to be supplied in that <span class="def-ref">tax period</span> to that <span class="def-ref">person</span></strong>", and the <span class="def-ref">Commissioner</span> "<strong>shall allow</strong>" a deduction under <strong><span class="leg-ref" data-act="VAT">Section 15(3)</span></strong> computed by the formula:</p>
 <blockquote>
-											"Taxation is the price we pay for a civilized society." - Simplified
-											Zimbabwean context analogy here.
-										</blockquote>
-<p>Use modern examples drawn from Zimbabwe’s economy to illustrate each point.
-											Ensure the flow is logical and exhaustive.</p>
-</section>
-<!-- D. Real-World Applicability -->
-<section class="lesson-section" id="applicability">
-<h3><span class="section-letter">D</span> Real-World Applicability</h3>
-<div class="applicability-grid">
-<div class="applicability-card">
-<span class="icon ti-user" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Individuals</h4>
-<p>How this affects employees, sole traders, and freelancers in
-													Zimbabwe.</p>
+<p><strong>Deduction = A × B × C</strong></p>
+</blockquote>
+<p>where <strong>"A"</strong> is the <strong><span class="def-ref">tax fraction</span></strong> (15.5/115.5 for current periods); <strong>"B"</strong> is the <strong>lesser of</strong> (a) the <strong>cost</strong> to the operator (including any tax in that cost — increased to the <strong>open-market value</strong> where the goods were acquired below market between <span class="def-ref">connected persons</span> under <strong><span class="leg-ref" data-act="VAT">Section 9(4)</span></strong>), or (b) the <strong>open-market value</strong> at the time of the deemed supply; and <strong>"C"</strong> is the <strong>percentage of intended taxable use</strong> immediately after the deemed supply (with a <strong>90%-rounds-to-100%</strong> rule). A "<strong>D</strong>" factor adjusts for part-paid second-hand goods, and provisos cap the deduction at the <strong>stamp duty</strong> payable where the second-hand goods are <span class="def-ref">fixed property</span>.</p>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(5)</span></strong> is the <strong>capital-goods increase</strong> limb: where the <strong>extent</strong> of taxable use of <strong>capital</strong> goods/services <strong>increases</strong> relative to total use, the operator may deduct <strong>A × B × C</strong>, with <strong>"C"</strong> measured over the <strong>12-month</strong> period in which the increase occurs and <strong>"D"</strong> representing the prior-period percentage (with a 10%-band smoothing proviso). The same <strong>de minimis</strong> and amendment provisos apply.</p>
+<h4>B.6 Timing and measurement — <span class="leg-ref" data-act="VAT">Sections 17(6) and 17(7)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(6)</span></strong> fixes <strong>when</strong> a reduction or increase is deemed to occur: the <strong>last day of the registered operator's <span class="def-ref">year of assessment</span></strong> (as defined in the Income Tax Act); for a <strong>non-income-tax payer</strong>, the <strong>last day of December</strong>; or, where the operator draws annual financial statements to a different date, <strong>that</strong> date. <strong><span class="leg-ref" data-act="VAT">Section 17(7)</span></strong> fixes the <strong>measurement window</strong>: the extent of taxable use is determined over the <strong>12-month period</strong> ending on that day (pro-rated where the goods were acquired part-way through the period, and treating a short post-fixed-date period as a full 12 months). Together these mean capital-use adjustments are an <strong>annual true-up</strong>, not a transaction-by-transaction exercise.</p>
+<h4>B.7 Second-hand goods reversals — <span class="leg-ref" data-act="VAT">Section 17(8)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong> corrects a <strong>notional input</strong> previously deducted on <strong>second-hand goods</strong> (the "second-hand goods" input under paragraph (b) of the definition of ‘input tax’ in <span class="leg-ref" data-act="VAT">Section 2</span>) where the sale is subsequently <strong>cancelled</strong>, <strong>fundamentally varied</strong>, the <strong><span class="def-ref">consideration</span> reduced</strong>, or the <strong>goods returned</strong>. The <strong>excess</strong> of input actually deducted over input properly deductible is "<strong>deemed to be tax charged in relation to a taxable supply</strong>" in the period of the event (an output adjustment), or the period's input deduction is reduced by that excess.</p>
+<h4>B.8 The deregistration exit charge — <span class="leg-ref" data-act="VAT">Section 7(2)</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> is the <strong>exit charge</strong>. When a person "<strong>ceases to be a registered operator</strong>", any <strong>goods</strong> or <strong>assignable rights</strong> then forming part of the <strong>assets of the trade</strong> are "<strong>deemed to be supplied by him in the course of his trade immediately before he ceased to be a registered operator</strong>", <strong>unless</strong> the trade is continued by a <strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> successor (a deceased's executor or insolvent's <span class="def-ref">trustee</span> deemed a registered operator). Goods on which input tax was <strong>denied</strong> under <strong><span class="leg-ref" data-act="VAT">Section 16(2)</span></strong> are excluded; a deemed-supplied <strong>right</strong> is treated as a <strong>supply of a service</strong> (proviso (a)); and the charge does not apply to goods for which no deduction was allowed where registration arose from a <strong>bona fide error</strong> (proviso (b)). The exit charge is valued under <strong><span class="leg-ref" data-act="VAT">Section 9</span></strong> (lesser of cost or open-market value) and prevents a business from <strong>walking assets out of the VAT net untaxed</strong> after having recovered the input tax on them.</p>
+<h4>B.9 Going-concern acquisition adjustment — <span class="leg-ref" data-act="VAT">Section 18</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> addresses the acquirer's side. The sale of a <strong>going concern</strong> between registered operators is <strong>zero-rated</strong> under <strong><span class="leg-ref" data-act="VAT">Section 10(1)(e)</span></strong> (so the buyer pays no VAT and claims no input). But if the buyer then uses the business "<strong>wholly or partly for a purpose other than… making taxable supplies</strong>", the un-taxed value must be recouped: <strong><span class="leg-ref" data-act="VAT">Section 18(1)</span></strong> <strong>deems a taxable supply</strong> by the buyer, valued under <strong><span class="leg-ref" data-act="VAT">Section 18(2)</span></strong> at the <strong>full cost of acquisition reduced in the ratio of intended taxable use to total use</strong> (a <strong>90%-rounds-to-wholly-taxable</strong> proviso applies), deemed to be made in the tax period of the going-concern supply (<span class="leg-ref" data-act="VAT">Section 18(3)</span>). Where the going concern was itself acquired below market between <strong>connected persons</strong>, its cost is deemed to be the <strong>open-market value</strong> (<span class="leg-ref" data-act="VAT">Section 18(2)</span> proviso (b), echoing <strong><span class="leg-ref" data-act="VAT">Section 9(4)</span></strong>).</p>
+<blockquote class="tt-law-update" style="border-left:4px solid #1a5038;background:#f2f7f4;padding:12px 16px;margin:16px 0;border-radius:6px;">
+<p><strong>Update: the law from 1 January 2026.</strong> Finance Act 7 of 2025 (s 37) replaced section 10(1)(e) of the VAT Act: a going-concern sale is zero-rated only where the trade is supplied to the <strong>Public Service Pension Fund</strong>. Any other going-concern sale is taxed at the standard rate, so the buyer pays VAT and claims input tax in the ordinary way. The 2027 Budget proposes to bring a 0% rate back, with conditions; it is not law yet.</p>
+</blockquote>
+<h4>B.10 Credit and debit notes — <span class="leg-ref" data-act="VAT">Section 21</span></h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 21</span></strong> ("Credit and debit notes") is the <strong>transaction-level</strong> adjustment rule (distinct from the <strong>use-level</strong> adjustments of <span class="leg-ref" data-act="VAT">Section 17</span>). Where, after a <span class="def-ref">tax invoice</span> has issued, the <strong>supply is cancelled</strong>, its <strong>nature fundamentally varied</strong>, the <strong>consideration altered</strong>, or the <strong>goods returned</strong>, and the tax shown is now wrong, the <span class="def-ref">supplier</span> issues a <strong>credit note</strong> (tax over-charged) or <strong>debit note</strong> (tax under-charged), and both supplier and <span class="def-ref">recipient</span> adjust their output/input tax in the period of the note. This is the everyday mechanism for price reductions, returns, and corrections, and it interlocks with the <strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong> second-hand reversal.</p>
+<h4>B.11 Old law versus current law</h4>
+<p>The adjustment regime has been amended frequently, chiefly to update the <strong>de minimis thresholds</strong> (Finance Acts 1/2018, 7/2021, 8/2022, 13/2023) and to insert the <strong>proviso</strong> protecting taxpayers where taxable supplies become exempt <strong>by amendment</strong> (Finance Act 1/2018, backdated to 1 January 2017). The structural rules — the deeming, the <strong>A × B × C</strong> formula, the annual timing, the cessation and going-concern charges — are long-standing and stable. The figure that changed most recently and matters to every computation is the <strong>rate</strong>: <strong>15.5%</strong> from <strong>1 January 2026</strong> (Finance Act, 2025), so the <strong>tax fraction "A"</strong> is <strong>15.5/115.5</strong> for current-period adjustments and <strong>15/115</strong> for periods up to 31 December 2025.</p>
 </div>
-<div class="applicability-card">
-<span class="icon ti-briefcase" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>SMEs</h4>
-<p>Practical implications for small business owners and partnerships.
-												</p>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-building-the-adjustment-from-first-principles">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed Conceptual Explanation: building the adjustment from first principles</h2><p class="lesson-section-desc">The <span class="tt-key">symmetry principle</span>, and the three states of use an asset can move between.</p></div>
+</summary>
+<div class="section-content">
+<h4>C.1 The symmetry principle</h4>
+<p>Start from the deduction itself. Under <strong><span class="leg-ref" data-act="VAT">Section 15(3)</span></strong>, <span class="def-ref">input tax</span> is deductible <strong>to the extent</strong> <span class="def-ref">goods</span>/<span class="def-ref">services</span> are used for <strong>taxable</strong> supplies. Three states are possible at acquisition: <strong>wholly taxable</strong> (full deduction), <strong>wholly non-taxable</strong> (no deduction), or <strong>mixed</strong> (apportioned deduction under <strong><span class="leg-ref" data-act="VAT">Section 16(1)</span></strong>). The adjustment rules exist because the <strong>state can change</strong>. If the state moves <strong>towards</strong> non-taxable use, the earlier deduction was too generous → <strong>clawback</strong> (output adjustment, <span class="leg-ref" data-act="VAT">Sections 17(1)/17(2), 7(2), 18</span>). If it moves <strong>towards</strong> taxable use, the earlier position was too stingy → <strong><span class="def-ref">credit</span></strong> (deduction adjustment, <span class="leg-ref" data-act="VAT">Sections 17(4)/17(5)</span>). The system is <strong>symmetrical</strong> because consumption tax should fall on consumption, no more and no less.</p>
+<h4>C.2 Full change versus partial change</h4>
+<p>The Act treats a <strong>wholly</strong> changed use differently from a <strong>partially</strong> changed one. A <strong>full</strong> switch to non-taxable use (<span class="leg-ref" data-act="VAT">Section 17(1)</span>) triggers a <strong>single, complete</strong> deemed <span class="def-ref">supply</span> of the whole item — you reverse the entire deduction at once. A <strong>partial</strong> change in the <strong>percentage</strong> of taxable use — possible only meaningfully for <strong>capital</strong> items used continuously over time — triggers a <strong>proportionate</strong> adjustment (<span class="leg-ref" data-act="VAT">Sections 17(2)</span> clawback, 17(5) credit), measured <strong>annually</strong> over a 12-month window. The reason capital items get the proportional, annual treatment is that their use is <strong>enduring and divisible</strong>: a building or vehicle is used across many periods in shifting proportions, so a one-off full clawback would be too blunt; consumables, by contrast, are used up and so fit the full-change model.</p>
+<h4>C.3 Reading the A × B × C formula</h4>
+<p>The deduction formulae in <strong><span class="leg-ref" data-act="VAT">Sections 17(4) and 17(5)</span></strong> reward a move <strong>into</strong> taxable use. Decoded:
+- <strong>"A" (<span class="def-ref">tax fraction</span>)</strong> converts a VAT-<strong>inclusive</strong> value into the <strong>tax</strong> embedded in it: <strong>15.5/115.5</strong> for 2026. It answers "how much VAT is inside this value?"
+- <strong>"B" (the base)</strong> is the <strong>lesser of cost or open-market value</strong> — the law will not let an operator claim a credit on an inflated figure, so it takes the lower of what was paid and what the thing is worth (subject to the <strong>connected-persons open-market-value</strong> uplift, so a below-market related-party purchase cannot suppress the base).
+- <strong>"C" (the taxable-use percentage)</strong> scales the credit to the <strong>extent</strong> of taxable use, with the <strong>90% → 100%</strong> rounding rule so that near-total taxable use is treated as total.</p>
+<p>The product <strong>A × B × C</strong> is therefore "<strong>the VAT inside the lower of cost/value, scaled by the taxable-use percentage</strong>" — exactly the deduction the operator should have had if the taxable use had existed from the start.</p>
+<h4>C.4 Worked logic of a clawback (<span class="leg-ref" data-act="VAT">Section 17(1)</span>)</h4>
+<p>Reverse the same logic for a clawback. An operator deducted input tax on goods bought wholly for taxable use, then diverts them wholly to exempt use. <strong><span class="leg-ref" data-act="VAT">Section 17(1)</span></strong> deems a <strong><span class="def-ref">taxable supply</span></strong>; its <strong>value</strong> (<span class="leg-ref" data-act="VAT">Section 9</span>) is the <strong>lesser of cost or open-market value</strong>; <strong><span class="def-ref">output tax</span></strong> = value (tax-exclusive) × <strong>15.5%</strong>, or value (inclusive) × <strong>15.5/115.5</strong>. That output charge <strong>cancels</strong> the benefit of the earlier input deduction, restoring neutrality. The operator does not literally repay the old credit; it accounts for a fresh <strong>output</strong> liability of equal economic effect.</p>
+<h4>C.5 The deregistration exit charge as a "deemed sale of everything"</h4>
+<p><strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> is best understood as a <strong>deemed <span class="def-ref">sale</span> of the whole <span class="def-ref">trading stock</span> and asset base</strong> at the instant before deregistration. The policy is plain: while registered, the operator recovered input tax on its stock, plant, fittings, and vehicles; if it could then deregister and keep or privately use those assets <strong>without any output charge</strong>, it would have consumed them VAT-free. The exit charge taxes the assets on hand at their <strong>lesser of cost or open-market value</strong>, ensuring the VAT recovered on inputs is matched by VAT on the assets leaving the net — <strong>unless</strong> a <strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> successor steps into the <span class="def-ref">trade</span>, in which case the assets stay inside the system and no exit charge arises.</p>
 </div>
-<div class="applicability-card">
-<span class="icon ti-world" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Large Corporates</h4>
-<p>Implications for companies and multinationals operating locally.</p>
+</details><details class="lesson-details" id="d-real-world-applicability-individuals-smes-and-large-corporates">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Real-World Applicability: individuals, SMEs, and large corporates</h2><p class="lesson-section-desc">The diverted asset, the deregistration trap, and what each costs in practice.</p></div>
+</summary>
+<div class="section-content">
+<h4>D.1 Individuals and sole traders — the diverted asset and the deregistration trap</h4>
+<p>Consider <strong>Rumbi</strong>, a sole trader registered for VAT running a taxable printing business. She bought a delivery vehicle (a non-passenger panel van, so <strong>not</strong> denied under <span class="leg-ref" data-act="VAT">Section 16(2)</span>) for <strong>USD 23,100</strong> (VAT-inclusive) and deducted the <span class="def-ref">input tax</span>. Two years later she <strong>stops the printing <span class="def-ref">trade</span> and deregisters</strong>, keeping the van for private use.</p>
+<p><strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> deems a <span class="def-ref">supply</span> of the van immediately before cessation. Its value (<span class="leg-ref" data-act="VAT">Section 9</span>) is the <strong>lesser of cost or open-market value</strong>; suppose the open-market value at cessation is <strong>USD 12,000</strong> (inclusive), below cost. <span class="def-ref">Output tax</span> on the exit charge:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">Calculation</th>
+<th style="text-align: right;">Result (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Deemed value (lesser of cost/OMV, VAT-incl.)</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="VAT">Section 9</span></td>
+<td style="text-align: right;">12,000.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output tax on cessation</td>
+<td style="text-align: left;">12,000 × 15.5/115.5</td>
+<td style="text-align: right;">1,610.39</td>
+</tr>
+</tbody>
+</table>
+<p>Rumbi must account for <strong>USD 1,610.39</strong> output tax on her final <span class="def-ref">return</span>. Had she <strong>transferred the trade to a successor</strong> continuing it, <strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong>'s exclusion (via <span class="leg-ref" data-act="VAT">Section 55</span>) would apply and no exit charge would arise. The lesson for individuals: <strong>deregistration is not free</strong> — the assets you keep are taxed on the way out.</p>
+<h4>D.2 SMEs — partial change in use of a building (<span class="leg-ref" data-act="VAT">Section 17(2)</span> clawback and <span class="leg-ref" data-act="VAT">Section 17(5)</span> credit)</h4>
+<p>Consider <strong>Gwanzura Properties (Pvt) Ltd</strong>, which bought a commercial building (<span class="def-ref">capital goods</span> above the de minimis) for <strong>USD 231,000</strong> (VAT-inclusive), intending <strong>100% taxable</strong> commercial letting, and deducted the full input tax. In a later year it converts <strong>40% of the floor area to exempt residential letting</strong>, so taxable use falls to <strong>60%</strong>.</p>
+<p><strong><span class="leg-ref" data-act="VAT">Section 17(2)</span></strong> deems a proportionate <span class="def-ref">taxable supply</span> (clawback) of the reduction. Conceptually the clawback recovers the input attributable to the <strong>40%</strong> now used for exempt supplies:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">Calculation</th>
+<th style="text-align: right;">Result (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cost / OMV base ("B", VAT-incl.)</td>
+<td style="text-align: left;">lesser of cost/OMV</td>
+<td style="text-align: right;">231,000.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reduction in taxable-use percentage</td>
+<td style="text-align: left;">100% − 60%</td>
+<td style="text-align: right;">40%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Value of deemed supply (clawback)</td>
+<td style="text-align: left;">231,000 × 40%</td>
+<td style="text-align: right;">92,400.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output adjustment (clawback)</td>
+<td style="text-align: left;">92,400 × 15.5/115.5</td>
+<td style="text-align: right;">12,400.00</td>
+</tr>
+</tbody>
+</table>
+<p>If, in a still later year, taxable use <strong>rises</strong> from 60% back to <strong>85%</strong>, <strong><span class="leg-ref" data-act="VAT">Section 17(5)</span></strong> allows a <strong><span class="def-ref">credit</span></strong> adjustment for the <strong>25%</strong> increase (subject to the 12-month measurement and 10%-band proviso):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">Calculation</th>
+<th style="text-align: right;">Result (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Increase in taxable-use percentage ("C" − "D")</td>
+<td style="text-align: left;">85% − 60%</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Base ("B", lesser of cost/OMV)</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">231,000.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Value of deemed input supply</td>
+<td style="text-align: left;">231,000 × 25%</td>
+<td style="text-align: right;">57,750.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deduction adjustment (A × B × C)</td>
+<td style="text-align: left;">57,750 × 15.5/115.5</td>
+<td style="text-align: right;">7,750.00</td>
+</tr>
+</tbody>
+</table>
+<p>By <strong><span class="leg-ref" data-act="VAT">Section 17(6)</span></strong> each adjustment is deemed to occur on the <strong>last day of the <span class="def-ref">company</span>'s <span class="def-ref">year of assessment</span></strong>, measured over the <strong>12-month</strong> window (<span class="leg-ref" data-act="VAT">Section 17(7)</span>). The SME lesson: capital-use changes are an <strong>annual true-up running both ways</strong>, and the de minimis screen means small items are ignored.</p>
+<h4>D.3 Large corporates — going-concern acquisitions and <span class="tt-key">fringe benefits</span></h4>
+<p>Consider <strong>Hwange Industrial Holdings</strong>, which acquires a manufacturing division as a <strong>going concern</strong>, <strong>zero-rated</strong> under <strong><span class="leg-ref" data-act="VAT">Section 10(1)(e)</span></strong>, for a cost of <strong>USD 4,000,000</strong>, intending to use it <strong>70% for taxable</strong> manufacturing and <strong>30% for an exempt</strong> financial-services arm.</p>
+<p><strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> deems a taxable supply of the non-taxable portion. Under <strong><span class="leg-ref" data-act="VAT">Section 18(2)</span></strong> the value is the full cost <strong>reduced in the ratio of intended taxable use</strong> — i.e. the <strong>30%</strong> non-taxable <span class="def-ref">share</span> is charged:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">Calculation</th>
+<th style="text-align: right;">Result (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Full cost of going concern</td>
+<td style="text-align: left;">acquisition</td>
+<td style="text-align: right;">4,000,000.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Non-taxable proportion</td>
+<td style="text-align: left;">100% − 70%</td>
+<td style="text-align: right;">30%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Value of deemed supply (<span class="leg-ref" data-act="VAT">Section 18(2)</span>)</td>
+<td style="text-align: left;">4,000,000 × 30%</td>
+<td style="text-align: right;">1,200,000.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output adjustment</td>
+<td style="text-align: left;">1,200,000 × 15.5%</td>
+<td style="text-align: right;">186,000.00</td>
+</tr>
+</tbody>
+</table>
+<p>(The <strong>90% proviso</strong> would have deemed the acquisition <strong>wholly taxable</strong> had intended taxable use been ≥ 90%.) Separately, when Hwange grants employees <strong>taxable benefits in kind</strong> (e.g. company-provided <span class="def-ref">goods</span>), <strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong> deems an <strong>output supply</strong> on those benefits, integrating with the <strong>Thirteenth Schedule</strong> fringe-benefit rules — a compliance item large employers must build into payroll-VAT reconciliation. For multinationals the additional dimensions are <strong>documentation</strong> of intended-use percentages (which ZIMRA will test under <span class="leg-ref" data-act="VAT">Sections 59–61</span>) and <strong>connected-persons valuation</strong> (<span class="leg-ref" data-act="VAT">Section 9(4)</span>/<span class="leg-ref" data-act="VAT">Section 18(2)</span> proviso) on intra-group going-concern transfers.</p>
 </div>
+</details><details class="lesson-details" id="e-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Case Law Integration</h2><p class="lesson-section-desc">Largely statute-governed, so the decisions here illuminate the surrounding provisions rather than the adjustment rule itself.</p></div>
+</summary>
+<div class="section-content">
+<p>The change-in-use and adjustment provisions are <strong>largely statute-governed</strong>, and the consolidated VAT Act annotates relatively few decisions directly on <span class="leg-ref" data-act="VAT">Section 17</span>. The cases below, embedded in the Act, bear on the <strong>valuation</strong> and <strong>timing</strong> mechanics the adjustments depend upon. (Where no Zimbabwean decision squarely interprets a subsection, the rule is applied here from its statutory text; no case is invented.)</p>
+<p><strong>Jinda. B &amp; M v Viewbit Investments (Pvt) Ltd &amp; Registrar of Deeds 17-HH-014.</strong> Annotated to <strong><span class="leg-ref" data-act="VAT">Section 18(4)</span></strong> (and to the connected-persons time-of-supply rule in <strong><span class="leg-ref" data-act="VAT">Section 8(2)(a)</span></strong>), this decision bears on the <strong>cost and timing</strong> of a going-concern acquisition and the fixing of the time of <span class="def-ref">supply</span> for related-party transactions — the foundation on which the <span class="leg-ref" data-act="VAT">Section 18</span> going-concern adjustment is computed.</p>
+<p><strong>R (Pvt) Ltd v ZIMRA 19-HH-792.</strong> Annotated to <strong><span class="leg-ref" data-act="VAT">Section 9(4)</span></strong>, this case applies the <strong>connected-persons open-market-value</strong> substitution that feeds the "<strong>B</strong>" base in the <span class="leg-ref" data-act="VAT">Section 17</span> formulae and the <span class="leg-ref" data-act="VAT">Section 18</span> cost rule: a below-market related-party acquisition cannot suppress the adjustment base, which is lifted to <strong>open-market value</strong>.</p>
+<p><strong>Triangle Ltd &amp; Hippo Valley Estates v ZIMRA &amp; 10 Ors 20-HMA-028 (on appeal 21-SC-082).</strong> Annotated to <strong><span class="leg-ref" data-act="VAT">Section 9</span></strong>, the decision addresses the <strong>method of computing the value of a deemed supply</strong> and the <strong><span class="def-ref">tax fraction</span></strong>, confirming that the tax is extracted <strong>from</strong> the value (not added to it) — directly relevant to every adjustment value computed under <span class="leg-ref" data-act="VAT">Section 17</span>.</p>
+<p>The collective principle is that adjustments stand or fall on <strong>correct valuation and timing</strong>: the courts enforce the <strong>open-market-value</strong> safeguard for connected parties and the rule that the <strong>tax fraction</strong> extracts the VAT embedded in the adjustment value. A <span class="def-ref">taxpayer</span>'s protection is to <strong>document intended-use percentages, costs, and open-market values</strong> contemporaneously, because the adjustment computation is only as defensible as those figures.</p>
 </div>
-</section>
-<!-- E. Case Law Integration -->
-<section class="lesson-section" id="caselaw">
-<h3><span class="section-letter">E</span> Case Law Integration</h3>
-<div class="case-box">
-<div class="case-citation">Case Name vs. Commissioner General (Year)</div>
-<p><strong>Decision:</strong> The principle established by the court.</p>
+</details><details class="lesson-details" id="f-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Common Pitfalls</h2><p class="lesson-section-desc">The clawback that is quietly never volunteered, and how ZIMRA finds it.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Forgetting to make the clawback at all.</strong> The most common and most expensive error: an asset is quietly diverted to private or exempt use and <strong>no output adjustment</strong> is volunteered. ZIMRA finds these by reconciling the original input claim to the asset's later use. The correct approach is a <strong>standing review</strong> of asset use at each year-end (the <span class="leg-ref" data-act="VAT">Section 17(6)</span> date).</p>
+<p><strong>Overlooking the deregistration exit charge.</strong> Businesses deregister expecting a clean exit and are surprised by a <strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> output charge on stock, plant, vehicles, and fittings on hand. Plan for it: value the assets at the <strong>lesser of cost or open-market value</strong> and account for the <span class="def-ref">output tax</span> on the final <span class="def-ref">return</span> — or transfer the <span class="def-ref">trade</span> to a <strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> successor where genuine.</p>
+<p><strong>Applying the wrong value base.</strong> The adjustment value is the <strong>lesser of cost (incl. tax) or open-market value</strong> — not always cost, and not always market. Using cost when market value is lower (or vice versa) misstates the adjustment. And for <strong>connected-persons</strong> acquisitions, remember the base is lifted to <strong>open-market value</strong> (<span class="leg-ref" data-act="VAT">Section 9(4)</span>).</p>
+<p><strong>Ignoring the de minimis and the 12-month window for capital items.</strong> <span class="leg-ref" data-act="VAT">Sections 17(2)/17(5)</span> adjustments apply only to capital items <strong>above</strong> the <span class="def-ref">prescribed</span> cost threshold, and are measured over the <strong>12-month</strong> period to the <span class="leg-ref" data-act="VAT">Section 17(6)</span> date — not transaction by transaction. Attempting a mid-year, item-by-item capital adjustment, or adjusting a sub-threshold item, both misapply the section.</p>
+<p><strong>Confusing <span class="leg-ref" data-act="VAT">Section 17</span> (use-level) with <span class="leg-ref" data-act="VAT">Section 21</span> (transaction-level).</strong> A <strong>price reduction or return</strong> on a specific <span class="def-ref">supply</span> is a <strong><span class="def-ref">credit</span>/debit note</strong> matter under <strong><span class="leg-ref" data-act="VAT">Section 21</span></strong>; a <strong>change in how <span class="def-ref">goods</span> are used</strong> is a <strong><span class="leg-ref" data-act="VAT">Section 17</span></strong> adjustment. They are different mechanisms with different triggers; conflating them produces double-counting or omission.</p>
+<p><strong>Missing the fringe-benefit output charge.</strong> Employers routinely account for the <strong>PAYE/Thirteenth-Schedule</strong> side of a benefit in kind but forget the <strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong> <strong>output-VAT</strong> consequence where the benefit is a supply of goods or <span class="def-ref">services</span>. Build the VAT leg into the fringe-benefit calculation.</p>
+<p><strong>Mishandling going-concern acquisitions.</strong> A buyer who acquires a zero-rated going concern but uses it <strong>partly</strong> for exempt supplies must make the <strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> output adjustment; treating the whole acquisition as input-free and adjustment-free understates VAT. Check the <strong>90% proviso</strong> before deciding the acquisition is wholly taxable.</p>
+<p><strong>Using the wrong rate/fraction across the rate change.</strong> Adjustments for periods up to 31 December 2025 use <strong>15%</strong> (fraction 15/115); from <strong>1 January 2026</strong> use <strong>15.5%</strong> (fraction <strong>15.5/115.5</strong>). Because adjustments are often deemed at a <strong>year-end</strong> straddling the change, confirm which rate applies to the deemed-supply date.</p>
 </div>
-<p><em>(If Zimbabwean case law is unavailable, reference South African or UK
-												persuasive cases here.)</em></p>
-</section>
-<!-- F. Common Pitfalls -->
-<section class="lesson-section" id="pitfalls">
-<h3><span class="section-letter">F</span> Common Pitfalls</h3>
-<div class="pitfall-box">
-<p class="pitfall-title"><span class="ti-alert"></span> Common Error #1</p>
-<p>Explain why this misinterpretation happens and the correct approach or
-												best practice to avoid <span class="key-term">ZIMRA</span> audit red flags.</p>
+</details><details class="lesson-details" id="g-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="vatadjustments"></div>
 </div>
-<div class="pitfall-box">
-<p>Calculation errors, missed deadlines, or documentation gaps specific to
-												local practice.</p>
-</div>
-</section>
-<!-- G. Knowledge Check -->
-<section class="lesson-section" id="quiz">
-<h3><span class="section-letter">G</span> Knowledge Check</h3>
-<div class="quiz-question">
-<p><strong>Q1:</strong> Scenario-based question where the reader must apply
-												concepts to a hypothetical Zimbabwean tax situation.</p>
-</div>
-<div class="quiz-question">
-<p><strong>Q2:</strong> Direct question on key principles or definitions
-												discussed in Section B.</p>
-</div>
-<p class="text-muted"><em>Don't peek! Answers are in the next section.</em></p>
-</section>
-<!-- H. Quiz Answers with Explanations -->
-<section class="lesson-section" id="answers">
-<h3><span class="section-letter">H</span> Quiz Answers with Explanations</h3>
-<div class="quiz-explanation">
-<p><strong>Answer 1:</strong> Detailed correction with reference to Section
-												__ of the <span class="leg-ref">Income Tax Act</span>.</p>
-<p>Step-by-step calculation or legal reasoning walkthrough.</p>
-</div>
-<div class="quiz-explanation">
-<p><strong>Answer 2:</strong> Reinforcement of the underlying principle and
-												why alternative interpretations are incorrect.</p>
-</div>
-</section>
-<!-- I. Key Takeaways -->
-<section class="lesson-section takeaway-list" id="takeaways">
-<h3><span class="section-letter" style="background: var(--white); color: var(--primary-color);">I</span>
-											Key Takeaways</h3>
-<div class="row">
-<div class="col-md-6">
+</details><details class="lesson-details" id="h-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Key Takeaways</h2></div>
+</summary>
+<div class="section-content">
 <ul>
-<li><strong>Core Principle:</strong> Master the fundamental
-														definition of the topic.</li>
-<li><strong>Legal Authority:</strong> Section [X] of the Income Tax
-														Act is your primary guide.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 17</span></strong> keeps the input-tax deduction honest over time, running in <strong>both directions</strong>: a <strong>clawback</strong> (deemed output <span class="def-ref">supply</span>) when taxable use <strong>falls</strong>, and a <strong>deduction</strong> (A × B × C) when taxable use <strong>rises</strong>.</li>
+<li><strong>Full</strong> change to non-taxable use → <strong><span class="leg-ref" data-act="VAT">Section 17(1)</span></strong> full clawback; <strong>partial</strong> change in the <strong>percentage</strong> taxable use of <strong>capital</strong> items → <strong><span class="leg-ref" data-act="VAT">Section 17(2)</span></strong> clawback / <strong><span class="leg-ref" data-act="VAT">Section 17(5)</span></strong> <span class="def-ref">credit</span>, measured <strong>annually</strong> over <strong>12 months</strong> (<span class="leg-ref" data-act="VAT">Sections 17(6)–17(7)</span>) and only above a <strong>de minimis</strong>.</li>
+<li>The adjustment <strong>value/base</strong> is the <strong>lesser of cost (incl. tax) or open-market value</strong> ("B"), lifted to <strong>open-market value</strong> for <strong>connected-persons</strong> acquisitions (<span class="leg-ref" data-act="VAT">Section 9(4)</span>); the <strong><span class="def-ref">tax fraction</span></strong> "A" is <strong>15.5/115.5</strong> for current periods.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong> deems employee <strong>fringe benefits</strong> consisting of <span class="def-ref">goods</span>/<span class="def-ref">services</span> to be <strong>output supplies</strong> (Thirteenth-Schedule link), excluding exempt/zero-rated/<span class="def-ref">entertainment</span> benefits.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong> imposes a <strong>deregistration exit charge</strong> — a deemed supply of all <span class="def-ref">trade</span> assets on hand at the <strong>lesser of cost or open-market value</strong> — unless a <strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> successor continues the trade.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> corrects a <strong>zero-rated going-concern</strong> acquisition used <strong>partly</strong> for non-taxable purposes via a proportionate <strong>output adjustment</strong> (90%-taxable-use proviso treats it as wholly taxable).</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong> and <strong><span class="leg-ref" data-act="VAT">Section 21</span></strong> handle <strong>transaction-level</strong> corrections (second-hand reversals; credit/debit notes for cancellations, price changes, returns) — distinct from the <strong>use-level</strong> adjustments of <span class="leg-ref" data-act="VAT">Section 17</span>.</li>
+<li>Use the <strong>right rate across the rate change</strong>: <strong>15%</strong> (fraction 15/115) up to 31 December 2025; <strong>15.5%</strong> (fraction <strong>15.5/115.5</strong>) from <strong>1 January 2026</strong> (Finance Act, 2025).</li>
+<li>The practitioner's discipline: <strong>review asset use at each year-end</strong>, document <strong>intended-use percentages, costs, and open-market values</strong>, and never forget the <strong>deregistration</strong> and <strong>fringe-benefit</strong> charges — the adjustments ZIMRA most often finds unmade.</li>
 </ul>
 </div>
-<div class="col-md-6">
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">Each adjustment provision with its trigger, direction, value base and timing.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — The adjustment provisions at a glance</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Provision</th>
+<th style="text-align: left;">Trigger</th>
+<th style="text-align: left;">Direction</th>
+<th style="text-align: left;">Value / base</th>
+<th style="text-align: left;">Timing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(1)</span></strong></td>
+<td style="text-align: left;"><span class="def-ref">Goods</span> (taxable use) <strong>wholly</strong> applied to non-taxable use</td>
+<td style="text-align: left;">Clawback (output)</td>
+<td style="text-align: left;">Lesser of cost / OMV</td>
+<td style="text-align: left;">When applied</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(2)</span></strong></td>
+<td style="text-align: left;"><strong>Capital</strong> item — taxable-use <strong>% reduced</strong></td>
+<td style="text-align: left;">Clawback (output)</td>
+<td style="text-align: left;">Lesser of cost / OMV × reduction</td>
+<td style="text-align: left;">Year-end (<span class="leg-ref" data-act="VAT">Section 17(6)</span>), 12-mth (<span class="leg-ref" data-act="VAT">Section 17(7)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(3)</span></strong></td>
+<td style="text-align: left;">Employee <strong>fringe benefit</strong> = <span class="def-ref">supply</span> of goods/<span class="def-ref">services</span></td>
+<td style="text-align: left;">Output</td>
+<td style="text-align: left;">Per <span class="leg-ref" data-act="VAT">Section 9</span></td>
+<td style="text-align: left;">When granted</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(4)</span></strong></td>
+<td style="text-align: left;">Goods (non-taxable) <strong>applied to taxable</strong> use</td>
+<td style="text-align: left;">Deduction (input)</td>
+<td style="text-align: left;">A × B × C; "C" = taxable-use %</td>
+<td style="text-align: left;">Period of application</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(5)</span></strong></td>
+<td style="text-align: left;"><strong>Capital</strong> item — taxable-use <strong>% increased</strong></td>
+<td style="text-align: left;">Deduction (input)</td>
+<td style="text-align: left;">A × B × C</td>
+<td style="text-align: left;">Year-end (<span class="leg-ref" data-act="VAT">Section 17(6)</span>), 12-mth (<span class="leg-ref" data-act="VAT">Section 17(7)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 17(8)</span></strong></td>
+<td style="text-align: left;">Second-hand input — <span class="def-ref">sale</span> cancelled/varied/reduced/returned</td>
+<td style="text-align: left;">Output (reversal)</td>
+<td style="text-align: left;">Excess input</td>
+<td style="text-align: left;">Period of event</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 7(2)</span></strong></td>
+<td style="text-align: left;"><strong>Ceasing</strong> to be a <span class="def-ref">registered operator</span></td>
+<td style="text-align: left;">Output (exit charge)</td>
+<td style="text-align: left;">Lesser of cost / OMV</td>
+<td style="text-align: left;">Immediately before cessation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 18</span></strong></td>
+<td style="text-align: left;"><strong>Going concern</strong> (zero-rated) used partly non-taxable</td>
+<td style="text-align: left;">Output</td>
+<td style="text-align: left;">Cost × non-taxable ratio</td>
+<td style="text-align: left;">Period of going-concern supply</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="VAT">Section 21</span></strong></td>
+<td style="text-align: left;">Supply cancelled / price changed / goods returned</td>
+<td style="text-align: left;"><span class="def-ref">Credit</span> or debit note</td>
+<td style="text-align: left;">Tax difference</td>
+<td style="text-align: left;">Period of note</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Clawback versus credit (the symmetry)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">Clawback (taxable use ↓)</th>
+<th style="text-align: left;">Credit (taxable use ↑)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Sections</td>
+<td style="text-align: left;">17(1), 17(2), 7(2), 18</td>
+<td style="text-align: left;">17(4), 17(5)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Effect</td>
+<td style="text-align: left;">Deemed <strong>output</strong> supply</td>
+<td style="text-align: left;">Deemed <strong>input</strong> deduction</td>
+</tr>
+<tr>
+<td style="text-align: left;">Who benefits</td>
+<td style="text-align: left;">ZIMRA (recovers over-claimed input)</td>
+<td style="text-align: left;"><span class="def-ref">Taxpayer</span> (recovers denied input)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Formula / value</td>
+<td style="text-align: left;">Lesser of cost / OMV (× reduction)</td>
+<td style="text-align: left;"><strong>A × B × C</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Rounding rule</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Taxable use ≥ 90% → 100%</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram 1 — Determining the change-in-use adjustment</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Goods or services on hand] --&gt; B{Has the use changed?}
+ B --&gt;|No| Z[No adjustment]
+ B --&gt;|Yes| C{Direction of change?}
+ C --&gt;|Towards non-taxable use| D{Wholly or partial?}
+ D --&gt;|Wholly| E[<span class="leg-ref" data-act="VAT">Section 17</span> 1 full clawback - output]
+ D --&gt;|Partial - capital item| F[<span class="leg-ref" data-act="VAT">Section 17</span> 2 proportionate clawback]
+ C --&gt;|Towards taxable use| G{Wholly or partial?}
+ G --&gt;|From non-taxable use| H[<span class="leg-ref" data-act="VAT">Section 17</span> 4 deduction A x B x C]
+ G --&gt;|Partial - capital item| I[<span class="leg-ref" data-act="VAT">Section 17</span> 5 proportionate deduction]
+ E --&gt; J[Value = lesser of cost or OMV]
+ F --&gt; J
+ H --&gt; K[Base B = lesser of cost or OMV]
+ I --&gt; K
+</pre>
+<h3>Diagram 2 — Cessation and going-concern adjustments</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Event affecting the whole <span class="def-ref">trade</span>] --&gt; B{Which event?}
+ B --&gt;|Ceasing to be registered| C{Trade continued by <span class="leg-ref" data-act="VAT">Section 55</span> successor?}
+ C --&gt;|Yes| D[No exit charge - stays in net]
+ C --&gt;|No| E[<span class="leg-ref" data-act="VAT">Section 7</span> 2 deemed supply of all assets]
+ E --&gt; F[Value = lesser of cost or OMV at 15.5 fraction]
+ B --&gt;|Acquiring a zero-rated going concern| G{Intended taxable use &gt;= 90%?}
+ G --&gt;|Yes| H[Treated as wholly taxable - no <span class="leg-ref" data-act="VAT">Section 18</span> charge]
+ G --&gt;|No| I[<span class="leg-ref" data-act="VAT">Section 18</span> output adjustment on non-taxable <span class="def-ref">share</span>]
+ I --&gt; J[Value = cost x non-taxable ratio x 15.5%]
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The definitions and provisions the adjustment machinery depends on.</p></div>
+</summary>
+<div class="section-content">
+<h3>Statutes &amp; sections — VAT Act [Chapter 23:12]</h3>
 <ul>
-<li><strong>Practical Tip:</strong> Always document your
-														transactions to satisfy <span class="key-term">ZIMRA</span> audits.</li>
-<li><strong>Compliance:</strong> Keep track of the relevant
-														deadlines for this specific tax.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 2</span></strong> — definitions of "<span class="def-ref">input tax</span>" (incl. second-hand-goods notional input), "<span class="def-ref">trade</span>", "<span class="def-ref">registered operator</span>", "<span class="def-ref">year of assessment</span>".</li>
+<li><strong><span class="leg-ref" data-act="VAT">Sections 7(1)–7(2)</span></strong> — deemed supplies; <strong>deregistration exit charge</strong> (<span class="leg-ref" data-act="VAT">Section 7(2)</span>); exclusions (<span class="leg-ref" data-act="VAT">Section 16(2)</span> denied <span class="def-ref">goods</span>; <span class="leg-ref" data-act="VAT">Section 55</span> successor; bona fide-error registration).</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 9</span></strong> — value of <span class="def-ref">supply</span>; lesser of cost / open-market value for deemed supplies; <strong><span class="leg-ref" data-act="VAT">Section 9(4)</span></strong> connected-persons open-market-value substitution feeding the adjustment base.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 10(1)(e)</span></strong> — zero-rating of the supply of a <strong>going concern</strong> (the precondition for <span class="leg-ref" data-act="VAT">Section 18</span>).</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 15(3)</span></strong> — input-tax deduction (the <span class="def-ref">credit</span> that adjustments correct).</li>
+<li><strong><span class="leg-ref" data-act="VAT">Sections 16(1)–16(2)</span></strong> — apportionment of input tax; <strong>denials</strong> (<span class="def-ref">entertainment</span>, passenger vehicles, etc.) that exclude goods from adjustment.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 17</span></strong> — <strong>Adjustments</strong>: 17(1) full clawback; 17(2) capital-goods reduction clawback; 17(3) fringe-benefit deemed supply; 17(4) conversion-to-taxable deduction (A × B × C); 17(5) capital-goods increase deduction; 17(6) timing (year-end / 31 Dec); 17(7) 12-month measurement; 17(8) second-hand-goods reversal.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 18</span></strong> — <strong>going-concern adjustment</strong>: deemed supply where a zero-rated going concern is used partly for non-taxable purposes; value = cost × non-taxable ratio; 90% proviso; connected-persons cost = open-market value.</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 21</span></strong> — <strong>credit and debit notes</strong> (transaction-level adjustments for cancellations, price changes, returns).</li>
+<li><strong><span class="leg-ref" data-act="VAT">Section 55</span></strong> — successor (executor/<span class="def-ref">trustee</span>) deemed a registered operator, disapplying the <span class="leg-ref" data-act="VAT">Section 7(2)</span> exit charge.</li>
 </ul>
+<h3>Statutes &amp; sections — other</h3>
+<ul>
+<li><strong>Finance Act, 2025 (Act No. 7 of 2025)</strong> — standard rate <strong>15.5%</strong> from <strong>1 January 2026</strong>; <span class="def-ref">tax fraction</span> <strong>15.5/115.5</strong>.</li>
+<li><strong>Finance Acts 1/2018, 7/2021, 8/2022, 13/2023</strong> — successive amendments to the <span class="leg-ref" data-act="VAT">Section 17</span> <strong>de minimis</strong> thresholds and the amendment-to-exempt proviso.</li>
+<li><strong>Income Tax Act [Chapter 23:06]</strong> — <span class="leg-ref" data-act="ITA">Section 8(1)(f)</span> and the <strong>Thirteenth Schedule</strong> (fringe benefits) linked by <span class="leg-ref" data-act="VAT">Section 17(3)</span>; "year of <span class="def-ref">assessment</span>" referenced by <span class="leg-ref" data-act="VAT">Section 17(6)</span>.</li>
+</ul>
+<h3>Case law (as annotated in the VAT Act)</h3>
+<ul>
+<li><strong>Jinda. B &amp; M v Viewbit Investments (Pvt) Ltd &amp; Registrar of Deeds 17-HH-014</strong> — <span class="leg-ref" data-act="VAT">Section 18(4)</span> going-concern cost/timing; connected-persons time of supply (<span class="leg-ref" data-act="VAT">Section 8(2)(a)</span>).</li>
+<li><strong>R (Pvt) Ltd v ZIMRA 19-HH-792</strong> — <span class="leg-ref" data-act="VAT">Section 9(4)</span> connected-persons open-market-value substitution (the adjustment base).</li>
+<li><strong>Triangle Ltd &amp; Hippo Valley Estates v ZIMRA &amp; 10 Ors 20-HMA-028 (on appeal 21-SC-082)</strong> — <span class="leg-ref" data-act="VAT">Section 9</span> method of valuing a deemed supply; tax fraction extracts VAT from the value.</li>
+<li><em>Change-in-use under <span class="leg-ref" data-act="VAT">Section 17</span> is largely statute-governed; no Zimbabwean decision squarely interpreting each subsection is annotated in the source Act, and none is invented here.</em></li>
+</ul>
+<h3>ZIMRA guidance</h3>
+<ul>
+<li><strong>Comprehensive Guide to the VAT 7 — ZIMRA External Guide</strong> — <span class="def-ref">return</span> on which output adjustments and deduction adjustments are accounted.</li>
+<li><strong>ZIMRA Public Notice on the VAT rate change (2026)</strong> and <strong>Public Notices 07 &amp; 11 of 2026</strong> — 15.5% rate, fraction, and FDMS input-tax matching relevant to verifying adjustment figures.</li>
+</ul>
+<p><em>Continuity: builds on </em><em>Input Tax Deductions</em><em> (<span class="leg-ref" data-act="VAT">Sections 15–16</span>), </em><em>Value of Supply</em><em> (<span class="leg-ref" data-act="VAT">Section 9</span>), </em><em>VAT Foundations</em><em> (deemed supplies; output/input tax), </em><em>VAT Registration</em><em> (<span class="leg-ref" data-act="VAT">Section 23</span>; deregistration), and </em><em>VAT Anti-Avoidance</em><em> (<span class="leg-ref" data-act="VAT">Section 9(4)</span> connected-persons valuation); connects forward to </em><em>VAT Objections and Appeals</em><em> and the </em><em>VAT Exam &amp; Practitioner Toolkit</em><em>.</em></p>
 </div>
-</div>
-</section>
-<div class="other-courses mt-5">
-<h4 class="mb-4">Explore More Tax Modules</h4>
-<div class="row clearfix">
-<!-- Service Block -->
-<div class="service-block style-two col-lg-6 col-md-6 col-12">
-<div class="inner-box">
-<div class="icon-box"><span class="icon ti-money"></span></div>
-<h5><a href="itcmenu.html">Income Tax Course</a></h5>
-<div class="text">Advanced corporate &amp; individual <span class="key-term">tax planning</span>.
-													</div>
-</div>
-</div>
-<!-- Service Block -->
-<div class="service-block style-two col-lg-6 col-md-6 col-12">
-<div class="inner-box">
-<div class="icon-box"><span class="icon ti-receipt"></span></div>
-<h5><a href="vatmenu.html">VAT Mastery</a></h5>
-<div class="text">Understand registration, output &amp; <span class="key-term">input tax</span>.</div>
-</div>
-</div>
-</div>
-</div>
+</details>
+
+
+
+
+
+
+
+
+
 </div>
 </div>
 </div>
 </div>
 <!--Sidebar Side-->
-<div class="sidebar-side col-lg-3 col-md-12 col-sm-12">
-<aside class="sidebar sticky-top">
-<!-- Category Widget -->
-<div class="sidebar-widget categories-widget">
-<div class="widget-content">
-<div class="category-boxed">
-<a class="overlay-link" href="vatfoundations.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-blackboard"></div>
-<h6>VAT Foundations</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatdefinitions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-book"></div>
-<h6>Key VAT Definitions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatimposition.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stamp"></div>
-<h6>Imposition &amp; Scope</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatrates.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-stats-up"></div>
-<h6>VAT Rates &amp; Supplies</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vattimeofsupply.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-timer"></div>
-<h6>Time of Supply Rules</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatvalueofsupply.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-money"></div>
-<h6>Value of Supply</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatimportexport.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-truck"></div>
-<h6>VAT on Imports &amp; Exports</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatspeciallevies.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shield"></div>
-<h6>Special VAT Charges</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatregistration.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-id-badge"></div>
-<h6>VAT Registration</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vataccountingbasis.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-calendar"></div>
-<h6>VAT Accounting Basis</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatinputtax.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shopping-cart-full"></div>
-<h6>Input Tax Deductions</h6>
-</div>
-</div>
-<div class="category-boxed current">
-<a class="overlay-link" href="vatadjustments.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-reload"></div>
-<h6>VAT Adjustments</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatdocumentation.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-files"></div>
-<h6>Documentation &amp; Records</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatcompliance.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-alert"></div>
-<h6>Returns &amp; Compliance</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatrefunds.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-back-left"></div>
-<h6>VAT Refunds</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatassessments.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-search"></div>
-<h6>VAT Assessments</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatobjections.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-comments"></div>
-<h6>Objections &amp; Appeals</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vataudits.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-lock"></div>
-<h6>Compliance &amp; Audits</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatdigital.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-desktop"></div>
-<h6>Digital VAT &amp; Fiscalisation</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatrepresentative.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-user"></div>
-<h6>Representative Persons</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatindustryrules.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-layout"></div>
-<h6>Special Industry Rules</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatantiavoidance.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-eye"></div>
-<h6>VAT Anti-Avoidance</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vatpractical.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-briefcase"></div>
-<h6>Practical Application</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="vattoolkit.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-agenda"></div>
-<h6>Practitioner Toolkit</h6>
-</div>
-</div>
-</div>
-</div>
-<!-- brochure Widget -->
-<div class="sidebar-widget brochures-widget">
-<div class="widget-content">
-<h4>Our brochures</h4>
-<div class="text">Download our Zimbabwean Tax Guide</div>
-<ul class="brochure-list">
-<li><a href="#"><span class="icon far fa-file-pdf"></span>Download PDF</a>
-</li>
-<li><a href="#"><span class="icon far fa-file-word"></span>Download DOC</a>
-</li>
-</ul>
-</div>
-</div>
-<!-- Enquiry Widget -->
-<div class="sidebar-widget enquiry-widget">
-<div class="widget-content">
-<h4>Contact TaxTami</h4>
-<div class="text">We prodive a dedicated support 24/7 for any of your tax
-										related questions.</div>
-<div class="number">Number :<a href="tel:+263 716 663 800">+263 716 663 800</a>
-</div>
-<a class="theme-btn btn-style-two" href="#"><span class="email" href="mailto:info@taxtami.com">Send Email</span></a>
-</div>
-</div>
-</aside>
-</div>
 </div>
 </div>
 </div>
 <!-- Main Footer -->
-<footer class="main-footer style-two">
-<div class="auto-container">
-<div class="widgets-section">
-<div class="row clearfix">
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget logo-widget">
-<div class="logo"><a href="index.html"><img alt="logotami" src="images/logotami.png"/></a></div>
-<div class="call">Call us directly<a class="phone" href="tel:+263 716 663 800">+263 716 663 800</a><a class="email" href="mailto:info@taxtami.com">info@taxtami.com</a></div>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item active" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
 </div>
 </div>
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Company</h5>
-<ul class="list-link">
-<li><a href="">About Us</a></li>
-<li><a href="">Team</a></li>
-<li><a href="">Careers</a></li>
-<li><a href="">Contact Us</a></li>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Quick Links</h5>
-<ul class="list-link">
-<li><a href="">FAQS</a></li>
-<li><a href="">Support</a></li>
-<li><a href="">Sitemap</a></li>
-<li><a href="">Community</a></li>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
-</div>
-</div>
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget newsletter-widget">
-<h5>Our Newsletter</h5>
-<div class="text">Subscribe to our newsletter and we will inform you about latest updates and offers</div>
-<div class="newsletter-form">
-<form action="contact.html" method="post">
-<div class="form-group">
-<input name="email" placeholder="Email Address..." required="" type="email" value=""/>
-<button class="theme-btn icofont-arrow-right" type="submit"></button>
-</div>
-</form>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="auto-container">
-<div class="bottom-inner">
-<div class="row clearfix">
-<div class="col-lg-8 col-md-12 col-sm-12">
-<div class="copyright">Copyright © <script>document.write(new Date().getFullYear());</script> All rights reserved | TaxTami</div>
-</div>
-<div class="col-lg-4 col-md-12 col-sm-12">
-<ul class="social-nav">
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 </footer>
 </div>
@@ -626,30 +1247,76 @@
 <script src="js/tilt.jquery.min.js"></script>
 <script src="js/jquery.paroller.min.js"></script>
 <script src="js/jquery-ui.js"></script>
-<script src="js/translations.js"></script>
-<script src="js/i18n.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
 <script src="js/script.js"></script>
 <!-- Scroll Spy for Lesson Navigation -->
 <script>
-document.addEventListener('DOMContentLoaded', () => {
-	const sections = document.querySelectorAll('.lesson-section');
-	const navLinks = document.querySelectorAll('.lesson-nav a');
-	window.addEventListener('scroll', () => {
-		let current = '';
-		sections.forEach(section => {
-			const sectionTop = section.offsetTop;
-			if (pageYOffset >= sectionTop - 150) { current = section.getAttribute('id'); }
+		document.addEventListener('DOMContentLoaded', () => {
+			const sections = document.querySelectorAll('.lesson-details');
+			const navLinks = document.querySelectorAll('.lesson-nav a');
+			window.addEventListener('scroll', () => {
+				let current = '';
+				sections.forEach(section => {
+					const sectionTop = section.offsetTop;
+					if (pageYOffset >= sectionTop - 150) { current = section.getAttribute('id'); }
+				});
+				navLinks.forEach(link => {
+					link.classList.remove('active');
+					if (link.getAttribute('href').includes(current)) { link.classList.add('active'); }
+				});
+			});
 		});
-		navLinks.forEach(link => {
-			link.classList.remove('active');
-			if (link.getAttribute('href').includes(current)) { link.classList.add('active'); }
-		});
-	});
-});
-</script>
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10.0.0/dist/mermaid.min.js"></script>
-<script>mermaid.initialize({startOnLoad:true});</script>
-<script src="https://cdn.jsdelivr.net/npm/cobe@0.6.3/dist/cobe.min.js"></script>
+	</script>
 <script src="js/globe-hero.js"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/list-formatter.js?v=36"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
 </body>
 </html>

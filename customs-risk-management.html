@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Risk Management &amp; AEO | TaxTami - Tax Training Zimbabwe</title>
+<meta content="Risk Management &amp; AEO — Zimbabwean customs course lesson written for taxpayers and clearing agents." name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.taxtami.com/customs-risk-management.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/><link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/legal-ref.css"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/><link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/><link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<style>.customs-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; }
+ @media (max-width: 991px) {.customs-layout-row { grid-template-columns: 1fr; } }.customs-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.customs-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.customs-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.customs-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.customs-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.customs-sidebar-header a:hover { color: #1a5038; }.customs-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.customs-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.customs-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.customs-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.customs-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.customs-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.customs-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.customs-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.customs-sidebar-item.active.icon { color: #ffffff; }.customs-sidebar-item.lesson-text { flex: 1; }.customs-sidebar::-webkit-scrollbar { width: 6px; }.customs-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- customs-main-css-injected -->
+<style>.customs-main { min-width: 0; }.customs-main.auto-container,.customs-main.container,.customs-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main section { padding-left: 0 !important; padding-right: 0 !important; }.customs-main.row { margin-left: 0 !important; margin-right: 0 !important; }.customs-main.content-side,.customs-main [class*="col-lg-9"],.customs-main [class*="col-lg-12"],.customs-main [class*="col-md-12"],.customs-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main img { max-width: 100%; height: auto; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs pages too) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- lesson-meta-pill-css -->
+<style>.lesson-page-header.lesson-meta {
+ display: inline-flex; align-items: center; gap: 6px;
+ background: #f0f7f3; color: #1a5038;
+ padding: 4px 12px; border-radius: 14px;
+ font-size: 0.85rem; font-weight: 600;
+ margin-top: 8px;
+ }.lesson-page-header.lesson-meta.meta-sep { color: #c97a37; padding: 0 4px; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- customs-spacing-v3.7 -->
+<style>
+ /* Customs spacing parity with ITC (v3.7) */.customs-main-wrapper >.lower-content,
+ body section.lower-content {
+ padding-top: 65px !important;
+ padding-bottom: 60px !important;
+ }.customs-layout-row {
+ margin-top: 18px !important;
+ }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1 — sized to match body, deeper green) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Risk Management &amp; AEO — How ZIMRA Selects What to Inspect, and How to Earn Trusted-Trader Status</h1>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top"><div class="auto-container"><div class="inner-container clearfix"><div class="top-left"><ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul></div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div></div></div>
+<div class="header-upper"><div class="auto-container"><div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a></div></div>
+<div class="nav-outer pull-left clearfix"><nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav></div></div></div></div>
+</header>
+<!-- /.row -->
+<section class="lower-content" style="padding:65px 0 60px;background:#f8faf9;">
+<div class="auto-container" style="max-width:1280px;">
+<div class="customs-layout-row">
+<div class="customs-main">
+<div class="lesson-page-header">
+<span class="lesson-number">Customs Course · Lesson 6.1</span>
+<span class="lesson-name">Risk Management &amp; AEO — How ZIMRA Selects What to Inspect, and How to Earn Trusted-Trader Status</span>
+<span class="lesson-excerpt">How ZIMRA’s risk-management engine selects consignments for inspection, and how exporters and importers earn Authorised Economic Operator (AEO) status for streamlined clearance.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>How ZIMRA’s risk-management engine selects consignments for inspection, and how exporters and importers earn Authorised Economic Operator (AEO) status for streamlined clearance.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p>of Standards. The principal international framework for risk-based customs control, integrating supply chain security and trade facilitation.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>is Risk? Risk is the effect of uncertainty on objectives. In the customs context, risk is the potential (probability) for non-compliance with customs laws, procedures, or controls — and the consequence that woul…</p>
+</div>
+</div>
+</section>
+
+</div><!-- /.inner-box -->
+</div><!-- /.service-detail.lesson-container -->
+</div><!-- /.content-side -->
+</div>
+<nav class="lesson-nav" data-navlabel="Customs Lesson 6.1, Risk Management &amp; AEO — Section Navigation" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+<a href="#a-lesson-context-why-zimra-cannot-examine-everything-and-what-it-does-instead">A. Lesson Context</a>
+<a href="#b-legislative-and-regulatory-framework">B. Legislative and Regulatory Framework</a>
+<a href="#c-detailed-conceptual-explanation">C. Detailed Conceptual Explanation</a>
+<a href="#d-procedural-walkthrough-zimra-practice">D. Procedural Walkthrough (ZIMRA Practice)</a>
+<a href="#e-worked-computations-and-illustrations">E. Worked Computations and Illustrations</a>
+<a href="#f-real-world-applicability-risk-management-across-taxpayer-groups">F. Real-World Applicability</a>
+<a href="#g-case-law-and-authority-integration">G. Case Law and Authority Integration</a>
+<a href="#h-common-pitfalls">H. Common Pitfalls</a>
+<a href="#i-knowledge-check">I. Practice Questions</a>
+<a href="#j-key-takeaways">J. Key Takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">Nobody can examine every consignment, so the question is which ones.</p></div>
+</summary>
+<div class="section-content">
+<p>Modern customs cannot physically examine every consignment that crosses Zimbabwe's borders. At <strong>Beitbridge</strong> alone — the busiest inland port in Southern Africa — thousands of commercial trucks, hund<span class="tt-key">red</span>s of thousands of travellers, and an enormous volume of cargo move each month, and the same pressure exists at <strong>Forbes (Mutare)</strong>, <strong>Chirundu</strong>, <strong>Plumtree</strong>, <strong>Kazungula</strong>, <strong>Nyamapanda</strong>, <strong>Victoria Falls</strong> and the customs aerodromes. If ZIMRA tried to open and verify everything, legitimate <span class="def-ref">trade</span> would suffocate; if it opened nothing, the revenue and the public would be unprotected. <strong>Risk management</strong> is the discipline that resolves this tension. It is the systematic method by which a customs administration concentrates its limited examination, audit and intelligence resources on the <strong>movements that present the greatest risk</strong> of non-compliance, while <strong>facilitating</strong> the overwhelming majority of compliant trade. This is the <strong>dual mandate</strong> of contemporary customs — <em>catch the risky, release the compliant</em> — and risk management is the framework that delivers both at once.</p>
+<p>The international architecture is well settled. The <strong>World Customs Organisation (WCO) <span class="tt-key">SAFE Framework</span> of Standards</strong> (first adopted in 2005 and updated regularly) builds risk-based control on <strong>two pillars</strong>: <strong>Customs-to-Customs cooperation</strong> and <strong>Customs-to-Business partnership through the Authorised Economic Operator (AEO) programme</strong>. The <strong>Revised Kyoto Convention (RKC)</strong>, to which Zimbabwe is a Contracting Party, prescribes risk-based clearance, <span class="tt-key">selectivity</span> and audit-based control in <strong>General Annex Chapter 6 (Standards 6.3–6.10)</strong>. The <strong>WTO Trade Facilitation Agreement (TFA)</strong> makes risk management a binding treaty obligation in <strong>Article 7.4</strong>, post-clearance audit in <strong>Article 7.5</strong>, and the AEO concept (under the rubric of "authorised operators") in <strong>Article 7.7</strong>. The generic risk-management standard <strong>ISO 31000</strong> and the <strong>OECD Compliance Risk Management</strong> model <span class="def-ref">supply</span> the cross-sectoral methodology that ZIMRA's internal framework mirrors.</p>
+<p>The Zimbabwean legal anchor is the <strong>Customs and Excise Act [Chapter 23:02]</strong>. Risk-based selection presupposes a declaration to select against: <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> forbids importation without entry, <strong><span class="leg-ref" data-act="CUST">Sections 39–44</span></strong> govern the making and particulars of that entry, and <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> confers the power of <strong>embargo and examination of <span class="def-ref">goods</span> still under customs control</strong> — the legal basis for pulling a consignment for physical examination. <strong>Part XA (<span class="leg-ref" data-act="CUST">Sections 98A–98L</span>)</strong>, and in particular <strong><span class="leg-ref" data-act="CUST">Section 98C</span></strong>, authorise the <span class="def-ref">Commissioner</span> to establish the <strong>computer system</strong> (operationally, <strong>ASYCUDA World</strong>) through which entries are processed and — crucially — <strong><span class="leg-ref" data-act="CUST">Section 98C(1)(e)</span></strong> contemplates certifying a <span class="def-ref">person</span> with a "proven record of compliance" as an <strong>approved economic operator</strong> entitled to <strong>expeditious clearance</strong>. The dedicated AEO provision is <strong><span class="leg-ref" data-act="CUST">Section 216B</span> (Registration of authorised economic operators)</strong>, inserted by <strong>Act 1 of 2014</strong>. The retrospective half of risk management — verifying after release — rests on <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> (six-year record-keeping duty), <strong><span class="leg-ref" data-act="CUST">Section 223A</span> (Post-clearance audit)</strong>, and the <strong>six-year</strong> embargo and seizure windows in <strong><span class="leg-ref" data-act="CUST">Sections 192 and 193</span></strong>.</p>
+<p>Operationally, <span class="tt-key">risk profile</span>s are converted into clearance decisions by the <strong>ASYCUDA World selectivity engine</strong>, which routes each Bill of Entry into a <strong>channel (lane)</strong>: <strong>Green</strong> (release without examination), <strong>Yellow</strong> (documentary check), <strong>Red</strong> (physical examination), or <strong>Blue</strong> (release now, select for <strong>post-clearance audit</strong> later). The <strong>risk profile</strong> that drives the lane is a combination of <strong>risk indicators</strong> — declared <strong>value</strong> against database benchmarks, <strong>origin</strong> and route, <strong>importer</strong> compliance history, <strong>tariff classification</strong>, <strong>mode of transport</strong>, <strong>conveyance</strong>, and <strong>declared description</strong>. The methodology is the <strong>risk management cycle</strong> — <em>identification → analysis → evaluation → prioritisation → treatment → monitoring → learning circle</em> — supported by the <strong>3×3 significance matrix</strong> (likelihood × consequence), the <strong>four Ts</strong> of treatment (<strong>Tolerate, Treat, Transfer, Terminate</strong>), and the <strong>risk register</strong>. Decisions are taken at three levels — <strong>strategic</strong> (annual; risk appetite and programme design), <strong>tactical</strong> (monthly–quarterly; profiles and selectivity rules), and <strong>operational</strong> (real-time; the officer's channel and examination decision).</p>
+<p>The <strong>AEO programme</strong> is the mirror image of risk <span class="tt-key">targeting</span>: instead of identifying the risky, it formally <strong>recognises the demonstrably compliant</strong>. Under <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong>, the Commissioner may register a <span class="def-ref">company</span> or partnership incorporated in Zimbabwe that meets <span class="def-ref">prescribed</span> <strong>supply-chain security standards</strong> as an AEO — a status open to clearing agents, manufacturers, importers, exporters, carriers, terminal operators, warehouse operators, distributors and airline consolidators. AEO benefits include reduced examination rates, priority processing, simplified procedures, dedicated account management, and — where a <strong>Mutual Recognition Arrangement (MRA)</strong> exists — recognition by the AEO programmes of trading partners. The AEO programme is therefore the <strong>trade-facilitation pillar</strong> made concrete: it converts a trader's investment in compliance into a faster, cheaper border experience, and in doing so it sharpens the targeting of everyone else.</p>
+<p>This lesson sits at the strategic core of the customs chapter. Having mastered the operational spine in earlier modules — <strong>registration and licensing</strong> (where AEO and ASYCUDA-user registration first appeared), <strong>documentation and bills of entry</strong>, <strong>classification</strong>, <strong>valuation</strong>, <strong>origin and preference</strong>, and the <strong>ASYCUDA World</strong> filing module — you now learn the <strong>logic that decides which of those declarations is believed on its face and which is challenged</strong>. It connects forward to <strong>Post-Clearance Audit</strong> (the next module, where the Blue-lane and <span class="leg-ref" data-act="CUST">Section 223A</span> machinery is examined in full) and back to <strong>Offences and Searches</strong> (the enforcement response when risk targeting finds wrongdoing). Throughout, the accuracy discipline of this chapter applies: where a <strong>licence fee, supply-chain security standard, or AEO eligibility threshold</strong> is set by regulations that are not in the source set, the principle is stated and the specific is flagged ` rather than invented.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-why-zimra-cannot-examine-everything-and-what-it-does-instead">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson Context: Why ZIMRA Cannot Examine Everything — and What It Does Instead</h2><p class="lesson-section-desc">Start from the real constraint: supervisory resources are scarce.</p></div>
+</summary>
+<div class="section-content">
+<h4>A.1 The fundamental problem of scarce supervisory resources</h4>
+<p>Begin from first principles. A customs administration has a finite number of officers, examination bays, scanners, sniffer dogs, auditors and analysts. The volume of international <span class="def-ref">trade</span> it must supervise is, by comparison, effectively unlimited and growing. At Beitbridge, commercial trucks queue for kilometres; at Robert Gabriel Mugabe International Airport, cargo and passengers arrive continuously; postal and courier consignments flood in through the e-commerce channel studied earlier. Two naïve responses both fail. <strong>Examine everything</strong> (the historical "100% inspection" posture) is impossible at modern volumes — it would create days-long delays, strangle the economy, raise the cost of every imported input, and still miss sophisticated concealment because exhausted officers cannot sustain attention across millions of items. <strong>Examine nothing</strong> (pure self-assessment with no verification) surrenders the revenue and exposes the public to narcotics, weapons, counterfeit medicines, substandard <span class="def-ref">goods</span> and prohibited imports.</p>
+<p><strong>Risk management</strong> is the structured middle path. Instead of treating every consignment identically, the administration <strong>distinguishes</strong> consignments by their <em>probability of non-compliance</em> and the <em>consequence</em> if non-compliance occurs, then <strong>allocates scrutiny in proportion to risk</strong>. The compliant majority is facilitated; the risky minority is targeted. This is not a softening of control — it is a <em>sharpening</em> of it. Random or uniform inspection spreads thin attention evenly; risk-based inspection concentrates deep attention where it will most likely find wrongdoing. As the ZIMRA training doctrine puts it, risk-based working <em>"replaces 100% and random examination of documents and goods with a planned and targeted working method."</em></p>
+<h4>A.2 Defining the core terms from the ground up</h4>
+<p>Three foundational terms must be defined before anything else, because the whole module is built on them.</p>
+<p><strong>Risk</strong> is the <strong>effect of uncertainty on objectives</strong> — in customs, the <strong>potential (probability) for non-compliance</strong> with customs laws, procedures or controls, <em>and the consequence that would follow</em>. Its two components are <strong>likelihood</strong> (how probable the adverse event is) and <strong>consequence</strong> (how damaging it would be if it occurred). Conceptually, <strong>Risk = <span class="tt-key">Likelihood</span> × <span class="tt-key">Consequence</span></strong>.</p>
+<p><strong>Risk management</strong> is, in the <strong>WCO definition</strong>, <em>"a systematic application of management procedures and practices that provide Customs with the necessary information to address movements of consignments which present a risk."</em> The <strong>customs administration definition</strong> operationally adopted in Zimbabwe expands this: <em>"a systematic method of identifying, evaluating and controlling potential adverse events and consequences that allows Customs to achieve compliance with legislative requirements through a blend of training, facilitation and enforcement."</em> Two features of these definitions are load-bearing. First, risk management is <strong>systematic</strong> — a structured methodology, not the gut feeling of an <span class="def-ref">individual</span> officer. Second, the response is <strong>blended</strong>: <em>training</em> (educating traders so they comply), <em>facilitation</em> (rewarding the compliant with faster clearance), and <em>enforcement</em> (sanctioning the non-compliant) operate together, not in isolation.</p>
+<p>A <strong>risk area</strong> is an <em>"area of customs responsibility, procedure and category of international traffic which presents a risk"</em> — for example, used-motor-vehicle imports at Beitbridge, or baled-tobacco and scrap-metal cargo that is physically difficult to search.</p>
+<h4>A.3 Where this topic sits in the customs framework</h4>
+<p>Every operation studied so far in this chapter is, in truth, a <em>risk decision in disguise</em>. When the <strong>ASYCUDA World</strong> module described a declaration being routed to a lane, that routing <em>was</em> risk management in action. When the <strong>valuation</strong> module warned that a declared value far below the valuation database benchmark invites scrutiny, that divergence <em>was</em> a risk indicator. When <strong>origin and preference</strong> required proof of origin before granting a SADC or COMESA preferential rate, the verification of that proof <em>was</em> risk-based control of preference fraud. This module pulls those threads together and exposes the <strong>engine underneath</strong>: the doctrine by which ZIMRA decides, declaration by declaration, <em>whether to believe the trader or to test the claim.</em></p>
+<p>It is also the module where <strong>enforcement interest is highest and most strategic</strong>. Risk management produces the analytical record that justifies both halves of the mandate — the data that shows <em>why</em> a consignment was pulled (defending the administration against accusations of arbitrariness) and the facilitation record that shows compliant traders are genuinely rewarded (sustaining voluntary compliance). For the practitioner — whether a ZIMRA officer applying a selectivity output, a <span class="def-ref">clearing agent</span> advising a client on why their entry was examined, or an importer building a compliance history toward AEO status — understanding the risk framework is understanding <em>why customs operates the way it does.</em></p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and Regulatory Framework</h2><p class="lesson-section-desc">Unusually, the doctrine here is largely international rather than statutory.</p></div>
+</summary>
+<div class="section-content">
+<p>Risk management is unusual among customs topics in that its <strong>doctrine is largely international and administrative</strong> while its <strong>legal powers are scattered through the Act</strong>. There is no single section of the <strong>Customs and Excise Act [Chapter 23:02]</strong> headed "risk management"; rather, the Act confers the <em>powers</em> that risk-based working requires (to demand a declaration, to examine, to establish a computer system, to register trusted operators, to audit after release), and the <em>methodology</em> is supplied by the WCO/WTO/ISO architecture and ZIMRA's internal policy. This section sets out both, by instrument, section, annex and article.</p>
+<h4>B.1 The international architecture</h4>
+<p><strong>WCO SAFE Framework of Standards.</strong> The principal international framework for risk-based customs control, integrating supply-chain security with <span class="def-ref">trade</span> facilitation. It rests on <strong>two pillars</strong>: <strong>Pillar 1 — Customs-to-Customs (C2C)</strong> cooperation (network arrangements, advance electronic data, risk targeting, mutual assistance); and <strong>Pillar 2 — Customs-to-Business (C2B)</strong> partnership, operationalised through the <strong>AEO</strong> concept. SAFE is the doctrinal <span class="def-ref">parent</span> of both the targeting half (this module's risk profiles and lanes) and the facilitation half (the AEO programme in <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong>).</p>
+<p><strong>WCO Risk Management Compendium.</strong> A two-volume operational guide updated periodically — <strong>Volume 1 (Organisational Framework)</strong> and <strong>Volume 2 (Practical Guidance)</strong> — supplying templates, checklists and worked examples for building a risk-management capability. It is administrative guidance, not law, but it is the source from which ZIMRA's operational practice is drawn.</p>
+<p><strong>Revised Kyoto Convention (RKC), General Annex Chapter 6.</strong> The RKC is the WCO's blueprint for modern, simplified and harmonised customs procedures. <strong>Chapter 6 (Customs Control)</strong>, in <strong>Standards 6.3 to 6.10</strong>, prescribes the risk-management approach directly: customs control shall be <strong>limited to that necessary</strong> (6.3); shall use <strong>risk management</strong> (6.4); shall use <strong>risk analysis to determine which persons and <span class="def-ref">goods</span>, including means of transport, should be examined and the extent of that examination</strong> (6.5); shall support risk management with an <strong>audit-based control</strong> (post-clearance) capability (6.6); and shall pursue <strong>cooperative arrangements with the trade</strong> (6.8–6.10). Zimbabwe is a Contracting Party to the RKC, and ZIMRA practice draws extensively on this architecture.</p>
+<p><strong>ISO 31000 (Risk Management — Guidelines)</strong> and its companion <strong>ISO 31010 (Risk <span class="def-ref">Assessment</span> Techniques).</strong> The cross-sectoral international standard for risk management generally, providing the framework adopted across customs and other regulatory agencies and ensuring inter-operability with peer administrations. The <strong>OECD Compliance Risk Management</strong> model is the tax-and-customs-specific application — <em>identify → assess → prioritise → treat → evaluate</em> — which ZIMRA's Compliance Risk Management model mirrors.</p>
+<p><strong>WTO Trade Facilitation Agreement (TFA).</strong> The TFA converts risk management from best practice into <strong>binding treaty obligation</strong>. <strong>Article 7.4</strong> requires each Member to <em>adopt or maintain a risk management system for customs control</em> and to <em>concentrate customs control on high-risk consignments and expedite the release of low-risk consignments</em>, selecting on the basis of <strong>appropriate selectivity criteria</strong>. <strong>Article 7.5</strong> requires <strong>post-clearance audit</strong> to expedite release while ensuring compliance. <strong>Article 7.7</strong> requires <strong>trade facilitation measures for authorised operators</strong> (the AEO concept) meeting specified criteria. The TFA is treated in operational depth in the Trade Facilitation module; here it is the treaty foundation that makes ZIMRA's risk system a legal commitment, not merely an administrative choice.</p>
+<h4>B.2 The Zimbabwean statutory anchor — the powers that make risk-based working lawful</h4>
+<p>Risk-based selection needs four legal capabilities: a <strong>declaration</strong> to select against, a <strong>power to examine</strong> what is selected, a <strong>computer system</strong> to do the selecting, and a <strong>trusted-trader</strong> mechanism plus a <strong>post-release verification</strong> power. The Act supplies all four.</p>
+<p><strong>The declaration: <span class="leg-ref" data-act="CUST">Sections 38–44</span>.</strong> <strong><span class="leg-ref" data-act="CUST">Section 38</span> (No importation without entry)</strong> establishes that imported goods must be <strong>entered</strong> — i.e., declared — before they may be dealt with; there is no lawful importation that escapes declaration, and the declaration is the data object the selectivity engine evaluates. <strong><span class="leg-ref" data-act="CUST">Section 39</span> (Entry of goods to be made)</strong> and <strong><span class="leg-ref" data-act="CUST">Section 40</span> (Entry of imported goods)</strong> govern the making of entry; <strong><span class="leg-ref" data-act="CUST">Section 44</span> (Particulars of goods in entry)</strong> requires the entry to state, among other things, that the <strong>value for duty purposes</strong> (Part X), the <strong>free-on-board (FOB)</strong> value and the <strong>cost-insurance-freight (CIF)</strong> value have been declared and that the supporting <span class="def-ref">invoice</span> and freight/<span class="def-ref">insurance</span> documents are produced — these declared particulars <em>are</em> the risk indicators the engine scores. <strong><span class="leg-ref" data-act="CUST">Section 42</span> (<span class="def-ref">Commissioner</span> may require certain declarations and certificates)</strong> lets the Commissioner demand a <strong>declaration of value</strong>, a <strong>declaration of particulars relating to value</strong>, and a <strong>certificate of origin</strong> — the documentary substrate of value-risk and origin-risk targeting.</p>
+<p><strong>The examination power: <span class="leg-ref" data-act="CUST">Section 41</span>.</strong> <strong><span class="leg-ref" data-act="CUST">Section 41</span> (Embargo and examination of goods still under customs control)</strong> is the legal engine of the <strong>Red lane</strong>. It obliges the importer, <em>at his own risk and expense and in the presence of an officer</em>, to <em>unload, open, unpack, repack and close up</em> such containers or packages <em>as the officer may require for examination</em> (subsection (1)), and provides that goods moved to a place indicated by an officer or <strong>embargoed for examination</strong> may not be removed, opened or have seals broken without the officer's permission (subsection (2)). When the selectivity engine outputs <strong>Red</strong>, it is <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> the officer exercises. (The cognate power to <strong>scan</strong>: where smuggling is <em>"discovered by the use of any mechanical scanning device,"</em> <strong><span class="leg-ref" data-act="CUST">Section 182(2)</span></strong> imposes an additional <strong>civil penalty equivalent to the value of the goods</strong>, and <strong><span class="leg-ref" data-act="CUST">Section 182(3)</span></strong> earmarks recovered penalties to maintain ZIMRA's scanners — a statutory recognition of risk-based detection technology.)</p>
+<p><strong>The computer system: Part XA, especially <span class="leg-ref" data-act="CUST">Section 98C</span>.</strong> <strong><span class="leg-ref" data-act="CUST">Section 98C</span> (Establishment of computer systems for customs processing purposes)</strong> empowers the Commissioner, <em>notwithstanding anything to the contrary in the Act</em>, to establish and maintain a <strong>computer system</strong> for applying information technology to customs processes — operationally, <strong>ASYCUDA World</strong> and its <strong>selectivity engine</strong>. Critically, <strong><span class="leg-ref" data-act="CUST">Section 98C(1)(e)</span></strong> (inserted by <strong>Act 9 of 2011</strong>) authorises the operation of a system under which any importer, exporter, manufacturer, freight forwarder, broker, carrier, airport operator or bonded-warehouse operator <em>"may, subject to having a proven record of compliance with the Act and to meeting such other criteria as may be <span class="def-ref">prescribed</span>, be certified by the Commissioner as an 'approved economic operator' for the purpose of benefitting from the expeditious clearance of the goods in question."</em> This is the statutory seed of risk-differentiated treatment: the Act itself contemplates <strong>faster clearance for the demonstrably compliant</strong>. <strong><span class="leg-ref" data-act="CUST">Section 98E</span></strong> restricts use of the system to <strong>registered users</strong>, and <strong><span class="leg-ref" data-act="CUST">Section 98D</span></strong> prescribes <strong>user agreements</strong> and the conditions of ZIMRA's <em>verification and audit access</em> to a registered user's computer system — the legal hook for system-based risk verification.</p>
+<p><strong>The trusted trader: <span class="leg-ref" data-act="CUST">Section 216B</span>.</strong> <strong><span class="leg-ref" data-act="CUST">Section 216B</span> (Registration of authorised economic operators)</strong>, inserted by <strong>Act 1 of 2014</strong>, is the dedicated AEO provision and is set out in full in Section C.15 below. In outline: an <strong>AEO</strong> is <em>"a party involved in the international movement of goods... approved by the Commissioner as complying with the prescribed <span class="def-ref">supply</span> chain security standards"</em> — including clearing agents, manufacturers, importers, exporters, carriers, terminal operators, warehouse operators, distributors and airline consolidators (subsection (1)). Only a <strong><span class="def-ref">company</span> incorporated or registered in Zimbabwe or a partnership</strong> may be registered (subsection (3)). Registration follows a <strong>prescribed form, fee and information</strong> (subsection (4)) on <strong>prescribed grounds</strong> (subsection (5)); the certificate remains valid while the <strong>annual renewal fee</strong> is paid unless suspended or revoked on prescribed grounds (subsections (7)–(8)); it is <strong>not transferable</strong> (subsection (9)); and holding oneself out as an AEO without registration, or continuing after suspension/revocation, is an <strong>offence</strong> (subsections (10)–(12), penalty up to <strong>level seven</strong> or six months' imprisonment).</p>
+<p><strong>The post-release verification: <span class="leg-ref" data-act="CUST">Sections 223, 223A, 192 and 193</span>.</strong> Risk management does not end at release; the <strong>Blue lane</strong> defers verification rather than abandoning it. <strong><span class="leg-ref" data-act="CUST">Section 223</span> (Persons carrying on business to keep proper books and records)</strong> obliges every <span class="def-ref">person</span> dealing in goods to keep proper records <em>in the English language</em> and to <strong>produce them to an officer within six years</strong> of importation, purchase or exportation; contravention is an offence carrying a fine of <strong>level seven</strong> <em>or</em> <strong>10% of the duty</strong> in question, whichever is greater (subsection (2), as substituted by <strong>Act 8 of 2011</strong>). <strong><span class="leg-ref" data-act="CUST">Section 223A</span> (Post-clearance audit)</strong> provides that a declaration containing <em>"any omission, inconsistency, error or misrepresentation"</em> is <strong>invalid</strong> whether or not an officer accepted it, deems improperly declared goods to be <strong>uncustomed goods</strong>, and empowers the Commissioner (or an authorised officer) — <em>after releasing the goods</em> — to <strong>inspect premises, question persons, examine books and computer records, and take copies</strong> to satisfy himself of the accuracy of the declaration. <strong><span class="leg-ref" data-act="CUST">Sections 192 and 193</span></strong> give the temporal reach: an officer may <strong>embargo or seize</strong> goods on which correct duty was not paid, or which contravene the Act, within <strong>six years</strong> of importation, removal from bond or delivery from factory. These provisions are studied fully in the <strong>Post-Clearance Audit</strong> module; here they establish that the <strong>risk decision at the border is provisional</strong> — the administration retains a six-year right to test it.</p>
+<h4>B.3 ZIMRA's internal framework and the operational instruments</h4>
+<p>Beyond the Act, ZIMRA's risk system runs on <strong>administrative instruments</strong>: the <strong>ZIMRA Risk Management Policy</strong> (articulating risk appetite, governance and operational responsibilities), the <strong>ZIMRA Compliance Risk Management Model</strong> (aligned to the OECD model), and the <strong>ASYCUDA World selectivity engine</strong> configuration (the technical embodiment of the tactical risk profiles). Risk targeting also interacts with the <strong>Consignment-Based Conformity Assessment (CBCA)</strong> regime (<strong>SI 124 of 2020</strong>) — pre-shipment conformity verification by an appointed <span class="def-ref">agent</span> that <em>transfers</em> part of the standards-compliance risk away from the border — and with the <strong>prohibited and restricted goods</strong> controls and the <strong>strategic/CBRN</strong> regime studied earlier, which are themselves high-priority risk categories. None of these internal instruments is in the public source set in full; where a specific governance threshold, profile rule or appetite statement is asserted it must be flagged ` rather than presented as published law.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed Conceptual Explanation</h2><p class="lesson-section-desc">The doctrine built up, each concept defined on first use.</p></div>
+</summary>
+<div class="section-content">
+<p>This section builds the doctrine from the ground up. We define each concept on first use, then show how it operates in Zimbabwean customs practice.</p>
+<h4>C.1 What is risk? The two components and the four categories</h4>
+<p>As established in Section A, <strong>Risk = Likelihood × Consequence</strong>. A risk that is <em>likely but trivial</em> (a minor documentation typo on a routine entry) and a risk that is <em>unlikely but catastrophic</em> (a radiological device concealed in cargo) sit at opposite corners of the matrix and demand entirely different responses. Risk in customs operations spans <strong>four categories</strong>, and a competent risk officer must keep all four in view at once:</p>
+<ul>
+<li><strong>Fiscal risk</strong> — revenue loss through <strong>under-declaration of value</strong>, <strong>mis-classification</strong> of <span class="def-ref">goods</span> to a lower-duty tariff line, <strong>false origin claims</strong> to obtain a preferential rate, <strong>mis-application of rebates</strong>, and outright <strong>smuggling</strong>. This is the category most visible to the revenue <span class="def-ref">authority</span> and the one against which valuation, classification and origin controls are built.</li>
+<li><strong>Security risk</strong> — importation of dangerous goods: <strong>CBRN</strong> (chemical, biological, radiological, nuclear) material, <strong>dual-use</strong> items, <strong>narcotics</strong>, and <strong>weapons</strong>. The consequence dimension here can be extreme, so even a low likelihood justifies dedicated infrastructure (scanners, canine units, the strategic-goods regime studied earlier).</li>
+<li><strong>Economic risk</strong> — imports that harm the domestic economy: <strong>dumping</strong>, <strong>subsidised</strong> imports, <strong>intellectual-property infringement</strong> and <strong>counterfeiting</strong>. These threaten domestic industry (Zimbabwe's manufacturers, for example) and consumers.</li>
+<li><strong>Social and environmental risk</strong> — <strong>health</strong> risk (substandard medicines, contaminated food), <strong>environmental</strong> risk (ozone-depleting substances, hazardous waste controlled under the Multilateral Environmental Agreements — Basel, Rotterdam, Stockholm, Montreal, CITES), and <strong>cultural</strong> risk (illicit movement of cultural property).</li>
+</ul>
+<h4>C.2 The risk management glossary — terms of art defined</h4>
+<p>The discipline uses a precise vocabulary. Each term below is used throughout the module and is defined here on first appearance:</p>
+<ul>
+<li><strong>Risk indicator</strong> — a specific criterion which, taken with others, serves as a practical tool to <strong>select and target</strong> movements for potential non-compliance (e.g., commodity type, country of origin, importer history, document errors, declared value).</li>
+<li><strong>Risk profile</strong> — <em>one or a combination of risk indicators</em> aimed at selecting consignments or passengers that require more customs attention; a description of a set of risks, including a predetermined combination of indicators, based on information that has been gathered, analysed and categorised. In automated systems, <strong>profiles are loaded into the system</strong> and must state the description of the goods/persons/conveyances targeted and the <strong>period of validity</strong>.</li>
+<li><strong>Risk profiling</strong> — identifying passengers, goods and/or conveyances that <strong>match a profile</strong> indicating illegal activity; it replaces 100% and random examination with a planned, targeted working method.</li>
+<li><strong>Selectivity / targeting</strong> — selecting for examination or audit the <strong>highest-risk</strong> passengers, goods and conveyances based on risk <span class="def-ref">assessment</span>, information and enforcement activity. <em>Profiling informs what to target; targeting is the action that follows.</em></li>
+<li><strong>Customs controls</strong> — measures applied to ensure compliance with the laws customs enforces; they include <strong>preventive</strong>, <strong>detective</strong> and <strong>corrective</strong> controls.</li>
+<li><strong>Risk appetite</strong> — the <strong><span class="def-ref">amount</span> and type of risk</strong> an administration is <strong>willing to accept or retain</strong> to achieve its objectives (a strategic, long-term position).</li>
+<li><strong>Risk tolerance</strong> — an administration's readiness to <strong>bear residual risk after treatment</strong>; the allowable variance from appetite that drives day-to-day decisions (a tactical position).</li>
+<li><strong>Risk owner</strong> — the <span class="def-ref">person</span> or entity with <strong>accountability and authority</strong> to manage a particular risk.</li>
+<li><strong>Risk matrix</strong> — a tool for ranking and displaying risks by defining ranges for <strong>consequence</strong> and <strong>likelihood</strong>.</li>
+<li><strong>Risk register</strong> — an organisational planning document identifying the administration's risks and allocating them to <strong>risk owners</strong>.</li>
+<li><strong>Risk treatment</strong> — the decision or action taken in response to an identified risk.</li>
+<li><strong>Information</strong> vs <strong>intelligence</strong> — <em>information</em> is any data, processed or not; <em>intelligence</em> is the <strong>product derived from collecting and processing</strong> relevant information, which acts as a basis for decision-making. <strong>Nominal data</strong> is data relating to an identifiable natural or legal person (identification numbers, the <strong>Business Partner (BP) number</strong>, physical-identification items).</li>
+</ul>
+<h4>C.3 The WCO and customs definitions revisited — three doctrinal points</h4>
+<p>Recall the WCO definition (<em>systematic application of management procedures and practices providing customs with information to address risk-presenting consignments</em>) and the operational customs definition (<em>systematic identification, evaluation and control of adverse events through training, facilitation and enforcement</em>). Three doctrinal points follow and recur throughout the module: risk management is <strong>systematic</strong> (methodology, not improvisation); it is <strong>compliance-focused</strong> (the objective is compliance with the law, not enforcement for its own sake); and the response is <strong>blended</strong> (training, facilitation and enforcement together).</p>
+<h4>C.4 The risk management cycle — the operational backbone</h4>
+<p>The <strong>risk management cycle</strong> is the seven-phase loop through which every risk is processed, at every level:</p>
+<ol>
+<li><strong>Risk identification</strong> — sources, causes and mechanisms identified and recorded. The questions: <em>what risks could occur, why and how? what are the sources? what controls might detect or prevent them?</em> The <strong>output is a risk register</strong>.</li>
+<li><strong>Risk analysis</strong> — the systematic use of available information to determine the <strong>likelihood</strong> that a defined risk occurs and the <strong>magnitude of its consequences</strong>. Analysis may be <strong>quantitative</strong>, <strong>qualitative</strong>, or both; expert judgment, knowledge of the business environment and common sense are integral.</li>
+<li><strong>Risk evaluation</strong> — deciding whether the risk is <strong>acceptable, tolerable or unacceptable</strong>.</li>
+<li><strong>Risk prioritisation</strong> — ranking the key risks to determine the order in which they are mitigated and the proportionate deployment of resources; prioritisation is affected by resource availability and risk manageability.</li>
+<li><strong>Risk treatment</strong> — applying the <strong>four Ts</strong> (Section C.6).</li>
+<li><strong>Monitoring</strong> — continuous oversight of whether the treatment is working and what residual risk remains.</li>
+<li><strong>Evaluation of outcomes / the learning circle</strong> — <em>did the treatment work?</em> Outcomes feed back into the identification, analysis and treatment of subsequent risks, closing the loop. (Phases 1–4 together constitute <strong>risk assessment</strong>.)</li>
+</ol>
+<h4>C.5 The 3×3 significance matrix — the principal analytical tool</h4>
+<p>The <strong>significance matrix</strong> combines <strong>likelihood</strong> (rows: Low / Medium / High) and <strong>consequence</strong> (columns: Low / Medium / High); their intersection produces a <strong>significance rating</strong> that drives prioritisation. The standard ZIMRA operational tool is the <strong>3×3 matrix</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Likelihood ↓ \ Consequence →</th>
+<th style="text-align: center;"><strong>Low</strong></th>
+<th style="text-align: center;"><strong>Medium</strong></th>
+<th style="text-align: center;"><strong>High</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>High</strong></td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">High</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Medium</strong></td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Low</strong></td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+</tbody>
+</table>
+<p><strong>High significance</strong> triggers <strong>immediate treatment</strong> with proportionate resources; <strong>medium significance</strong> triggers <strong>planned treatment</strong>; <strong>low significance</strong> is <strong>tolerated</strong> or <strong>transferred</strong>. The matrix can be expanded to <strong>5×5</strong> for finer granularity, but the <strong>3×3</strong> is the operational standard for routine work. The matrix is what converts the abstract <em>"this feels risky"</em> into a defensible, documented, comparable rating that can be ranked against every other risk competing for the same examination bay.</p>
+<h4>C.6 The four Ts of risk treatment</h4>
+<p>Once a risk is rated, it must be <strong>treated</strong>. There are four generic responses — the <strong>four Ts</strong> — and the choice among them is itself a risk decision:</p>
+<ul>
+<li><strong>Tolerate</strong> — accept the risk and do nothing beyond routine control; appropriate for <strong>low-significance</strong> risk. Example: random sampling of low-value, low-risk-profile consignments at the <span class="tt-key">Green channel</span>.</li>
+<li><strong>Treat</strong> — apply controls to reduce likelihood or consequence; the workhorse response. Example: <strong>physical examination of all high-value used-vehicle imports</strong> at Beitbridge, or mandatory documentary verification of preferential-origin claims.</li>
+<li><strong>Transfer</strong> — shift the risk (or part of it) to another party. Example: the <strong>CBCA pre-shipment conformity regime (SI 124 of 2020)</strong>, which transfers part of the standards-compliance risk to an appointed inspection <span class="def-ref">agent</span> before the goods reach the border; or requiring a <strong>bond/security</strong> so the revenue risk on uncleared goods sits with a surety.</li>
+<li><strong>Terminate</strong> — eliminate the risk-bearing activity altogether. Example: <strong>revoking a bonded-warehouse appointment</strong> or a <span class="def-ref">clearing agent</span>'s licence for persistent non-compliance, removing the channel through which the risk arose.</li>
+</ul>
+<h4>C.7 The risk register</h4>
+<p>The <strong>risk register</strong> is the documented output of the cycle — the instrument that makes risk management auditable and improvable. A register entry records, at minimum: the <strong>objective</strong> at stake, the <strong>risk</strong>, its <strong>likelihood</strong>, its <strong>consequence</strong>, the resulting <strong>significance</strong>, the <strong>risk owner</strong>, the chosen <strong>treatment</strong>, and the <strong>status</strong>. A worked register entry appears in Section E.2. The discipline is simple but frequently neglected: <em>a risk decision that is not documented cannot be reviewed, defended or improved</em> (Pitfall H.4).</p>
+<h4>C.8 The eight principles of customs risk management</h4>
+<p>ZIMRA doctrine distils the WCO architecture into <strong>eight essential principles</strong> that a structured risk regime must satisfy:</p>
+<ol>
+<li><strong>Senior management must support</strong> the programme — without leadership commitment, risk management is procedural ritual rather than operational discipline.</li>
+<li><strong>Unbiased and objective</strong> — identify where the risk <em>actually is</em>, not where convention has conditioned officers to think it is.</li>
+<li><strong>Realistic about political, legislative and fiscal context</strong> — solutions must be practical and within the organisation's current and long-term capability.</li>
+<li><strong>Structured decision-making</strong> — methodology, not improvisation.</li>
+<li><strong>Structured communication network</strong> — for the exchange of information within the administration and with stakeholders and clients.</li>
+<li><strong>Formal monitoring and evaluation</strong> — outcomes assessed against intended results.</li>
+<li><strong>Dynamic</strong> — the regime must consider geographical, regional and inter-departmental priorities; risk is not static.</li>
+<li><strong>Automated systems</strong> — risk management at scale requires technology (selectivity engines, intelligence systems, analytics) and structured performance management.</li>
+</ol>
+<h4>C.9 Risk appetite versus risk tolerance</h4>
+<p>These two are related but distinct, and confusing them produces poor decisions (Pitfall H.5). <strong>Risk appetite</strong> is the <strong>strategic, organisation-level</strong> position — the high-level amount of risk ZIMRA is willing to accept to achieve its objectives, set by senior management, expressed in policy and reviewed periodically. <strong>Risk tolerance</strong> is the <strong>tactical, operational-level</strong> expression — the specific level of risk acceptable within a defined area, day to day, operating <em>within</em> the appetite envelope. Example: ZIMRA's appetite may tolerate a small percentage of revenue leakage in exchange for facilitation efficiency (strategic); within that appetite, the tolerance at a particular border post may be <strong>tighter</strong> — e.g., physical examination of <em>all</em> motor-vehicle imports — where the local risk profile justifies it.</p>
+<h4>C.10 Risk profiling and targeting — the principal risk indicators</h4>
+<p>A <strong>risk profile</strong> combines indicators to select consignments for attention. The principal indicators in customs are:</p>
+<ul>
+<li><strong>Origin</strong> — country of origin and country of export; some origins carry higher risk for specific products (counterfeits from particular regions; under-valuation patterns from particular markets).</li>
+<li><strong>Importer</strong> — compliance history (prior audits, prior offences, declaration history). New importers are higher-risk; long-track-record compliant importers may qualify for AEO treatment.</li>
+<li><strong>Classification</strong> — high-duty tariff lines and mis-classification-prone lines (adjacent HS headings with very different rates).</li>
+<li><strong>Value</strong> — declared value relative to <strong>valuation database</strong> benchmarks; unusual price points; database divergence.</li>
+<li><strong>Mode and route</strong> — air vs sea vs road vs rail; particular routes with known risk patterns; transit through high-risk countries.</li>
+<li><strong>Conveyance</strong> — carrier history; a vessel, aircraft or haulier known for non-compliance.</li>
+<li><strong>Declared description</strong> — vague, generic or unusual descriptions ("merchandise", "samples", "general goods").</li>
+<li><strong>Consignee</strong> — known associations with non-compliance; intelligence-based markers.</li>
+</ul>
+<p><strong>Profiling</strong> combines indicators — e.g., <em>new importer × high-duty tariff line × declared value below the database benchmark</em> — to produce a <strong>composite risk score</strong>. <strong>Targeting</strong> is the action that follows: directing examination resources to the high-scoring entries. In <strong>ASYCUDA World</strong>, the configured rule sets evaluate each entry at processing time and convert the score into a <strong>channel decision</strong> (Section D.2).</p>
+<h4>C.11 The three levels of decision-making</h4>
+<p>Risk management operates simultaneously at three levels, each with its own horizon and outputs, and each feeding the others:</p>
+<ul>
+<li><strong>Strategic level</strong> — senior-management decisions on <strong>risk appetite</strong>, programme architecture, resource allocation and AEO design. <strong>Annual</strong> horizon. Outputs: the risk policy, the strategic risk register, the programme structure. This level identifies non-compliance issues across <span class="def-ref">trade</span> legislation, contraband/prohibited goods, and commercial fraud/revenue evasion, and sets national priorities for where resources go.</li>
+<li><strong>Tactical level</strong> — mid-level decisions on <strong>risk profiles</strong>, <strong>selectivity rules</strong> and <strong>post-clearance audit selection</strong>, examining risk by business sector, commodity, geographic area or mode of transport. <strong>Quarterly-to-monthly</strong> horizon. Outputs: risk profiles, selectivity-engine configuration, audit plans.</li>
+<li><strong>Operational level</strong> — the <strong>real-time</strong> decisions of <span class="def-ref">individual</span> officers: channel selection, examination depth, documentation review. Outputs: clearance decisions and examination findings. Operational risk is essentially <strong>case-specific</strong>, confirmed by intelligence, monitoring, evaluation of blitzes, random targets and officers' observations.</li>
+</ul>
+<p>It is <em>not possible to establish the level of risk at the strategic level without input from the tactical and operational levels</em> — strategic decisions enable tactical infrastructure, which supports operational decisions, whose outcomes feed back through the learning circle.</p>
+<h4>C.12 Cargo risk assessment — the operational application</h4>
+<p>The principal operational application is <strong>cargo risk assessment</strong>: the officer reviews cargo documentation to make the <strong>channel</strong> and <strong>examination</strong> decisions. The key documents:</p>
+<ul>
+<li><strong>Cargo manifest</strong> — an <strong>inventory of consignment notes and cargo on board</strong> the means of transport; the documentary link between the consignment notes and the conveyance; a control document for both carrier and customs, <em>always available for inspection</em>. It has a <strong>header</strong> (carrier/operator, nationality and registration marks, flight or voyage number, date of departure, point of lading, point of unloading) and a <strong>body</strong> (per-consignment listing: AWB/Bill of Lading number, number of packages, nature of goods, weight, routing, remarks, official-use column).</li>
+<li><strong>Consignment note</strong> — the <strong>Air Waybill (AWB)</strong> for air, the <strong>Bill of Lading</strong> for sea, the <strong>Rail Advice Note</strong> for rail; it carries shipper, consignee, description, weight, charges and payment terms.</li>
+</ul>
+<h5>C.12.1 The Air Waybill (AWB)</h5>
+<p>The <strong>AWB</strong> is issued by the carrier under <strong>International Air Transport Association (IATA)</strong> standards; the information it carries is governed by the <strong>Warsaw Convention</strong>, so its structure is uniform across IATA members. The AWB number begins with a <strong>three-digit airline prefix</strong> — for example <strong>125 (British Airways)</strong>, <strong>083 / 217 (South African Airways)</strong>, <strong>168 (Air Zimbabwe)</strong>, <strong>071 (Ethiopian Airlines)</strong> — and airlines cannot change the codes IATA issues them. The AWB <strong>identifies shipper and consignee</strong>, <strong>identifies the cargo</strong> (type, pieces, weight, class), serves as the <strong><span class="def-ref">invoice</span> for FOB and freight charges</strong>, can act as an <strong><span class="def-ref">insurance</span> form</strong>, <strong>shows the routing</strong>, and <strong>forms part of the customs declaration</strong> for collecting duties. The AWB is <strong>non-negotiable</strong> — distinct from the negotiable maritime Bill of Lading. The officer reviews it for risk by examining the <strong>route</strong>, the <strong>parties</strong>, the <strong>goods</strong>, the <strong>payment terms</strong> (prepaid vs collect) and the <strong>handling instructions</strong>.</p>
+<h5>C.12.2 AWB and manifest risk indicators</h5>
+<p>Indicators that <strong>elevate</strong> cargo risk on review include: a <strong>vague or generic description</strong> ("merchandise", "samples", "personal effects") on commercial-volume cargo; <strong>high declared value with a low-cost transport mode</strong>; <strong>low declared value with a high-cost transport mode</strong> (suggesting under-declaration); <strong>shipper or consignee unknown</strong> or carrying prior intelligence markers; <strong>routing through high-risk transit hubs</strong>; <strong>unusual payment patterns</strong> (third-party or cash payment without a commercial explanation — <em>"regular shipper paying in cash? — why?"</em>); <strong>mismatched weight versus declared description</strong> (is the weight reasonable for the goods shipped by air?); <strong>special handling instructions</strong> that do not match the cargo ("Fragile — handle with care" on a consignment of nuts and bolts; "RUSH"/"hold at airport"/"phone on arrival"); and <strong>box or hotel consignee addresses</strong> that are not traceable.</p>
+<h4>C.13 Private aircraft risk indicators</h4>
+<p><strong>Private (general-aviation) aircraft</strong> warrant elevated scrutiny because they bypass standard commercial cargo controls. Indicators specific to private aircraft include: <strong>unusual flight plans or destinations</strong> (small airfields without a customs presence); <strong>pilots or passengers with prior offence history</strong> or intelligence markers; <strong>cargo declared as personal effects but commercial in volume or value</strong>; <strong>high-value, low-bulk cargo</strong> (jewellery, electronics, gold) consistent with smuggling profiles; <strong>cash declarations or undisclosed cash</strong>; <strong>inconsistencies</strong> between flight purpose, cargo manifest and passenger declarations; <strong>small, low-contrast or removable registration numbers</strong> ("stick-on/stick-off" numbers, azure on midnight blue) that frustrate identification; and <strong>charter operators with concentrated client patterns from high-risk origins</strong>.</p>
+<h4>C.14 Internal cargo conspiracies</h4>
+<p>A particular and corrosive risk category is the <strong>internal conspiracy</strong>, where insiders at airports, airlines, ground handlers — or customs itself — collaborate with external smugglers. Documented <strong>methodologies</strong> include: <strong>diversion</strong> of contraband-bearing shipments from transit sheds with inside assistance; <strong>substitution</strong> of packages before examination; the <strong>tap</strong> (removing only the contraband — typically low-bulk, high-value goods such as drugs or jewellery); the <strong>pull</strong> (removing the whole consignment from the shed before examination); the <strong>switch</strong> (exchanging contraband shipments for innocent ones before examination); and <strong>ramp conspiracies</strong> (offloading hidden or unmanifested cargo via operator employees). Indicators include: <strong>large "commercial" shipments paid for in cash</strong>; <strong>no declared value, or very high value with no insurance</strong>; <strong>fictitious or untraceable shipper/consignee addresses</strong>; <strong>unusual access patterns</strong> to cargo holding areas; <strong>concentration of irregular consignments through specific handlers</strong>; <strong>asset acquisition inconsistent with an employee's compensation</strong>; <strong>unexplained officer-importer relationships</strong>; and <strong>release authorisations or manifest amendments outside standard hours</strong>. These tie directly to the <strong>customs ethics</strong> framework and to the <strong>Investigations Unit</strong>'s integrity work.</p>
+<h4>C.15 The Authorised Economic Operator (AEO) programme — risk management's mirror image</h4>
+<p>The <strong>AEO programme</strong> is the <strong>obverse</strong> of risk targeting: instead of identifying the risky for scrutiny, it formally <strong>recognises the demonstrably compliant</strong> for facilitation. Its international architecture is <strong>WCO SAFE Pillar 2 (Customs-to-Business)</strong>; its Zimbabwean legal basis is <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> of the Act.</p>
+<p><strong>Who may be an AEO.</strong> Under <strong><span class="leg-ref" data-act="CUST">Section 216B(1)</span></strong>, an AEO is <em>"a party involved in the international movement of goods in whatever function that has been approved by the <span class="def-ref">Commissioner</span> as complying with the <span class="def-ref">prescribed</span> <span class="def-ref">supply</span> chain security standards,"</em> and may be any one or combination of: <strong>(a)</strong> clearing agents; <strong>(b)</strong> manufacturers; <strong>(c)</strong> importers, exporters or carriers; <strong>(d)</strong> port or airport terminal operators; <strong>(e)</strong> operators of warehouses; <strong>(f)</strong> distributors; <strong>(g)</strong> airline consolidators. By <strong>subsection (3)</strong>, only a <strong><span class="def-ref">company</span> incorporated or registered in Zimbabwe, or a partnership</strong>, may be registered — an individual sole trader cannot.</p>
+<p><strong>How registration works.</strong> The Commissioner <strong>may</strong> register and license a person as an AEO <em>under prescribed conditions and safeguards</em> (subsection (2)); application is in the <strong>prescribed form</strong> with the <strong>prescribed fee and information</strong> (subsection (4)) and is granted on <strong>prescribed grounds</strong> (subsection (5)). On approval, the applicant pays a <strong>prescribed licence fee</strong> and receives the <strong>prescribed licence or registration certificate</strong> (subsection (6)). The certificate is <strong>valid for as long as the annual renewal fee is paid</strong>, unless earlier <strong>suspended or revoked</strong> on prescribed grounds (subsections (7)–(8)), and is <strong>not transferable</strong> (subsection (9)). From the date the licensing requirements are prescribed, <strong>no person may hold themselves out as an AEO unless registered</strong>, and <strong>no suspended/revoked operator may continue</strong> (subsections (10)–(11)); contravention is an <strong>offence</strong> punishable by a fine up to <strong>level seven</strong> or <strong>six months' imprisonment</strong> or both (subsection (12)).</p>
+<p><strong>The benefits.</strong> Drawing on WCO SAFE Pillar 2 and ZIMRA practice, AEO status confers <strong>reduced examination rates</strong>, <strong>priority processing</strong>, <strong>access to simplified procedures</strong>, <strong>dedicated account managers</strong> within ZIMRA, and — where a <strong>Mutual Recognition Arrangement (MRA)</strong> exists with a trading partner's customs administration — <strong>recognition of the AEO status abroad</strong>, smoothing clearance in the partner country. The eligibility <strong>criteria</strong> characteristically assessed are: <strong>compliance history</strong>, <strong>financial solvency</strong>, demonstrated <strong>internal controls</strong>, <strong>supply-chain security standards</strong>, and <strong>record-keeping discipline</strong>. The AEO programme is the <strong>trade-facilitation pillar made concrete</strong> — it converts a trader's investment in compliance into a measurably faster, cheaper border experience, and by pulling the compliant into a trusted lane it concentrates examination resources on everyone else.</p>
+</div>
+</details><details class="lesson-details" id="d-procedural-walkthrough-zimra-practice">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Procedural Walkthrough (ZIMRA Practice)</h2><p class="lesson-section-desc">Two everyday procedures: assessing risk, and acting on the rating.</p></div>
+</summary>
+<div class="section-content">
+<p>Risk management is lived through two everyday procedures: the <strong>risk-assessment procedure</strong> (how a risk officer builds and treats a profile) and the <strong>channel-selection procedure</strong> (how a single Bill of Entry is routed). Both are numbered below so the reader can follow them end to end.</p>
+<h4>D.1 The risk assessment procedure (tactical)</h4>
+<p>Take a defined operational context — say, <strong>used-motor-vehicle imports at Beitbridge</strong> — and work the cycle:</p>
+<ol>
+<li><strong>Define the objective</strong> — e.g., <em>effective revenue collection on motor-vehicle imports</em> (fiscal-risk objective).</li>
+<li><strong>Identify the risks</strong> — e.g., <strong>under-valuation</strong> of high-value vehicles; <strong>mis-classification</strong> of accessories bundled with the vehicle; <strong>false SADC origin claims</strong> to obtain a preferential rate; <strong>smuggling</strong> of small parts hidden in personal-effects consignments.</li>
+<li><strong>Analyse</strong> each risk for <strong>likelihood</strong> and <strong>consequence</strong>, using the valuation database, importer history, prior seizure data and intelligence.</li>
+<li><strong>Evaluate and prioritise</strong> against the <strong>3×3 significance matrix</strong> (Section C.5).</li>
+<li><strong>Choose treatment</strong> for each risk under the <strong>four Ts</strong> (tolerate / treat / transfer / terminate).</li>
+<li><strong>Document</strong> the <span class="def-ref">assessment</span> in the <strong>risk register</strong> (objective, risk, likelihood, consequence, significance, owner, treatment, status).</li>
+<li><strong>Implement</strong> the treatment — configure the profile in the selectivity engine, brief officers, deploy scanners or canine resources where chosen.</li>
+<li><strong>Monitor and evaluate</strong> outcomes (examination hit-rates, revenue recovered, false-positive rates) and <strong>feed back</strong> through the <strong>learning circle</strong> to refresh the profile.</li>
+</ol>
+<h4>D.2 The channel-selection procedure (operational)</h4>
+<p>At the operational level, the routing of a single declaration runs:</p>
+<ol>
+<li>The importer (or <span class="def-ref">clearing agent</span>) <strong>lodges the Bill of Entry</strong> — typically <strong>Form 21</strong> for a home-consumption import — in <strong>ASYCUDA World</strong> with the appropriate <strong>Customs Procedure Code (CPC)</strong> and the supporting documents (commercial <span class="def-ref">invoice</span>, packing list, Bill of Lading or AWB, Certificate of Origin where preference is claimed, the ZIMRA value declaration, and any permit such as a CBCA certificate or a control permit).</li>
+<li>The <strong>selectivity engine</strong> evaluates the entry data against the loaded <strong>risk profiles</strong>, producing a <strong>composite risk score</strong>.</li>
+<li>The engine outputs a <strong>channel (lane)</strong>:
+ - <strong>Green</strong> — release <strong>without examination</strong>;
+ - <strong>Yellow</strong> — <strong>documentary check</strong> (the officer scrutinises the declaration and attached documents);
+ - <strong>Red</strong> — <strong>physical examination</strong> of the <span class="def-ref">goods</span> (exercised under <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong>);
+ - <strong>Blue</strong> — release now, <strong>selected for post-clearance audit</strong> later (under <span class="leg-ref" data-act="CUST">Sections 223/223A</span>).</li>
+<li>The officer <strong>applies</strong> the channel decision: assesses duty/surtax/excise/VAT on a Yellow or Red entry after verification; examines the goods on a Red entry; and <strong>documents the findings</strong> (including, on Red, the examination account and any discrepancy).</li>
+<li>The trader <strong>pays</strong> the assessed <span class="def-ref">amount</span> to ZIMRA and the goods are <strong>released</strong>.</li>
+<li><strong>Outcomes feed back</strong> to the selectivity engine — a clean examination <em>reduces</em> future scrutiny on that profile; a discovered discrepancy <em>sharpens</em> it — and the entry remains within the <strong>six-year</strong> post-clearance window (<span class="leg-ref" data-act="CUST">Sections 192/193/223</span>).</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="e-worked-computations-and-illustrations">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Worked Computations and Illustrations</h2><p class="lesson-section-desc">Part analytical — rating and routing — and part fiscal.</p></div>
+</summary>
+<div class="section-content">
+<p>Risk management is partly analytical (rating and routing) and partly fiscal (the duty consequence of a risk that materialises). This section works <strong>four</strong> illustrations: the significance matrix, a risk-register entry, a cargo-manifest review, and — to tie the topic to the duty/tax cascade of the chapter — a <strong>post-clearance recovery computation</strong> showing what a correctly targeted Blue-lane audit recovers.</p>
+<h4>E.1 Worked Example 1 — applying the significance matrix</h4>
+<p>A ZIMRA risk officer assesses four risks in motor-vehicle import operations and rates each on the 3×3 matrix (Section C.5):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Risk</th>
+<th style="text-align: center;">Likelihood</th>
+<th style="text-align: center;">Consequence</th>
+<th style="text-align: center;"><strong>Significance</strong></th>
+<th style="text-align: left;">Indicated treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>A</strong> Under-valuation of high-value vehicles</td>
+<td style="text-align: center;">High</td>
+<td style="text-align: center;">High</td>
+<td style="text-align: center;"><strong>High</strong></td>
+<td style="text-align: left;"><strong>Treat</strong> — examine/verify all high-value vehicle entries; major resources</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>B</strong> Mis-classification of bundled accessories</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;"><strong>Low</strong></td>
+<td style="text-align: left;"><strong>Tolerate/Treat</strong> — systemic fix (officer training); minimal per-entry resource</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>C</strong> False SADC origin claim for preferential rate</td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;"><strong>Low</strong></td>
+<td style="text-align: left;"><strong>Treat (targeted)</strong> — verify origin proofs on flagged entries</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>D</strong> Smuggling of small parts in personal-effects</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;"><strong>Medium</strong></td>
+<td style="text-align: left;"><strong>Treat</strong> — proportionate examination; random + profile-based</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resource allocation flows from the ratings.</strong> The <strong>High</strong>-significance Risk A receives the major <span class="def-ref">share</span> of examination resources; the <strong>Medium</strong>-significance Risk D receives proportionate resources; the <strong>Low</strong>-significance Risks B and C receive minimal, targeted attention, with the remainder absorbed in routine controls. This is the matrix doing its job: turning four differently-shaped risks into a single ranked queue for one finite pool of officers.</p>
+<h4>E.2 Worked Example 2 — a risk register entry</h4>
+<p>The high-significance under-valuation risk, written up as a register entry:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Objective</strong></td>
+<td style="text-align: left;">Effective and efficient revenue collection on motor-vehicle imports</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Risk</strong></td>
+<td style="text-align: left;">Under-valuation of high-value vehicles (fiscal risk)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Likelihood</strong></td>
+<td style="text-align: left;">High</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Consequence</strong></td>
+<td style="text-align: left;">High</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Significance</strong></td>
+<td style="text-align: left;"><strong>High</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Risk owner</strong></td>
+<td style="text-align: left;">Head, Beitbridge Operations</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Treatment</strong></td>
+<td style="text-align: left;"><strong>Treat</strong> — mandatory value verification against the valuation database for all vehicle entries above a value threshold; Red-lane examination on database divergence; quarterly profile refresh</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Status</strong></td>
+<td style="text-align: left;">Active — under monitoring; hit-rate reviewed monthly</td>
+</tr>
+</tbody>
+</table>
+<h4>E.3 Worked Example 3 — cargo manifest risk review</h4>
+<p>An air-cargo manifest from <strong>Hong Kong</strong> arriving at <strong>Robert Gabriel Mugabe International Airport</strong> contains three consignments (extract):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">AWB</th>
+<th style="text-align: left;">Shipper</th>
+<th style="text-align: left;">Consignee</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: center;">Weight</th>
+<th style="text-align: center;">Declared value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">125-12345678</td>
+<td style="text-align: left;">"TY Trading"</td>
+<td style="text-align: left;">"Joseph M."</td>
+<td style="text-align: left;">"Documents and Samples"</td>
+<td style="text-align: center;">80 kg</td>
+<td style="text-align: center;">USD 200</td>
+</tr>
+<tr>
+<td style="text-align: left;">125-12345679</td>
+<td style="text-align: left;">"Globaltech HK"</td>
+<td style="text-align: left;">"Tech Solutions Pvt Ltd"</td>
+<td style="text-align: left;">"Computer Components"</td>
+<td style="text-align: center;">250 kg</td>
+<td style="text-align: center;">USD 45,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">125-12345680</td>
+<td style="text-align: left;"><em>unknown</em></td>
+<td style="text-align: left;">"John Doe"</td>
+<td style="text-align: left;">"Personal Effects"</td>
+<td style="text-align: center;">35 kg</td>
+<td style="text-align: center;">USD 100</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Risk reading (applying Sections C.10 and C.12.2):</strong></p>
+<ul>
+<li><strong>AWB …678</strong> — a <strong>vague description</strong> ("Documents and Samples") on a substantial <strong>80 kg</strong> weight, with a declared value <strong>implausibly low</strong> for that weight. Indicators: under-valuation; mis-description; commercial cargo possibly declared as personal items. <strong>High risk.</strong></li>
+<li><strong>AWB …679</strong> — consignee is a <strong>registered <span class="def-ref">company</span></strong>; description is <strong>specific</strong>; weight and value are <strong>internally consistent</strong> for consumer electronics. <strong>Lower risk.</strong></li>
+<li><strong>AWB …680</strong> — <strong>shipper unknown</strong>; consignee a <strong>generic "John Doe"</strong>; <strong>vague description</strong>; weight-to-value mismatch. Multiple high-risk indicators. <strong>High risk.</strong></li>
+</ul>
+<p><strong>Treatment.</strong> AWBs <strong>…678</strong> and <strong>…680</strong> warrant <strong>physical examination (Red)</strong> on arrival; AWB <strong>…679</strong> may proceed to <strong>documentary clearance (Yellow/Green)</strong> with only random selection for examination. The officer records the <span class="def-ref">assessment</span> in the <strong>daily risk log</strong> and feeds the outcomes back through the learning circle.</p>
+<h4>E.4 Worked Example 4 — what a correctly targeted Blue-lane audit recovers</h4>
+<p>Risk targeting has a fiscal pay-off that can be quantified. Suppose a <strong>Blue-lane</strong> selection sends a motor-vehicle import to <strong>post-clearance audit</strong> and the auditor establishes that the <strong>customs value was under-declared</strong>. Assume — <em>symbolically, with rates to be confirmed against the current Tariff Notice for the period</em> — a passenger <span class="def-ref">motor vehicle</span> on which the importer declared a customs value of <strong>USD 8,000</strong> but whose true transaction value (verified under the <strong>Part X / WTO Valuation</strong> method studied earlier) is <strong>USD 12,000</strong>, a <strong>USD 4,000 understatement</strong>. The recovery is computed on the <strong>understated base</strong> through the standard cascade (the computation order from the chapter's earlier modules), using the <strong>VAT standard rate of 15.5% in force from 1 January 2026</strong> for import VAT:</p>
+<pre><code>Understated customs value (VDP shortfall) = USD 4,000
+Step 4 Additional customs duty = 4,000 x [tariff-line rate]
+Step 5 Additional surtax = (<span class="def-ref">prescribed</span> base) x [surtax rate]
+Step 6 Additional excise duty = per the Excise schedule for the vehicle
+Step 7 Additional DPV = 4,000 + add. duty + add. surtax + add. excise
+Step 8 Additional import VAT = additional DPV x 15.5% (<span class="leg-ref" data-act="CUST">Section 6(1)(b)</span> read with <span class="leg-ref" data-act="VAT">Section 12A</span>, VAT Act [Chapter 23:12])
+Step 9 Record-keeping/PCA penalty = greater of level-seven fine OR 10% of the duty under-collected (<span class="leg-ref" data-act="CUST">Section 223(2)</span>, as substituted by Act 8 of 2011)
+ TOTAL RECOVERED = additional duty + surtax + excise + import VAT + penalty
+</code></pre>
+<p><strong>Why this matters for risk management.</strong> The numbers are deliberately left symbolic where the source does not confirm the vehicle's tariff line and rates — <em>never invent a rate.</em> But the <strong>structure</strong> makes the point: a single correct Blue-lane selection recovers <strong>the duty cascade on the entire understatement plus a statutory penalty of at least 10% of the under-collected duty</strong>. Multiply that across a well-built under-valuation profile and the <strong>fiscal <span class="def-ref">return</span> on accurate targeting</strong> is large — which is exactly why the strategic level invests resources in profiles rather than in uniform inspection. Conversely, a Green-lane release of a genuinely compliant entry <strong>costs almost nothing and saves the trader real time</strong> — the facilitation pay-off. The two illustrations together <em>are</em> the dual mandate in numbers.</p>
+</div>
+</details><details class="lesson-details" id="f-real-world-applicability-risk-management-across-taxpayer-groups">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Real-World Applicability — Risk Management Across Taxpayer Groups</h2><p class="lesson-section-desc">One framework producing very different experiences by trader.</p></div>
+</summary>
+<div class="section-content">
+<p>Risk management is not experienced uniformly. The same framework produces very different border experiences for different traders, and the difference is driven by the <strong>compliance history</strong> indicator more than any other.</p>
+<h4>F.1 Individual travellers and importers</h4>
+<p>The <span class="def-ref">individual</span> experiences risk management as the <strong>channel decision</strong> on their entry — or, at the traveller's counter, as the officer's profiling judgment under the <strong>Travellers' Rebate</strong> regime studied earlier. A compliant individual with a clean history and a standard consignment typically receives <strong>Green</strong> treatment; a <strong>first-time importer</strong>, a <strong>high-value</strong> consignment, or <strong>unusual <span class="def-ref">goods</span></strong> may draw <strong>Yellow</strong> or <strong>Red</strong>. Understanding <em>why</em> scrutiny occurs — the indicators on the profile — helps the individual prepare proper documentation (a genuine <span class="def-ref">invoice</span>, evidence of the price actually paid, a traceable address) and communicate effectively with the officer. The lesson for the individual is that <strong>predictability is earned</strong>: a documented, honest history moves the profile toward facilitation.</p>
+<h4>F.2 Small cross-border traders</h4>
+<p>The small cross-border trader — a large and economically important constituency at <strong>Beitbridge</strong>, <strong>Plumtree</strong> and <strong>Forbes</strong> — sits at a sensitive point of the framework. Many of the manifest indicators (cash payment, modest and frequent consignments, generic descriptions) overlap with the <em>informal-trade</em> pattern, so the trader is structurally more likely to be profiled. The facilitation answer is the <strong>simplified <span class="def-ref">trade</span> regime</strong> and disciplined record-keeping: a trader who declares honestly, keeps invoices, and builds a clean history will, over time, see scrutiny relax. The risk answer is that fragmentation of consignments to stay under thresholds, or persistent under-valuation, <em>sharpens</em> the profile rather than evading it.</p>
+<h4>F.3 SMEs</h4>
+<p>SMEs benefit substantially from risk management <strong>once they build a track record</strong>. Initial SME imports often sit on a higher-risk profile (short history, unknown patterns); with consistent compliance the profile reduces and channel decisions trend toward facilitation. The disciplined SME should: <strong>maintain proper records</strong> (a statutory duty under <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> in any event); <strong>respond promptly</strong> to documentation requests; choose <strong>clearing agents with strong compliance</strong> (an <span class="def-ref">agent</span>'s own risk profile affects the entries they lodge); and, once the track record supports it, <strong>consider AEO eligibility</strong> under <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong>. For the manufacturing or FMCG-retail SME importing inputs regularly, the move from "new and scrutinised" to "known and facilitated" is a measurable competitive advantage.</p>
+<h4>F.4 Large corporates</h4>
+<p>Large corporates — mining houses, manufacturers, supermarket chains, multinationals clearing through Beitbridge or Plumtree — typically operate <strong>within established risk profiles</strong> and are the natural home of the <strong>AEO</strong> programme. A compliant large importer receives <strong>AEO-tier facilitation</strong> (priority processing, reduced examination, account management, simplified procedures); a non-compliant one receives <strong>intensive scrutiny</strong> and is a prime candidate for <strong>post-clearance audit</strong>. The corporate response is structural: a dedicated <strong>trade-compliance function</strong>, integration of internal systems with ZIMRA reporting, <strong>participation in the AEO programme</strong>, routine <strong>PCA readiness</strong>, and proactive engagement with ZIMRA — often through the <strong>Large Client Office</strong> — on risk-profile feedback. For the corporate, risk management is not an occasional border event but a continuous compliance relationship.</p>
+<h4>F.5 ZIMRA officers</h4>
+<p>Risk management is the <strong>operational doctrine of every officer</strong>. Frontline officers apply selectivity outputs and conduct examinations; mid-level managers operate the tactical profiles and audit plans; senior management sets strategic risk appetite and programme design; intelligence officers feed information into the system. In this sense the module is the <strong>central professional discipline of customs administration</strong> — the framework that makes every other operation coherent.</p>
+</div>
+</details><details class="lesson-details" id="g-case-law-and-authority-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Case Law and Authority Integration</h2><p class="lesson-section-desc">Governed by administrative and treaty standards more than by litigation.</p></div>
+</summary>
+<div class="section-content">
+<p>Risk management is governed more by <strong>administrative and treaty standards</strong> than by litigated case law, and Zimbabwean reported <span class="def-ref">authority</span> specifically on <em>risk selection</em> is sparse. The honest position is to ground the discipline in the <strong>WCO/WTO/RKC architecture and the Act's verification powers</strong>, and to draw on persuasive foreign authority on the <em>consequences</em> of risk-driven control (valuation challenge, post-clearance recovery) rather than to manufacture a Zimbabwean "risk management" case.</p>
+<h4>G.1 The governing authority is largely instrument-based</h4>
+<p>The primary "authority" for ZIMRA's risk system is the <strong>WCO SAFE Framework</strong>, the <strong>RKC General Annex Chapter 6 (Standards 6.3–6.10)</strong>, and the <strong>WTO TFA (Articles 7.4, 7.5, 7.7)</strong>, operationalised through the Act's powers (<strong><span class="leg-ref" data-act="CUST">Sections 41, 98C, 216B, 223, 223A</span></strong>) and ZIMRA's internal policy. A practitioner challenged to state the "legal basis" for being routed to a Red lane should point to <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> (examination power) and <strong><span class="leg-ref" data-act="CUST">Section 98C</span></strong> (the computerised processing system), not to a case.</p>
+<h4>G.2 Persuasive foreign authority on the downstream consequences</h4>
+<p>Where risk targeting leads — a valuation challenge or a post-clearance recovery — foreign authority illuminates the principles, and must be <strong>labelled non-binding</strong>:</p>
+<ul>
+<li>On <strong>customs valuation</strong> (the most common fiscal-risk trigger), the South African Supreme Court of Appeal jurisprudence on the transaction-value method and the limits of customs' power to reject a declared value (developed in the <strong><span class="def-ref">Commissioner</span> for SARS v vehicle and <span class="def-ref">goods</span> importers</strong> line of valuation cases) is <strong>persuasive, non-binding</strong> authority for the proposition that a customs administration may <strong>reject a declared value only on reasoned grounds</strong> and must apply the <span class="def-ref">prescribed</span> methods in order — a discipline that constrains how a <em>value-divergence risk indicator</em> may be acted upon. <em>Facts/issue/decision/significance must be confirmed against the specific report before citation</em> — <code>.</code></li>
+<li>On <strong>post-clearance audit and retrospective recovery</strong>, the principle that an administration may <strong>re-open a release within a statutory window</strong> is, in Zimbabwe, a matter of <strong>statute</strong> — <strong><span class="leg-ref" data-act="CUST">Sections 192, 193 and 223</span></strong> fix the <strong>six-year</strong> reach — rather than of case law, and should be taught as such.</li>
+</ul>
+<h4>G.3 The honest teaching position</h4>
+<p>Where no on-point Zimbabwean case exists in the sources, the disciplined approach is to say so and to teach the <strong>statutory and treaty framework</strong> rather than to invent a citation. Customs valuation and classification disputes that <em>follow</em> a risk selection are adjudicated through the <strong>objection and appeal</strong> machinery (Commissioner → Fiscal Appeal Court → higher courts) studied in the appeals module; the <em>risk decision itself</em> (which lane an entry receives) is an administrative selection, rarely litigated in its own right.</p>
+</div>
+</details><details class="lesson-details" id="h-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Common Pitfalls</h2><p class="lesson-section-desc">Each error paired with the correct practice and the enforcement consequence.</p></div>
+</summary>
+<div class="section-content">
+<p>Each pitfall below pairs a frequent error with the correct practice and the ZIMRA enforcement reality.</p>
+<ul>
+<li><strong>H.1 Static risk profiles.</strong> Profiles that are not refreshed drift out of alignment with current risk patterns and decay into noise. <em>Correct practice:</em> periodic refresh — quarterly at minimum, more often on intelligence-driven change — closing the learning circle.</li>
+<li><strong>H.2 Over-reliance on random sampling.</strong> Random sampling is <em>the opposite of</em> risk management; uniform random inspection spreads thin attention everywhere. <em>Correct practice:</em> near-100% examination of selected high-risk profiles plus <em>minimal</em> random sampling outperforms uniform random inspection.</li>
+<li><strong>H.3 Treating database divergence as risk itself.</strong> Valuation-database divergence is an <strong>indicator</strong>, not a risk; treating divergence as automatic under-valuation produces false positives and unfair challenges. <em>Correct practice:</em> use divergence as a <em>screening tool</em> that <em>triggers</em> verification under the proper valuation methodology.</li>
+<li><strong>H.4 Failing to document risk treatment.</strong> A risk decision that is not recorded in the <strong>risk register</strong> cannot be reviewed, defended on appeal, or improved. <em>Correct practice:</em> document objective, risk, rating, owner, treatment and status for every material risk.</li>
+<li><strong>H.5 Confusing risk appetite with risk tolerance.</strong> Confusing the strategic (appetite) with the tactical (tolerance) produces decisions that are either too lax (treating an operational call as if it set strategy) or too rigid (applying a strategic posture to a case that needs operational judgment). <em>Correct practice:</em> keep the levels distinct (Section C.9).</li>
+<li><strong>H.6 Ignoring outcome evaluation.</strong> Without evaluating outcomes, the learning circle never closes and risk management becomes ritual. <em>Correct practice:</em> track examination hit-rates, revenue recovered and false-positive rates, and feed them back.</li>
+<li><strong>H.7 Inadequate senior-leadership engagement.</strong> Without leadership commitment (Principle 1), the rest of the framework is undermined. <em>Correct practice:</em> visible senior ownership of the risk policy and appetite.</li>
+<li><strong>H.8 Failing to coordinate across functions.</strong> Customs risk intersects with tax risk, intelligence, security agencies and sectoral regulators; siloed working creates blind spots (e.g., a CBRN or MEA risk missed because it sat with another agency). <em>Correct practice:</em> structured inter-agency communication (Principle 5; integrated border management).</li>
+<li><strong>H.9 Treating compliance and facilitation as opposites.</strong> They run together: <em>identify the risky and release the compliant.</em> Treating risk management as <em>only</em> enforcement (over-inspecting) or <em>only</em> facilitation (under-inspecting) produces lopsided outcomes. <em>Correct practice:</em> hold the dual mandate together — the AEO programme is the institutional expression of this.</li>
+<li><strong>H.10 Inadequate technology investment.</strong> Manual risk management cannot cope with contemporary volumes (Principle 8). <em>Correct practice:</em> invest in the selectivity engine, intelligence systems and analytics — and in the <strong>scanning</strong> technology that <strong><span class="leg-ref" data-act="CUST">Section 182</span></strong> itself contemplates.</li>
+<li><strong>H.11 (Trader-side) Misreading scrutiny as harassment.</strong> Importers and agents who treat examination as arbitrary, rather than as a <em>profile signal</em>, miss the opportunity to fix the underlying indicators (vague descriptions, value divergence, poor records) that keep drawing scrutiny. <em>Correct practice:</em> treat a Yellow/Red as feedback; clean up the documentation and build the history toward AEO.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="i-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">I. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="customs-risk-management"></div>
+</div>
+</details><details class="lesson-details" id="j-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">J. Key Takeaways</h2><p class="lesson-section-desc">Risk management is the answer to a resource problem, not a compliance theory.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Risk management is the answer to scarce supervisory resources.</strong> Customs cannot examine everything; it concentrates scrutiny on high-risk movements and facilitates the compliant majority — the <strong>dual mandate</strong>: <em>catch the risky, release the compliant.</em></li>
+<li><strong>Risk = Likelihood × Consequence</strong>, spanning <strong>fiscal, security, economic and social/environmental</strong> categories. The <strong>WCO definition</strong>: a systematic application of procedures providing customs with information to address risk-presenting consignments.</li>
+<li><strong>The international architecture</strong> is the <strong>WCO SAFE Framework</strong> (two pillars: C2C and C2B/AEO), the <strong>RKC General Annex Chapter 6 (Standards 6.3–6.10)</strong>, the <strong>WTO TFA (Arts 7.4, 7.5, 7.7)</strong>, and <strong>ISO 31000 / OECD CRM</strong> — all adopted into ZIMRA practice.</li>
+<li><strong>The Zimbabwean legal powers</strong> are scattered through the <strong>Customs and Excise Act [Chapter 23:02]</strong>: <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> (no importation without entry), <strong><span class="leg-ref" data-act="CUST">Sections 39–44</span></strong> (entry and its particulars), <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> (embargo and examination — the Red-lane power), <strong><span class="leg-ref" data-act="CUST">Section 98C</span></strong> (the computerised system and the "approved economic operator" concept), <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> (AEO registration, inserted by <strong>Act 1 of 2014</strong>), and <strong><span class="leg-ref" data-act="CUST">Sections 223, 223A, 192, 193</span></strong> (the six-year record-keeping, post-clearance-audit and seizure machinery).</li>
+<li><strong>The methodology</strong> is the <strong>risk management cycle</strong> (identify → analyse → evaluate → prioritise → treat → monitor → learning circle), the <strong>3×3 significance matrix</strong>, the <strong>four Ts</strong> (Tolerate, Treat, Transfer, Terminate), and the <strong>risk register</strong>.</li>
+<li><strong>The eight principles</strong> — senior-management support; objectivity; political/legal/fiscal realism; structured methodology; structured communication; formal monitoring; dynamism; technology — define a sound regime.</li>
+<li><strong>Appetite is strategic; tolerance is tactical.</strong> They operate together but distinctly; confusing them produces lax or rigid decisions.</li>
+<li><strong>Profiling combines indicators</strong> (value, origin, importer, classification, mode, route, conveyance, description) into a <strong>score</strong>; <strong>targeting</strong> acts on the score. In <strong>ASYCUDA World</strong> the score becomes a <strong>channel</strong>: <strong>Green / Yellow / Red / Blue</strong>.</li>
+<li><strong>Decisions sit at three levels</strong> — strategic (annual; appetite and programme), tactical (monthly–quarterly; profiles and selectivity), operational (real-time; the officer's channel and examination call) — each feeding the others.</li>
+<li><strong>Cargo risk <span class="def-ref">assessment</span></strong> reads the <strong>manifest</strong> and <strong>AWB/Bill of Lading</strong> for indicators; <strong>private aircraft</strong> and <strong>internal cargo conspiracies</strong> are particular high-risk categories tied to the ethics and intelligence frameworks.</li>
+<li><strong>The AEO programme (<span class="leg-ref" data-act="CUST">Section 216B</span>) is risk management's mirror image</strong> — recognising compliant companies/partnerships for reduced examination, priority processing, simplified procedures, account management and, where an <strong>MRA</strong> exists, recognition abroad. It is <strong>WCO SAFE Pillar 2</strong> made concrete and the institutional expression of the facilitation mandate.</li>
+<li><strong>The big-picture insight:</strong> risk management is the engine of Zimbabwe's <strong>revenue protection, trade-facilitation commitments (TFA/RKC), regional-integration agenda (SADC/COMESA/AfCFTA) and industrial policy</strong> simultaneously. It connects forward to <strong>Post-Clearance Audit</strong> (where the Blue-lane and <span class="leg-ref" data-act="CUST">Section 223A</span> machinery is examined in full) and back to <strong>Offences and Searches</strong> (the enforcement response when targeting finds wrongdoing).</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">The four clearance channels and what happens in each.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — The four clearance channels (lanes)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Channel</th>
+<th style="text-align: left;">What happens</th>
+<th style="text-align: left;">Legal/operational basis</th>
+<th style="text-align: left;">Typical risk score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Green</strong></td>
+<td style="text-align: left;">Release <strong>without examination</strong></td>
+<td style="text-align: left;">ASYCUDA selectivity output; facilitation under TFA Art 7.4</td>
+<td style="text-align: left;">Low</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Yellow</strong></td>
+<td style="text-align: left;"><strong>Documentary check</strong> of the declaration and attachments</td>
+<td style="text-align: left;">Officer verification before <span class="def-ref">assessment</span></td>
+<td style="text-align: left;">Medium</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Red</strong></td>
+<td style="text-align: left;"><strong>Physical examination</strong> of the <span class="def-ref">goods</span></td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> embargo &amp; examination power</td>
+<td style="text-align: left;">High</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Blue</strong></td>
+<td style="text-align: left;">Release now; <strong>post-clearance audit</strong> later</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Sections 223/223A</span></strong>; six-year reach under <strong><span class="leg-ref" data-act="CUST">Sections 192/193</span></strong></td>
+<td style="text-align: left;">Selected for retrospective review</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Risk appetite vs risk tolerance</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Dimension</th>
+<th style="text-align: left;"><strong>Risk appetite</strong></th>
+<th style="text-align: left;"><strong>Risk tolerance</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Level</td>
+<td style="text-align: left;">Strategic, organisation-wide</td>
+<td style="text-align: left;">Tactical, operational</td>
+</tr>
+<tr>
+<td style="text-align: left;">Set by</td>
+<td style="text-align: left;">Senior management (policy)</td>
+<td style="text-align: left;">Managers/officers within appetite</td>
+</tr>
+<tr>
+<td style="text-align: left;">Horizon</td>
+<td style="text-align: left;">Long-term</td>
+<td style="text-align: left;">Day-to-day</td>
+</tr>
+<tr>
+<td style="text-align: left;">Example</td>
+<td style="text-align: left;">Accept small revenue leakage for facilitation efficiency</td>
+<td style="text-align: left;">Examine all motor-vehicle imports at a high-risk post</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 3 — The four Ts of risk treatment</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Treatment</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Zimbabwean customs example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Tolerate</strong></td>
+<td style="text-align: left;">Accept; routine control only</td>
+<td style="text-align: left;">Random sampling of low-value, low-risk consignments</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Treat</strong></td>
+<td style="text-align: left;">Apply controls to reduce likelihood/consequence</td>
+<td style="text-align: left;">Examine all high-value vehicle imports at Beitbridge</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Transfer</strong></td>
+<td style="text-align: left;">Shift risk to another party</td>
+<td style="text-align: left;">CBCA pre-shipment inspection (SI 124 of 2020); bonds/<span class="def-ref">securities</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Terminate</strong></td>
+<td style="text-align: left;">Eliminate the risk-bearing activity</td>
+<td style="text-align: left;">Revoke a bonded-warehouse appointment or <span class="def-ref">agent</span> licence</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 4 — Targeting (risk) vs AEO (trust): the two faces of the framework</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"><strong>Risk targeting</strong></th>
+<th style="text-align: left;"><strong>AEO programme (<span class="leg-ref" data-act="CUST">Section 216B</span>)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Object</td>
+<td style="text-align: left;">Identify the <strong>risky</strong></td>
+<td style="text-align: left;">Recognise the <strong>compliant</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">SAFE pillar</td>
+<td style="text-align: left;">Pillar 1 (Customs-to-Customs) informs targeting</td>
+<td style="text-align: left;"><strong>Pillar 2 (Customs-to-Business)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Effect on trader</td>
+<td style="text-align: left;">More examination, audit selection</td>
+<td style="text-align: left;">Reduced examination, priority, account management</td>
+</tr>
+<tr>
+<td style="text-align: left;">Eligibility</td>
+<td style="text-align: left;">n/a (applies to all)</td>
+<td style="text-align: left;">Zimbabwe <span class="def-ref">company</span>/partnership meeting <span class="def-ref">prescribed</span> security standards</td>
+</tr>
+<tr>
+<td style="text-align: left;">Legal hook</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Sections 41, 98C, 223A</span></td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> (and <span class="leg-ref" data-act="CUST">Section 98C(1)(e)</span>)</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram 1 — The risk management cycle (learning circle)</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Risk identification] --&gt; B[Risk analysis]
+ B --&gt; C[Risk evaluation]
+ C --&gt; D[Prioritisation]
+ D --&gt; E[Risk treatment - four Ts]
+ E --&gt; F[Monitoring]
+ F --&gt; G[Evaluation of outcomes]
+ G --&gt; A
+</pre>
+<h3>Diagram 2 — Channel selection in ASYCUDA World</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Importer lodges Bill of Entry Form 21 with CPC] --&gt; B[Attach <span class="def-ref">invoice</span> packing list BL or AWB Certificate of Origin]
+ B --&gt; C[Selectivity engine scores entry against risk profiles]
+ C --&gt; D{Channel}
+ D --&gt;|Green| E[Release without examination]
+ D --&gt;|Yellow| F[Documentary check]
+ D --&gt;|Red| G[Physical examination under <span class="leg-ref" data-act="CUST">Section 41</span>]
+ D --&gt;|Blue| H[Release now select for post-clearance audit]
+ F --&gt; I[Assess duty surtax excise VAT]
+ G --&gt; I
+ E --&gt; J[Release]
+ I --&gt; K[Pay to ZIMRA]
+ K --&gt; J
+ J --&gt; L[Outcomes feed back to engine - six year PCA window]
+ H --&gt; L
+ L --&gt; C
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The entry and control provisions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes &amp; sections — Customs and Excise Act [Chapter 23:02]</strong>
+- <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> — No importation without entry (the declaration the engine evaluates).
+- <strong><span class="leg-ref" data-act="CUST">Sections 39–40</span></strong> — Entry of <span class="def-ref">goods</span> / entry of imported goods.
+- <strong><span class="leg-ref" data-act="CUST">Section 41</span></strong> — Embargo and examination of goods still under customs control (the Red-lane examination power).
+- <strong><span class="leg-ref" data-act="CUST">Section 42</span></strong> — <span class="def-ref">Commissioner</span> may require declarations of value/particulars and a certificate of origin.
+- <strong><span class="leg-ref" data-act="CUST">Section 44</span></strong> — Particulars of goods in entry (FOB, CIF and value-for-duty declarations).
+- <strong><span class="leg-ref" data-act="CUST">Section 98C</span></strong> — Establishment of computer systems for customs processing; <strong><span class="leg-ref" data-act="CUST">Section 98C(1)(e)</span></strong> "approved economic operator"/expeditious clearance (inserted by Act 9 of 2011); <strong><span class="leg-ref" data-act="CUST">Sections 98D–98E</span></strong> — user agreements and registered users.
+- <strong><span class="leg-ref" data-act="CUST">Sections 182(2)–182(3)</span></strong> — civil penalty for smuggling discovered by a mechanical scanning device; penalties earmarked to maintain scanners.
+- <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> — Registration of authorised economic operators (inserted by Act 1 of 2014).
+- <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> — Persons carrying on business to keep proper books and records (six-year production duty; penalty: level-seven or 10% of duty, whichever greater — substituted by Act 8 of 2011).
+- <strong><span class="leg-ref" data-act="CUST">Section 223A</span></strong> — Post-clearance audit (invalid declarations; uncustomed-goods deeming; inspection, questioning, examination and copying powers).
+- <strong><span class="leg-ref" data-act="CUST">Sections 192–193</span></strong> — Embargo/seizure of goods on which correct duty unpaid, within six years.
+- <strong>VAT Act [Chapter 23:12], <span class="leg-ref" data-act="VAT">Section 6(1)(b)</span> read with <span class="leg-ref" data-act="VAT">Section 12A</span></strong> — VAT on importation (import-VAT line in the worked recovery; standard rate 15.5% from 1 January 2026).</p>
+<p><strong>Regulations &amp; Statutory Instruments</strong>
+- <strong>Customs and Excise General Regulations</strong> — <span class="def-ref">prescribed</span> AEO supply-chain security standards, application form, fees, eligibility and suspension/revocation grounds under <span class="leg-ref" data-act="CUST">Section 216B</span> .
+- <strong>SI 124 of 2020 (CBCA)</strong> — Consignment-Based Conformity <span class="def-ref">Assessment</span> (risk-transfer example).</p>
+<p><strong>Tariff Notice</strong>
+- <strong>SI 203 of 2022 — Customs and Excise Tariff Notice / Tariff Handbook</strong> — the source for tariff-line customs-duty, surtax and excise rates used (symbolically) in the worked recovery .</p>
+<p><strong>International instruments</strong>
+- <strong>WCO SAFE Framework of Standards</strong> — Pillar 1 (Customs-to-Customs) and Pillar 2 (Customs-to-Business / AEO).
+- <strong>WCO Risk Management Compendium</strong> — Vol 1 (Organisational Framework) and Vol 2 (Practical Guidance).
+- <strong>Revised Kyoto Convention, General Annex Chapter 6 (Standards 6.3–6.10)</strong> — risk-based customs control and audit-based control.
+- <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement</strong> — Art 7.4 (risk management), Art 7.5 (post-clearance audit), Art 7.7 (authorised operators / AEO).
+- <strong>ISO 31000 / ISO 31010</strong> — risk-management guidelines and assessment techniques; <strong>OECD Compliance Risk Management</strong> model.</p>
+<p><strong>Case law</strong>
+- South African Supreme Court of Appeal customs-valuation jurisprudence on the limits of rejecting a declared value — <strong>persuasive, non-binding</strong> .
+- The retrospective recovery window in Zimbabwe is fixed by <strong>statute (<span class="leg-ref" data-act="CUST">Sections 192, 193, 223</span>)</strong>, not case law.</p>
+<p><strong>ZIMRA guidance</strong>
+- <strong>ZIMRA Risk Management Policy</strong> and <strong>Compliance Risk Management Model</strong> (internal) .
+- <strong>ASYCUDA World selectivity engine</strong> configuration; ZIMRA Customs Risk Management training modules (Level 1/Level 2).
+- <strong>ZIMRA Rates of Exchange for Customs Purposes</strong> (fortnightly) — to be used for any <span class="def-ref">currency</span> conversion in a live recovery, stating the period.</p>
+</div>
+</details></div>
+<p style="margin-top:30px;color:#6b7670;font-size:13px;font-style:italic;">Educational content only — not legal or tax advice. For your specific facts, consult a registered Zimbabwean tax practitioner.</p>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item active" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside></div></div></section></div><script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body>
+</html>

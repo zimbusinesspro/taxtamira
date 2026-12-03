@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Privacy Policy | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="What TaxTami keeps about you, where it is kept, and how to have it removed." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/privacy-policy.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Privacy Policy | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/privacy-policy.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="What TaxTami keeps about you, where it is kept, and how to have it removed." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+
+  <style>
+    .dash-hero { background: linear-gradient(135deg, #2c724f 0%, #1a5038 100%); color: #ffffff; padding: 48px 0 38px; }
+    .dash-hero .greeting { font-size: 14px; opacity: 0.85; margin: 0 0 6px; letter-spacing: 0.5px; text-transform: uppercase; }
+    /* css/main.css sets every heading to 16px !important, so heading sizes here need it too. */
+    .dash-hero h1 { color: #fff; font-size: 34px !important; font-weight: 700; margin: 0 0 8px; }
+    .dash-hero .sub { color: #d6e8de; font-size: 15px; margin: 0; max-width: 60ch; }
+    .dash-section { padding: 32px 0 72px; background: #f8faf9; color: #2a3530; }
+    .dash-h2 { color: #1a5038; font-size: 20px !important; font-weight: 700; margin: 34px 0 12px; }
+    .pp { max-width: 820px; }
+    .pp p, .pp li { font-size: 16px; line-height: 1.65; }
+    .pp p { margin: 0 0 12px; }
+    .pp ul { margin: 0 0 14px; padding-left: 22px; list-style: disc; }
+    .pp li { margin: 0 0 6px; list-style: disc; }
+    .pp a { color: #1a5038; text-decoration: underline; }
+    .pp-date { color: #5a6b62; font-size: 14px !important; }
+    .pp-draft { background: #fdf0e2; border: 1px solid #e5c49c; border-radius: 10px; padding: 16px 18px; margin: 0 0 22px; }
+    .pp-draft p, .pp-draft li { font-size: 14.5px; }
+    .pp-confirm { background: #fdf0e2; border-radius: 6px; padding: 8px 10px; }
+    @media (max-width: 640px) { .dash-hero h1 { font-size: 28px !important; } }
+  </style>
+
+  <!-- TaxTami account-nav state — uses /me.php (no Firebase) -->
+  <script>
+    (function () {
+      fetch("/me.php", { credentials: "same-origin" })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          var user = data && data.user ? data.user : null;
+          var link = document.getElementById("ttAccountLink");
+          var label = document.getElementById("ttAccountLabel");
+          if (!link || !label) return;
+          if (user) {
+            link.href = "dashboard.html";
+            var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+            label.textContent = "Hi, " + first;
+          } else {
+            link.href = "sign-in.html";
+            label.textContent = "Sign In";
+          }
+        })
+        .catch(function () { /* let the link stay as Sign In */ });
+    })();
+  </script>
+  <link href="css/account-nav.css" rel="stylesheet" />
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+                <li class="lang-toggle-li">
+                  <div class="lang-toggle" id="lang-toggle">
+                    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+                  </div>
+                  <div id="google_translate_element" style="display:none;"></div>
+                </li>
+              </ul>
+            </div>
+            <div class="top-right pull-right">
+              <ul class="social-box">
+                <li class="share">Our Social</li>
+                <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+                <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+                <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="current dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+            <div class="outer-box">
+              <div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+              <div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+        <nav class="menu-box">
+          <div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+          <div class="menu-outer"></div>
+        </nav>
+      </div>
+    </header>
+    <section class="dash-hero">
+      <div class="auto-container">
+        <p class="greeting">TaxTami</p>
+        <h1>Privacy policy</h1>
+        <p class="sub">What TaxTami keeps about you, where it is kept, and how to have it removed.</p>
+      </div>
+    </section>
+    <section class="dash-section">
+      <div class="auto-container pp">
+
+        <!-- DRAFT-NOTICE:start — remove this block once the owner has checked the page -->
+        <div class="pp-draft" role="note">
+          <p><strong>Draft for the owner to check. Not yet published.</strong> Written on 17 November 2026 from what the site's own code stores and sends. Before this page goes live, the owner needs to confirm or fill in:</p>
+          <ul>
+            <li>Who the responsible person or business is, by name, and a postal or physical address if one is to be given.</li>
+            <li>Where the site and its database are hosted, and in which country.</li>
+            <li>How long account records are kept, and how long after a learner asks for deletion they are removed.</li>
+            <li>The exact title and chapter number of the data protection law, and whether TaxTami needs to register or hold a licence with the regulator. This draft names neither a chapter nor a licence, because neither was verified.</li>
+            <li>The sentence below on who the information is shared with. It is the owner's undertaking to give, not something the code can show.</li>
+          </ul>
+        </div>
+        <!-- DRAFT-NOTICE:end -->
+
+        <p class="pp-date">Last updated: 17 November 2026</p>
+
+        <h2 class="dash-h2">Who runs TaxTami</h2>
+        <p>TaxTami is an independent tax education website. It is not affiliated with the Zimbabwe Revenue Authority (ZIMRA) and does not act for it. Questions about this policy go to <a href="mailto:info@taxtami.com">info@taxtami.com</a>.</p>
+
+        <h2 class="dash-h2">If you use TaxTami without an account</h2>
+        <p>You can read every lesson, use every calculator and answer every practice question without signing in. In that case TaxTami keeps your study record in your own browser, on your own device, and does not send it to TaxTami:</p>
+        <ul>
+          <li>which lessons you have opened and finished, and how long you studied each day;</li>
+          <li>your answers to practice questions, whether each was right, and your finished quizzes;</li>
+          <li>your study plan, if you make one: the courses you chose, the number of weeks and the study days a week;</li>
+          <li>your bookmarks, recent searches, and your choices of language, text size and dark mode.</li>
+        </ul>
+        <p>Clearing your browser's site data removes all of it. It does not follow you to another device.</p>
+        <p>When you answer a practice question, your choice is sent to TaxTami so that it can be marked, because the answers are kept on the server. When you finish a lesson's quiz, the score is recorded. If you are not signed in, that record carries nothing that identifies you.</p>
+
+        <h2 class="dash-h2">If you create an account</h2>
+        <p>An account is optional. If you create one, TaxTami keeps on its server:</p>
+        <ul>
+          <li>your email address and the name you gave;</li>
+          <li>your password, stored in scrambled form so that it cannot be read back;</li>
+          <li>if you sign in with Google, the identifier Google gives for your Google account, and the name and email address Google passes on;</li>
+          <li>for each time you sign in: the date and time, your internet (IP) address and the kind of browser you used;</li>
+          <li>the lessons you have opened and finished while signed in, and the time spent on each;</li>
+          <li>your bookmarks, your finished quizzes and scores, and any certificates you earn.</li>
+        </ul>
+        <p>TaxTami uses a cookie to keep you signed in. It uses no advertising cookies.</p>
+
+        <h2 class="dash-h2">Your study plan and the &ldquo;about you&rdquo; answers</h2>
+        <p>The study plan page asks which courses you want, by when, and how many days a week you can study. If you are signed in, it also offers two optional questions: what describes you best (for example student, accountant or tax practitioner, business owner) and the kind of place where you work or study (for example a company, an accounting or tax firm, the public sector). Both are chosen from a short list. There is nothing to type, and TaxTami does not ask for the name of your employer.</p>
+        <p>These answers and your study plan are saved to your account <strong>only if you tick the box that says so</strong>. Without the tick they stay in your browser. TaxTami uses what you save for two things: to show your plan when you sign in on another device, and to understand, in general, who its learners are and which courses they want.</p>
+        <p>You can take this back at any time on the study plan page: untick the box and save, or press &ldquo;Delete what TaxTami holds about me&rdquo;. Either removes the answers and the plan from your account straight away. Your plan stays in your browser until you remove it there.</p>
+
+        <h2 class="dash-h2">Other services the pages use</h2>
+        <ul>
+          <li><strong>Google Fonts and Google Translate.</strong> Pages load their lettering from Google Fonts, and the language switch uses Google Translate. Your browser contacts Google to fetch these.</li>
+          <li><strong>Sign in with Google.</strong> Only if you choose it.</li>
+          <li><strong>The AI tutor.</strong> A question you type into the AI tutor on a lesson page is passed, through TaxTami's server, to Anthropic, the company whose AI model answers it. Do not put personal or confidential details into a question. See the <a href="ai-use-policy.html">AI Use Policy</a>.</li>
+          <li><strong>Google Analytics</strong> is loaded on the Tax News page only.</li>
+        </ul>
+
+        <h2 class="dash-h2">Who sees your information</h2>
+        <p class="pp-confirm">[Owner to confirm before publishing] The information on an account is seen by the person who runs TaxTami and is held by the company that hosts the site. TaxTami does not sell it and does not pass it to ZIMRA or to anyone else.</p>
+
+        <h2 class="dash-h2">Your choices</h2>
+        <ul>
+          <li>Use TaxTami without an account: nothing about you is kept on the server beyond what is said above.</li>
+          <li>Remove your study plan and &ldquo;about you&rdquo; answers from your account on the <a href="study-plan.html">study plan page</a>.</li>
+          <li>Ask for your whole account and everything attached to it to be deleted, or for a copy of what is held, by writing to <a href="mailto:info@taxtami.com">info@taxtami.com</a> from the email address on the account.</li>
+          <li>Clear your browser's site data to remove what is kept on your device.</li>
+        </ul>
+
+        <h2 class="dash-h2">Children</h2>
+        <p class="pp-confirm">[Owner to confirm before publishing] TaxTami is written for students and working adults. If you are under 18, ask a parent or guardian before creating an account.</p>
+
+        <h2 class="dash-h2">Changes to this policy</h2>
+        <p>If what TaxTami keeps changes, this page changes first, and the date at the top changes with it.</p>
+
+      </div>
+    </section>
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+  <div class="search-popup">
+    <button class="close-search style-two"><span class="icofont-brand-nexus"></span></button>
+    <button class="close-search"><span class="icofont-arrow-up"></span></button>
+    <form action="#" method="post">
+      <div class="form-group">
+        <input name="search-field" placeholder="Search Here" required="" type="search" value="" />
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </div>
+    </form>
+  </div>
+  <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+  <script src="js/vendor/modernizr-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="js/jquery.fancybox.js"></script>
+  <script src="js/appear.js"></script>
+  <script src="js/owl.js"></script>
+  <script src="js/wow.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/lang-toggle.js"></script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+  <script src="js/script.js"></script>
+
+
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+</body>
+</html>

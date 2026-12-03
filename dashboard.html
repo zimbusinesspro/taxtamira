@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Your Dashboard | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Your TaxTami study dashboard: streak, time studied, lessons and quizzes completed, and standing by subject." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/dashboard.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Your Dashboard | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/dashboard.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Your TaxTami study dashboard: streak, time studied, lessons and quizzes completed, and standing by subject." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+
+  <style>
+    .dash-hero {
+      background: linear-gradient(135deg, #2c724f 0%, #1a5038 100%);
+      color: #ffffff; padding: 48px 0 38px;
+    }
+    .dash-hero .greeting { font-size: 14px; opacity: 0.85; margin: 0 0 6px; letter-spacing: 0.5px; text-transform: uppercase; }
+    .dash-hero h1 { color: #fff; font-size: 34px !important; font-weight: 700; margin: 0 0 8px; }
+    .dash-hero .sub { color: #d6e8de; font-size: 15px; margin: 0; max-width: 60ch; }
+    /* css/main.css sets every heading to 16px !important, so heading sizes here need it too. */
+    .dash-section { padding: 32px 0 72px; background: #f8faf9; color: #2a3530; }
+    .dash-h2 { color: #1a5038; font-size: 20px !important; font-weight: 700; margin: 34px 0 14px; }
+    .dash-card { background: #fff; border: 1px solid #e6ebe8; border-radius: 12px; }
+
+    /* Study plan card */
+    .dash-plan { padding: 18px 20px; }
+    .dash-plan .line { color: #1a5038; font-size: 17px; font-weight: 700; margin: 0 0 4px; }
+    .dash-plan .status { color: #1a5038; font-size: 14px; font-weight: 700; margin: 0 0 10px; }
+    .dash-plan .status.behind { color: #8a4f1c; }
+    .dash-plan .count { color: #5a6b62; font-size: 13px; margin: 6px 0 12px; }
+    .dash-plan .week { font-size: 15px; margin: 0 0 4px; }
+    .dash-plan .intro { font-size: 15px; margin: 0 0 14px; max-width: 65ch; }
+    .dash-plan .links { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 0; }
+    .dash-row .done { color: #1a5038; font-size: 13px; font-weight: 700; white-space: nowrap; }
+    .dash-row .tag { color: #5a6b62; font-weight: 700; margin-right: 8px; }
+
+    /* Headline figures: three to a row, two on a phone */
+    .dash-figures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .dash-figure { padding: 18px 20px; }
+    .dash-figure .value { color: #1a5038; font-size: 28px; font-weight: 700; line-height: 1.15; margin: 0 0 4px; font-variant-numeric: tabular-nums; }
+    .dash-figure .caption { color: #5a6b62; font-size: 13.5px; margin: 0; }
+
+    /* Continue reading and suggestions */
+    .dash-next { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    a.dash-go { display: block; padding: 16px 20px; text-decoration: none; color: inherit; }
+    a.dash-go:hover, a.dash-go:focus-visible { border-color: #2c724f; background: #f6faf7; text-decoration: none; }
+    .dash-go .kind { color: #2c724f; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 4px; }
+    .dash-go .title { color: #1a5038; font-size: 16px; font-weight: 700; margin: 0 0 4px; line-height: 1.35; }
+    .dash-go .reason { color: #5a6b62; font-size: 13.5px; margin: 0; }
+
+    /* This week */
+    .dash-week { padding: 20px 22px; }
+    .dash-bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; align-items: end; height: 132px; max-width: 560px; }
+    .dash-day { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+    .dash-day .mins { font-size: 12px; color: #5a6b62; min-height: 18px; font-variant-numeric: tabular-nums; }
+    .dash-day .bar { width: 100%; border-radius: 4px 4px 0 0; background: #2c724f; }
+    .dash-day .bar.none { background: #d5ddd9; }
+    /* With a study plan: a pale bar up to the day's target with a line across its top; the time studied fills it. */
+    .dash-day .slot { position: relative; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+    .dash-day .slot .goal { position: absolute; left: 0; right: 0; bottom: 0; border-radius: 4px 4px 0 0; background: #e6ebe8; border-top: 2px solid #8a4f1c; box-sizing: border-box; }
+    .dash-day .slot .bar { position: relative; width: 70%; }
+    .dash-target { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; color: #5a6b62; }
+    .dash-target .line { display: inline-block; width: 18px; height: 3px; background: #8a4f1c; }
+    .dash-goal { margin: 16px 0 0; max-width: 560px; }
+    .dash-goal .track { height: 8px; border-radius: 4px; background: #e6ebe8; overflow: hidden; }
+    .dash-goal .fill { height: 100%; background: #2c724f; }
+    .dash-week .dash-goal p { margin: 8px 0 0; }
+    .dash-day .name { font-size: 12px; color: #5a6b62; margin-top: 6px; }
+    .dash-week p { margin: 16px 0 0; font-size: 15px; }
+
+    /* By subject */
+    .dash-subjects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    a.dash-subject { display: flex; overflow: hidden; text-decoration: none; color: inherit; }
+    a.dash-subject:hover, a.dash-subject:focus-visible { border-color: #2c724f; text-decoration: none; }
+    .dash-subject .spine { flex: 0 0 8px; box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.12); }
+    .dash-subject .body { flex: 1; padding: 16px 18px; min-width: 0; }
+    .dash-subject .head { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+    .dash-subject h3 { color: #1a5038; font-size: 16.5px !important; font-weight: 700; margin: 0; flex: 1; line-height: 1.3; }
+    .dash-standing { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 8px; white-space: nowrap; background: #eef2f0; color: #5a6b62; }
+    .dash-standing.good { background: #e9f1ed; color: #1a5038; }
+    .dash-standing.work { background: #fdf0e2; color: #8a4f1c; }
+    .dash-measure { margin: 0 0 10px; }
+    .dash-measure:last-child { margin-bottom: 0; }
+    /* not "row": Bootstrap's .row would stretch each child to full width */
+    .dash-measure .mrow { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; margin: 0 0 5px; }
+    .dash-measure .mrow span:last-child { color: #5a6b62; text-align: right; }
+    .dash-track { background: #e6ebe8; border-radius: 99px; height: 6px; overflow: hidden; }
+    .dash-track i { display: block; height: 100%; background: #2c724f; border-radius: 99px; }
+    .dash-note { color: #5a6b62; font-size: 13.5px; line-height: 1.55; margin: 14px 0 0; max-width: 85ch; }
+
+    /* Needs attention and recent results */
+    .dash-list { padding: 4px 20px; }
+    .dash-row { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e6ebe8; text-decoration: none; color: inherit; }
+    .dash-row:last-child { border-bottom: 0; }
+    a.dash-row:hover .title, a.dash-row:focus-visible .title { text-decoration: underline; }
+    .dash-row .main { flex: 1; min-width: 0; }
+    .dash-row .title { font-size: 15px; font-weight: 600; color: #1a5038; margin: 0 0 2px; }
+    .dash-row .sub { font-size: 13px; color: #5a6b62; margin: 0; }
+    .dash-row .score { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .dash-row .pct { font-size: 14px; color: #5a6b62; font-variant-numeric: tabular-nums; min-width: 44px; text-align: right; }
+    .dash-row .pct.weak { color: #8a4f1c; font-weight: 700; font-size: 17px; }
+
+    .dash-btn {
+      background: #2c724f; color: #fff; border: 0; padding: 8px 14px; border-radius: 7px;
+      font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block;
+    }
+    .dash-btn:hover { background: #1a5038; color: #fff; text-decoration: none; }
+    .dash-btn.outline { background: transparent; color: #2c724f; border: 1px solid #2c724f; }
+    .dash-btn.outline:hover { background: #f0f7f3; color: #1a5038; }
+    .dash-account { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 640px) {
+      .dash-hero h1 { font-size: 28px !important; }
+      .dash-figures { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .dash-figure { padding: 14px 14px; }
+      .dash-figure .value { font-size: 23px; }
+      .dash-bars { gap: 6px; }
+      .dash-subjects { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- TaxTami account-nav state — uses /me.php (no Firebase) -->
+  <script>
+    (function () {
+      fetch("/me.php", { credentials: "same-origin" })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          var user = data && data.user ? data.user : null;
+          var link = document.getElementById("ttAccountLink");
+          var label = document.getElementById("ttAccountLabel");
+          if (!link || !label) return;
+          if (user) {
+            link.href = "dashboard.html";
+            var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+            label.textContent = "Hi, " + first;
+          } else {
+            link.href = "sign-in.html";
+            label.textContent = "Sign In";
+          }
+        })
+        .catch(function () { /* let the link stay as Sign In */ });
+    })();
+  </script>
+  <link href="css/account-nav.css" rel="stylesheet" />
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  <h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Your Dashboard</h1>
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+                <li class="lang-toggle-li">
+                  <div class="lang-toggle" id="lang-toggle">
+                    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+                  </div>
+                  <div id="google_translate_element" style="display:none;"></div>
+                </li>
+              </ul>
+            </div>
+            <div class="top-right pull-right">
+              <ul class="social-box">
+                <li class="share">Our Social</li>
+                <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+                <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+                <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="current dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+            <div class="outer-box">
+              <div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+              <div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+        <nav class="menu-box">
+          <div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+          <div class="menu-outer"></div>
+        </nav>
+      </div>
+    </header>
+    <section class="dash-hero">
+      <div class="auto-container">
+        <p class="greeting" id="dashGreeting">TaxTami</p>
+        <h1 id="dashName">Your dashboard</h1>
+        <p class="sub" id="dashSub">How much you have studied, how well, and where to look next.</p>
+      </div>
+    </section>
+    <section class="dash-section">
+      <div class="auto-container">
+
+        <noscript><p>The dashboard needs JavaScript switched on, because your study record is kept in this browser.</p></noscript>
+
+        <h2 class="dash-h2" style="margin-top:0;">Your study plan</h2>
+        <div class="dash-card dash-plan" id="dashPlan"></div>
+
+        <h2 class="dash-h2">Your study so far</h2>
+        <div class="dash-figures" id="dashFigures" aria-label="Headline figures"></div>
+
+        <div id="dashNextWrap" hidden>
+          <h2 class="dash-h2" id="dashNextTitle">Continue reading</h2>
+          <div class="dash-next" id="dashNext"></div>
+        </div>
+
+        <h2 class="dash-h2">This week</h2>
+        <div class="dash-card dash-week">
+          <p class="dash-target" id="dashTarget" hidden></p>
+          <div class="dash-bars" id="dashBars" role="img"></div>
+          <div class="dash-goal" id="dashGoal" hidden></div>
+          <p id="dashWeekText"></p>
+        </div>
+
+        <h2 class="dash-h2">By subject</h2>
+        <div class="dash-subjects" id="dashSubjects"></div>
+        <p class="dash-note">Standing is worked out from your latest answer to each question. Needs work is under 60% right; Strong is 80% or more with at least half of the subject's questions answered. It describes your answers so far and is not a forecast of any exam result.</p>
+
+        <div id="dashWeakWrap" hidden>
+          <h2 class="dash-h2">Needs attention</h2>
+          <div class="dash-card dash-list" id="dashWeak"></div>
+        </div>
+
+        <div id="dashRecentWrap" hidden>
+          <h2 class="dash-h2">Recent quiz results</h2>
+          <div class="dash-card dash-list" id="dashRecent"></div>
+        </div>
+
+        <div id="dashAccountWrap" hidden>
+          <h2 class="dash-h2">Your account</h2>
+          <div class="dash-card dash-list" id="dashCerts" hidden></div>
+          <p class="dash-account" style="margin-top:14px;">
+            <a href="profile.html" class="dash-btn outline">Account &amp; profile</a>
+          </p>
+        </div>
+
+        <p class="dash-note" style="margin-top:34px;">These figures are kept in this browser only, on this device. They do not follow you to another phone or computer, and clearing your browser data clears them. Study time is counted while a lesson or case page is open in front of you.</p>
+
+      </div>
+    </section>
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+  <div class="search-popup">
+    <button class="close-search style-two"><span class="icofont-brand-nexus"></span></button>
+    <button class="close-search"><span class="icofont-arrow-up"></span></button>
+    <form action="#" method="post">
+      <div class="form-group">
+        <input name="search-field" placeholder="Search Here" required="" type="search" value="" />
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </div>
+    </form>
+  </div>
+  <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+  <script src="js/vendor/modernizr-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="js/jquery.fancybox.js"></script>
+  <script src="js/appear.js"></script>
+  <script src="js/owl.js"></script>
+  <script src="js/wow.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/lang-toggle.js"></script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+  <script src="js/script.js"></script>
+
+<script src="js/dashboard-data.js?v=2"></script>
+<script src="js/study-store.js?v=2"></script>
+<script src="js/study-plan.js?v=1"></script>
+<script>
+  // ── TaxTami learner dashboard ───────────────────────────────────────────
+  // Every figure comes from this browser's study store (js/study-store.js), so the page works
+  // with or without an account. The rules and the wording match the Android app's dashboard.
+  // Signing in adds the learner's name and any certificates; it does not change the figures.
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var S = window.TTStudy, P = window.TTPlan, DATA = window.TT_DASH_DATA;
+    if (!S || !P || !DATA) {
+      $("dashSub").textContent = "The dashboard could not load. Refresh the page to try again.";
+      return;
+    }
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function plural(n, one, many) { return n === 1 ? one : many; }
+    function lessonUrl(slug, quiz) { return encodeURIComponent(slug) + ".html" + (quiz ? "#mcq-widget" : ""); }
+    // A day number is days since 1 January 1970, local time; read it back as UTC to get its weekday.
+    function weekday(day, long) {
+      return new Date(day * 86400000).toLocaleDateString(undefined, { weekday: long ? "long" : "short", timeZone: "UTC" });
+    }
+    function dateText(ms) {
+      return new Date(ms).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+    }
+
+    function figure(value, caption, spoken) {
+      return '<div class="dash-card dash-figure" role="group" aria-label="' + esc(spoken) + '">' +
+             '<p class="value" aria-hidden="true">' + esc(value) + '</p><p class="caption" aria-hidden="true">' + esc(caption) + '</p></div>';
+    }
+    function measure(name, value, part, whole) {
+      var w = whole > 0 ? Math.min(100, Math.max(0, part * 100 / whole)) : 0;
+      return '<div class="dash-measure"><p class="mrow"><span>' + name + '</span><span>' + esc(value) + '</span></p>' +
+             '<div class="dash-track"><i style="width:' + w.toFixed(1) + '%"></i></div></div>';
+    }
+    function standingClass(r) {
+      if (r === S.READINESS.STRONG || r === S.READINESS.ON_TRACK) return " good";
+      if (r === S.READINESS.NEEDS_WORK) return " work";
+      return "";
+    }
+
+    function render() {
+      var store = S.read();
+      var st = S.stats(DATA, store, Date.now());
+      renderPlan(store);
+      var time = S.studyTime(st.totalMinutes);
+
+      // ---- Headline figures
+      $("dashFigures").innerHTML =
+        figure(String(st.streak), plural(st.streak, "day in a row", "days in a row"), "Study streak: " + st.streak + " days in a row") +
+        figure(time, "studied in total", time + " studied in total") +
+        figure(String(st.quizzesFinished), plural(st.quizzesFinished, "quiz completed", "quizzes completed"), st.quizzesFinished + " quizzes completed") +
+        figure(st.lessonsPercent + "%", st.lessonsCompleted + " of " + st.lessonsTotal + " lessons", st.lessonsCompleted + " of " + st.lessonsTotal + " lessons completed") +
+        figure(st.questionsAttempted.toLocaleString(), "of " + st.questionsTotal.toLocaleString() + " questions answered", st.questionsAttempted + " of " + st.questionsTotal + " questions answered") +
+        (st.questionsAttempted === 0
+          ? figure("–", "right so far", "No questions answered yet")
+          : figure(st.percentCorrect + "%", st.questionsCorrect + " right, " + st.questionsWrong + " wrong", st.percentCorrect + " percent right"));
+
+      // ---- Continue reading and suggestions
+      var next = "";
+      if (st.resume) {
+        next += '<a class="dash-card dash-go" href="' + lessonUrl(st.resume.slug) + '"><p class="kind">Continue reading</p>' +
+                '<p class="title">' + esc(st.resume.title) + '</p><p class="reason">' + esc(st.resume.module) + '</p></a>';
+      }
+      st.suggestions.forEach(function (g) {
+        next += '<a class="dash-card dash-go" href="' + lessonUrl(g.page.slug, g.opensQuiz) + '"><p class="kind">' + esc(g.kind) + '</p>' +
+                '<p class="title">' + esc(g.page.title) + '</p><p class="reason">' + esc(g.reason) + '</p></a>';
+      });
+      $("dashNext").innerHTML = next;
+      $("dashNextTitle").textContent = st.resume ? "Continue reading" : "Suggested for you";
+      $("dashNextWrap").hidden = !next;
+
+      // ---- This week: seven bars, today on the right; height is the time studied that day
+      // With a study plan under way there is a target: the time the plan asks for on each study day.
+      // No plan, a finished plan or a plan whose time is up: no target, and nothing is drawn for one.
+      var plan = P.build(DATA, P.readProfile(), store.pages, S.dayOf(Date.now()), S.dayOf);
+      var target = plan && !plan.finished && !plan.timeIsUp && plan.minutesPerStudyDay > 0 ? plan.minutesPerStudyDay : 0;
+      var weekTarget = target * (plan ? plan.daysPerWeek : 0);
+      var most = Math.max(1, target, Math.max.apply(null, st.week.map(function (d) { return d.minutes; })));
+      $("dashBars").innerHTML = st.week.map(function (d) {
+        var h = Math.max(2, Math.round(84 * d.minutes / most));   // an empty day keeps a thin line
+        var bar = '<span class="bar' + (d.minutes > 0 ? "" : " none") + '" style="height:' + h + 'px"></span>';
+        if (target) {
+          bar = '<span class="slot" style="height:84px"><span class="goal" style="height:' +
+                Math.max(3, Math.round(84 * target / most)) + 'px"></span>' + bar + '</span>';
+        }
+        return '<div class="dash-day"><span class="mins">' + (d.minutes > 0 ? d.minutes : "") + '</span>' + bar +
+               '<span class="name">' + esc(weekday(d.day, false)) + '</span></div>';
+      }).join("");
+      $("dashBars").setAttribute("aria-label", (target ? "Target " + target + " minutes on a study day. " : "") + st.week.map(function (d) {
+        return weekday(d.day, true) + ": " + d.minutes + " minutes, " + d.questions + " questions";
+      }).join(". "));
+      $("dashTarget").hidden = !target;
+      $("dashGoal").hidden = !weekTarget;
+      if (target) {
+        $("dashTarget").innerHTML = '<span class="line"></span>Target: ' + esc(S.studyTime(target)) + ' on a study day';
+      }
+      if (weekTarget) {
+        // The bars cover the last 7 days, so the week's target is set against those same days.
+        var reached = st.week.filter(function (d) { return d.minutes >= target; }).length;
+        $("dashGoal").innerHTML =
+          '<div class="track"><div class="fill" style="width:' + Math.min(100, Math.round(100 * st.weekMinutes / weekTarget)) + '%"></div></div>' +
+          '<p>' + esc(S.studyTime(st.weekMinutes) + " in the last 7 days, against " + S.studyTime(weekTarget) + " your plan asks for in a week" +
+            (st.weekMinutes >= weekTarget ? ". Target reached." : ": " + S.studyTime(weekTarget - st.weekMinutes) + " short.") +
+            " You reached the daily target on " + reached + " of those days.") + '</p>';
+      }
+      $("dashWeekText").textContent = (weekTarget ? "" : S.studyTime(st.weekMinutes) + " and ") + st.weekQuestions + " " +
+        plural(st.weekQuestions, "question", "questions") + " in the last 7 days. You studied on " + st.activeDaysLast30 + " of the last 30 days.";
+
+      // ---- By subject
+      $("dashSubjects").innerHTML = st.subjects.map(function (s) {
+        var body = "";
+        if (s.lessonsTotal > 0) body += measure("Lessons", s.lessonsDone + " of " + s.lessonsTotal + " completed", s.lessonsDone, s.lessonsTotal);
+        if (s.questionsTotal > 0) {
+          body += measure("Questions", s.questionsAnswered + " of " + s.questionsTotal + " answered" +
+                          (s.questionsAnswered > 0 ? ", " + s.percentCorrect + "% right" : ""), s.questionsAnswered, s.questionsTotal);
+        }
+        return '<a class="dash-card dash-subject" href="' + esc(s.link) + '">' +
+                 '<span class="spine" style="background:' + esc(s.colour) + '"></span>' +
+                 '<div class="body"><div class="head"><h3>' + esc(s.title) + '</h3>' +
+                 '<span class="dash-standing' + standingClass(s.readiness) + '">' + esc(s.readiness) + '</span></div>' + body + '</div></a>';
+      }).join("");
+
+      // ---- Needs attention
+      $("dashWeakWrap").hidden = !st.weakLessons.length;
+      $("dashWeak").innerHTML = st.weakLessons.map(function (w) {
+        return '<a class="dash-row" href="' + lessonUrl(w.page.slug, true) + '"><div class="main"><p class="title">' + esc(w.page.title) + '</p>' +
+               '<p class="sub">' + esc(w.page.module) + ' · ' + w.correct + ' of ' + w.attempted + ' right</p></div>' +
+               '<span class="pct weak">' + w.percent + '%</span></a>';
+      }).join("");
+
+      // ---- Recent quiz results
+      $("dashRecentWrap").hidden = !st.recent.length;
+      $("dashRecent").innerHTML = st.recent.map(function (a) {
+        return '<div class="dash-row"><div class="main"><p class="title">' + esc(a.title) + '</p>' +
+               '<p class="sub">' + esc(dateText(a.finishedAt)) + '</p></div>' +
+               '<span class="score">' + a.correct + ' / ' + a.total + '</span><span class="pct">' + a.percent + '%</span></div>';
+      }).join("");
+    }
+
+    // ---- Study plan: which week it is, on schedule or how far behind, and this week's lessons
+    function renderPlan(store) {
+      var plan = P.build(DATA, P.readProfile(), store.pages, S.dayOf(Date.now()), S.dayOf);
+      if (!plan) {
+        $("dashPlan").innerHTML =
+          '<p class="intro">Tell TaxTami what you want to learn and by when, and it lays the lessons out week by week.</p>' +
+          '<a class="dash-btn" href="study-plan.html">Get a personal study plan</a>';
+        return;
+      }
+      var h = '<p class="line">' + esc(plan.timeIsUp ? "Planned to finish " + P.dayText(plan.endDay)
+              : "Week " + (plan.currentIndex + 1) + " of " + plan.weeks.length + " \u00B7 finishing " + P.dayText(plan.endDay)) + '</p>' +
+              '<p class="status' + (plan.behindBy > 0 && !plan.finished ? " behind" : "") + '">' + esc(P.status(plan)) + '</p>' +
+              '<div class="dash-track"><i style="width:' + (plan.total ? (plan.done * 100 / plan.total).toFixed(1) : 0) + '%"></i></div>' +
+              '<p class="count">' + plan.done + ' of ' + plan.total + ' lessons done</p>';
+      if (plan.current) {
+        if (!plan.current.lessons.length) {
+          h += '<p class="week">Nothing new is planned this week. Use it to catch up or to practise.</p>';
+        } else {
+          h += '<p class="week">This week: ' + plan.current.lessons.length + ' lessons, about ' + S.studyTime(plan.current.minutes) +
+               ' (' + S.studyTime(plan.minutesPerStudyDay) + ' on each of ' + plan.daysPerWeek + ' days)</p>';
+          h += plan.current.lessons.map(function (l) {
+            var sub = [l.module, "about " + S.studyTime(l.minutes)]; if (l.difficulty) sub.push(l.difficulty);
+            return '<a class="dash-row" href="' + lessonUrl(l.slug) + '"><div class="main"><p class="title">' +
+                   (l.tag ? '<span class="tag">' + esc(l.tag) + '</span>' : '') + esc(l.title) + '</p>' +
+                   '<p class="sub">' + esc(sub.join(" \u00B7 ")) + '</p></div>' + (l.done ? '<span class="done">\u2713 Completed</span>' : '') + '</a>';
+          }).join("");
+        }
+      }
+      h += '<p class="links"><a class="dash-btn outline" href="study-plan.html#planWrap">Whole plan</a>' +
+           '<a class="dash-btn outline" href="study-plan.html">Change</a></p>';
+      $("dashPlan").innerHTML = h;
+    }
+
+    render();
+    // Keep the page current when a lesson in another tab records something.
+    window.addEventListener("storage", function (e) { if (e.key === "tt-study" || e.key === "tt-profile") render(); });
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") render(); });
+
+    // ---- Signed-in extras: a greeting by name, and certificates. Nothing here is required.
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        if (!user) return;
+        var first = (user.display_name || (user.email ? user.email.split("@")[0] : "")).split(" ")[0];
+        if (first) { $("dashGreeting").textContent = "Your dashboard"; $("dashName").textContent = "Hi " + first; }
+        $("dashAccountWrap").hidden = false;
+        return fetch("/progress-summary.php", { credentials: "same-origin" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (summary) {
+            var certs = (summary && summary.certificates) || [];
+            if (!certs.length) return;
+            $("dashCerts").hidden = false;
+            $("dashCerts").innerHTML = certs.map(function (c) {
+              return '<a class="dash-row" href="certificate.html?course=' + encodeURIComponent(c.course_id) + '"><div class="main">' +
+                     '<p class="title">Certificate: ' + esc(c.course_name) + '</p><p class="sub">' + esc(c.cert_code) + '</p></span></a>';
+            }).join("");
+          });
+      })
+      .catch(function () { /* not signed in, or no server (local preview): the figures above still stand */ });
+  })();
+</script>
+
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+</body>
+</html>

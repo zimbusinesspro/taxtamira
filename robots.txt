@@ -1,0 +1,14 @@
+# robots.txt for TaxTami
+# https://www.taxtami.com
+
+User-agent: *
+Allow: /
+Disallow: /uploads/
+Disallow: /sessions/
+Disallow: /*.zip$
+
+# Aggressive AI scrapers (optional — remove block if you want them to crawl)
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://www.taxtami.com/sitemap.xml

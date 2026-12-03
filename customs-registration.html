@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Customs Registration &amp; Licensing | TaxTami - Tax Training Zimbabwe</title>
+<meta content="Customs Registration &amp; Licensing — Zimbabwean customs course lesson written for taxpayers, importers, exporters and clearing agents." name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.taxtami.com/customs-registration.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/legal-ref.css"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<style>.customs-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; }
+ @media (max-width: 991px) {.customs-layout-row { grid-template-columns: 1fr; } }.customs-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.customs-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.customs-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.customs-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.customs-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.customs-sidebar-header a:hover { color: #1a5038; }.customs-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.customs-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.customs-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.customs-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.customs-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.customs-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.customs-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.customs-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.customs-sidebar-item.active.icon { color: #ffffff; }.customs-sidebar-item.lesson-text { flex: 1; }.customs-sidebar::-webkit-scrollbar { width: 6px; }.customs-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- customs-main-css-injected -->
+<style>.customs-main { min-width: 0; }.customs-main.auto-container,.customs-main.container,.customs-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main section { padding-left: 0 !important; padding-right: 0 !important; }.customs-main.row { margin-left: 0 !important; margin-right: 0 !important; }.customs-main.content-side,.customs-main [class*="col-lg-9"],.customs-main [class*="col-lg-12"],.customs-main [class*="col-md-12"],.customs-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main img { max-width: 100%; height: auto; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs pages too) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- customs-spacing-v3.7 -->
+<style>
+ /* Customs spacing parity with ITC (v3.7) */.customs-main-wrapper >.lower-content,
+ body section.lower-content {
+ padding-top: 65px !important;
+ padding-bottom: 60px !important;
+ }.customs-layout-row {
+ margin-top: 18px !important;
+ }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1 — sized to match body, deeper green) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Customs Registration and Licensing — BPN, Importer, Clearing Agent, Warehouse Keeper</h1>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="top-left">
+<ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul>
+</div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="header-upper">
+<div class="auto-container">
+<div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a></div></div>
+<div class="nav-outer pull-left clearfix">
+<nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- /.row -->
+<section class="lower-content" style="padding:65px 0 60px; background:#f8faf9;">
+<div class="auto-container" style="max-width:1280px;">
+<div class="customs-layout-row">
+<div class="customs-main">
+<div class="lesson-page-header">
+<span class="lesson-number">Customs Course · Lesson 1.4</span>
+<span class="lesson-name">Customs Registration and Licensing — BPN, Importer, Clearing Agent, Warehouse Keeper</span>
+<span class="lesson-excerpt">Before goods are classified or valued, the people handling them must be known.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>Customs registration and licensing in Zimbabwe — securing a Business Partner Number (BPN), and the licensing requirements for importers, clearing agents and warehouse keepers.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p><span class="leg-ref" data-act="CUST">Customs and Excise Act</span> <span class="leg-ref" data-act="CUST">[Chapter 23:02]</span> — <span class="leg-ref" data-act="CUST">Part XII</span> (clearing agents), <span class="leg-ref" data-act="CUST">Part XIII</span> (warehousing <span class="tt-key">licence</span>s). <span class="leg-ref" data-act="CUST">Revenue Authority Act</span> <span class="leg-ref" data-act="RAA">[Chapter 23:11]</span> — ZIMRA's enabling Act, BPN provisions.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>1. The BPN — the entry ticket Every taxpayer in Zimbabwe receives a Business Partner Number on registration with ZIMRA. The BPN is the identifier used by TaRMS, ASYCUDA and every customs interaction.</p>
+</div>
+</div>
+</section>
+
+</div><!-- /.inner-box -->
+</div><!-- /.service-detail.lesson-container -->
+</div><!-- /.content-side -->
+</div>
+<nav class="lesson-nav" data-navlabel="Customs Lesson 1.4, Customs Registration and Licensing — Section Navigation" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+<a href="#proposed-2027-budget">2027 Budget (proposed)</a>
+<a href="#a-lesson-context-why-registration-is-the-gateway-to-the-whole-customs-system">A. Lesson context</a>
+<a href="#b-legislative-and-regulatory-framework">B. Legislative and regulatory framework</a>
+<a href="#c-detailed-conceptual-explanation">C. Detailed conceptual explanation</a>
+<a href="#d-procedural-walkthrough-zimra-practice">D. Procedural walkthrough (ZIMRA practice)</a>
+<a href="#e-worked-computations-the-cost-of-getting-registered">E. Worked computations</a>
+<a href="#f-real-world-applicability-across-trader-groups">F. Real-world applicability across trader groups</a>
+<a href="#g-case-law-integration">G. Case law integration</a>
+<a href="#h-common-pitfalls">H. Common pitfalls</a>
+<a href="#i-knowledge-check">I. Practice Questions</a>
+<a href="#j-key-takeaways">J. Key takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">Before goods are classified or valued, the people handling them must be known.</p></div>
+</summary>
+<div class="section-content">
+<p>Before any consignment is classified, valued, or cleared, the <strong>persons</strong> who will deal with it must themselves be recognised by ZIMRA. <strong>Customs registration and licensing</strong> is the gateway lesson of the customs chapter: it establishes <em>who</em> may lawfully import, export, clear <span class="def-ref">goods</span> for gain, keep dutiable goods in <span class="tt-key">bond</span>, manufacture excisable goods, and communicate with ZIMRA's electronic system — and on what conditions, security, and penalties. Everything later in the chapter (classification, valuation, origin, duty computation, warehousing, transit, drawback) presupposes that the trader, the <span class="def-ref">agent</span>, and the premises are properly registered or licensed. Get the gateway wrong and the consignment never lawfully moves.</p>
+<p>The governing statute is the <strong>Customs and Excise Act [Chapter 23:02]</strong> (the principal source for this lesson), read with the <strong>Customs and Excise General Regulations</strong> (which prescribe forms, fees and bond particulars) and ZIMRA's administrative practice on the <strong>Business Partner Number (BPN)</strong>. Five distinct registration/licensing regimes must be kept apart. First, every trader needs a <strong>BPN</strong> — the ZIMRA-wide <span class="def-ref">taxpayer</span> identifier that is the practical "entry ticket" to transact (an administrative requirement; <strong>). Second, a </strong><span class="def-ref">clearing agent</span><strong> — anyone who, <em>for gain</em>, acts for importers/exporters/manufacturers/licensees, or holds himself out as doing so — must hold a </strong>clearing agent's licence<strong> under </strong><span class="leg-ref" data-act="CUST">Section 216A</span><strong>: only a </strong><span class="def-ref">company</span> or partnership<strong> qualifies; the applicant must enter a </strong>bond with surety<strong>; the licence </strong>expires every 31 December<strong>, is </strong>non-transferable<strong>, and acting <span class="tt-key">unlicensed</span> is an </strong>offence<strong> (fine up to level seven or six months' imprisonment). Third, a </strong>bonded-warehouse keeper<strong> is licensed under </strong><span class="leg-ref" data-act="CUST">Section 68</span><strong> (private or public warehouse) and must give a </strong>general bond<strong> under </strong><span class="leg-ref" data-act="CUST">Section 69</span><strong>. Fourth, a manufacturer of excisable or surtax goods must hold a </strong>licence to manufacture<strong> under </strong><span class="leg-ref" data-act="CUST">Section 128</span><strong> (application particulars under </strong><span class="leg-ref" data-act="CUST">Section 129</span><strong>). Fifth, anyone communicating with ZIMRA through the electronic clearance system (</strong>ASYCUDA World<strong>) must be a </strong>registered user<strong> under </strong><span class="leg-ref" data-act="CUST">Section 98E</span><strong>, allocated a </strong>digital signature<strong> under </strong><span class="leg-ref" data-act="CUST">Section 98F</span>**.</p>
+<p>A newer, internationally driven layer sits on top: the <strong><span class="tt-key">Authorised Economic Operator</span> (AEO)</strong> programme under <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> (inserted by <strong>Act 1 of 2014</strong>). An AEO is a party in the international movement of goods — clearing agent, manufacturer, importer/exporter/carrier, terminal operator, warehouse operator, distributor, or airline consolidator — approved by the <span class="def-ref">Commissioner</span> as meeting <strong><span class="def-ref">prescribed</span> supply-chain-security standards</strong>. AEO status is Zimbabwe's enactment of the trade-facilitation philosophy of the <strong>WCO SAFE Framework</strong> and the <strong>Revised Kyoto Convention (RKC)</strong>: a trusted operator earns lighter intervention (more Green-lane treatment) in exchange for demonstrated compliance and security. Only a <strong>company incorporated or registered in Zimbabwe, or a partnership</strong>, may be an AEO; the status lasts <strong>as long as the annual renewal fee is paid</strong>, is <strong>non-transferable</strong>, and may be <strong>suspended or <span class="tt-key">revoked</span></strong> on prescribed grounds.</p>
+<p>Running through all five regimes are common threads the lesson develops: <strong>security (bonds and sureties)</strong> under <strong><span class="leg-ref" data-act="CUST">Sections 69, 136 and 217</span></strong>; the <strong>annual 31-December expiry</strong> of licences; <strong>non-transferability</strong>; the Commissioner's power to <strong>refuse, suspend, cancel or decline to renew</strong> for false information, persistent non-compliance, or relevant convictions; the <strong>liability of agent and principal</strong> under <strong><span class="leg-ref" data-act="CUST">Section 218</span></strong> (the agent is liable for the principal's customs obligations, <em>and</em> the principal remains responsible for the agent's acts); the requirement of <strong>written <span class="def-ref">authority</span></strong> to act for another under <strong><span class="leg-ref" data-act="CUST">Section 219</span></strong>; the duty to <strong>keep proper books and records for six years</strong> under <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong>; and professional accountability through the <strong>reporting of unprofessional conduct</strong> to a controlling body under <strong><span class="leg-ref" data-act="CUST">Section 216C</span></strong>.</p>
+<p>Because registration is the chapter's foundation, this lesson links forward continuously: the <strong>clearing-agent licence</strong> is the <span class="def-ref">person</span> who will lodge the <strong>bills of entry</strong> (Documentation module) and operate the <strong>CPCs in ASYCUDA</strong> (ASYCUDA module); the <strong>warehouse licence</strong> under <span class="leg-ref" data-act="CUST">Section 68</span> is the gateway to the <strong>Bonded Warehouses</strong> and <strong>Deferred Clearances</strong> modules; the <strong>AEO</strong> status feeds the <strong>Risk Management</strong> and <strong>Post-Clearance Audit</strong> modules; and the <strong>manufacturer's licence</strong> under <span class="leg-ref" data-act="CUST">Section 128</span> opens the <strong>Excise</strong> modules. We begin, as always, from first principles.</p>
+</div>
+</details><details class="lesson-details" id="proposed-2027-budget" open="" data-status="proposed-2027-budget">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">2027 Budget: proposed changes (not yet law)</h2><p class="lesson-section-desc">Proposed limits on who may clear a motor vehicle, and registration of emerging clearing agents.</p></div>
+</summary>
+<div class="section-content">
+<blockquote class="tt-proposed-banner" style="border-left:4px solid #c8a13a;background:#fff8e6;padding:12px 16px;margin:0 0 18px;border-radius:6px;">
+<p><strong>Proposed - 2027 Budget.</strong> These are proposals in the 2027 National Budget Statement (presented 19 November 2026) and, where shown, the departmental draft Finance Bill 2026. They are <strong>not law</strong> until the Finance Act is gazetted, and the Act can differ. The rest of this lesson states the law for 2026, which still applies.</p>
+</blockquote>
+<h3>Clearance of motor vehicles (paras 730-732)</h3>
+<p>At present a private importer may make their own declaration or appoint any individual to do it. The Statement says appointing people other than the owner has contributed to congestion at ports of entry and to "rent-seeking behaviour", including undervaluation, tariff misclassification and smuggling (para 731). It proposes that:</p>
+<ul>
+<li>self-declaration of private imports, including motor vehicles, be limited to the <strong>importer</strong>;</li>
+<li>the declaration or importation of a motor vehicle by anyone other than the <strong>owner or an accredited clearing agent</strong> be prohibited; and</li>
+<li><strong>emerging clearing agents</strong> (self-employed individuals) who wish to clear vehicles for importers <strong>register with ZIMRA</strong>.</li>
+</ul>
+<p>No effective date is given.</p>
+<h3>Testing alcoholic strength (para 734)</h3>
+<p>The Statement lists, among its legislative amendments, additional apparatus to test the alcoholic strength of excisable products.</p>
+<blockquote class="tt-why-measure" data-objective="R4-enforcement" data-sector="transport" style="border-left:4px solid #2c724f;background:#e9f1ed;padding:12px 16px;margin:16px 0;border-radius:6px;">
+<p><strong>Why this measure exists.</strong> The stated aim is to reduce congestion and the undervaluation, misclassification and smuggling the Statement associates with unaccountable intermediaries (paras 731-732).</p>
+</blockquote>
+<p>None of this is in the draft Finance Bill seen so far.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-why-registration-is-the-gateway-to-the-whole-customs-system">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context: why registration is the gateway to the whole customs system</h2><p class="lesson-section-desc">Customs control works by making specific persons accountable.</p></div>
+</summary>
+<div class="section-content">
+<h4>First principles — customs is a system of <em>accountable persons</em></h4>
+<p>Customs control works by making <strong>identifiable, accountable persons</strong> answer for <span class="def-ref">goods</span>. The State allows goods to cross its frontier, or to sit untaxed in a warehouse, or to move in bond across the country, only because a known <span class="def-ref">person</span> has <strong>accepted legal responsibility</strong> for them — and, usually, <strong>lodged security</strong> that ZIMRA can call on if duty goes unpaid or conditions are breached. Registration and licensing are how that accountability is created. A <strong>Business Partner Number</strong> ties a trader to a single ZIMRA identity; a <strong>clearing-agent licence</strong> authorises a professional to act <em>for gain</em> on others' consignments and binds that professional by bond; a <strong>warehouse licence</strong> entrusts a private operator with custody of uncleared, duty-suspended goods; a <strong>manufacturer's licence</strong> lets a factory produce excisable goods under ZIMRA supervision; and a <strong>registered-user</strong> account lets a person speak to ZIMRA's computer with a legally recognised <strong>digital signature</strong>. Each is a deliberate act of conferring trust subject to conditions.</p>
+<h4>Why this sits first in the chapter</h4>
+<p>This is the <strong>first substantive module</strong> of the customs course because every later topic assumes it. You cannot lodge a <strong>bill of entry</strong> (Documentation) without a BPN and, ordinarily, a licensed <span class="def-ref">agent</span> operating an ASYCUDA registered-user account. You cannot <strong>warehouse</strong> goods (Bonded Warehouses) without a <span class="leg-ref" data-act="CUST">Section 68</span> licence and a <span class="leg-ref" data-act="CUST">Section 69</span> bond. You cannot claim <strong>AEO facilitation</strong> (Risk Management) without <span class="leg-ref" data-act="CUST">Section 216B</span> registration. You cannot lawfully <strong>manufacture</strong> cigarettes or spirits (Excise) without a <span class="leg-ref" data-act="CUST">Section 128</span> licence. Registration is therefore the spine that the classification → valuation → origin → duty computation chain, and the procedural modules, all hang from.</p>
+<h4>Where ZIMRA enforcement interest is high</h4>
+<p>ZIMRA polices this gateway hard because it is where revenue risk is cheapest to control. The high-interest areas are: <strong>unlicensed clearing</strong> (touts and "runners" clearing for gain without a <span class="leg-ref" data-act="CUST">Section 216A</span> licence — a specific statutory offence); <strong>lapsed or unrenewed licences</strong> (all customs licences die on 31 December, and trading on an expired licence is unlawful); <strong>inadequate or stale bonds</strong> (security that no longer covers the duty at risk); <strong>warehouse keepers</strong> whose premises or records fall below standard; <strong>registered-user</strong> abuse (sharing digital signatures, or unlicensed employees affixing an agent's signature — expressly prohibited by <span class="leg-ref" data-act="CUST">Section 98F(3)</span>); and <strong>AEO</strong> holders who slip below the security standard their status presumes. The lesson treats each.</p>
+<h4>A note on terminology used throughout</h4>
+<p>Define on first use: a <strong>BPN (Business Partner Number)</strong> is ZIMRA's unique <span class="def-ref">taxpayer</span> identifier; an <strong>importer</strong> is the person who brings goods into Zimbabwe and is liable for entry and duty; an <strong>exporter</strong> sends goods out; a <strong><span class="def-ref">clearing agent</span></strong> acts for such persons <em>for gain</em> in performing functions under the Act; a <strong>bonded warehouse</strong> is a ZIMRA-licensed building in which imported goods are stored with <strong>duty suspended</strong> until they are entered for home consumption, export or removal; a <strong>bond/surety</strong> is the financial security (often backed by a bank or insurer) guaranteeing the duty and compliance; an <strong>AEO (Authorised Economic Operator)</strong> is a Commissioner-approved trusted trader meeting supply-chain-security standards; <strong>ASYCUDA World</strong> is the UNCTAD-built electronic customs management system ZIMRA uses to process declarations; and a <strong>registered user</strong> is a person authorised to transact in that system under a <strong>digital signature</strong>. Each is developed below.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and regulatory framework</h2><p class="lesson-section-desc">The governing architecture, statute first.</p></div>
+</summary>
+<div class="section-content">
+<h4>B.1 The architecture of the governing law</h4>
+<p>The principal statute is the <strong>Customs and Excise Act [Chapter 23:02]</strong>. Registration and licensing are not gathered in one Part but distributed where each subject sits: clearing agents and AEOs near the administrative/agency provisions (<strong><span class="leg-ref" data-act="CUST">Sections 216A, 216B, 216C</span></strong>, with the agency and security provisions <strong>217–223</strong>); warehousing licences in the warehousing Part (<strong><span class="leg-ref" data-act="CUST">Sections 68–70</span></strong>); electronic-system registration in the computerised-clearance Part (<strong><span class="leg-ref" data-act="CUST">Sections 98C, 98E, 98F</span></strong>); excise manufacturing licences in the excise Part (<strong><span class="leg-ref" data-act="CUST">Sections 128–129</span></strong>); and vehicle registration on importation in <strong><span class="leg-ref" data-act="CUST">Sections 49A–49C</span></strong>. The <strong>Customs and Excise General Regulations</strong> <span class="def-ref">supply</span> the <strong><span class="def-ref">prescribed</span> forms, fees, bond particulars and conditions</strong> that each section refers to with the words "as may be prescribed". The <strong>Business Partner Number</strong> is an <strong>administrative</strong> ZIMRA requirement layered over the statutory regimes. **</p>
+<h4>B.2 Clearing agents — <span class="leg-ref" data-act="CUST">Section 216A</span></h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 216A</span></strong> is the centrepiece. It defines a <strong>"<span class="def-ref">clearing agent</span>"</strong> as a <span class="def-ref">person</span> who <strong>(a)</strong> <em>for gain</em> acts for an importer, exporter, manufacturer or <span class="def-ref">holder</span> of a licence, <strong>or (b)</strong> holds himself out as carrying on that business, in performing any function under, or complying with any requirement of, the Act. The operative rules:</p>
+<ul>
+<li><strong>216A(2):</strong> the <span class="def-ref">Commissioner</span> <em>may</em> appoint and license a person as a clearing <span class="def-ref">agent</span>, subject to the section, regulations, and such conditions and safeguards as the Commissioner may specify.</li>
+<li><strong>216A(3):</strong> <strong>no person shall perform any act as a clearing agent unless he holds a clearing agent's licence</strong> — the core prohibition.</li>
+<li><strong>216A(4):</strong> <strong>only a <span class="def-ref">company</span> or partnership</strong> may be licensed (a sole <span class="def-ref">individual</span> cannot hold the licence in his own name).</li>
+<li><strong>216A(5):</strong> application is in the <strong>prescribed form</strong> with prescribed information.</li>
+<li><strong>216A(6):</strong> on approval, the applicant must <strong>enter into a bond, with sufficient surety</strong>, for due observance of the Act, and pay the <strong>prescribed licence fee</strong> before the licence issues.</li>
+<li><strong>216A(7):</strong> the licence <strong>expires on 31 December</strong> of the year of issue and may be renewed.</li>
+<li><strong>216A(8):</strong> the licence is <strong>not transferable</strong>.</li>
+<li><strong>216A(9):</strong> the Commissioner may <strong>reject, refuse to renew, cancel or suspend</strong> a licence where the applicant/holder gave <strong>false or misleading information</strong>, <strong>persistently failed to comply</strong> with the Act or any other law, or was <strong>convicted</strong> of an offence under the Act or involving <strong>fraud, bribery or misrepresentation</strong>.</li>
+<li><strong>216A(9) proviso:</strong> Proviso (Finance Act No. 7 of 2025, section 55): a company whose clearing agent's licence is cancelled, and its directors, may not be re-licensed for at least five years unless the reasons for the cancellation have been put right. The bar applies to cancellation, not to suspension or refusal to renew.</li>
+<li><strong>216A(10):</strong> acting as a clearing agent <strong>for gain without a licence</strong>, or holding oneself out as such, is an <strong>offence</strong> — a fine not exceeding <strong>level seven</strong> or imprisonment up to <strong>six months</strong>, or both.</li>
+</ul>
+<p><em>Amendment history to surface:</em> the substantive grounds in 216A(9) were <strong>substituted by Act 18 of 2000</strong>, and the unlicensed-clearing offence in 216A(10) was <strong>inserted by Act 29 of 2004</strong> — the legislature deliberately criminalised "runner"/tout clearing to protect both revenue and importers from unaccountable intermediaries.</p>
+<h4>B.3 Authorised Economic Operators — <span class="leg-ref" data-act="CUST">Section 216B</span></h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> (inserted by <strong>Act 1 of 2014</strong>) introduced <strong>AEO</strong> registration. An <strong>"authorised economic operator"</strong> is a party involved in the international movement of <span class="def-ref">goods</span>, in whatever function, <strong>approved by the Commissioner as complying with the prescribed supply-chain-security standards</strong>, and may be a <strong>clearing agent, manufacturer, importer/exporter/carrier, port or airport terminal operator, operator of warehouses, distributor, or airline consolidator</strong>. Key rules: the Commissioner may register/license an AEO under <strong>prescribed conditions</strong> (216B(2)); <strong>only a company incorporated or registered in Zimbabwe, or a partnership</strong>, qualifies (216B(3)); application is in the <strong>prescribed form</strong> with fee and information (216B(4)); the <strong>grounds for grant</strong> are prescribed (216B(5)); on approval the applicant pays the <strong>prescribed fee</strong> and the Commissioner issues the licence/registration certificate (216B(6)); the status <strong>remains valid for as long as the annual renewal fee is paid</strong>, unless earlier <strong>suspended or revoked</strong> on prescribed grounds (216B(7)–(8)); it is <strong>non-transferable</strong> (216B(9)); and <strong>holding oneself out</strong> as an AEO without being one, or <strong>continuing to operate</strong> after suspension/revocation, are <strong>offences</strong> (216B(10)–(12), level seven / six months). AEO is the statutory hook for Zimbabwe's <strong>trade-facilitation</strong> commitments under the <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong>, the <strong>RKC</strong>, and the <strong>WCO SAFE Framework</strong> — developed in the Risk Management and AEO module.</p>
+<h4>B.4 Reporting of unprofessional conduct — <span class="leg-ref" data-act="CUST">Section 216C</span></h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 216C</span></strong> (inserted by <strong>Act 2 of 2017</strong>) lets the Commissioner <strong>lodge a complaint with a professional "controlling body"</strong> where a person (e.g. an accountant or clearing professional) did or omitted something intended to help a client <strong>evade or unduly postpone</strong> a duty/obligation or obtain a refund not due, <em>and</em> that conduct breaches the body's code. The section builds in <strong>due process</strong>: written notification to the client and the person, a <strong>thirty-day</strong> window to object, and a <strong>confidential</strong> hearing. It is the professional-accountability backstop behind the licensing regime.</p>
+<h4>B.5 Bonded-warehouse licensing — <span class="leg-ref" data-act="CUST">Sections 68–70</span></h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 68</span></strong> empowers the Commissioner, by <strong>notice in the Gazette</strong>, to <strong>appoint and license</strong> buildings/structures as <strong>bonded warehouses</strong> — either <strong>private</strong> (for goods of a single proprietor) or <strong>public</strong> (for goods of one or more importers) — and <strong>duty-free shops</strong> (68(1)). The Commissioner may determine the <strong>kinds of goods</strong> allowed (68(2)); bulk-storage tanks, stores/sheds and fenced enclosures may each be licensed as separate warehouses if they adequately <strong>secure the goods and the duties</strong> (68(3)–(4)); <strong>all such licences expire on 31 December</strong> (68(5)); the Commissioner may <strong>cancel or refuse to renew</strong> for breach of bond or Act (68(6)); and a licence may be <strong>transferred between the licensee's own warehouses</strong> but <strong>never from one person to another</strong> (68(7)). <strong><span class="leg-ref" data-act="CUST">Section 69</span></strong> requires the proprietor/occupier to give a <strong>general bond, with sufficient surety</strong>, for compliance and for the <strong>full duties</strong> on all goods warehoused, including conditions for safe deposit and for releasing goods only on an officer's written order (69(1)–(2)); the Commissioner may alter the security (69(3)). <strong><span class="leg-ref" data-act="CUST">Section 70</span></strong> confirms the substantive benefit: the importer may <strong>warehouse dutiable goods without paying duty on first importation</strong> (subject to anti-dumping/countervailing exceptions and loss-in-transit duty). Warehousing is developed fully in its own module; here the point is the <strong>licence + bond</strong> that make a person a warehouse keeper.</p>
+<h4>B.6 Electronic clearance — registered users (<span class="leg-ref" data-act="CUST">Sections 98C, 98E–98F</span>)</h4>
+<p>Because ZIMRA clears electronically through <strong>ASYCUDA World</strong>, the Act regulates <strong>who may communicate with the system</strong>. <strong><span class="leg-ref" data-act="CUST">Section 98E</span></strong> provides that <strong>no person may communicate with the Commissioner through the computer system (established under <span class="leg-ref" data-act="CUST">Section 98C</span>) unless he is a registered user</strong>. Application is in the <strong>prescribed form</strong> with a completed <strong>user agreement</strong> and fee (98E(2)); the Commissioner approves if satisfied the applicant is a <strong>licensed clearing agent or a regular system user</strong>, will protect the <strong>digital signature</strong>, safeguard information <strong>integrity</strong>, and maintain system <strong>reliability</strong> (98E(3)); and may <strong>suspend or cancel</strong> registration for breach of the user agreement, false statements, irregular use, contraventions, convictions for dishonesty, <span class="def-ref">insolvency</span>/liquidation, or ceasing the business (98E(4)) — after <strong>notice, reasons and an opportunity to respond</strong> (98E(5)). <strong><span class="leg-ref" data-act="CUST">Section 98F</span></strong> governs <strong>digital signatures</strong>: each must be <strong>unique to and under the sole control of</strong> the registered user, <strong>verifiable</strong>, and <strong>invalidated if data integrity is compromised</strong>; crucially, <strong>98F(3)</strong> forbids allocating a digital signature to an <strong>employee of a clearing agent who is not himself a licensed clearing agent</strong>. This is the legal backbone of e-filing accountability.</p>
+<h4>B.7 Excise manufacturing licences — <span class="leg-ref" data-act="CUST">Sections 128–129</span></h4>
+<p>A person who manufactures <strong>excisable or surtax goods</strong> must be licensed. <strong><span class="leg-ref" data-act="CUST">Section 128</span></strong> prohibits manufacturing the goods in the <strong>excise tariff</strong>, potable liquids above <strong>1.7% absolute alcohol</strong> (other than honey/opaque beer as specified), or specified surtax-tariff goods, <strong>except under the conditions of a licence</strong> (128(1)); a distilling licence covers all spirits and wine and a tobacco licence covers all tobacco products, but otherwise a <strong>separate licence per commodity</strong> is required (128(2)); the licence <strong>expires on 31 December</strong> (128(3)); and contravention is an <strong>offence</strong> (level seven / up to one year) with <strong>forfeiture</strong> of the goods, machinery and materials (128(4)). <strong><span class="leg-ref" data-act="CUST">Section 129</span></strong> sets out the <strong>application particulars</strong> — the nature of the goods, the process, and the premises/machinery — and lets the Commissioner require a detailed <strong>list of machinery, rooms and uses</strong> before issuing the licence. These open the Excise modules.</p>
+<h4>B.8 Related agency, security and record provisions — <span class="leg-ref" data-act="CUST">Sections 217–223</span></h4>
+<p>Four general provisions bind the regimes together. <strong><span class="leg-ref" data-act="CUST">Section 217</span></strong> lets the Commissioner require <strong>security</strong> from importers, appointed agents and carriers for due observance of the Act. <strong><span class="leg-ref" data-act="CUST">Section 218</span></strong> fixes <strong>liabilities of agent and principal</strong>: an appointed agent is <strong>liable for the principal's customs obligations including duty</strong> (but may <strong>not</strong> sign the <strong>declaration of value</strong> under <span class="leg-ref" data-act="CUST">Section 42</span> for the importer — proviso), <em>and</em> every principal remains <strong>responsible for the acts of those acting on his behalf</strong> (218(2)–(3)). <strong><span class="leg-ref" data-act="CUST">Section 219</span></strong> allows an officer to demand <strong>written <span class="def-ref">authority</span></strong> before a person transacts business for another. <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> requires every person dealing in goods to <strong>keep proper books and records (in English) for six years</strong> and produce them on demand — the audit foundation for the Post-Clearance Audit module. Vehicle importers additionally register the vehicle on entry under <strong><span class="leg-ref" data-act="CUST">Sections 49A–49C</span></strong>.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation</h2><p class="lesson-section-desc">The identifying number that functions as the entry ticket.</p></div>
+</summary>
+<div class="section-content">
+<h4>C.1 The Business Partner Number — the entry ticket</h4>
+<p>The <strong>BPN (Business Partner Number)</strong> is ZIMRA's single, unique identifier for a <span class="def-ref">taxpayer</span>/trader across all tax heads, including customs. In practice no <span class="def-ref">person</span> can be set up in ASYCUDA World as an importer, exporter or declarant without a BPN, which is why it is the practical <strong>"entry ticket"</strong> to the customs system even though it is an <strong>administrative</strong> creation rather than a numbered section of the Customs and Excise Act. A trader obtains a BPN through ZIMRA registration (today via the self-service platform), providing identity, business and banking particulars; the BPN then attaches to every declaration, payment and account the trader makes. Conceptually the BPN does for customs what a taxpayer identification number does for income tax: it makes the trader a <strong>known, traceable, accountable person</strong> before any <span class="def-ref">goods</span> move. **</p>
+<h4>C.2 Importer and exporter registration</h4>
+<p>An <strong>importer</strong> is the person who brings goods into Zimbabwe and is responsible for <strong>entering</strong> them and <strong>paying</strong> the duty; an <strong>exporter</strong> sends goods out and is responsible for the export entry. Registration as an importer/exporter is, at base, <strong>having a BPN and being recognised in ASYCUDA</strong> so that entries can be lodged in your name. The Act does not license importers the way it licenses agents; instead it makes the importer the <strong>primary accountable person</strong> — liable for the entry (and for duty), required to give <strong>security</strong> where the <span class="def-ref">Commissioner</span> demands it (<span class="leg-ref" data-act="CUST">Section 217</span>), responsible for those who act on his behalf (<span class="leg-ref" data-act="CUST">Section 218(2)</span>), and obliged to keep <strong>records for six years</strong> (<span class="leg-ref" data-act="CUST">Section 223</span>). An importer may transact <strong>personally</strong> (self-clearing) or <strong>appoint a licensed <span class="def-ref">clearing agent</span></strong>; the choice drives the rest of the procedure (D below) but does not relieve the importer of ultimate responsibility.</p>
+<h4>C.3 The clearing-agent licence — gatekeeper of the profession</h4>
+<p>The clearing-agent licence (<span class="leg-ref" data-act="CUST">Section 216A</span>) professionalises the act of <strong>clearing for gain</strong>. Three design features deserve emphasis. <strong>First, the "for gain" trigger</strong>: the licence requirement, and the unlicensed-clearing offence, bite on a person who clears <em>for reward</em> or <em>holds himself out</em> as doing so — an importer clearing his <em>own</em> goods is not a clearing <span class="def-ref">agent</span>, but a "runner" charging a fee to clear another's goods is, and commits an offence if unlicensed (216A(10)). <strong>Second, the entity requirement</strong>: only a <strong><span class="def-ref">company</span> or partnership</strong> may be licensed (216A(4)) — this gives ZIMRA a substantial, suable entity behind the bond rather than a transient <span class="def-ref">individual</span>. <strong>Third, the bond with surety</strong> (216A(6)): the agent must lodge security for due observance of the Act, so that if the agent causes a revenue loss (e.g. an under-declaration), ZIMRA can recover against the bond. The <strong>annual 31-December expiry</strong> (216A(7)), <strong>non-transferability</strong> (216A(8)), and <strong>fitness grounds</strong> for refusal/cancellation (216A(9)) keep the licensee continuously accountable. The licence is what entitles the <span class="def-ref">holder</span> to operate a <strong>registered-user</strong> account and affix a <strong>digital signature</strong> in ASYCUDA (<span class="leg-ref" data-act="CUST">Section 98F</span>) — so the agent licence and the e-filing account are two locks on the same door.</p>
+<h4>C.4 The warehouse-keeper licence — custody of duty-suspended goods</h4>
+<p>A <strong>bonded-warehouse keeper</strong> is trusted with goods on which <strong>duty has not yet been paid</strong> — a significant revenue exposure, since the goods could be removed and consumed without duty. <span class="leg-ref" data-act="CUST">Section 68</span> therefore licenses the <strong>premises</strong> (private or public warehouse, or duty-free shop), only where the structure adequately <strong>secures both the goods and the duties</strong>, and <span class="leg-ref" data-act="CUST">Section 69</span> requires a <strong>general bond</strong> covering the <strong>full duties</strong> on everything warehoused. The keeper's core discipline is that <strong>nothing leaves except on an officer's written order after entry</strong> (<span class="leg-ref" data-act="CUST">Section 69(2)</span>). Distinguish <strong>private</strong> warehouses (a proprietor warehousing his own imports) from <strong>public</strong> warehouses (warehousing the goods of several importers for reward) — the latter is a customs business in its own right. The benefit that makes warehousing worthwhile is in <span class="leg-ref" data-act="CUST">Section 70</span>: <strong>no duty on first importation</strong>, i.e. duty is <strong>deferred</strong> until the goods are entered for home consumption (or avoided entirely if they are re-exported) — the cash-flow logic developed in the Bonded Warehouses and Deferred Clearances modules.</p>
+<h4>C.5 The AEO — trusted-trader facilitation</h4>
+<p><strong>AEO</strong> status (<span class="leg-ref" data-act="CUST">Section 216B</span>) is conceptually different from the other licences: it is <strong>not</strong> a permission to do something otherwise prohibited, but a <strong>recognition of trustworthiness</strong> that earns <strong>facilitation</strong>. An operator that demonstrates <strong>supply-chain-security standards</strong> — secure premises, reliable record-keeping, solvency, compliance history, vetted staff — is approved as an AEO and, in <span class="def-ref">return</span>, receives lighter customs intervention (more <strong>Green-lane</strong> processing, priority treatment, simplified procedures). This is the <strong>risk-management bargain</strong> at the heart of modern customs (WCO SAFE Framework; WTO TFA; RKC): ZIMRA concentrates scarce inspection resources on <strong>unknown or high-risk</strong> operators and <strong>facilitates known, low-risk</strong> ones. Because the benefit is continuing, the obligation is continuing — AEO status lasts only <strong>while the annual fee is paid</strong> and the standards are maintained, and is <strong>suspended or revoked</strong> if the operator slips (216B(7)–(8)). The mechanics of how AEO status changes a consignment's risk lane belong to the Risk Management module; here the point is <strong>who</strong> can be an AEO and <strong>on what conditions</strong>.</p>
+<h4>C.6 The ASYCUDA registered user and digital signature</h4>
+<p>Even a licensed agent cannot lodge a declaration until he is a <strong>registered user</strong> of ASYCUDA World (<span class="leg-ref" data-act="CUST">Section 98E</span>) holding a <strong>digital signature</strong> (<span class="leg-ref" data-act="CUST">Section 98F</span>). The registered-user regime is how the Act gives <strong>legal force to electronic declarations</strong>: the digital signature is <strong>unique to and under the sole control of</strong> the user, is <strong>verifiable</strong>, and <strong>self-invalidates if the data is tampered with</strong>, so a signed declaration is legally attributable to a specific accountable person. The single most important conceptual rule is <strong>98F(3)</strong>: at a clearing-agent firm, <strong>only employees who are themselves licensed clearing agents may be allocated a digital signature</strong> — an agency cannot let unlicensed clerks sign declarations under the firm's identity. Sharing or delegating signatures is both a breach of the user agreement (a cancellation ground under 98E(4)) and a serious integrity failure.</p>
+<h4>C.7 The manufacturer's (excise) licence</h4>
+<p>A factory making <strong>excisable goods</strong> — spirits, wine, beer above the 1.7% threshold, tobacco products, and specified surtax goods — must hold a <strong><span class="leg-ref" data-act="CUST">Section 128</span> licence</strong>, because excise is charged at the point of manufacture and ZIMRA must supervise the licensed premises. A distilling licence is <strong>commodity-wide for spirits/wine</strong> and a tobacco licence <strong>commodity-wide for tobacco</strong>, but otherwise a <strong>separate licence per commodity</strong> is needed (128(2)). The application (<span class="leg-ref" data-act="CUST">Section 129</span>) compels disclosure of the <strong>goods, the process, and the premises/machinery</strong>, and the Commissioner can demand a detailed <strong>machinery-and-rooms list</strong> — the basis for the physical excise controls (plugs, taps, storerooms) covered in the Excise module. Manufacturing without the licence forfeits the goods and the plant (128(4)).</p>
+<h4>C.8 The common threads — security, expiry, non-transferability, fitness</h4>
+<p>Across all five regimes, four shared principles recur and should be memorised as a set:
+- <strong>Security (bonds/sureties):</strong> clearing agents (216A(6)), warehouse keepers (69), excise manufacturers (136 bond), and importers/agents/carriers generally (217) all may be required to lodge security sized to the <strong>revenue at risk</strong>.
+- <strong>Annual expiry on 31 December:</strong> clearing-agent (216A(7)), warehouse (68(5)) and excise-manufacturing (128(3)) licences all die at year-end and must be <strong>renewed</strong> — a perennial compliance trap.
+- <strong>Non-transferability:</strong> clearing-agent (216A(8)), AEO (216B(9)) and (between persons) warehouse (68(7)) authorisations cannot be sold or handed on; trust is personal to the holder.
+- <strong>Fitness and continuing compliance:</strong> false information, persistent non-compliance, relevant convictions, <span class="def-ref">insolvency</span> or ceasing business are grounds to <strong>refuse, suspend, cancel or not renew</strong> across the regimes (216A(9), 216B(8), 98E(4), 68(6)), always subject to <strong>due process</strong> where the section provides it.</p>
+</div>
+</details><details class="lesson-details" id="d-procedural-walkthrough-zimra-practice">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Procedural walkthrough (ZIMRA practice)</h2><p class="lesson-section-desc">How each class of person becomes registered or licensed.</p></div>
+</summary>
+<div class="section-content">
+<p>This walkthrough traces, end to end, how the relevant persons become registered/licensed and then transact. Numbered so the reader can follow each path.</p>
+<h4>D.1 Obtaining a BPN (every trader)</h4>
+<ol>
+<li>The trader registers with ZIMRA (today through the <strong>self-service platform</strong>), supplying identity/incorporation documents, business particulars, tax-type registrations and banking details.</li>
+<li>ZIMRA issues a <strong>BPN</strong>, which becomes the trader's customs identity in ASYCUDA World.</li>
+<li>The trader is now capable of being named as <strong>importer/exporter</strong> on declarations and of being linked to an <span class="def-ref">agent</span>. **</li>
+</ol>
+<h4>D.2 Licensing a clearing agent (<span class="leg-ref" data-act="CUST">Section 216A</span>)</h4>
+<ol>
+<li>Confirm eligibility: the applicant must be a <strong><span class="def-ref">company</span> or partnership</strong> (216A(4)).</li>
+<li>Lodge the <strong><span class="def-ref">prescribed</span> application form</strong> with the prescribed information (216A(5)) — incorporation documents, directors/partners' particulars and fitness declarations.</li>
+<li>On approval, <strong>enter into a bond with sufficient surety</strong> (216A(6)) — typically backed by a bank or <span class="def-ref">insurance</span> guarantee in the <span class="def-ref">prescribed amount</span>.</li>
+<li><strong>Pay the prescribed licence fee</strong>; ZIMRA issues the <strong><span class="def-ref">clearing agent</span>'s licence</strong>.</li>
+<li><strong>Register each licensed clearing agent as an ASYCUDA registered user</strong> (<span class="leg-ref" data-act="CUST">Section 98E</span>) and obtain <strong>digital signatures</strong> — remembering that only licensed clearing-agent employees may hold one (98F(3)).</li>
+<li><strong>Apply to renew on Form No. 64 not later than 31 October</strong> for the following year (regulation 33). The licence itself <strong>expires on 31 December</strong> (section 216A(7)). Operate within the bond and the Act, since false information, persistent non-compliance or relevant convictions can cancel the licence (216A(9)).</li>
+</ol>
+<h4>D.3 Importer appointing a clearing agent (<span class="leg-ref" data-act="CUST">Section 219</span>; <span class="leg-ref" data-act="CUST">Section 218</span>)</h4>
+<ol>
+<li>The importer (with a BPN) <strong>appoints</strong> a licensed clearing agent, giving the agent <strong>written <span class="def-ref">authority</span></strong> to act, which an officer may demand (<span class="leg-ref" data-act="CUST">Section 219</span>).</li>
+<li>The agent lodges entries in ASYCUDA under his <strong>registered-user</strong> identity and <strong>digital signature</strong>, and is <strong>liable for the principal's obligations including duty</strong> (<span class="leg-ref" data-act="CUST">Section 218(1)</span>) — but may <strong>not</strong> sign the importer's <strong>declaration of value</strong> (<span class="leg-ref" data-act="CUST">Section 42</span>, per the 218(1) proviso).</li>
+<li>The importer remains <strong>responsible for the agent's acts</strong> (<span class="leg-ref" data-act="CUST">Sections 218(2)–218(3)</span>); appointment delegates the work, not the ultimate responsibility.</li>
+</ol>
+<h4>D.4 Licensing a bonded warehouse (<span class="leg-ref" data-act="CUST">Sections 68–69</span>)</h4>
+<ol>
+<li>Apply for the premises to be <strong>appointed and licensed</strong> as a <strong>private</strong> or <strong>public</strong> bonded warehouse (or duty-free shop) under <span class="leg-ref" data-act="CUST">Section 68</span> — the structure must adequately <strong>secure the <span class="def-ref">goods</span> and the duties</strong> (68(3)–(4)).</li>
+<li>ZIMRA appoints the warehouse by <strong>notice in the Gazette</strong> and issues the licence (expiring <strong>31 December</strong>, 68(5)).</li>
+<li>The proprietor/occupier gives the <strong>general bond with surety</strong> under <span class="leg-ref" data-act="CUST">Section 69</span> covering the <strong>full duties</strong> on all goods to be warehoused.</li>
+<li>Thereafter goods are warehoused <strong>duty-deferred</strong> (<span class="leg-ref" data-act="CUST">Section 70</span>) and released <strong>only on an officer's written order after entry</strong> (<span class="leg-ref" data-act="CUST">Section 69(2)</span>).</li>
+</ol>
+<h4>D.5 Registering as an ASYCUDA user (<span class="leg-ref" data-act="CUST">Sections 98E–98F</span>)</h4>
+<ol>
+<li>Lodge the <strong>prescribed application</strong> with a completed <strong>user agreement</strong> and fee (98E(2)).</li>
+<li>Satisfy ZIMRA on <strong>identity/eligibility, signature protection, information integrity and system reliability</strong> (98E(3)).</li>
+<li>Receive the allocated <strong>digital signature(s)</strong> (98F(2)); protect them as <strong>unique and under sole control</strong> (98F(1)); never allocate one to an <strong>unlicensed</strong> employee of an agency (98F(3)).</li>
+<li>Maintain compliance — irregular use, false statements, dishonesty convictions, <span class="def-ref">insolvency</span> or ceasing business can <strong>suspend/cancel</strong> the registration after <strong>notice and a hearing</strong> (98E(4)–(5)).</li>
+</ol>
+<h4>D.6 Applying for AEO status (<span class="leg-ref" data-act="CUST">Section 216B</span>)</h4>
+<ol>
+<li>Confirm the applicant is a <strong>Zimbabwe-incorporated/registered company or a partnership</strong> (216B(3)) in one of the eligible categories (clearing agent, manufacturer, importer/exporter/carrier, terminal operator, warehouse operator, distributor, airline consolidator).</li>
+<li>Lodge the <strong>prescribed application</strong> with fee and information (216B(4)); meet the <strong>prescribed supply-chain-security standards</strong> and grant grounds (216B(5)).</li>
+<li>On approval, <strong>pay the fee</strong>; ZIMRA issues the <strong>AEO licence/registration certificate</strong> (216B(6)).</li>
+<li><strong>Pay the annual renewal fee</strong> to keep status alive (216B(7)); maintain the standards, since suspension/revocation grounds are prescribed (216B(8)).</li>
+</ol>
+<h4>D.7 Licensing an excise manufacturer (<span class="leg-ref" data-act="CUST">Sections 128–129</span>)</h4>
+<ol>
+<li>Apply in writing, furnishing the <strong>nature of the goods, the process, and the premises/machinery</strong> (<span class="leg-ref" data-act="CUST">Section 129(1)</span>).</li>
+<li>Submit, if required, the detailed <strong>machinery-and-rooms list</strong> (129(2)).</li>
+<li>Obtain the <strong><span class="leg-ref" data-act="CUST">Section 128</span> licence</strong> (one per commodity, save the spirits/wine and tobacco consolidations); <strong>renew before 31 December</strong> (128(3)).</li>
+<li>Operate under excise supervision; manufacturing without the licence forfeits goods, plant and materials (128(4)).</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="e-worked-computations-the-cost-of-getting-registered">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Worked computations — the cost of getting registered</h2><p class="lesson-section-desc">Not duty, but real quantifiable costs — fees, bonds and renewals.</p></div>
+</summary>
+<div class="section-content">
+<p>Registration is not a duty computation, but it has real, quantifiable costs — <strong>licence fees, bond/surety amounts, and renewal fees</strong> — and the security must be <strong>sized to the revenue at risk</strong>. The exact <span class="def-ref">prescribed</span> figures live in the <strong>General Regulations</strong> and change, so the figures below are illustrative and flagged; the <strong>method</strong> is the teaching point. **</p>
+<h4>E.1 Clearing-agent licence — first-year cost of entry</h4>
+<p>A new clearing agency (a <span class="def-ref">company</span>) budgets its entry cost:</p>
+<pre><code>Step 1 Clearing-agent licence fee (prescribed, per year) = USD L
+Step 2 Bond / surety to be lodged (<span class="def-ref">prescribed amount</span>) = USD B
+Step 3 Bank / <span class="def-ref">insurance</span> guarantee cost to provide the bond
+ = Bond <span class="def-ref">amount</span> x guarantee rate (say 2% p.a.) = 0.02 x B
+Step 4 ASYCUDA registered-user fee (if any) per signatory = USD U
+ ---------------------------------------------------------
+ First-year cash cost ≈ L + (0.02 x B) + U
+ (the bond B itself is security, not an expense, but ties up collateral)
+</code></pre>
+<p>The teaching point: the <strong>bond</strong> is not a fee — it is <strong>collateral</strong> ZIMRA can call on, and its annual <em>carrying cost</em> (the guarantee premium) is the real recurring expense alongside the licence fee. An agency that lets its <strong>guarantee lapse</strong> has, in effect, no valid bond and cannot lawfully operate.</p>
+<h4>E.2 Warehouse keeper — sizing the <span class="leg-ref" data-act="CUST">Section 69</span> general bond</h4>
+<p>A public bonded warehouse expecting to hold, at peak, imported <span class="def-ref">goods</span> with <strong>CIF/customs value USD 400,000</strong> attracting (say) <strong>40% customs duty + 15.5% import VAT</strong> must lodge a general bond covering the <strong>full duties at risk</strong>:</p>
+<pre><code>Goods at risk (peak customs value) = USD 400,000
+Customs duty at risk = 400,000 x 40% = USD 160,000
+Surtax / excise at risk (if any on the goods held) = USD 0 (assume none here)
+Duty Paid Value (DPV) = 400,000 + 160,000 = USD 560,000
+Import VAT at risk = 560,000 x 15.5% = USD 86,800
+ ---------------------------------------------------------
+Total revenue at risk (duty + import VAT) = USD 246,800
+=&gt; General bond should be sized to at least this exposure ≈ USD 246,800
+</code></pre>
+<p>The lesson: the bond is <strong>driven by the duty and import VAT that could be lost if warehoused goods vanished</strong>, not by the value of the goods alone — which is why a keeper that increases its throughput must <strong>increase its bond</strong>.</p>
+<h4>E.3 Self-clear vs appoint an agent — a cost-vs-risk comparison</h4>
+<p>An SME importing one container a month weighs <strong>self-clearing</strong> (it has a BPN and a registered-user account) against <strong>appointing a licensed <span class="def-ref">agent</span></strong>:</p>
+<pre><code>Option A — Self-clear:
+ ASYCUDA registered-user setup + signature (one-off + annual) = USD U
+ Staff time per entry (learning curve, error risk) = qualitative
+ Risk: the importer bears full liability for its own errors (<span class="leg-ref" data-act="CUST">Section 218(2)</span>)
+
+Option B — Appoint a licensed agent:
+ Agent fee per entry (market rate, say) = USD A/entry
+ Annual cost = 12 x A
+ Benefit: agent expertise lowers error/penalty risk; but agent is
+ liable for the principal's obligations (<span class="leg-ref" data-act="CUST">Section 218(1)</span>) WHILE the
+ importer ALSO remains responsible (<span class="leg-ref" data-act="CUST">Sections 218(2)–218(3)</span>)
+</code></pre>
+<p>There is no single "right" answer: a high-volume, in-house-capable importer may self-clear economically; an occasional or complex importer usually appoints an agent to buy expertise and reduce penalty risk. The <strong>liability split in <span class="leg-ref" data-act="CUST">Section 218</span></strong> means appointing an agent <strong>shares</strong> responsibility but never <strong>removes</strong> it from the importer.</p>
+</div>
+</details><details class="lesson-details" id="f-real-world-applicability-across-trader-groups">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Real-world applicability across trader groups</h2><p class="lesson-section-desc">The traveller needs nothing; the agent needs everything.</p></div>
+</summary>
+<div class="section-content">
+<h4>F.1 Individual travellers and small cross-border traders</h4>
+<p>An <strong><span class="def-ref">individual</span> traveller</strong> clearing personal <span class="def-ref">goods</span> at <strong>Beitbridge</strong> does <strong>not</strong> need a clearing-agent licence — he is not acting <em>for gain</em> for another — and clears under the <strong>Travellers' Rebate</strong> (Second Schedule) using <strong>Form 49</strong> (covered in the Travellers module). A <strong>small cross-border trader</strong> bringing commercial quantities, however, needs a <strong>BPN</strong> and must either self-clear as a registered user or use a <strong>licensed <span class="def-ref">agent</span></strong>; the temptation to use an unlicensed "runner" at the border is exactly the conduct <strong><span class="leg-ref" data-act="CUST">Section 216A(10)</span></strong> criminalises, and it leaves the trader with an <strong>unaccountable</strong> intermediary and no bond to fall back on.</p>
+<h4>F.2 SMEs</h4>
+<p>An <strong>SME importer/manufacturer</strong> (e.g. a Harare furniture maker importing fittings and manufacturing locally) needs a <strong>BPN</strong>, an <strong>importer</strong> profile in ASYCUDA, and a decision on <strong>self-clear vs agent</strong> (E.3). If it manufactures <strong>excisable</strong> goods (say, it diversifies into sanitiser above 1.7% alcohol), it additionally needs a <strong><span class="leg-ref" data-act="CUST">Section 128</span> manufacturing licence</strong>. An SME running a <strong>public bonded warehouse</strong> as a side business needs a <strong><span class="leg-ref" data-act="CUST">Section 68</span> licence and <span class="leg-ref" data-act="CUST">Section 69</span> bond</strong>. The SME's recurring compliance calendar is dominated by <strong>31-December renewals</strong> and keeping its <strong>bond/guarantee</strong> live.</p>
+<h4>F.3 Large corporates and multinationals</h4>
+<p>A <strong>mining house</strong> or <strong>supermarket chain</strong> importing at scale typically (i) holds a <strong>BPN</strong>, (ii) runs an <strong>in-house licensed clearing department</strong> <em>or</em> contracts a large licensed agent, (iii) operates <strong>private bonded warehouses</strong> under <span class="leg-ref" data-act="CUST">Sections 68/69</span> for duty deferral on inputs, and (iv) pursues <strong>AEO status</strong> under <span class="leg-ref" data-act="CUST">Section 216B</span> to win <strong>Green-lane facilitation</strong> across <strong>Beitbridge, Forbes and Plumtree</strong>. For such a corporate, AEO accreditation is a strategic asset: faster clearance, lower demurrage, and priority treatment, in exchange for demonstrable supply-chain security and a clean compliance history. A <strong>clearing/logistics multinational</strong> will hold the <strong>clearing-agent licence</strong>, <strong>AEO</strong> status, and multiple <strong>registered-user</strong> accounts — and must police <strong>98F(3)</strong> rigorously so that only licensed staff sign.</p>
+</div>
+</details><details class="lesson-details" id="g-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Case law integration</h2><p class="lesson-section-desc">Sparse — the area runs on statute and administrative practice.</p></div>
+</summary>
+<div class="section-content">
+<p>Reported Zimbabwean <span class="def-ref">authority</span> squarely on customs <em>registration/licensing</em> is sparse — the area is governed principally by the <strong>statute and regulations</strong> rather than litigated case law, and most disputes are administrative (refusals, cancellations, bond calls) resolved through the <span class="def-ref">Commissioner</span> and the appeals route (Customs Appeals module) rather than reported judgments. The disciplined approach, per the grounding rules, is therefore to <strong>reason from the sections themselves</strong> and to treat the following as <strong>principles</strong> rather than to assert a specific holding I cannot confirm:</p>
+<ul>
+<li><strong>Licensing is a discretionary administrative act subject to fairness.</strong> The Commissioner's powers to refuse, suspend, cancel or decline to renew (216A(9), 216B(8), 98E(4)) are discretionary but constrained by the <strong>due-process</strong> built into the sections (e.g. the 98E(5) notice-reasons-hearing sequence and the 216C objection window) and by administrative-law fairness — a <span class="def-ref">holder</span> whose licence is cancelled without the <span class="def-ref">prescribed</span> process has a reviewable grievance (Judicial Review module).</li>
+<li><strong>The <span class="def-ref">agent</span>–principal liability principle (<span class="leg-ref" data-act="CUST">Section 218</span>)</strong> is the recurring litigated theme in customs generally: where a <span class="def-ref">clearing agent</span> under-declares, ZIMRA may pursue <strong>both</strong> the agent (218(1)) and the principal (218(2)–(3)), and disputes turn on the scope of the agent's authority and the written-authority requirement (<span class="leg-ref" data-act="CUST">Section 219</span>).</li>
+<li><strong>Persuasive foreign authority</strong> (South African SCA and others on customs licensing/agency) may illuminate principles such as the fitness-to-be-licensed test and the enforceability of customs bonds, but is <strong>non-binding</strong> in Zimbabwe and must be labelled as such.</li>
+</ul>
+<p>**</p>
+</div>
+</details><details class="lesson-details" id="h-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Common pitfalls</h2><p class="lesson-section-desc">Clearing for gain without a licence, which is an offence in itself.</p></div>
+</summary>
+<div class="section-content">
+<ol>
+<li><strong>Clearing for gain without a licence.</strong> "Runners" and informal agents clearing others' <span class="def-ref">goods</span> for a fee contravene <strong><span class="leg-ref" data-act="CUST">Section 216A(10)</span></strong> (level seven / six months). Importers who use them have no bond and an unaccountable intermediary. <em>Correct practice:</em> use only a <strong>licensed</strong> <span class="def-ref">company</span>/partnership <span class="def-ref">agent</span>.</li>
+<li><strong>Letting a licence lapse on 31 December.</strong> Clearing-agent (216A(7)), warehouse (68(5)) and excise (128(3)) licences <strong>all expire at year-end</strong>. Operating on a lapsed licence is unlawful. <em>Correct practice:</em> diarise <strong>November renewals</strong>.</li>
+<li><strong>Stale or lapsed bonds/guarantees.</strong> A bond whose bank/<span class="def-ref">insurance</span> guarantee has expired, or which no longer covers the <strong>duty at risk</strong> (e.g. a warehouse that grew its throughput), leaves ZIMRA unsecured and the operator in breach (<span class="leg-ref" data-act="CUST">Sections 69, 217</span>). <em>Correct practice:</em> review bond adequacy whenever volumes change.</li>
+<li><strong>Sharing or misallocating digital signatures.</strong> Allocating a signature to an <strong>unlicensed</strong> employee of an agency breaches <strong><span class="leg-ref" data-act="CUST">Section 98F(3)</span></strong>; sharing signatures breaches the user agreement and is a <strong>cancellation</strong> ground (98E(4)). <em>Correct practice:</em> one signature per <strong>licensed</strong> signatory, under sole control.</li>
+<li><strong>Assuming an agent removes the importer's liability.</strong> Under <strong><span class="leg-ref" data-act="CUST">Sections 218(2)–218(3)</span></strong> the importer remains responsible for the agent's acts. <em>Correct practice:</em> supervise the agent and retain the records (<span class="leg-ref" data-act="CUST">Section 223</span>).</li>
+<li><strong>No written <span class="def-ref">authority</span>.</strong> An officer may refuse to transact if the agent cannot produce <strong>written authority</strong> to act for the principal (<span class="leg-ref" data-act="CUST">Section 219</span>). <em>Correct practice:</em> hold a signed authority for every principal.</li>
+<li><strong>Agent signing the declaration of value.</strong> The <strong>proviso to <span class="leg-ref" data-act="CUST">Section 218(1)</span></strong> forbids an agent signing the importer's <strong><span class="leg-ref" data-act="CUST">Section 42</span> declaration of value</strong>; the importer must sign it. <em>Correct practice:</em> route value declarations to the importer.</li>
+<li><strong>Warehousing without licence/bond, or releasing without an officer's order.</strong> Storing duty-suspended goods without a <strong><span class="leg-ref" data-act="CUST">Section 68</span> licence</strong> and <strong><span class="leg-ref" data-act="CUST">Section 69</span> bond</strong>, or removing goods without the <strong>officer's written order</strong> (69(2)), is a serious breach. <em>Correct practice:</em> license the premises, bond the duty, release only on entry + order.</li>
+<li><strong>Manufacturing excisable goods unlicensed.</strong> Producing spirits, tobacco or above-threshold liquor without a <strong><span class="leg-ref" data-act="CUST">Section 128</span> licence</strong> forfeits the goods <em>and</em> the plant (128(4)). <em>Correct practice:</em> license each commodity before production.</li>
+<li><strong>Treating AEO status as permanent.</strong> AEO lasts only while the <strong>annual fee is paid</strong> and standards hold; complacency invites <strong>suspension/revocation</strong> (216B(7)–(8)) and the loss of Green-lane facilitation. <em>Correct practice:</em> maintain the security and compliance standards continuously.</li>
+<li><strong>Stale BPN/registration particulars.</strong> Out-of-date banking, address or director details break payments and notices and can stall clearance. <em>Correct practice:</em> keep ZIMRA registration current.</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="i-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">I. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="customs-registration"></div>
+</div>
+</details><details class="lesson-details" id="j-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">J. Key takeaways</h2><p class="lesson-section-desc">The gateway: no accountable person, no lawful clearance.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Registration is the gateway:</strong> before classification, valuation or clearance, the <strong>persons and premises</strong> must be registered/licensed. Five regimes — <strong>BPN</strong>, <strong>clearing-agent licence (216A)</strong>, <strong>warehouse licence (68) + bond (69)</strong>, <strong>excise-manufacturing licence (128)</strong>, and <strong>ASYCUDA registered user (98E) + digital signature (98F)</strong> — plus the <strong>AEO</strong> trusted-trader layer (<strong>216B</strong>).</li>
+<li><strong>Clearing for gain needs a licence:</strong> only a <strong><span class="def-ref">company</span>/partnership</strong> may be licensed; a <strong>bond with surety</strong> is required; the licence <strong>expires 31 December</strong> and is <strong>non-transferable</strong>; <strong>unlicensed clearing for gain is an offence</strong> (216A(10)).</li>
+<li><strong>AEO is the facilitation bargain:</strong> Zimbabwe-incorporated companies/partnerships meeting <strong>supply-chain-security standards</strong> earn lighter intervention (Green-lane), valid <strong>while the annual fee is paid</strong> — the WCO SAFE / WTO TFA / RKC logic feeding the Risk Management and PCA modules.</li>
+<li><strong>Warehousing trusts a keeper with duty-suspended <span class="def-ref">goods</span>:</strong> <span class="leg-ref" data-act="CUST">Section 68</span> licenses the premises, <span class="leg-ref" data-act="CUST">Section 69</span> bonds the <strong>full duties at risk</strong>, and goods leave <strong>only on an officer's written order after entry</strong> (69(2)); the payoff is <strong>no duty on first importation</strong> (70).</li>
+<li><strong>E-filing has legal force through accountable signatures:</strong> registered-user status (98E) and a <strong>unique, sole-control digital signature</strong> (98F) attribute declarations to a <span class="def-ref">person</span>; <strong>only licensed staff may sign</strong> (98F(3)).</li>
+<li><strong>Security, annual expiry, non-transferability and fitness</strong> are the four threads common to every regime — and the four places compliance most often fails.</li>
+<li><strong>Agency shares but never removes responsibility:</strong> the <span class="def-ref">agent</span> is liable for the principal's obligations (218(1)) <strong>and</strong> the importer remains responsible for the agent (218(2)–(3)); written <span class="def-ref">authority</span> (219) and the importer-only value declaration (<span class="leg-ref" data-act="CUST">Section 42</span> proviso) matter.</li>
+<li><strong>Keep records for six years</strong> (223) — the foundation of post-clearance audit — and keep <strong>bonds, guarantees and renewals live</strong>.</li>
+<li><strong>Big picture:</strong> registration/licensing is where Zimbabwe balances <strong>revenue protection</strong> (accountable persons + security) against <strong><span class="def-ref">trade</span> facilitation</strong> (AEO + electronic clearance) — the same balance the rest of the customs chapter elaborates.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">Each registration and licensing regime at a glance.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — The customs registration/licensing regimes at a glance</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Regime</th>
+<th style="text-align: left;">Governing provision</th>
+<th style="text-align: left;">Who/what</th>
+<th style="text-align: left;">Entity rule</th>
+<th style="text-align: left;">Security</th>
+<th style="text-align: left;">Expiry</th>
+<th style="text-align: left;">Transferable?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Business Partner Number</td>
+<td style="text-align: left;">ZIMRA administrative practice</td>
+<td style="text-align: left;">Any trader (importer/exporter)</td>
+<td style="text-align: left;">Any registered <span class="def-ref">taxpayer</span></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">— (kept current)</td>
+<td style="text-align: left;">n/a</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clearing-agent licence</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 216A</span></td>
+<td style="text-align: left;"><span class="def-ref">Person</span> clearing <strong>for gain</strong></td>
+<td style="text-align: left;"><span class="def-ref">Company</span>/partnership only (216A(4))</td>
+<td style="text-align: left;">Bond + surety (216A(6))</td>
+<td style="text-align: left;">31 December (216A(7))</td>
+<td style="text-align: left;">No (216A(8))</td>
+</tr>
+<tr>
+<td style="text-align: left;">AEO registration</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 216B</span></td>
+<td style="text-align: left;">Trusted operators in 7 categories</td>
+<td style="text-align: left;">Zim-incorporated co./partnership (216B(3))</td>
+<td style="text-align: left;">As <span class="def-ref">prescribed</span></td>
+<td style="text-align: left;">While annual fee paid (216B(7))</td>
+<td style="text-align: left;">No (216B(9))</td>
+</tr>
+<tr>
+<td style="text-align: left;">Bonded-warehouse licence</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 68</span> (+ bond <span class="leg-ref" data-act="CUST">Section 69</span>)</td>
+<td style="text-align: left;">Private/public warehouse, duty-free shop</td>
+<td style="text-align: left;">Approved secure premises</td>
+<td style="text-align: left;">General bond (69)</td>
+<td style="text-align: left;">31 December (68(5))</td>
+<td style="text-align: left;">Between own warehouses only (68(7))</td>
+</tr>
+<tr>
+<td style="text-align: left;">Excise-manufacturing licence</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 128</span> (+ <span class="leg-ref" data-act="CUST">Section 129</span>)</td>
+<td style="text-align: left;">Maker of excisable/surtax <span class="def-ref">goods</span></td>
+<td style="text-align: left;">Licensed premises</td>
+<td style="text-align: left;">Bond (<span class="leg-ref" data-act="CUST">Section 136</span>)</td>
+<td style="text-align: left;">31 December (128(3))</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;">ASYCUDA registered user</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CUST">Section 98E</span> (+ signature <span class="leg-ref" data-act="CUST">Section 98F</span>)</td>
+<td style="text-align: left;">E-filing declarant</td>
+<td style="text-align: left;">Licensed <span class="def-ref">agent</span> / regular user</td>
+<td style="text-align: left;">User agreement</td>
+<td style="text-align: left;">Per agreement</td>
+<td style="text-align: left;">No (signature sole-control)</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Who needs a clearing-agent licence?</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Actor</th>
+<th style="text-align: left;">Acting for gain for another?</th>
+<th style="text-align: left;">Licence needed?</th>
+<th style="text-align: left;"><span class="def-ref">Authority</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Importer clearing his own goods</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">No (BPN + registered-user only)</td>
+<td style="text-align: left;">216A(1)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Employee clearing for own employer</td>
+<td style="text-align: left;">No (not "for gain" as an agent)</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">216A(1)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Freelance "runner" clearing others' goods for a fee</td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">Yes — and unlicensed = offence</td>
+<td style="text-align: left;">216A(10)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Logistics/clearing company clearing clients' goods</td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">Yes (company licence + bond)</td>
+<td style="text-align: left;">216A(2)–(6)</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram — registration pathways and the clearance gateway</h3>
+<pre class="mermaid">
+flowchart TD
+ A[New trader] --&gt; B[Obtain BPN from ZIMRA]
+ B --&gt; C{How will goods be cleared?}
+ C --&gt;|Self-clear| D[Register as ASYCUDA user <span class="leg-ref" data-act="CUST">Section 98E</span> + digital signature <span class="leg-ref" data-act="CUST">Section 98F</span>]
+ C --&gt;|Use an agent| E[Appoint licensed <span class="def-ref">clearing agent</span> <span class="leg-ref" data-act="CUST">Section 216A</span> + written authority <span class="leg-ref" data-act="CUST">Section 219</span>]
+ E --&gt; F[Agent is a company/partnership with bond <span class="leg-ref" data-act="CUST">Section 216A</span>6 and registered users]
+ D --&gt; G[Lodge bill of entry in ASYCUDA]
+ F --&gt; G
+ B --&gt; H{Special operations?}
+ H --&gt;|Warehouse goods| I[Warehouse licence <span class="leg-ref" data-act="CUST">Section 68</span> + general bond <span class="leg-ref" data-act="CUST">Section 69</span>]
+ H --&gt;|Manufacture excisable goods| J[Manufacturing licence <span class="leg-ref" data-act="CUST">Section 128</span> / <span class="leg-ref" data-act="CUST">Section 129</span>]
+ H --&gt;|Seek facilitation| K[AEO registration <span class="leg-ref" data-act="CUST">Section 216B</span> - Green lane]
+ G --&gt; L[Risk lane Green or Yellow or Red] --&gt; M[Assess and pay] --&gt; N[Release + keep records 6 yrs <span class="leg-ref" data-act="CUST">Section 223</span>]
+ K --&gt; L
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The registration and licensing provisions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes &amp; sections (Customs and Excise Act [Chapter 23:02])</strong>
+- <strong><span class="leg-ref" data-act="CUST">Sections 49A–49C</span></strong> — registration of imported, and locally assembled/re-built, vehicles on entry.
+- <strong><span class="leg-ref" data-act="CUST">Section 68</span></strong> — appointment and licensing of bonded warehouses (private/public) and duty-free shops; 31-December expiry; transfer rules. <strong><span class="leg-ref" data-act="CUST">Section 69</span></strong> — general bond of the warehouse proprietor/occupier. <strong><span class="leg-ref" data-act="CUST">Section 70</span></strong> — warehousing without payment of duty on first importation.
+- <strong><span class="leg-ref" data-act="CUST">Sections 98C, 98E, 98F</span></strong> — the computerised clearance system; registration of registered users; digital signatures (incl. 98F(3) licensed-signatory rule).
+- <strong><span class="leg-ref" data-act="CUST">Sections 128–129</span></strong> — licence to manufacture excisable/surtax <span class="def-ref">goods</span>; application particulars. <strong><span class="leg-ref" data-act="CUST">Section 136</span></strong> — licensee to enter into bond.
+- <strong><span class="leg-ref" data-act="CUST">Section 216A</span></strong> — licensing of clearing agents (definition; <span class="def-ref">company</span>/partnership only; bond; 31-Dec expiry; non-transferable; refusal/cancellation grounds; unlicensed-clearing offence). [Substituted by Act 18 of 2000; offence inserted by Act 29 of 2004.]
+- <strong><span class="leg-ref" data-act="CUST">Section 216B</span></strong> — registration of authorised economic operators (categories; Zim-incorporated entity; <span class="def-ref">prescribed</span> standards; annual-fee validity; non-transferable; offences). [Inserted by Act 1 of 2014.]
+- <strong><span class="leg-ref" data-act="CUST">Section 216C</span></strong> — reporting of unprofessional conduct to a controlling body. [Inserted by Act 2 of 2017.]
+- <strong><span class="leg-ref" data-act="CUST">Section 217</span></strong> — security for due observance of the Act. <strong><span class="leg-ref" data-act="CUST">Section 218</span></strong> — liabilities of <span class="def-ref">agent</span> and principal (incl. proviso barring agent from signing the <span class="leg-ref" data-act="CUST">Section 42</span> value declaration). <strong><span class="leg-ref" data-act="CUST">Section 219</span></strong> — written <span class="def-ref">authority</span> to transact for another. <strong><span class="leg-ref" data-act="CUST">Section 220</span></strong> — expense and risk of handling goods. <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> — duty to keep proper books and records for six years.
+- <strong><span class="leg-ref" data-act="CUST">Section 42</span></strong> — declaration of value (referenced by the <span class="leg-ref" data-act="CUST">Section 218(1)</span> proviso).</p>
+<p><strong>Regulations &amp; Statutory Instruments</strong>
+- <strong>Customs and Excise General Regulations</strong> — prescribed application forms, licence fees, bond particulars and conditions for the regimes above. **</p>
+<p><strong>International instruments</strong>
+- <strong>WCO SAFE Framework of Standards</strong>; <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong>; <strong>Revised Kyoto Convention (RKC)</strong> — the trade-facilitation basis of the AEO programme (<span class="leg-ref" data-act="CUST">Section 216B</span>). [Principles; confirm article/annex when cited in depth in the Risk Management and TFA/RKC modules.]</p>
+<p><strong>Case law</strong>
+- Area governed principally by statute/regulation; registration/licensing disputes are largely administrative (refusal, cancellation, bond calls) and route through the <span class="def-ref">Commissioner</span> and the Customs Appeals process. Persuasive South African SCA authority on customs licensing/agency may illuminate principles but is <strong>non-binding</strong>. **</p>
+<p><strong>ZIMRA guidance</strong>
+- Business Partner Number (BPN) registration via the ZIMRA self-service platform; ASYCUDA World user registration and digital-signature procedures; clearing-agent, AEO and warehouse licensing public notices and forms. **</p>
+</div>
+</details></div>
+<p style="margin-top:30px;color:#6b7670;font-size:13px;font-style:italic;">Educational content only — not legal or tax advice. For your specific facts, consult a registered Zimbabwean tax practitioner. See our <a href="ai-use-policy.html" style="color:#2c724f;">AI Use Policy</a> for how we maintain accuracy.</p>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item active" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div></section>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body>
+</html>

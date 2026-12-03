@@ -3,43 +3,242 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8"/>
-<title>TaxTami - Tax Training Zimbabwe</title>
-<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description">
+<title>CGT Suspensive Sales | TaxTami - Tax Training Zimbabwe</title>
+<meta content="TaxTami - Zimbabwe Tax Training &amp; Compliance" name="description"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://gmpg.org/xfn/11" rel="profile"/>
-<link href="replace_with_your_PAGE_URL" rel="canonical">
+<link href="https://www.taxtami.com/cgtsuspensivesales.html" rel="canonical"/>
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet"/>
 <link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
 <link href="css/responsive.css" rel="stylesheet"/>
-<link href="css/globe-hero.css" rel="stylesheet"/>
-<!-- Open Graph (OG) meta tags are snippets of code that control how URLs are displayed when shared on social media  -->
-<meta content="en_US" property="og:locale">
+<link href="css/lessons.css?v=2" rel="stylesheet"/>
+<!-- Open Graph (OG) meta tags are snippets of code that control how URLs are displayed when shared on social media -->
+<meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="TaxTami" property="og:title"/>
-<meta content="PAGE_URL" property="og:url"/>
+<meta content="https://www.taxtami.com/cgtsuspensivesales.html" property="og:url"/>
 <meta content="TaxTami" property="og:site_name"/>
 <!-- For the og:image content, replace the # with a link of an image -->
-<meta content="#" property="og:image"/>
+<meta content="https://www.taxtami.com/images/logotami.png" property="og:image">
 <meta content="Zimbabwe-focused tax education, consulting and digital tools for taxpayers, SMEs and professionals." property="og:description"/>
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet">
 <!-- Add site Favicon -->
 <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
 <link href="images/favicon.png" rel="icon" type="image/x-icon"/>
-<meta content="images/favicon.png" name="msapplication-TileImage"/>
-<!-- Structured Data  -->
+<meta content="images/favicon.png" name="msapplication-TileImage">
+<!-- Structured Data -->
 <script type="application/ld+json">
 {
-  "@context": "http://schema.org",
-  "@type": "WebSite",
-  "name": "TaxTami - Tax Training Zimbabwe",
-  "url": "www.taxtami.com"
+ "@context": "http://schema.org",
+ "@type": "WebSite",
+ "name": "TaxTami - Tax Training Zimbabwe",
+ "url": "www.taxtami.com"
 }
 </script>
-</meta></link></meta></head>
+</meta></link>
+</meta>
+
+<link href="css/lang-toggle.css" rel="stylesheet"/>
+<link href="css/legal-ref.css?v=43" rel="stylesheet"/>
+<link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<style id="collapsible-pills-styles">
+		/* ── Collapsible sections ─────────────────────────────────────────── */.section-heading-toggle {
+			cursor: pointer;
+			user-select: none;
+			display: flex;
+			align-items: baseline;
+			justify-content: space-between;
+			gap: 10px;
+			padding-right: 4px;
+		}.section-heading-toggle:hover {
+			color: #2c724f;
+		}.section-toggle-icon {
+			flex-shrink: 0;
+			width: 22px;
+			height: 22px;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			border-radius: 50%;
+			background: #e9f5ee;
+			border: 1.5px solid #b8d9c8;
+			color: #2c724f;
+			font-size: 0.65rem;
+			transition: transform 0.3s ease, background 0.2s;
+			margin-top: 2px;
+			font-style: normal;
+		}.section-heading-toggle.collapsed-state.section-toggle-icon {
+			transform: rotate(-90deg);
+			background: #f4faf7;
+		}.section-body {
+			overflow: hidden;
+			transition: max-height 0.42s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+			max-height: 99999px;
+			opacity: 1;
+		}.section-body.is-collapsed {
+			max-height: 0 !important;
+			opacity: 0;
+		}.lesson-section>h1.section-heading-toggle {
+			cursor: default;
+		}.lesson-section>h1.section-toggle-icon {
+			display: none;
+		}
+	</style>
+<link href="css/themify-icons.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<!-- TaxTami auth gate + lesson tracker -->
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<!-- TaxTami account nav state -->
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- tt-lead-para-css -->
+<style>
+  /* === Lead paragraph (v4.2.1) === */
+  p.tt-lead-para {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #1a3a2a;
+    margin: 0 0 18px;
+    padding: 12px 16px;
+    background: #e8f3ec;
+    border-left: 3px solid #2c724f;
+    border-radius: 0 6px 6px 0;
+  }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul { margin: 0; padding-left: 18px; }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
 <body>
 <div class="page-wrapper">
 <!-- Main Header-->
@@ -52,15 +251,20 @@
 <div class="top-left">
 <!-- Info List -->
 <ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in to your TaxTami account" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
 <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span>
 										info@taxtami.com</a></li>
 <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 772 226
 										466</a></li>
-<li class="language-switcher-li" style="margin-left: 15px;">
-<select class="custom-select-box" id="language-switcher" style="padding: 2px 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 13px;">
-<option value="en">English</option>
-<option value="sn">Shona</option>
-</select>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
 </li>
 </ul>
 </div>
@@ -69,11 +273,10 @@
 <!-- Social Box -->
 <ul class="social-box">
 <li class="share">Our Social</li>
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-<li><a class="icofont-rss" href="https://rss.com/"></a></li>
-<li><a class="icofont-play-alt-1" href="https://www.youtube.com/"></a></li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
 </ul>
 </div>
 </div>
@@ -99,24 +302,70 @@
 </div>
 <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
 <ul class="navigation clearfix">
-<li class="dropdown"><a data-i18n="nav-domestic" href="#">Domestic Tax Courses</a>
-<ul>
-<li><a data-i18n="nav-income" href="itcmenu.html">Income Tax Courses</a></li>
-<li><a data-i18n="nav-vat" href="vatmenu.html">Value Added Tax Courses (VAT)</a></li>
-<li><a data-i18n="nav-cgt" href="cgtmenu.html">Capital Gains Tax (CGT)</a></li>
-<li><a data-i18n="nav-debt" href="debtmenu.html">ZIMRA Debt Management Courses</a></li>
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown current"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
 </ul>
 </li>
-<li class="dropdown"><a data-i18n="nav-news" href="#">Rev-News</a>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
 <ul class="from-right">
-<li><a data-i18n="nav-tax-news" href="taxnews.html">Public Notice Updates</a></li>
-<li><a data-i18n="nav-insights" href="taxinsights.html">Tax Deep Dive</a></li>
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
 </ul>
 </li>
-<li><a data-i18n="nav-about" href="about.html">About Us</a></li>
-<li><a data-i18n="nav-contact" href="contact.html">Contact</a></li>
-</ul>
-</div>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
 </nav>
 </div>
 <!-- Outer Box -->
@@ -130,12 +379,13 @@
 </div>
 </div>
 <!--End Header Upper-->
-<!-- Mobile Menu  -->
+<!-- Mobile Menu -->
 <div class="mobile-menu">
 <div class="menu-backdrop"></div>
 <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
 <nav class="menu-box">
-<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a></div>
+<div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title=""/></a>
+</div>
 <div class="menu-outer">
 <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
 </div>
@@ -147,410 +397,911 @@
 <div class="sidebar-page-container">
 <div class="auto-container">
 <!-- Service Title Box -->
-<div class="service-title-box">
-<h2>Introduction to Capital Gains Tax</h2>
+<div class="lesson-page-header">
+<span class="lesson-number"><span class="key-term">Capital Gains Tax</span> · Lesson 19</span>
+<span class="lesson-name">CGT Suspensive Sales</span>
+<span class="lesson-excerpt">Most problems assume a clean instantaneous sale. These are the ones that are not.</span>
 </div>
 <div class="row clearfix">
 <!-- Content Side -->
 <div class="content-side col-lg-9 col-md-12 col-sm-12">
-<div class="service-detail">
+<div class="service-detail lesson-container">
 <div class="inner-box">
-<div class="globe-hero" id="globe-cgtsuspensivesales">
-<div class="globe-hero-content">
-<span class="hero-label">TaxTami Lesson</span>
-<h1 class="hero-title">Introduction to Capital Gains Tax</h1>
-<p class="hero-subtitle">TaxTami - Zimbabwe Tax Training</p>
+<!-- New Feature Steps Section -->
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>What Is a Suspensive Sale?</h3>
+<p>A suspensive sale (credit or <span class="tt-key">instalment</span> sale) passes ownership before the price is fully paid. For CGT purposes the disposal is recognised at the date of the agreement, not the date of final payment.</p>
 </div>
-<div class="globe-hero-canvas-wrap">
-<canvas></canvas>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Election to Spread the Gain</h3>
+<p><span class="leg-ref" data-act="CGT">Section 17</span> of the CGT Act lets the seller elect to spread the gain over the instalment years. The election is made in writing to the Commissioner and binds the seller for the life of the contract.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Practical Implications and Risk</h3>
+<p>The election helps cash flow but exposes the seller to default risk — defaults may require revisiting prior assessments. ZIMRA expects clear documentation linking each instalment to the corresponding portion of the gain.</p>
 </div>
 </div>
+</section>
 <div class="lower-content">
-<!-- A. Lesson Context -->
-<section class="lesson-section" id="context">
-<h3><span class="section-letter">A</span> Lesson Context</h3>
-<p><strong>What are "Suspensive Sales"?</strong> In Zimbabwe’s CGT law, a
-											<span class="key-term">suspensive sale</span> usually refers to an agreement where the price is paid in
-											instalments and the ownership of the asset only passes to the buyer once the
-											final payment is made (a classic "Hire Purchase" or "credit sale"
-											arrangement).</p>
-<p><strong>The "Cash Flow" Problem:</strong> Normally, CGT is triggered the
-											moment you sign a sales agreement. However, if you sell a building for
-											$100,000 but only receive $10,000 this year, you might not have the cash to
-											pay the full CGT immediately. The law provides a special "allowance" to help
-											taxpayers match their tax payments to their actual cash receipts.</p>
-</section>
-<!-- B. Legislative Framework -->
-<section class="lesson-section" id="legislation">
-<h3><span class="section-letter">B</span> Legislative Framework</h3>
-<div class="framework-box">
-<p><strong>Primary Statute:</strong> The rules for suspensive sales are
-												found in <strong><span class="leg-ref">Sections 16 and 17</span> of the <span class="leg-ref">Capital Gains Tax Act
-													[Chapter 23:01]</span></strong>.</p>
-<ul class="list-style-one">
-<li><strong><span class="leg-ref">Section 16</span>:</strong> Deals with sales where ownership passes
-													upon the fulfillment of a suspensive condition (Hire Purchase).</li>
-<li><strong><span class="leg-ref">Section 17</span>:</strong> Specifically provides the formula for
-													the <strong>"Allowance for Uncollected Portions"</strong> of the
-													selling price.</li>
-</ul>
+<nav class="lesson-nav" data-navlabel="Capital Gains Tax Lesson 17, Suspensive Sales — Section Navigation" style="flex-wrap:wrap;gap:10px;">
+<a href="#a-lesson-context-the-timing-problem-of-deferred-payment-disposals">A. Lesson context</a>
+<a href="#b-legislative-framework-sections-18-and-19-with-their-s-8-and-s-11-anchors">B. Legislative framework</a>
+<a href="#c-detailed-conceptual-explanation-how-the-spread-actually-works">C. Detailed conceptual explanation</a>
+<a href="#d-real-world-applicability-individuals-smes-and-large-corporates">D. Real-world applicability</a>
+<a href="#e-case-law-integration">E. Case law integration</a>
+<a href="#f-common-pitfalls">F. Common pitfalls</a>
+<a href="#g-knowledge-check">G. Practice Questions</a>
+<a href="#h-key-takeaways">H. Key takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">Most problems assume a clean instantaneous sale. These are the ones that are not.</p></div>
+</summary>
+<div class="section-content">
+<p>Most capital gains tax problems assume a clean, instantaneous <span class="def-ref">sale</span>: <span class="def-ref">money</span> changes hands, ownership passes, and the whole gain crystallises in one moment. Real Zimbabwean property and business deals rarely behave so tidily. A farm is sold "on terms" with the price paid over five years and <strong>ownership withheld until the last instalment clears</strong>. A <span class="def-ref">motor dealer</span> sells a fleet on <strong><span class="def-ref">credit</span>, passing ownership on delivery but collecting the price in monthly instalments</strong>. These deferred-payment structures create a timing problem at the heart of CGT: <em>when, and on how much, is the tax charged when the seller has not yet been paid?</em> This lesson resolves that problem clause by clause.</p>
+<p>The governing provisions are <strong><span class="leg-ref" data-act="CGT">Sections 18 and 19</span> of the Capital Gains Tax Act [Chapter 23:01]</strong>, read with the deeming rules in <strong><span class="leg-ref" data-act="CGT">Section 8</span></strong> and the deductions in <strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong>. The two sections deal with two factually distinct deferred-payment structures. <strong><span class="leg-ref" data-act="CGT">Section 18</span> — "Provisions for sales of immovable property under suspensive conditions"</strong> governs the <em>suspensive sale</em>: an agreement whose effect is that <strong>ownership passes only upon or after the seller receives the whole or a certain portion</strong> of the price. <strong><span class="leg-ref" data-act="CGT">Section 19</span> — "Provisions relating to <span class="tt-key">credit sale</span>s where ownership passes"</strong> governs the <em>credit sale</em>: an agreement whose effect is that <strong>ownership passes on delivery</strong> but the price is <strong>paid in instalments</strong>. The line between them is <em>when ownership passes</em> — after payment (<span class="leg-ref" data-act="CGT">Section 18</span>) or on delivery (<span class="leg-ref" data-act="CGT">Section 19</span>).</p>
+<p>Both sections <span class="def-ref">share</span> one striking baseline rule: <strong>the whole <span class="def-ref">amount</span> payable is deemed to have <span class="def-ref">accrued</span> to the seller on the date the agreement was entered into</strong> (<span class="leg-ref" data-act="CGT">Section 18(1)</span>; <span class="leg-ref" data-act="CGT">Section 19(1)</span>). The legislature deliberately refuses to wait for the instalments. This protects the revenue (the seller cannot indefinitely defer the gain by structuring a 30-year payment plan) and fixes the <span class="def-ref">year of assessment</span> in which the disposal falls. But charging the full gain immediately, when the seller holds only a fraction of the cash, would be punitive. So each section then grants a <strong><span class="tt-key">spreading</span> allowance</strong> for the portion of the deemed accrual that is <strong>not yet receivable at the end of the year of <span class="def-ref">assessment</span></strong>, with that allowance <strong>added back as a capital amount in the following year</strong> — a rolling mechanism that effectively <em>spreads the gain over the collection period</em>.</p>
+<p>For <strong>suspensive sales (<span class="leg-ref" data-act="CGT">Section 18</span>)</strong>, the allowance is <strong>computed by a statutory formula</strong> whose variables the Act defines precisely: <strong>A</strong> = the portion of the deemed accrual <em>not receivable</em> at year-end; <strong>B</strong> = the capital amount deemed to have accrued; <strong>C</strong> = the aggregate of the deductions allowable under <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a), 11(2)(b), 11(2)(c) and 11(2)(d)</span></strong> (acquisition cost, improvements, the inflation allowance, and selling costs); and <strong>D</strong> = the amount deemed to have accrued. For <strong>credit sales (<span class="leg-ref" data-act="CGT">Section 19</span>)</strong>, the allowance is <strong>discretionary</strong> — "such further allowance as seems to [the <span class="def-ref">Commissioner</span>] reasonable" for amounts not receivable at year-end, taking the <strong><span class="leg-ref" data-act="CGT">Section 11(2)(e)</span> bad-debt</strong> deduction into account. In both cases the allowance is a <em>deferral</em>, not a forgiveness: it is reversed the next year (<strong><span class="leg-ref" data-act="CGT">Section 18(1)</span> proviso (ii)</strong>; <strong><span class="leg-ref" data-act="CGT">Section 19(1)</span> proviso (ii)</strong>).</p>
+<p>Three anti-abuse and integrity rules complete the picture. <strong>First</strong>, where a suspensive-sale agreement is <strong>cancelled</strong> (the buyer defaults and the deal collapses), <strong><span class="leg-ref" data-act="CGT">Section 18(2)</span></strong> brings to account the difference between what the seller actually received and what was already taxed — squaring the books for the failed deal. <strong>Second</strong>, where the <span class="leg-ref" data-act="CGT">Section 18</span> or <span class="leg-ref" data-act="CGT">Section 19</span> allowance applies, the small-gain <strong>de minimis deduction in <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span></strong> is <strong>disallowed</strong> (<span class="leg-ref" data-act="CGT">Section 18(3)</span>; <span class="leg-ref" data-act="CGT">Section 19(2)</span>) — you cannot spread a gain <em>and</em> wipe it out with the small-gain allowance. <strong>Third</strong>, a <strong>transfer of the seller's rights under a <span class="def-ref">deed of sale</span></strong> is itself a deemed disposal (<strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong>) and is pulled into <span class="leg-ref" data-act="CGT">Section 18</span> by <strong><span class="leg-ref" data-act="CGT">Section 18(4)</span></strong>, so the seller of a "paper" right cannot escape the section.</p>
+<p>The rate the spread gain ultimately attracts is the ordinary <strong>Finance Act [Chapter 23:04] <span class="leg-ref" data-act="FA">Section 38</span></strong> rate — <strong>5% of the gross capital amount</strong> if the asset was acquired <strong>before 22 February 2019</strong>, or <strong>20% of the capital gain</strong> if acquired <strong>on or after</strong> that date. Critically, <strong>payment timing</strong> for suspensive and credit sales is governed by <strong><span class="leg-ref" data-act="CGT">Section 26(1)(a)</span></strong> of the CGT Act: the tax is due <strong>no later than 30 days from the date the <span class="def-ref">specified asset</span> accrues</strong> under <span class="leg-ref" data-act="CGT">Section 18(1)</span> or <span class="leg-ref" data-act="CGT">Section 19(1)</span> — i.e. tied to the deemed-accrual mechanism, not to the receipt of each instalment.</p>
+<p>A practitioner who confuses <span class="leg-ref" data-act="CGT">Section 18</span> with <span class="leg-ref" data-act="CGT">Section 19</span>, who forgets that the <em>whole</em> price is <span class="tt-key">deemed to accrue</span> up front, who fails to add the prior-year allowance back, or who tries to combine the spreading allowance with the small-gain wipe-out, will mis-state the gain — usually under-declaring it and inviting an additional assessment under the borrowed Income Tax Act <span class="leg-ref" data-act="ITA">Section 46</span>. This lesson builds directly on the Introduction to Capital Gains (the deemed-sale rules of <span class="leg-ref" data-act="CGT">Section 8(2)</span>), the lessons on Allowable Deductions (<span class="leg-ref" data-act="CGT">Section 11(2)</span>) and the Calculation of the Capital Gain, and the lesson on Returns and Assessments (the 30-day <span class="def-ref">return</span>). One important caveat is flagged throughout: the <strong>precise algebraic expression</strong> of the <span class="leg-ref" data-act="CGT">Section 18</span> formula is an embedded equation in the source Act that did not render cleanly in the consolidated text — the four variables are confirmed verbatim, but the exact arithmetic relationship between them is flagged for verification before it is relied on in a live computation.</p>
+<hr/>
 </div>
-</section>
-<!-- C. How Suspensive Sales Work -->
-<section class="lesson-section" id="explanation">
-<h3><span class="section-letter">C</span> Detailed Conceptual Explanation</h3>
-<h4>1. The "Date of Sale" Rule</h4>
-<p>Under <span class="leg-ref">Section 16</span>, even if ownership hasn't passed, the asset is treated as
-											sold for tax purposes on the <strong>date the agreement was entered
-												into</strong>. You must calculate your full <span class="key-term">capital gain</span> based on the
-											*total* agreed price, not just the deposit.</p>
-<h4>2. The Deferment Allowance (Section 17)</h4>
-<p>Since paying tax on 100% of the gain when you've only received 10% of the
-											cash is unfair, the law allows you to claim a deduction. This deduction is
-											calculated based on the proportion of the selling price that is not yet due
-											or paid at the end of the <span class="key-term">tax year</span>.</p>
-<p><strong>The Basic Logic:</strong> If 50% of the price is still unpaid at
-											year-end, you essentially get to delay (defer) 50% of the tax until the
-											following years when the cash actually arrives.</p>
-<h4>3. Recoupment on Payment</h4>
-<p>Whatever allowance you claim this year must be added back to your taxable
-											gain in the following year. You then claim a new allowance based on the new
-											"unpaid" balance at the end of that second year. This cycle continues until
-											the full price is paid.</p>
-<h4>4. Re-possession of Assets</h4>
-<p>If a buyer defaults and you re-possess the house or shares, the law has rules
-											to "wind back" the transaction. You are essentially taxed only on the gain
-											you realized from the payments you actually kept, minus the <span class="key-term">wear and tear</span> or
-											loss in value of the asset.</p>
-</section>
-<!-- D. Real-World Applicability -->
-<section class="lesson-section" id="applicability">
-<h3><span class="section-letter">D</span> Real-World Applicability</h3>
-<div class="applicability-grid">
-<div class="applicability-card">
-<span class="icon ti-timer" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Property Developers</h4>
-<p>A developer sells a stand for $20,000, payable over 24 months. By
-													using the <span class="leg-ref">Section 17</span> allowance, they avoid a liquidity crisis by
-													only paying tax as the monthly instalments come in.</p>
-</div>
-<div class="applicability-card">
-<span class="icon ti-wallet" style="font-size: 2rem; color: var(--primary-color);"></span>
-<h4>Business Sales</h4>
-<p>An entrepreneur sells their company shares for $1M, with $300k
-													upfront and $700k in two years. They only pay tax on the $300k
-													portion in Year 1.</p>
-</div>
-</div>
-</section>
-<!-- E. Common Pitfalls -->
-<section class="lesson-section" id="pitfalls">
-<h3><span class="section-letter">E</span> Common Pitfalls</h3>
-<div class="pitfall-box">
-<p class="pitfall-title"><span class="ti-alert"></span> Forgetting to Recoup
-											</p>
-<p>A common mistake is claiming the allowance in Year 1 but forgetting to
-												include it as "income" in the return for Year 2 before claiming the next
-												allowance. This leads to double-counting deductions.</p>
-</div>
-<div class="pitfall-box">
-<p class="pitfall-title"><span class="ti-alert"></span> <span class="key-term">Interest</span> vs. Capital
-											</p>
-<p>In Hire Purchase, often there is an <span class="key-term">interest</span> component.
-												<strong><span class="key-term">Interest</span></strong> is subject to Income Tax, while the
-												<strong>Capital</strong> portion of the instalment is what relates to
-												CGT. They must be split correctly.</p>
-</div>
-</section>
-<!-- F. Knowledge Check -->
-<section class="lesson-section" id="quiz">
-<h3><span class="section-letter">F</span> Knowledge Check</h3>
-<div class="quiz-question">
-<p><strong>Q1:</strong> If I sell a piece of land today but the contract
-												says ownership only passes in 2 years when the final payment is made,
-												when is the CGT <span class="key-term">disposal</span> date?</p>
-</div>
-<div class="quiz-question">
-<p><strong>Q2:</strong> Does the <span class="leg-ref">Section 17</span> allowance apply if I have
-												received the full cash but just haven't transferred the title deeds yet?
-											</p>
-</div>
-</section>
-<!-- G. Quiz Answers with Explanations -->
-<section class="lesson-section" id="answers">
-<h3><span class="section-letter">G</span> Quiz Answers with Explanations</h3>
-<div class="quiz-explanation">
-<p><strong>Answer 1:</strong> Today. The <span class="key-term">disposal</span> happens on the date the
-												agreement is entered into, regardless of when title passes.</p>
-</div>
-<div class="quiz-explanation">
-<p><strong>Answer 2:</strong> No. The allowance is specifically for
-												"uncollected portions" (money not yet received). If you have the cash,
-												you have the ability to pay the tax.</p>
-</div>
-</section>
-<!-- H. Key Takeaways -->
-<section class="lesson-section takeaway-list" id="takeaways">
-<h3><span class="section-letter" style="background: var(--white); color: var(--primary-color);">H</span>
-											Key Takeaways</h3>
-<div class="row">
-<div class="col-md-6">
+</details><details class="lesson-details" id="a-lesson-context-the-timing-problem-of-deferred-payment-disposals">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson context: the timing problem of deferred-payment disposals</h2><p class="lesson-section-desc">Two timing questions: which year the event falls in, and on how much.</p></div>
+</summary>
+<div class="section-content">
+<p>Every tax on a transaction must answer two questions of <em>timing</em>: <strong>in which <span class="def-ref">year of assessment</span></strong> does the event fall, and <strong>on what <span class="def-ref">amount</span></strong> is the tax charged in that year. For an ordinary cash <span class="def-ref">sale</span> these questions are trivial — the seller receives the price, ownership passes, and the gain is taxed at once. Deferred-payment sales break that simplicity, and they are extremely common in Zimbabwe.</p>
+<p>Consider three everyday structures:</p>
 <ul>
-<li><strong>Matching Principle:</strong> Tax is paid as cash is
-														received.</li>
-<li><strong>Agreement Date:</strong> This is the anchor for all tax
-														calculations.</li>
+<li>A retiring <span class="def-ref">farmer</span> sells his commercial farm for USD 500,000, payable in five annual instalments of USD 100,000, with the <strong>title deed to be transferred only when the final instalment is paid</strong>. Ownership is <em>suspended</em> pending payment. This is a <strong>suspensive sale</strong> — governed by <strong><span class="leg-ref" data-act="CGT">Section 18</span></strong>.</li>
+<li>A vehicle dealer sells ten trucks to a haulage <span class="def-ref">company</span> for USD 300,000, <strong>delivering the trucks (and passing ownership) immediately</strong> but collecting the price over 24 months. This is a <strong><span class="def-ref">credit</span> sale</strong> — governed by <strong><span class="leg-ref" data-act="CGT">Section 19</span></strong>.</li>
+<li>A speculator who has signed an agreement to buy a stand, before transfer, <strong>sells his rights under that <span class="def-ref">deed of sale</span></strong> to a third party. He never owned the stand outright, only a contractual right — yet the law treats his on-sale as a disposal (<strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong> and <strong><span class="leg-ref" data-act="CGT">Section 18(4)</span></strong>).</li>
 </ul>
-</div>
-<div class="col-md-6">
+<p>In each case, the seller has not been fully paid. If the law charged the full gain immediately, the seller might owe more tax than the cash he has received — a cash-flow trap. If the law instead waited for each instalment, a determined <span class="def-ref">taxpayer</span> could defer the gain almost indefinitely by stretching the payment terms, eroding the revenue and distorting decisions. <span class="leg-ref" data-act="CGT">Sections 18 and 19</span> strike a deliberate compromise: <strong>deem the whole amount to accrue now</strong> (fixing the year and protecting the fisc), but <strong>grant a spreading allowance</strong> for the portion not yet receivable (relieving the cash-flow trap), and <strong>add that allowance back next year</strong> (so the gain is recognised as the instalments fall due). The mechanism is, in effect, a statutory instalment-spreading regime grafted onto the deemed-accrual rule.</p>
+<p>Why does this matter so much in CGT specifically? Because CGT bites on <strong>immovable property</strong> and <strong>marketable <span class="def-ref">securities</span></strong> — assets routinely sold on terms. Farms, commercial buildings, residential stands and blocks of private-company shares are precisely the assets sold with deferred payment and suspended transfer. ZIMRA audit interest is high here for two reasons: the <strong>deemed-accrual year</strong> is easy to get wrong (taxpayers instinctively report the gain when paid, not when contracted), and the <strong>spreading allowance</strong> is easy to abuse (claiming the allowance but never adding it back, or combining it with other reliefs). Mastering <span class="leg-ref" data-act="CGT">Sections 18 and 19</span> is therefore essential to getting both the <em>year</em> and the <em>amount</em> of the CGT charge right on the most valuable transactions a Zimbabwean taxpayer is ever likely to make.</p>
+<h4>A.1 Three foundational terms defined</h4>
 <ul>
-<li><strong>Proportional Relief:</strong> The allowance is based on
-														the unpaid ratio of the price.</li>
-<li><strong>Split the Check:</strong> Distinguish between <span class="key-term">interest</span>
-														(Income Tax) and capital (CGT).</li>
+<li><strong>Suspensive sale.</strong> A sale whose <strong>suspensive condition</strong> holds back the passing of ownership until a future event — here, the receipt by the seller of the whole or a stated portion of the price. The buyer takes possession and pays, but does <strong>not become owner</strong> until the condition is satisfied. (Contrast a <em>resolutive</em> condition, which passes ownership now but unwinds it if a future event occurs.)</li>
+<li><strong>Credit sale.</strong> A sale in which <strong>ownership passes on delivery</strong> of the asset, but the <strong>price is paid in instalments</strong> over time. The buyer is owner from day one; the seller is a creditor for the unpaid balance.</li>
+<li><strong>Instalment.</strong> A portion of the total price payable at a future date under the agreement. The "amount not receivable at the end of the year of <span class="def-ref">assessment</span>" is the sum of the instalments that have not yet fallen due (are not yet <em>receivable</em>) by the year-end.</li>
 </ul>
 </div>
-</div>
-</section>
-<!-- End Analysis Columns -->
-<div class="accordian-box">
-<h4>Additional Learning Material</h4>
-<!--Accordian Box-->
-<ul class="accordion-box">
-<!--Block-->
-<li class="accordion block active-block">
-<div class="acc-btn active">
-<div class="icon-outer"><span class="icon icofont-plus"></span>
-<span class="icon icofont-minus"></span>
-</div>Quiz Questions
-												</div>
-<div class="acc-content current">
-<div class="content">
-<div class="accordian-text">We also ensure that the whole team
-															is included in the process and that no one is left out
-															during the turnaround. The most crucial part is ensuring
-															some degree of financial stability during the turnaround.
-														</div>
-</div>
-</div>
-</li>
-<!--Block-->
-<li class="accordion block">
-<div class="acc-btn">
-<div class="icon-outer"><span class="icon icofont-plus"></span>
-<span class="icon icofont-minus"></span>
-</div>Quiz Answers
-												</div>
-<div class="acc-content">
-<div class="content">
-<div class="accordian-text">We also ensure that the whole team
-															is included in the process and that no one is left out
-															during the turnaround. The most crucial part is ensuring
-															some degree of financial stability during the turnaround.
-														</div>
-</div>
-</div>
-</li>
-<!--Block-->
-<li class="accordion block">
-<div class="acc-btn">
-<div class="icon-outer"><span class="icon icofont-plus"></span>
-<span class="icon icofont-minus"></span>
-</div>Legislation
-													References
-												</div>
-<div class="acc-content">
-<div class="content">
-<div class="accordian-text">We also ensure that the whole team
-															is included in the process and that no one is left out
-															during the turnaround. The most crucial part is ensuring
-															some degree of financial stability during the turnaround.
-														</div>
-</div>
-</div>
-</li>
+</details><details class="lesson-details" id="b-legislative-framework-sections-18-and-19-with-their-s-8-and-s-11-anchors">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative framework: <span class="leg-ref" data-act="CGT">Sections 18 and 19</span>, with their <span class="leg-ref" data-act="CGT">Section 8</span> and <span class="leg-ref" data-act="CGT">Section 11</span> anchors</h2><p class="lesson-section-desc">Two provisions, each with its own structure and its own baseline.</p></div>
+</summary>
+<div class="section-content">
+<h4>B.1 <span class="leg-ref" data-act="CGT">Section 18</span> — sales of immovable property under suspensive conditions</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 18(1)</span></strong> sets the baseline. Where a <span class="def-ref">taxpayer</span> has entered into an agreement in respect of a <span class="def-ref">specified asset</span> "the effect of which is that ownership shall pass from the taxpayer to that other <span class="def-ref">person</span> <strong>upon or after receipt by the taxpayer of the whole or a certain portion of the <span class="def-ref">amount</span> payable</strong>," then "<strong>the whole of the amount shall, for the purposes of this Act, be deemed to have <span class="def-ref">accrued</span> to the taxpayer on the date on which the agreement was entered into</strong>." Three features of this language repay close reading:</p>
+<ul>
+<li>The trigger is the <strong>effect</strong> of the agreement (ownership passing on or after receipt), not its label. Parties cannot dodge <span class="leg-ref" data-act="CGT">Section 18</span> by calling a suspensive <span class="def-ref">sale</span> something else.</li>
+<li>The deemed accrual is of "<strong>the whole of the amount</strong>" — the <em>entire</em> contract price, not the first instalment.</li>
+<li>The deemed-accrual <strong>date</strong> is the <strong>date of the agreement</strong> — fixing the <span class="def-ref">year of assessment</span> at the contract date, regardless of when transfer eventually occurs.</li>
+</ul>
+<p>Despite the section heading referring to "immovable property", the operative words of <span class="leg-ref" data-act="CGT">Section 18(1)</span> speak of "<strong>any specified asset</strong>", so the section's deeming rule is not, on its face, confined to land — though in practice it is land (with its deferred transfer) that engages it.</p>
+<p><strong>The proviso to <span class="leg-ref" data-act="CGT">Section 18(1)</span></strong> then grants the spreading relief in three limbs:</p>
+<ul>
+<li><strong>Proviso (i):</strong> "the <span class="def-ref">Commissioner</span> shall deduct an <strong>allowance</strong> determined by applying the formula—" using four defined variables:</li>
+<li><strong>A</strong> represents "<strong>that portion of the amount deemed to have accrued under the agreement which is not receivable at the end of the year of <span class="def-ref">assessment</span></strong>";</li>
+<li><strong>B</strong> represents "<strong>the capital amount deemed to have accrued under the agreement</strong>";</li>
+<li><strong>C</strong> represents "<strong>the aggregate of the sums deductible in respect of such specified asset in terms of paragraphs (a), (b), (c) and (d) of subsection (2) of section eleven</strong>" — i.e. acquisition/construction cost (<span class="leg-ref" data-act="CGT">Section 11(2)(a)</span>), improvements (<span class="leg-ref" data-act="CGT">Section 11(2)(b)</span>), the <strong>inflation allowance</strong> (<span class="leg-ref" data-act="CGT">Section 11(2)(c)</span>) and selling costs (<span class="leg-ref" data-act="CGT">Section 11(2)(d)</span>);</li>
+<li><strong>D</strong> represents "<strong>the amount deemed to have accrued under the agreement</strong>".</li>
+<li><strong>Proviso (ii):</strong> "any allowance so deducted shall be <strong>included by the taxpayer as a capital amount in his <span class="def-ref">return</span> for the following year of assessment</strong> and shall form part of the capital amount of the said taxpayer." This is the <strong>add-back</strong> — the deferral is reversed the next year, and (if instalments remain outstanding) a fresh allowance is computed, producing the rolling spread.</li>
+<li><strong>Proviso (iii):</strong> "if any such agreement is <strong>ceded or otherwise disposed of</strong> by the taxpayer <strong>no such allowance shall be made</strong> by the Commissioner in the year of assessment in which such cession or disposal takes place." If the seller assigns the instalment stream, the spreading relief stops — the seller has effectively realised the receivable.</li>
+</ul>
+<p><strong><span class="leg-ref" data-act="CGT">Section 18(2)</span> — cancellation.</strong> Where a <span class="leg-ref" data-act="CGT">Section 18</span> agreement "is <strong>cancelled</strong> there shall be included in the capital amount or <span class="def-ref">assessed capital loss</span> … of the seller in the year of assessment in which such cancellation takes place an amount equal to the <strong>difference between the total of the amounts received by the seller</strong> in terms of the agreement <strong>and the total of the amounts included in the capital gains</strong> of the seller in terms of [<span class="leg-ref" data-act="CGT">Section 18(1)</span>]," and the subsection "shall cease to have effect after that year of assessment." In plain terms: if the deal collapses, the law trues-up — comparing what the seller actually kept against what was already taxed, and bringing the difference into account (as a gain or a loss) in the cancellation year. After that, the deemed-accrual machinery switches off.</p>
+<p><strong><span class="leg-ref" data-act="CGT">Section 18(3)</span> — no double relief with <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span>.</strong> "Where the capital amount of a person for any year of assessment includes any amount to which this section relates <strong>no deduction shall be allowed in respect of the amount referred to in paragraph (h) of subsection (2) of section eleven</strong>." <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> is the <strong>small-gain de minimis allowance</strong> (where total capital gains for the year are at or below the <span class="def-ref">prescribed</span> small threshold, the whole gain is deducted). <span class="leg-ref" data-act="CGT">Section 18(3)</span> bars combining the spreading allowance with that wipe-out.</p>
+<p><strong><span class="leg-ref" data-act="CGT">Section 18(4)</span> — transfer of deed-of-sale rights.</strong> "Where a person <strong>transfers to another person his rights under a <span class="def-ref">deed of sale</span></strong> in respect of the passing of ownership of the specified asset … he shall be deemed … to have entered into an agreement in respect of the specified asset the effect of which is that ownership shall pass from him to the other person concerned, and this section shall apply, mutatis mutandis." This dovetails with the deemed-sale rule in <strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong> (transfer of deed-of-sale rights is a deemed sale at the amount received) and with the matching acquisition rule in <strong><span class="leg-ref" data-act="CGT">Section 11(6)</span></strong> (the transferee is deemed to have acquired at the amount payable under the deed). The effect is that "flipping" a contractual right to acquire land is squarely within <span class="leg-ref" data-act="CGT">Section 18</span>.</p>
+<h4>B.2 <span class="leg-ref" data-act="CGT">Section 19</span> — credit sales where ownership passes</h4>
+<p><strong><span class="leg-ref" data-act="CGT">Section 19(1)</span></strong> addresses the <em>other</em> deferred-payment structure. Where a taxpayer has entered into an agreement in respect of a specified asset the effect of which is that <strong>(a) ownership shall pass on delivery</strong> of the asset <strong>and (b) the price shall be paid in instalments</strong>, then "<strong>the whole of that amount shall … be deemed to have accrued to the taxpayer on the date on which the agreement was entered into</strong>." The deemed-accrual baseline is identical to <span class="leg-ref" data-act="CGT">Section 18</span> — the whole price, at the contract date — but the factual trigger is the mirror image: <strong>ownership passes on delivery, not after payment</strong>.</p>
+<p>The <strong>proviso to <span class="leg-ref" data-act="CGT">Section 19(1)</span></strong> grants a different, <strong>discretionary</strong> allowance:</p>
+<ul>
+<li><strong>Proviso (i):</strong> "the Commissioner, taking into <span class="def-ref">consideration</span> any deduction under <strong>paragraph (e) of subsection (2) of section eleven</strong> [<span class="tt-key">bad debts</span>], may deduct <strong>such further allowance as seems to him reasonable</strong> in respect of all amounts which are deemed to have accrued under such agreement but are <strong>not receivable at the end of the year of assessment</strong>." Note the contrast with <span class="leg-ref" data-act="CGT">Section 18</span>: there is <strong>no rigid formula</strong> — the relief is a reasonable allowance in the Commissioner's judgment, and it is explicitly linked to the <strong>bad-debt</strong> deduction, reflecting that on a <span class="def-ref">credit</span> sale (ownership already passed) the seller's exposure is essentially debtor risk.</li>
+<li><strong>Proviso (ii):</strong> "any allowance so deducted shall be <strong>included by the taxpayer as a capital amount in his return for the following year of assessment</strong>" — the same <strong>add-back</strong> / rolling-spread mechanism as <span class="leg-ref" data-act="CGT">Section 18</span>.</li>
+</ul>
+<p><strong><span class="leg-ref" data-act="CGT">Section 19(2)</span> — no double relief with <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span>.</strong> As with <span class="leg-ref" data-act="CGT">Section 18(3)</span>, "where the capital amount of a person … includes any amount to which this section relates, <strong>no deduction shall be allowed in respect of the amount referred to in paragraph (h) of subsection (2) of section eleven</strong>." The small-gain wipe-out is again unavailable.</p>
+<h4>B.3 The supporting anchors: <span class="leg-ref" data-act="CGT">Section 8</span> (accrual), <span class="leg-ref" data-act="CGT">Section 11(2)</span> (deductions), <span class="leg-ref" data-act="CGT">Section 26</span> (payment)</h4>
+<ul>
+<li><strong><span class="leg-ref" data-act="CGT">Section 8(1)</span></strong> defines the <strong>gross capital amount / capital amount / capital gain</strong> funnel that the spreading allowance operates within (covered in the Introduction to Capital Gains and the Calculation lesson). The <span class="leg-ref" data-act="CGT">Section 18</span>/<span class="leg-ref" data-act="CGT">Section 19</span> allowance reduces the <strong>capital amount</strong> brought to charge in the current year and is added back to the <strong>capital amount</strong> next year.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong> deems a transfer of deed-of-sale rights to be a sale — the substantive hook behind <span class="leg-ref" data-act="CGT">Section 18(4)</span>.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span></strong> are the deductions aggregated into variable <strong>C</strong> of the <span class="leg-ref" data-act="CGT">Section 18</span> formula: <strong>(a)</strong> acquisition or construction cost; <strong>(b)</strong> additions, alterations or improvements; <strong>(c)</strong> the <strong>inflation allowance</strong>, itself a formula (where <strong>A</strong> = the All-Items CPI at disposal, <strong>B</strong> = the CPI in the month of purchase or improvement, and <strong>C</strong> = the purchase price or revalued amount including improvements) — substituted by <strong>Finance Act 7/2021</strong> with effect from 31 December 2021; and <strong>(d)</strong> selling costs directly incurred on the sale.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(2)(e)</span></strong> is the <strong>bad-debt</strong> deduction expressly referenced in the <span class="leg-ref" data-act="CGT">Section 19</span> allowance.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(2)(h)</span></strong> is the <strong>small-gain de minimis allowance</strong> disabled by <span class="leg-ref" data-act="CGT">Section 18(3)</span> and <span class="leg-ref" data-act="CGT">Section 19(2)</span>.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 26(1)(a)</span></strong> fixes <strong>payment</strong> of the CGT "<strong>no later than 30 days from the date when a specified asset referred to in section eighteen(1) or nineteen(1) accrues</strong>" — the payment deadline is keyed to the <span class="leg-ref" data-act="CGT">Section 18</span>/<span class="leg-ref" data-act="CGT">Section 19</span> deemed-accrual mechanism. (<span class="leg-ref" data-act="CGT">Section 26</span> is the subject of the companion lesson on Payment and Recovery.)</li>
+</ul>
+<h4>B.4 Old-versus-new: where the law has moved</h4>
+<p>The structural mechanics of <span class="leg-ref" data-act="CGT">Sections 18 and 19</span> are long-settled, but two surrounding figures have changed and must be read at the <strong>current</strong> value:</p>
+<ul>
+<li>The <strong>inflation allowance</strong> feeding variable C (<span class="leg-ref" data-act="CGT">Section 11(2)(c)</span>) was <strong>repealed and substituted by Finance Act 7/2021 w.e.f. 31 December 2021</strong> — the present CPI-indexation formula (A/B × C as defined above) replaced earlier versions. Use the current formula and the current CPI figures.</li>
+<li>The <strong>small-gain threshold</strong> in <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> has been amended repeatedly (Act 5/2009 converted it to US$; FA(No.2) 7/2019 redesignated to ZWL; further increases by Act 13/2019, FA 10/2020, FA 7/2021, Act 8/2022 and Act 13/2023). Its precise current figure is period-specific and must be confirmed against the live Finance Act before being claimed — though for <span class="leg-ref" data-act="CGT">Sections 18/19</span> purposes the key point is simply that, where the spreading allowance applies, the (h) deduction is <strong>off the table</strong>.</li>
 </ul>
 </div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation-how-the-spread-actually-works">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed conceptual explanation: how the spread actually works</h2><p class="lesson-section-desc">Both begin by deeming the whole price to accrue — the spread is relief from that.</p></div>
+</summary>
+<div class="section-content">
+<h4>C.1 The deemed-accrual baseline — why "the whole amount, now"</h4>
+<p>Both sections begin by <strong>deeming the entire price to accrue at the contract date</strong>. Conceptually, the law treats the seller as having <em>realised the full economic value</em> the moment he binds himself to the deal — even though cash will trickle in later. This is a deliberate policy choice with two payoffs: it <strong>prevents indefinite deferral</strong> (a seller cannot push the gain into the distant future by lengthening the terms), and it <strong>anchors the <span class="def-ref">year of assessment</span></strong> so that the rate, exemptions and loss position are all determined as at the contract date. The spreading allowance then <em>relieves</em> the cash-flow harshness without disturbing that anchor.</p>
+<h4>C.2 The suspensive-sale allowance (<span class="leg-ref" data-act="CGT">Section 18</span>) — a formula that isolates the unreceived gain</h4>
+<p>The purpose of the <span class="leg-ref" data-act="CGT">Section 18</span> allowance is to <strong>remove from the current year's charge the portion of the gain attributable to instalments not yet receivable</strong>, and to bring it back as those instalments fall due. The four variables are built precisely for that task:</p>
+<ul>
+<li><strong>D</strong> (the total <span class="def-ref">amount</span> deemed to have <span class="def-ref">accrued</span>) is the denominator — the whole contract price.</li>
+<li><strong>A</strong> (the portion <em>not receivable</em> at year-end) measures <em>how much of the price is still outstanding</em> — the part for which relief is justified.</li>
+<li><strong>C</strong> (the aggregate of <span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span> deductions) is the <strong>cost base</strong> — acquisition cost, improvements, inflation allowance and selling costs.</li>
+<li><strong>B</strong> (the capital amount deemed to have accrued) is the <strong>gross amount net of exemptions</strong> that the deductions are set against.</li>
+</ul>
+<p>Read together, the variables let the formula carve out the <strong>gain element of the unreceived instalments</strong> — so the seller is taxed currently only on the gain referable to what he has (or could have) actually collected, and the remainder is deferred and added back next year under proviso (ii). The add-back is the engine of the <em>rolling</em> spread: each year, the prior allowance comes back in, a fresh allowance is struck for the still-outstanding balance, and the net effect recognises the gain in step with collection. When the last instalment becomes receivable, A falls to nil, no further allowance is due, and the whole gain has been brought to charge.</p>
+<p>Because the exact arithmetic arrangement of A, B, C and D is an unrendered equation in the source, the safe professional approach is: compute the <strong><span class="tt-key">gain ratio</span></strong> and the <strong>unreceived proportion</strong> from first principles, apply them, and <strong>confirm the result against the statutory formula</strong> in the physical Act. The worked examples below do exactly this and label the assumption.</p>
+<h4>C.3 The credit-sale allowance (<span class="leg-ref" data-act="CGT">Section 19</span>) — discretion anchored to bad debts</h4>
+<p><span class="leg-ref" data-act="CGT">Section 19</span> deliberately uses a <strong>discretionary</strong> "reasonable allowance" rather than a formula. The reason lies in the factual difference: under a <strong><span class="def-ref">credit</span> <span class="def-ref">sale</span> ownership has already passed</strong>, so the seller's residual exposure is <strong>debtor credit risk</strong>, not a retained ownership interest. The Act therefore ties the <span class="leg-ref" data-act="CGT">Section 19</span> allowance to the <strong>bad-debt deduction (<span class="leg-ref" data-act="CGT">Section 11(2)(e)</span>)</strong> — the <span class="def-ref">Commissioner</span>, in fixing a reasonable allowance for amounts not yet receivable, takes account of the likelihood and treatment of bad debts. The add-back under proviso (ii) works exactly as in <span class="leg-ref" data-act="CGT">Section 18</span>.</p>
+<h4>C.4 Cancellation (<span class="leg-ref" data-act="CGT">Section 18(2)</span>) — truing up a failed deal</h4>
+<p>The cancellation rule exists because the deemed-accrual baseline taxes a gain that, if the deal collapses, may never be fully realised. <span class="leg-ref" data-act="CGT">Section 18(2)</span> reconciles the position in the <strong>year of cancellation</strong>: it compares <strong>the total the seller actually received</strong> under the agreement with <strong>the total already included</strong> in his capital gains under <span class="leg-ref" data-act="CGT">Section 18(1)</span>, and brings the <strong>difference</strong> into his capital amount (a further gain) or his <span class="def-ref">assessed capital loss</span> (a loss), as the case may be. Thereafter <span class="leg-ref" data-act="CGT">Section 18(1)</span> "ceases to have effect" for that agreement. The seller is thus left taxed on what he truly ended up with — no more, no less — which is the fair outcome for an aborted instalment sale.</p>
+<h4>C.5 Interaction with the rate and with withholding</h4>
+<p>The gain that emerges from the <span class="leg-ref" data-act="CGT">Section 18</span>/<span class="leg-ref" data-act="CGT">Section 19</span> machinery is taxed at the ordinary <strong>Finance Act <span class="leg-ref" data-act="FA">Section 38</span></strong> rate determined by <strong>acquisition date</strong> (5%-of-gross pre-22 Feb 2019; 20%-of-gain post). The <strong>Part IIIA withholding</strong> system also interacts: where a depositary holds an <strong>instalment</strong>, <strong><span class="leg-ref" data-act="CGT">Section 22C(7)</span></strong> (and the matching <span class="leg-ref" data-act="CGT">Section 22D(9)</span> and <span class="leg-ref" data-act="CGT">Section 22E(4)</span>) provide that the withholding on that instalment is calculated <strong>as if the instalment were the full price</strong> — a practical rule ensuring withholding keeps pace with collection on a deferred-payment sale. The provisional withholding is then reconciled to the final <span class="leg-ref" data-act="FA">Section 38</span> figure on the <strong>Form CGT 1</strong> (see the Returns and Assessments lesson).</p>
+</div>
+</details><details class="lesson-details" id="d-real-world-applicability-individuals-smes-and-large-corporates">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Real-world applicability: individuals, SMEs and large corporates</h2><p class="lesson-section-desc">The gain isolated on the received portion, using the gain ratio.</p></div>
+</summary>
+<div class="section-content">
+<blockquote>
+<p><strong>Computation caveat.</strong> The <span class="leg-ref" data-act="CGT">Section 18</span> examples below isolate the gain on the <em>received/receivable</em> portion using the gain ratio and the unreceived proportion, then state the deferral. This reflects the <strong>purpose</strong> of the <span class="leg-ref" data-act="CGT">Section 18(1)</span> proviso (i) allowance; the <strong>exact statutory arithmetic</strong> of variables A–D should be confirmed against the physical Act (see the VERIFY flag in section B.1). Rates applied are the live Finance Act <span class="leg-ref" data-act="FA">Section 38</span> rates.</p>
+</blockquote>
+<h4>D.1 Individuals — the farmer's suspensive sale of land</h4>
+<blockquote>
+<p><strong>Mr Ncube</strong> sells his commercial farm (acquired <strong>3 April 2015</strong>, before 22 Feb 2019) for <strong>USD 500,000</strong> on <strong>1 March 2026</strong>, payable in <strong>five equal annual instalments of USD 100,000</strong>, with <strong>transfer of title to pass only on payment of the final instalment</strong> — a textbook <strong>suspensive <span class="def-ref">sale</span></strong> under <span class="leg-ref" data-act="CGT">Section 18</span>. His cost base (<span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span>) totals <strong>USD 200,000</strong>.</p>
+</blockquote>
+<p>Because the asset was <strong>acquired before 22 February 2019</strong>, the <strong>5%-of-gross-capital-amount</strong> rate (FA <span class="leg-ref" data-act="FA">Section 38(a)</span>) applies, and the cost base is, for <em>rate</em> purposes, ignored. But <span class="leg-ref" data-act="CGT">Section 18</span> still governs the <strong>year and the spread</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: right;"><span class="def-ref">Amount</span> (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Whole price deemed to accrue on 1 March 2026 (<span class="leg-ref" data-act="CGT">Section 18(1)</span>) — variable <strong>D</strong></td>
+<td style="text-align: right;">500,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Receivable by year-end (first instalment)</td>
+<td style="text-align: right;">100,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Not receivable at year-end (instalments 2–5) — variable <strong>A</strong></td>
+<td style="text-align: right;">400,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Gross capital amount brought to charge in YA2026</strong> (received/receivable portion)</td>
+<td style="text-align: right;"><strong>100,000</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CGT @ 5% of gross</strong> (FA <span class="leg-ref" data-act="FA">Section 38(a)</span>)</td>
+<td style="text-align: right;"><strong>5,000</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Spreading allowance deferred to following years (proviso (ii))</td>
+<td style="text-align: right;">on the 400,000 still outstanding</td>
+</tr>
+</tbody>
+</table>
+<p>In <strong>YA2027</strong>, the prior allowance is added back (proviso (ii)), the second instalment of USD 100,000 becomes receivable, a fresh allowance is struck for the remaining USD 300,000, and a further <strong>USD 5,000</strong> (5% of USD 100,000) is charged — and so on, until the final instalment in YA2030. Over the life of the deal the seller pays <strong>5% × USD 500,000 = USD 25,000</strong>, but <strong>spread across the collection period</strong> rather than wholly up front. Had Mr Ncube (wrongly) reported nothing until the title transferred in 2030, he would have mis-stated the deemed-accrual year (2026), under-declared five years running, and exposed himself to <span class="leg-ref" data-act="ITA">Section 46</span> additional tax.</p>
+<p>If Mr Ncube instead <strong>ceded the instalment stream</strong> to a financier in YA2027, <strong>proviso (iii)</strong> would deny any allowance that year — the outstanding gain would crystallise because he has realised the receivable.</p>
+<h4>D.2 Individuals — a post-2019 acquisition (the gain is what matters)</h4>
+<blockquote>
+<p><strong>Mrs Phiri</strong> sells a commercial stand (acquired <strong>10 June 2021</strong>, after 22 Feb 2019) for <strong>USD 300,000</strong> on <strong>1 February 2026</strong>, payable <strong>half on signing and half in 12 months</strong>, transfer on final payment (suspensive). Cost base (<span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span>, including the <span class="leg-ref" data-act="CGT">Section 11(2)(c)</span> inflation allowance) is <strong>USD 180,000</strong>, so the total capital gain is <strong>USD 120,000</strong>; the <strong>gain ratio</strong> is 120,000 / 300,000 = <strong>40%</strong>.</p>
+</blockquote>
+<p>Because the asset was <strong>acquired after 22 February 2019</strong>, the <strong>20%-of-capital-gain</strong> rate (FA <span class="leg-ref" data-act="FA">Section 38(b)</span>) applies, so the spread bites on the <strong>gain</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: right;">Amount (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Whole price deemed to accrue 1 Feb 2026 (<span class="leg-ref" data-act="CGT">Section 18(1)</span>) — <strong>D</strong></td>
+<td style="text-align: right;">300,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Receivable by YA2026 year-end (first half)</td>
+<td style="text-align: right;">150,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Not receivable at year-end — <strong>A</strong></td>
+<td style="text-align: right;">150,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gain on the receivable portion (40% × 150,000)</td>
+<td style="text-align: right;">60,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CGT @ 20% in YA2026</strong></td>
+<td style="text-align: right;"><strong>12,000</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Gain deferred on the unreceived 150,000 (40% × 150,000 = 60,000)</td>
+<td style="text-align: right;">added back YA2027</td>
+</tr>
+<tr>
+<td style="text-align: left;">CGT on the deferred gain in YA2027 (20% × 60,000)</td>
+<td style="text-align: right;"><strong>12,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Total CGT <strong>USD 24,000</strong> (= 20% × USD 120,000), spread across two years in line with collection. This illustrates the central design: the deemed-accrual baseline fixes the gain, the allowance spreads it, and the add-back recognises it as the instalments fall due.</p>
+<h4>D.3 SMEs — the dealer's credit sale (<span class="leg-ref" data-act="CGT">Section 19</span>)</h4>
+<blockquote>
+<p><strong>Zenga Motors (Pvt) Ltd</strong> sells ten haulage trucks (a <span class="def-ref">specified asset</span> only if shares/<span class="def-ref">securities</span> — <em>but here illustrating the <span class="leg-ref" data-act="CGT">Section 19</span> mechanics for instalment <span class="def-ref">credit</span> sales of qualifying specified assets</em>) for <strong>USD 300,000</strong>, <strong>passing ownership on delivery</strong> and collecting <strong>24 monthly instalments</strong>. At the YA year-end, <strong>USD 200,000 remains not yet receivable</strong>.</p>
+</blockquote>
+<p><span class="leg-ref" data-act="CGT">Section 19</span> deems the whole <strong>USD 300,000</strong> to accrue at the contract date, but the <strong><span class="def-ref">Commissioner</span> may allow a reasonable allowance</strong> for the <strong>USD 200,000</strong> not yet receivable, <strong>taking the <span class="leg-ref" data-act="CGT">Section 11(2)(e)</span> bad-debt</strong> position into account. The allowance is added back the following year (proviso (ii)). Unlike the <span class="leg-ref" data-act="CGT">Section 18</span> formula, the <span class="leg-ref" data-act="CGT">Section 19</span> allowance is <strong>judgmental</strong> — the SME must <em>negotiate and document</em> the reasonable allowance with ZIMRA, supported by the payment schedule and any evidence of debtor risk, rather than plug numbers into a fixed formula. (Note: most ordinary <span class="def-ref">trading stock</span> sold on credit falls under <em>income tax</em>, not CGT; <span class="leg-ref" data-act="CGT">Section 19</span> engages only where the asset sold is a <strong>specified asset</strong>, e.g. a credit sale of unlisted shares with ownership passing on delivery.)</p>
+<h4>D.4 Large corporates — staged disposals of property portfolios and deed-of-sale flips</h4>
+<p>For large corporates and property developers, two <span class="leg-ref" data-act="CGT">Section 18</span> features dominate:</p>
+<ul>
+<li><strong>Staged/phased disposals.</strong> A developer selling a serviced-stand scheme on long terms, with transfer deferred per stand, runs each sale through <span class="leg-ref" data-act="CGT">Section 18</span>: the whole price per stand is deemed to accrue at contract, with the spreading allowance smoothing the gain across the collection profile. Correctly tracking the <strong>add-back</strong> across years is a material deferred-tax and compliance exercise.</li>
+<li><strong>Deed-of-sale "flips" (<span class="leg-ref" data-act="CGT">Section 18(4)</span> / <span class="leg-ref" data-act="CGT">Section 8(2)(f)</span>).</strong> Where a corporate sells its <strong>rights under a <span class="def-ref">deed of sale</span></strong> before transfer — common in land-banking and assignment structures — the on-sale is a <strong>deemed disposal</strong> at the amount received, brought into <span class="leg-ref" data-act="CGT">Section 18</span> by <span class="leg-ref" data-act="CGT">Section 18(4)</span>, with the transferee's acquisition cost fixed by <strong><span class="leg-ref" data-act="CGT">Section 11(6)</span></strong> at the amount payable under the deed. The anti-avoidance point is that you cannot escape CGT by dealing in the <em>contractual right</em> rather than the registered title.</li>
+</ul>
+<p>For multinationals, the <span class="leg-ref" data-act="CGT">Section 18</span> timing rule also interacts with the <strong>Special CGT (<span class="leg-ref" data-act="CGT">Section 30B</span>)</strong> on indirect transfers and with <strong>suspensive conditions in cross-border deals</strong> (e.g. transfer conditional on regulatory approval) — the deemed-accrual date turns on when the <strong>suspensive condition</strong> is fulfilled and the agreement's effect (ownership passing on/after receipt) is engaged.</p>
+</div>
+</details><details class="lesson-details" id="e-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Case law integration</h2><p class="lesson-section-desc">Thin on these provisions specifically, and the lesson says so rather than reaching.</p></div>
+</summary>
+<div class="section-content">
+<p>Zimbabwean CGT case law on <span class="leg-ref" data-act="CGT">Sections 18 and 19</span> specifically is thin, and where the sources do not <span class="def-ref">supply</span> an on-point decision the area is governed by the <strong>statutory text</strong> rather than by invented <span class="def-ref">authority</span>. The following authorities, annotated in or directly relevant to the consolidated Act, bear on the suspensive/credit-sale machinery:</p>
+<ul>
+<li><strong><em>R (Pvt) Ltd v ZIMRA 19-HH-792.</em></strong> Annotated against <strong><span class="leg-ref" data-act="CGT">Section 8(2)(b)</span></strong>, it confirms that a <strong>disposal otherwise than by <span class="def-ref">sale</span> is a deemed sale at fair market price</strong>. It is the conceptual cousin of <span class="leg-ref" data-act="CGT">Section 18(4)</span>/<span class="leg-ref" data-act="CGT">Section 8(2)(f)</span>: the Act consistently looks to the <strong>substance and effect</strong> of a transaction (a deemed sale, a transfer of rights) rather than its form, which is exactly how <span class="leg-ref" data-act="CGT">Section 18(1)</span> operates ("the effect of which is that ownership shall pass …").</li>
+<li><strong><em>Old Mutual Zimbabwe Ltd v Commissioner-General, ZIMRA 16-HH-143.</em></strong> Establishes that an <span class="def-ref">amount</span> can be a <strong>capital amount liable to CGT</strong> even where the seller might characterise it otherwise (there, shares sold by employees to meet PAYE obligations). The relevance to <span class="leg-ref" data-act="CGT">Sections 18/19</span> is the reminder that the <strong>CGT charge attaches by operation of the Act's deeming rules</strong>, not by the parties' preferred framing — a seller cannot avoid the deemed-accrual baseline by labelling the deal.</li>
+<li><strong><em>Sommer Ranching (Pvt) Ltd v COT 99-SC-065.</em></strong> Confirms that the income-tax <span class="def-ref">assessment</span> and objection machinery applies to CGT <em>mutatis mutandis</em> (CGT <span class="leg-ref" data-act="CGT">Sections 23 and 25</span>). It matters here because a dispute about the <strong>timing year</strong> or the <strong>spreading allowance</strong> on a suspensive sale is resolved through that borrowed machinery — and the <strong>double onus</strong> (the <span class="def-ref">taxpayer</span> must prove the <span class="def-ref">Commissioner</span>'s determination wrong) falls on the seller who challenges the deemed-accrual year or the allowance.</li>
+</ul>
+<p>Where a precise question — for example, the exact computation of the <span class="leg-ref" data-act="CGT">Section 18</span> allowance, or what counts as "not receivable at the end of the <span class="def-ref">year of assessment</span>" — is untested in a reported Zimbabwean CGT case, it is answered by <strong>reading the statutory words and the <span class="leg-ref" data-act="CGT">Section 11(2)</span> cross-references</strong>, not by analogy to a fabricated decision. (Persuasive South African authority on instalment-sale and suspensive-condition taxation exists but is <strong>non-binding</strong> in Zimbabwe and is not relied on here in the absence of a confirmed citation.)</p>
+</div>
+</details><details class="lesson-details" id="f-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Common pitfalls</h2><p class="lesson-section-desc">Reporting when paid rather than when contracted — the cardinal error here.</p></div>
+</summary>
+<div class="section-content">
+<ol>
+<li><strong>Reporting the gain when paid, not when contracted.</strong> The cardinal error. <span class="leg-ref" data-act="CGT">Sections 18(1) and 19(1)</span> deem the <strong>whole price to accrue at the contract date</strong> — that fixes the <strong><span class="def-ref">year of assessment</span></strong>. Waiting to report until transfer or final payment mis-states the year and under-declares for years, inviting <span class="leg-ref" data-act="ITA">Section 46</span> additional tax.</li>
+<li><strong>Confusing <span class="leg-ref" data-act="CGT">Section 18</span> with <span class="leg-ref" data-act="CGT">Section 19</span>.</strong> The line is <strong>when ownership passes</strong>: <em>after</em> receipt of the price → <strong>suspensive <span class="def-ref">sale</span>, <span class="leg-ref" data-act="CGT">Section 18</span></strong> (rigid formula allowance); <em>on delivery</em> with instalment payment → <strong><span class="def-ref">credit</span> sale, <span class="leg-ref" data-act="CGT">Section 19</span></strong> (discretionary, bad-debt-linked allowance). Applying the wrong section gives the wrong allowance.</li>
+<li><strong>Forgetting the add-back.</strong> The spreading allowance is a <strong>deferral, not a forgiveness</strong>. Proviso (ii) of each section <strong>adds it back as a capital <span class="def-ref">amount</span> in the following year</strong>. Claiming the allowance and never reversing it permanently under-taxes the gain — a classic audit finding.</li>
+<li><strong>Combining the spread with the small-gain wipe-out.</strong> <span class="leg-ref" data-act="CGT">Sections 18(3) and 19(2)</span> <strong>disallow the <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> small-gain deduction</strong> where the spreading allowance applies. You cannot both spread a gain and erase it under the de minimis rule.</li>
+<li><strong>Mis-measuring "not receivable at year-end".</strong> Variable <strong>A</strong> captures instalments <strong>not yet receivable</strong> by the year-end — not merely "not yet paid". An instalment that has fallen due but is unpaid is <em>receivable</em> (and may instead raise a <strong>bad-debt</strong> question under <span class="leg-ref" data-act="CGT">Section 11(2)(e)</span>), not part of A.</li>
+<li><strong>Ignoring the cession trap (<span class="leg-ref" data-act="CGT">Section 18(1)</span> proviso (iii)).</strong> If the seller <strong>cedes or disposes of</strong> the agreement (sells the instalment stream), <strong>no allowance</strong> is given that year — the outstanding gain crystallises. Sellers who factor their receivables are caught.</li>
+<li><strong>Overlooking deed-of-sale flips (<span class="leg-ref" data-act="CGT">Section 18(4)</span>/<span class="leg-ref" data-act="CGT">Section 8(2)(f)</span>).</strong> Selling <strong>rights under a <span class="def-ref">deed of sale</span></strong> before transfer is a <strong>deemed disposal</strong> brought into <span class="leg-ref" data-act="CGT">Section 18</span> — not a tax-free dealing in a mere contract.</li>
+<li><strong>Mishandling cancellation (<span class="leg-ref" data-act="CGT">Section 18(2)</span>).</strong> When a suspensive deal collapses, the seller must <strong>true up</strong> in the cancellation year (amounts received versus amounts already taxed) — neither ignoring the prior charge nor failing to claim a resulting loss.</li>
+<li><strong>Using a stale inflation allowance or small-gain threshold.</strong> The <span class="leg-ref" data-act="CGT">Section 11(2)(c)</span> inflation allowance (feeding variable C) was <strong>re-cast by FA 7/2021</strong>, and the <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> threshold has been amended many times — always use the <strong>current</strong> figures.</li>
+<li><strong>Treating withholding as the final position on instalments.</strong> Under <span class="leg-ref" data-act="CGT">Section 22C(7)</span> the depositary withholds on each <strong>instalment as if it were the full price</strong>; that is <strong>provisional</strong> and must be <strong>reconciled</strong> to the final <span class="leg-ref" data-act="FA">Section 38</span> tax on the CGT 1.</li>
+</ol>
+</div>
+</details><details class="lesson-details" id="g-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="cgtsuspensivesales"></div>
+</div>
+</details><details class="lesson-details" id="h-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Key takeaways</h2><p class="lesson-section-desc">Two structures, one baseline, and the relief each offers from it.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Two structures, one baseline.</strong> <strong><span class="leg-ref" data-act="CGT">Section 18</span></strong> (suspensive <span class="def-ref">sale</span> — ownership passes <em>after</em> receipt of the price) and <strong><span class="leg-ref" data-act="CGT">Section 19</span></strong> (<span class="def-ref">credit</span> sale — ownership passes <em>on delivery</em>, price in instalments) both <strong>deem the whole price to accrue on the contract date</strong>, fixing the <span class="def-ref">year of assessment</span>.</li>
+<li><strong>The dividing line is when ownership passes</strong> — after payment (<span class="leg-ref" data-act="CGT">Section 18</span>) or on delivery (<span class="leg-ref" data-act="CGT">Section 19</span>). Identify that first; it selects the section and the allowance.</li>
+<li><strong>The spreading allowance is a deferral, not forgiveness.</strong> <span class="leg-ref" data-act="CGT">Section 18</span> uses a <strong>formula</strong> (variables <strong>A</strong> not-receivable / <strong>B</strong> capital <span class="def-ref">amount</span> / <strong>C</strong> <span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span> deductions / <strong>D</strong> total <span class="def-ref">accrued</span>); <span class="leg-ref" data-act="CGT">Section 19</span> uses a <strong>discretionary reasonable allowance</strong> linked to <strong><span class="leg-ref" data-act="CGT">Section 11(2)(e)</span> bad debts</strong>. Both are <strong>added back the following year</strong> (proviso (ii)) — the rolling spread.</li>
+<li><strong><span class="tt-key">No double relief</span>.</strong> Where the spread applies, the <strong><span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> small-gain deduction is disallowed</strong> (<span class="leg-ref" data-act="CGT">Section 18(3)</span>; <span class="leg-ref" data-act="CGT">Section 19(2)</span>).</li>
+<li><strong>Cession stops the relief.</strong> <strong><span class="leg-ref" data-act="CGT">Section 18(1)</span> proviso (iii)</strong> denies the allowance in the year the seller cedes/disposes of the agreement — monetising the instalments crystallises the gain.</li>
+<li><strong>Cancellation trues up.</strong> <strong><span class="leg-ref" data-act="CGT">Section 18(2)</span></strong> reconciles amounts received against amounts already taxed in the cancellation year, then switches the deeming off.</li>
+<li><strong>Deed-of-sale flips are caught.</strong> <strong><span class="leg-ref" data-act="CGT">Section 18(4)</span></strong> with <strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong> (and acquisition cost under <strong><span class="leg-ref" data-act="CGT">Section 11(6)</span></strong>) pulls the transfer of rights under a <span class="def-ref">deed of sale</span> into <span class="leg-ref" data-act="CGT">Section 18</span> — no escaping CGT by dealing in the contractual right.</li>
+<li><strong>Rate by acquisition date; payment within 30 days.</strong> The gain is taxed under <strong>FA <span class="leg-ref" data-act="FA">Section 38</span></strong> (5%-gross pre-22 Feb 2019 / 20%-gain post); <strong><span class="leg-ref" data-act="CGT">Section 26(1)(a)</span></strong> ties <strong>payment</strong> to 30 days from the <span class="leg-ref" data-act="CGT">Section 18</span>/<span class="leg-ref" data-act="CGT">Section 19</span> accrual. On instalments held by a depositary, <strong><span class="leg-ref" data-act="CGT">Section 22C(7)</span></strong> withholds <strong>as if the instalment were the full price</strong>, reconciled on the CGT 1.</li>
+<li><strong>Confirm the <span class="leg-ref" data-act="CGT">Section 18</span> formula arithmetic against the physical Act</strong> — the variable definitions are confirmed, but the embedded equation did not render in the consolidated text; use the gain-ratio logic and verify.</li>
+</ul>
+<hr/>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">Suspensive sale against credit sale, feature by feature.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — Suspensive sale (<span class="leg-ref" data-act="CGT">Section 18</span>) versus credit sale (<span class="leg-ref" data-act="CGT">Section 19</span>)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;"><strong>Suspensive <span class="def-ref">sale</span> — <span class="leg-ref" data-act="CGT">Section 18</span></strong></th>
+<th style="text-align: left;"><strong><span class="def-ref">Credit</span> sale — <span class="leg-ref" data-act="CGT">Section 19</span></strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">When ownership passes</td>
+<td style="text-align: left;"><strong>Upon/after receipt</strong> of whole or part of price</td>
+<td style="text-align: left;"><strong>On delivery</strong> of the asset</td>
+</tr>
+<tr>
+<td style="text-align: left;">Whole price deemed to accrue</td>
+<td style="text-align: left;">At <strong>date of agreement</strong> (<span class="leg-ref" data-act="CGT">Section 18(1)</span>)</td>
+<td style="text-align: left;">At <strong>date of agreement</strong> (<span class="leg-ref" data-act="CGT">Section 19(1)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Spreading allowance</td>
+<td style="text-align: left;"><strong>Statutory formula</strong> (variables A, B, C, D)</td>
+<td style="text-align: left;"><strong>Discretionary "reasonable allowance"</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Allowance linked to</td>
+<td style="text-align: left;"><span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span> deductions (variable C)</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CGT">Section 11(2)(e)</span> bad debts</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Add-back next year</td>
+<td style="text-align: left;">Yes — proviso (ii)</td>
+<td style="text-align: left;">Yes — proviso (ii)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Small-gain <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> deduction</td>
+<td style="text-align: left;"><strong>Disallowed</strong> (<span class="leg-ref" data-act="CGT">Section 18(3)</span>)</td>
+<td style="text-align: left;"><strong>Disallowed</strong> (<span class="leg-ref" data-act="CGT">Section 19(2)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cession of agreement</td>
+<td style="text-align: left;"><strong>No allowance</strong> that year (proviso (iii))</td>
+<td style="text-align: left;">(no equivalent express proviso)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cancellation rule</td>
+<td style="text-align: left;"><strong><span class="leg-ref" data-act="CGT">Section 18(2)</span></strong> true-up</td>
+<td style="text-align: left;">(no equivalent express subsection)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deed-of-sale rights transfer</td>
+<td style="text-align: left;">Caught by <strong><span class="leg-ref" data-act="CGT">Section 18(4)</span></strong> / <span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></td>
+<td style="text-align: left;">—</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — The <span class="leg-ref" data-act="CGT">Section 18(1)</span> proviso (i) formula variables (definitions verbatim)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Variable</th>
+<th style="text-align: left;">Statutory meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>A</strong></td>
+<td style="text-align: left;">The portion of the <span class="def-ref">amount</span> deemed to have <span class="def-ref">accrued</span> under the agreement that is <strong>not receivable at the end of the <span class="def-ref">year of assessment</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>B</strong></td>
+<td style="text-align: left;">The <strong>capital amount</strong> deemed to have accrued under the agreement</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>C</strong></td>
+<td style="text-align: left;">The <strong>aggregate of the deductions</strong> in <strong><span class="leg-ref" data-act="CGT">Sections 11(2)(a), 11(2)(b), 11(2)(c) and 11(2)(d)</span></strong> (acquisition cost; improvements; inflation allowance; selling costs)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;">The <strong>amount deemed to have accrued</strong> under the agreement (the whole price)</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 3 — Worked YA2026 charge (Mrs Phiri, post-2019 stand, gain ratio 40%)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Line</th>
+<th style="text-align: right;">Amount (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Whole price deemed accrued (D)</td>
+<td style="text-align: right;">300,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Receivable by year-end</td>
+<td style="text-align: right;">150,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Not receivable (A)</td>
+<td style="text-align: right;">150,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gain ratio (gain 120,000 / price 300,000)</td>
+<td style="text-align: right;">40%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gain on receivable portion (40% × 150,000)</td>
+<td style="text-align: right;">60,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CGT @ 20% — YA2026 (FA <span class="leg-ref" data-act="FA">Section 38(b)</span>)</strong></td>
+<td style="text-align: right;"><strong>12,000</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Gain deferred (40% × 150,000) → added back YA2027</td>
+<td style="text-align: right;">60,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">CGT on deferred gain — YA2027</td>
+<td style="text-align: right;">12,000</td>
+</tr>
+</tbody>
+</table>
+<h3>Diagram 1 — Suspensive (<span class="leg-ref" data-act="CGT">Section 18</span>) versus credit (<span class="leg-ref" data-act="CGT">Section 19</span>): which section applies</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Deferred-payment sale of a <span class="def-ref">specified asset</span>] --&gt; B{When does ownership pass?}
+ B --&gt;|After receipt of whole or part of price| C[Suspensive sale — <span class="leg-ref" data-act="CGT">Section 18</span>]
+ B --&gt;|On delivery, price paid in instalments| D[Credit sale — <span class="leg-ref" data-act="CGT">Section 19</span>]
+ C --&gt; E[Whole price deemed to accrue at agreement date]
+ D --&gt; E
+ E --&gt; F{Amount receivable by year-end?}
+ F --&gt;|Receivable portion| G[Brought to charge this year]
+ F --&gt;|Not receivable portion A| H{Which section?}
+ H --&gt;|<span class="leg-ref" data-act="CGT">Section 18</span>| I[Formula allowance A B C D]
+ H --&gt;|<span class="leg-ref" data-act="CGT">Section 19</span>| J[Reasonable allowance linked to bad debts <span class="leg-ref" data-act="CGT">Section 11</span> 2 e]
+ I --&gt; K[Add back as capital amount next year]
+ J --&gt; K
+ G --&gt; L[Apply FA <span class="leg-ref" data-act="FA">Section 38</span> rate by acquisition date]
+ K --&gt; L
+</pre>
+<h3>Diagram 2 — The rolling spread and its exits</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Year 1: whole price deemed accrued] --&gt; B[Charge gain on receivable portion]
+ B --&gt; C[Allowance on not-receivable portion]
+ C --&gt; D[Year 2: add back prior allowance]
+ D --&gt; E{Event in the year?}
+ E --&gt;|Further instalments receivable| F[Charge them; new allowance on balance]
+ E --&gt;|Seller cedes the agreement| G[No allowance — proviso iii — gain crystallises]
+ E --&gt;|Agreement cancelled| H[<span class="leg-ref" data-act="CGT">Section 18</span> 2 true-up: received minus already taxed]
+ F --&gt; D
+ G --&gt; I[Spread ends]
+ H --&gt; I
+</pre>
+<hr/>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">Both provisions, with the Act's commencement date.</p></div>
+</summary>
+<div class="section-content">
+<h3>Statutes &amp; sections</h3>
+<ul>
+<li><strong>Capital Gains Tax Act [Chapter 23:01]</strong> — commenced 1 August 1981.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 18</span></strong> — sales of immovable property under suspensive conditions: <strong><span class="leg-ref" data-act="CGT">Section 18(1)</span></strong> whole price deemed to accrue at agreement date + proviso (i) formula allowance (variables A–D, referencing <span class="leg-ref" data-act="CGT">Sections 11(2)(a)–11(2)(d)</span>), proviso (ii) add-back next year, proviso (iii) no allowance on cession; <strong><span class="leg-ref" data-act="CGT">Section 18(2)</span></strong> cancellation true-up; <strong><span class="leg-ref" data-act="CGT">Section 18(3)</span></strong> no <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> deduction; <strong><span class="leg-ref" data-act="CGT">Section 18(4)</span></strong> transfer of deed-of-sale rights deemed an agreement.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 19</span></strong> — <span class="def-ref">credit</span> sales where ownership passes on delivery: <strong><span class="leg-ref" data-act="CGT">Section 19(1)</span></strong> whole price deemed to accrue at agreement date + proviso (i) discretionary "reasonable allowance" linked to <span class="leg-ref" data-act="CGT">Section 11(2)(e)</span> bad debts, proviso (ii) add-back; <strong><span class="leg-ref" data-act="CGT">Section 19(2)</span></strong> no <span class="leg-ref" data-act="CGT">Section 11(2)(h)</span> deduction.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 8(1)</span></strong> — gross capital <span class="def-ref">amount</span> / capital amount / capital gain definitions; <strong><span class="leg-ref" data-act="CGT">Section 8(2)(b)</span></strong> deemed <span class="def-ref">sale</span> at fair market price for non-sale disposals; <strong><span class="leg-ref" data-act="CGT">Section 8(2)(f)</span></strong> transfer of deed-of-sale rights deemed a sale.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 11(2)</span></strong> — deductions: (a) acquisition/construction cost; (b) improvements; (c) <strong>inflation allowance</strong> (CPI formula A/B × C; substituted by Finance Act 7/2021 w.e.f. 31 Dec 2021); (d) selling costs; (e) <strong>bad debts</strong>; (f)–(g) appeal costs; (h) <strong>small-gain de minimis allowance</strong> (disabled by <span class="leg-ref" data-act="CGT">Sections 18(3)/19(2)</span>); <span class="leg-ref" data-act="CGT">Section 11(6)</span> acquisition cost on deed-of-sale rights transfer.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Section 26(1)(a)</span></strong> — CGT due no later than <strong>30 days</strong> from the date the <span class="def-ref">specified asset</span> accrues under <span class="leg-ref" data-act="CGT">Section 18(1)</span> or <span class="leg-ref" data-act="CGT">Section 19(1)</span>.</li>
+<li><strong>Part IIIA, <span class="leg-ref" data-act="CGT">Section 22C(7)</span></strong> (and <span class="leg-ref" data-act="CGT">Section 22D(9)</span>, <span class="leg-ref" data-act="CGT">Section 22E(4)</span>) — withholding on an instalment held by a depositary computed as if the instalment were the full price.</li>
+<li><strong><span class="leg-ref" data-act="CGT">Sections 23, 25</span></strong> — returns/assessments and objections machinery (apply ITA provisions mutatis mutandis).</li>
+<li><strong>Finance Act [Chapter 23:04], <span class="leg-ref" data-act="FA">Section 38</span></strong> — CGT rates: <strong>5% of gross capital amount</strong> (acquired before 22 Feb 2019) / <strong>20% of capital gain</strong> (acquired on/after 22 Feb 2019). <strong><span class="leg-ref" data-act="FA">Section 39</span></strong> — capital gains withholding tax (provisional, reconciled on CGT 1).</li>
+<li><strong>Income Tax Act [Chapter 23:06]</strong> — borrowed by CGT <span class="leg-ref" data-act="ITA">Section 23</span>/<span class="leg-ref" data-act="CGT">Section 25</span> for returns, assessments (incl. <span class="leg-ref" data-act="ITA">Section 46</span> additional tax) and objections; gross-income interface under <span class="leg-ref" data-act="CGT">Section 8</span>.</li>
+</ul>
+<h3>Case law</h3>
+<ul>
+<li><strong><em>R (Pvt) Ltd v ZIMRA 19-HH-792</em></strong> — disposal otherwise than by sale is a deemed sale at fair market price (<span class="leg-ref" data-act="CGT">Section 8(2)(b)</span>); substance/effect over form (cousin of <span class="leg-ref" data-act="CGT">Section 18(4)</span>/<span class="leg-ref" data-act="CGT">Section 8(2)(f)</span>).</li>
+<li><strong><em>Old Mutual Zimbabwe Ltd v Commissioner-General, ZIMRA 16-HH-143</em></strong> — the CGT charge attaches by the Act's deeming rules irrespective of the parties' characterisation.</li>
+<li><strong><em>Sommer Ranching (Pvt) Ltd v COT 99-SC-065</em></strong> — income-tax <span class="def-ref">assessment</span>/objection machinery applies to CGT <em>mutatis mutandis</em> (<span class="leg-ref" data-act="CGT">Sections 23, 25</span>); double onus on the <span class="def-ref">taxpayer</span> who disputes timing or allowance.</li>
+</ul>
+<h3>ZIMRA guidance</h3>
+<ul>
+<li><strong>Comprehensive Guide to Form CGT 1 — <span class="def-ref">Return</span> for Remittance of Capital Gains Tax</strong> (ZIMRA External Guide) — per-disposal return; suspensive-sale tick-box ("Is the sale made under suspensive sale conditions?"); reconciliation of provisional withholding to final <span class="leg-ref" data-act="FA">Section 38</span> tax; the practical layer for declaring a deferred-payment disposal.</li>
+</ul>
+</div>
+</details></div>
 </div>
 </div>
 </div>
 </div>
 <!--Sidebar Side-->
 <div class="sidebar-side col-lg-3 col-md-12 col-sm-12">
-<aside class="sidebar sticky-top">
-<!-- Category Widget -->
-<div class="sidebar-widget categories-widget">
-<div class="category-boxed">
-<a class="overlay-link" href="cgtdeductions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shopping-cart-full"></div>
-<h6>CGT Allowable Deductions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="cgtnonpermissibledeductions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-na"></div>
-<h6>CGT Non-Permissible Deductions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="cgtexemptions.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-shield"></div>
-<h6>CGT Exemptions</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="cgtdemedsales.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-reload"></div>
-<h6>CGT Deemed Sales</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="cgtsuspensivesales.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-timer"></div>
-<h6>CGT Suspensive Sales</h6>
-</div>
-</div>
-<div class="category-boxed">
-<a class="overlay-link" href="cgtmenu.html"></a>
-<div class="boxed-inner">
-<div class="icon ti-menu"></div>
-<h6>Back to CGT Menu</h6>
-</div>
-</div>
-</div>
-<!-- brochure Widget -->
-<div class="sidebar-widget brochures-widget">
-<div class="widget-content">
-<h4>Our brochures</h4>
-<div class="text">Download our Zimbabwean Tax Guide</div>
-<ul class="brochure-list">
-<li><a href="#"><span class="icon far fa-file-pdf"></span>Download PDF</a>
-</li>
-<li><a href="#"><span class="icon far fa-file-word"></span>Download DOC</a>
-</li>
-</ul>
-</div>
-</div>
-<!-- Enquiry Widget -->
-<div class="sidebar-widget enquiry-widget">
-<div class="widget-content">
-<h4>Contact TaxTami</h4>
-<div class="text">We prodive a dedicated support 24/7 for any of your tax
-										related questions.</div>
-<div class="number">Number :<a href="tel:+263 716 663 800">+263 716 663 800</a>
-</div>
-<a class="theme-btn btn-style-two" href="#"><span class="email" href="mailto:info@taxtami.com">Send Email</span></a>
-</div>
-</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item active" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
 </aside>
 </div>
 </div>
 </div>
 </div>
 <!-- Main Footer -->
-<footer class="main-footer style-two">
-<div class="auto-container">
-<!--Widgets Section-->
-<div class="widgets-section">
-<div class="row clearfix">
-<!-- Column -->
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget logo-widget">
-<div class="logo">
-<a href="index.html"><img alt="" src="images/logotami.png"/></a>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
 </div>
-<div class="call">
-											Call us directly
-											<a class="phone" href="tel:+263 716 663 800">+263 716 663 800</a>
-<a class="email" href="mailto:info@taxtami.com">info@taxtami.com</a>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
 </div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
 </div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
 </div>
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Company</h5>
-<ul class="list-link">
-<li><a href="">About Us</a></li>
-<li><a href="">Team</a></li>
-<li><a href="">Careers</a></li>
-<li><a href="">Investors</a></li>
-<li><a href="">Contact Us</a></li>
-<li><a href="">Offices</a></li>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
-<!-- Column -->
-<div class="big-column col-lg-6 col-md-12 col-sm-6 col-12">
-<div class="row clearfix">
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget links-widget">
-<h5>Quick Links</h5>
-<ul class="list-link">
-<li><a href="">FAQS</a></li>
-<li><a href="">Support</a></li>
-<li><a href="">Sitemap</a></li>
-<li><a href="">Community</a></li>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
 </ul>
-</div>
-</div>
-<!-- Footer Column -->
-<div class="footer-column col-lg-6 col-md-6 col-sm-12">
-<div class="footer-widget newsletter-widget">
-<h5>Our Newsletter</h5>
-<div class="text">Subscribe to our newsletter and we will inform you about
-											latest updates and offers</div>
-<!-- Newsletter Form -->
-<div class="newsletter-form">
-<form action="contact.html" method="post">
-<div class="form-group">
-<input name="email" placeholder="Email Address..." required="" type="email" value=""/>
-<button class="theme-btn icofont-arrow-right" type="submit"></button>
-</div>
-</form>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Footer Bottom -->
-<div class="footer-bottom">
-<div class="auto-container">
-<div class="bottom-inner">
-<div class="row clearfix">
-<div class="col-lg-8 col-md-12 col-sm-12">
-<div class="copyright">Copyright ©
-										<script async="" src="www.zimbusiness.pro"></script>
-<script>document.write(new Date().getFullYear());</script> All rights reserved |
-										This template is made by <a href="www.zimbusiness.pro" target="_blank">www.zimbusiness.pro</a>
-</div>
-</div>
-<div class="col-lg-4 col-md-12 col-sm-12">
-<ul class="social-nav">
-<li><a class="icofont-twitter" href="https://twitter.com/"></a></li>
-<li><a class="icofont-facebook" href="http://facebook.com/"></a></li>
-<li><a class="icofont-instagram" href="https://www.instagram.com/"></a></li>
-<li><a class="icofont-rss" href="https://rss.com/"></a></li>
-<li><a class="icofont-play-alt-1" href="https://www.youtube.com/"></a></li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 </footer>
 </div>
@@ -582,9 +1333,86 @@
 <script src="js/tilt.jquery.min.js"></script>
 <script src="js/jquery.paroller.min.js"></script>
 <script src="js/jquery-ui.js"></script>
-<script src="js/translations.js"></script>
-<script src="js/i18n.js"></script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
 <script src="js/script.js"></script>
-<script src="js/globe-hero.js" type="module"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/list-formatter.js?v=36"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script id="collapsible-sections-js">
+		(function () {
+			document.addEventListener('DOMContentLoaded', function () {
+				var sections = document.querySelectorAll('.lesson-section');
+				sections.forEach(function (sec) {
+					var heading = sec.querySelector(':scope > h1,:scope > h2');
+					if (!heading) return;
+					var body = document.createElement('div');
+					body.className = 'section-body';
+					var kids = Array.prototype.slice.call(sec.childNodes).filter(function (n) { return n !== heading; });
+					kids.forEach(function (k) { body.appendChild(k); });
+					sec.appendChild(body);
+					if (heading.tagName === 'H1') return;
+					var icon = document.createElement('i');
+					icon.className = 'section-toggle-icon';
+					icon.setAttribute('aria-hidden', 'true');
+					icon.textContent = '▾';
+					heading.classList.add('section-heading-toggle');
+					heading.appendChild(icon);
+					heading.addEventListener('click', function () {
+						var open = !body.classList.contains('is-collapsed');
+						if (open) { body.classList.add('is-collapsed'); heading.classList.add('collapsed-state'); sec.classList.add('section-is-collapsed'); }
+						else { body.classList.remove('is-collapsed'); heading.classList.remove('collapsed-state'); sec.classList.remove('section-is-collapsed'); }
+					});
+				});
+			});
+		}());
+	</script>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
 </body>
 </html>

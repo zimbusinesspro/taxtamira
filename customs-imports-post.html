@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<title>Imports by Post | TaxTami - Tax Training Zimbabwe</title>
+<meta content="Imports by Post — Zimbabwean customs course lesson written for taxpayers and clearing agents." name="description"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.taxtami.com/customs-imports-post.html" rel="canonical"/>
+<link href="css/bootstrap.min.css" rel="stylesheet"/><link href="css/main.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+<link rel="stylesheet" href="css/legal-ref.css"/>
+<link rel="stylesheet" href="css/lesson-consistency.css?v=39"/>
+<link rel="stylesheet" href="css/lesson-features.css?v=37"/>
+<link href="css/responsive.css" rel="stylesheet"/><link href="css/lessons.css?v=2" rel="stylesheet"/>
+<link href="css/lang-toggle.css" rel="stylesheet"/><link href="css/footer-theme.css?v=42" rel="stylesheet"/>
+<link href="css/account-nav.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<script>
+  // TaxTami account-nav state — uses /me.php (no Firebase)
+  (function () {
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var user = data && data.user ? data.user : null;
+        var link = document.getElementById("ttAccountLink");
+        var label = document.getElementById("ttAccountLabel");
+        if (!link || !label) return;
+        if (user) {
+          link.href = "dashboard.html";
+          var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+          label.textContent = "Hi, " + first;
+        } else {
+          link.href = "sign-in.html";
+          label.textContent = "Sign In";
+        }
+      })
+      .catch(function () { /* let the link stay as Sign In */ });
+  })();
+  </script>
+<script src="js/auth-gate.js" type="module"></script>
+<script src="js/lesson-tracker.js" type="module"></script>
+<style>.customs-layout-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: flex-start; }
+ @media (max-width: 991px) {.customs-layout-row { grid-template-columns: 1fr; } }.customs-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.customs-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.customs-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.customs-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.customs-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.customs-sidebar-header a:hover { color: #1a5038; }.customs-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; }.customs-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; }.customs-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.customs-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.customs-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.customs-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.customs-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.customs-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.customs-sidebar-item.active.icon { color: #ffffff; }.customs-sidebar-item.lesson-text { flex: 1; }.customs-sidebar::-webkit-scrollbar { width: 6px; }.customs-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<style id="all-lessons-sidebar-extras">.dom-sidebar { scroll-behavior: smooth; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.active.icon { color: #ffffff !important; }
+</style>
+<!-- customs-main-css-injected -->
+<style>.customs-main { min-width: 0; }.customs-main.auto-container,.customs-main.container,.customs-main.container-fluid { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main section { padding-left: 0 !important; padding-right: 0 !important; }.customs-main.row { margin-left: 0 !important; margin-right: 0 !important; }.customs-main.content-side,.customs-main [class*="col-lg-9"],.customs-main [class*="col-lg-12"],.customs-main [class*="col-md-12"],.customs-main [class*="col-sm-12"] { max-width: 100% !important; flex: 1 1 100% !important; padding-left: 0 !important; padding-right: 0 !important; }.customs-main img { max-width: 100%; height: auto; }
+</style>
+<!-- dom-sidebar-css-injected -->
+<style>
+ /* dom-sidebar visual styles (used on customs pages too) */.dom-sidebar { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; background: #ffffff; border: 1px solid #e6ebe8; border-radius: 12px; padding: 18px; box-shadow: 0 4px 16px rgba(20,50,35,0.05); font-size: 13px; }.dom-sidebar-header { padding: 4px 4px 14px; border-bottom: 1px solid #e6ebe8; margin-bottom: 12px; }.dom-sidebar-header h3 { margin: 0 0 2px; color: #1a5038; font-size: 16px; font-weight: 700; }.dom-sidebar-header p { margin: 0 0 8px; color: #6b7670; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }.dom-sidebar-header a { color: #c97a37; font-size: 12px; font-weight: 600; text-decoration: none; }.dom-sidebar-header a:hover { color: #1a5038; }.dom-sidebar-module { margin: 14px 0 4px; padding: 6px 8px; background: linear-gradient(to right, #2c724f, #1e5c3a); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; position: sticky; top: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }.dom-sidebar-module.mod-num { background: rgba(255,255,255,0.18); padding: 1px 6px; border-radius: 10px; font-size: 10px; margin-right: 6px; flex-shrink: 0; }.dom-sidebar-submodule { margin: 8px 0 4px; padding: 4px 8px; background: #f0f7f3; color: #1a5038; border-left: 3px solid #2c724f; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }.dom-sidebar-submodule.mod-num { background: #2c724f; color: #fff; padding: 1px 5px; border-radius: 8px; font-size: 9px; margin-right: 5px; }.dom-sidebar-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; margin-bottom: 2px; border-radius: 6px; text-decoration: none !important; color: #2a3530 !important; font-size: 12.5px; line-height: 1.3; transition: background.15s, color.15s; }.dom-sidebar-item:hover { background: #f0f7f3; color: #1a5038 !important; }.dom-sidebar-item.active { background: #2c724f; color: #ffffff !important; font-weight: 600; }.dom-sidebar-item.active.lesson-tag { background: #ffffff; color: #1a5038; }.dom-sidebar-item.lesson-tag { background: #f0f7f3; color: #2c724f; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 700; flex-shrink: 0; min-width: 28px; text-align: center; }.dom-sidebar-item.icon { color: #c97a37; font-size: 14px; flex-shrink: 0; }.dom-sidebar-item.active.icon { color: #ffffff; }.dom-sidebar-item.lesson-text { flex: 1; word-wrap: break-word; overflow-wrap: anywhere; min-width: 0; }.dom-sidebar::-webkit-scrollbar { width: 6px; }.dom-sidebar::-webkit-scrollbar-thumb { background: #cfd8d3; border-radius: 3px; }
+</style>
+<!-- lesson-meta-pill-css -->
+<style>.lesson-page-header.lesson-meta {
+ display: inline-flex; align-items: center; gap: 6px;
+ background: #f0f7f3; color: #1a5038;
+ padding: 4px 12px; border-radius: 14px;
+ font-size: 0.85rem; font-weight: 600;
+ margin-top: 8px;
+ }.lesson-page-header.lesson-meta.meta-sep { color: #c97a37; padding: 0 4px; }
+</style>
+<!-- unified-lesson-template-v2 -->
+<style>
+ /* ── Unified pedagogical / lesson decorations (v2) ── */.callout {
+ border-left: 4px solid #c97a37;
+ background: #fefce8;
+ padding: 14px 20px;
+ margin: 18px 0;
+ border-radius: 0 8px 8px 0;
+ font-size: 0.95rem;
+ color: #1f2937;
+ }.callout strong { color: #1a5038; }.callout.callout-info { border-left-color: #2c724f; background: #f0f7f3; }.callout.callout-warn { border-left-color: #b45309; background: #fff7ed; }.worked-example {
+ border: 1px solid #c5ddd0;
+ background: #f8fbf9;
+ padding: 16px 20px;
+ margin: 20px 0;
+ border-radius: 8px;
+ font-size: 0.94rem;
+ box-shadow: 0 2px 8px rgba(20,50,35,0.04);
+ }.worked-example.we-title {
+ color: #1a5038;
+ font-weight: 700;
+ margin: 0 0 10px;
+ font-size: 0.92rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ }.worked-example pre,.worked-example code {
+ background: #ffffff;
+ border: 1px solid #e6ebe8;
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ }.topic-pill {
+ display: inline-block;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 999px;
+ padding: 4px 14px;
+ margin: 0 0 14px;
+ font-size: 0.85rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.topic-pill.topic-icon { margin-right: 6px; }.section-context-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ align-items: center;
+ background: #f0f7f3;
+ border: 1px solid #c5ddd0;
+ border-radius: 8px;
+ padding: 10px 16px;
+ margin: 0 0 18px;
+ font-size: 0.92rem;
+ color: #1a5038;
+ font-weight: 600;
+ }.section-context-meta.meta-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }.section-context-meta.meta-sep { color: #9ca3af; }
+
+ /* ── Neutralise legacy Bootstrap wrappers inside *-main ── */.dom-main.sidebar-page-container,.tarms-main.sidebar-page-container,.customs-main.sidebar-page-container,.dom-main.auto-container,.tarms-main.auto-container,.customs-main.auto-container,.dom-main.service-detail,.tarms-main.service-detail,.customs-main.service-detail,.dom-main.lesson-container,.tarms-main.lesson-container,.customs-main.lesson-container,.dom-main.inner-box,.tarms-main.inner-box,.customs-main.inner-box {
+ max-width: 100% !important;
+ width: 100% !important;
+ padding-left: 0 !important;
+ padding-right: 0 !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
+ box-shadow: none !important;
+ background: transparent !important;
+ border: 0 !important;
+ }
+
+ /* Hide the v1 intro lesson-meta pill — v2 puts the meta inside section A */.lesson-page-header.lesson-meta { display: none !important; }
+</style>
+<!-- customs-spacing-v3.7 -->
+<style>
+ /* Customs spacing parity with ITC (v3.7) */.customs-main-wrapper >.lower-content,
+ body section.lower-content {
+ padding-top: 65px !important;
+ padding-bottom: 60px !important;
+ }.customs-layout-row {
+ margin-top: 18px !important;
+ }
+</style>
+<!-- tt-what-youll-learn-css -->
+<style>
+  /* === "What you'll learn" callout (v4.3.1 — sized to match body, deeper green) === */
+  .tt-what-youll-learn {
+    background: #d6ede2;
+    border: 1px solid #b9dcc7;
+    border-left: 4px solid #2c724f;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px 10px;
+    margin: 0 0 20px;
+  }
+  .tt-what-youll-learn .tt-callout-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #1a5038;
+    margin-bottom: 6px;
+  }
+  .tt-what-youll-learn ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .tt-what-youll-learn li {
+    margin: 2px 0;
+    line-height: 1.55;
+    color: #1a3a2a;
+    font-size: 0.95rem;
+  }
+</style>
+<link href="css/search.css?v=5" rel="stylesheet"/>
+</head>
+<body>
+<h1 style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">Imports by Post — Postal Entry, Parcel Notices and the De Minimis</h1>
+<div class="page-wrapper">
+<header class="main-header style-three">
+<div class="header-top"><div class="auto-container"><div class="inner-container clearfix"><div class="top-left"><ul class="info-list">
+<li class="tt-account-chip-li"><a aria-label="Sign in" class="tt-account-chip" href="sign-in.html" id="ttAccountLink"><span class="tt-acc-icon"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"></path></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+<li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+<li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+<li class="lang-toggle-li">
+<div class="lang-toggle" id="lang-toggle">
+<button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+<span class="lang-sep">|</span>
+<button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+</li>
+</ul></div>
+<div class="top-right pull-right">
+<ul class="social-box">
+<li class="share">Our Social</li>
+<li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+<li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+<li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+</ul>
+</div>
+</div></div></div>
+<div class="header-upper"><div class="auto-container"><div class="inner-container clearfix">
+<div class="pull-left logo-box"><div class="logo"><a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a></div></div>
+<div class="nav-outer pull-left clearfix"><nav class="main-menu navbar-expand-md">
+<div class="navbar-header">
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+<ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown current"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+</nav></div></div></div></div>
+</header>
+<!-- /.row -->
+<section class="lower-content" style="padding:65px 0 60px;background:#f8faf9;">
+<div class="auto-container" style="max-width:1280px;">
+<div class="customs-layout-row">
+<div class="customs-main">
+<div class="lesson-page-header">
+<span class="lesson-number">Customs Course · Lesson 3.4</span>
+<span class="lesson-name">Imports by Post — Postal Entry, Parcel Notices and the De Minimis</span>
+<span class="lesson-excerpt">Postal imports through ZimPost — the de-minimis threshold, parcel-notice procedure, and how to clear a postal package that exceeds the duty-free allowance.</span>
+</div>
+<div class="row clearfix">
+<div class="content-side col-lg-9 col-md-12 col-sm-12">
+<div class="service-detail lesson-container">
+<div class="inner-box">
+<section class="lesson-overview-card" id="lesson-overview">
+<div class="lesson-overview-card__head">Lesson overview</div>
+<div class="lesson-overview-card__grid">
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">1</span>
+<h3>Context</h3>
+<p>Postal imports through ZimPost — the de-minimis threshold, parcel-notice procedure, and how to clear a postal package that exceeds the duty-free allowance.</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">2</span>
+<h3>Legislation</h3>
+<p>and Excise Act The principal anchors of postal customs work in the <span class="leg-ref" data-act="CUST">Customs and Excise Act</span> <span class="leg-ref" data-act="CUST">[Chapter 23:02]</span> are: <span class="leg-ref" data-act="CUST">Section 12(1)</span> — the customs officer's power to open postal articles for examination, includin…</p>
+</div>
+<div class="lesson-overview-card__cell">
+<span class="lesson-overview-card__num">3</span>
+<h3>Concepts</h3>
+<p>of Importation by Post <span class="leg-ref" data-act="CUST">Section 37(2)</span> prescribes that the time of importation for goods imported by post is the time when the goods arrive at the Post Office where duty is to be assessed.</p>
+</div>
+</div>
+</section>
+
+</div><!-- /.inner-box -->
+</div><!-- /.service-detail.lesson-container -->
+</div><!-- /.content-side -->
+</div>
+<nav class="lesson-nav" data-navlabel="Customs Lesson 3.4, Imports by Post — Section Navigation" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+<a href="#a-lesson-context-the-postal-channel-as-a-distinct-import-stream">A. Lesson Context</a>
+<a href="#b-legislative-and-regulatory-framework">B. Legislative and Regulatory Framework</a>
+<a href="#c-detailed-conceptual-explanation">C. Detailed Conceptual Explanation</a>
+<a href="#d-procedural-walkthrough-zimra-practice">D. Procedural Walkthrough (ZIMRA Practice)</a>
+<a href="#e-worked-computations">E. Worked Computations</a>
+<a href="#f-real-world-applicability">F. Real-World Applicability</a>
+<a href="#g-case-law-integration">G. Case Law Integration</a>
+<a href="#h-common-pitfalls">H. Common Pitfalls</a>
+<a href="#i-knowledge-check">I. Practice Questions</a>
+<a href="#j-key-takeaways">J. Key Takeaways</a>
+<a href="#tables-and-diagrams">Tables and diagrams</a>
+<a href="#references">References</a>
+</nav>
+<div class="lesson-content-wrapper"><details class="lesson-details" id="executive-summary" open="">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Executive Summary</h2><p class="lesson-section-desc">A distinct import stream with its own statutory plumbing.</p></div>
+</summary>
+<div class="section-content">
+<p>The postal channel is a distinct customs import stream with its own statutory plumbing, and this lesson teaches it from first principles. When <span class="def-ref">goods</span> enter Zimbabwe <strong>by post</strong> — a <span class="tt-key">letter packet</span>, a <span class="tt-key">small packet</span>, a <span class="tt-key">postal parcel</span>, or an <span class="tt-key">Express Mail</span> Service (EMS) item handled through the designated postal operator and the Universal Postal Union (UPU) network — the <strong>Customs and Excise Act [Chapter 23:02]</strong> treats them differently from goods arriving by ship, air, road or rail at almost every step: at reporting, at the fixing of the time and place of importation, at entry, and at valuation. The single most important idea to carry through the lesson is that <strong>for posted goods the bill of entry is replaced by the <span class="tt-key">form or label</span> affixed to the parcel</strong> under <strong><span class="leg-ref" data-act="CUST">Section 45</span></strong> of the Act, and the <strong>place of importation is the post office in Zimbabwe where duty is assessed</strong> (the definition of "place of importation" paragraph (b) of the definition of ‘place of importation’ in <span class="leg-ref" data-act="CUST">Section 2</span> in <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong>), with the <strong>time of importation</strong> fixed by <strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong> as the moment the goods arrive at that post office. Everything else flows from those three rules.</p>
+<p>The reporting obligation sits on the postal operator, not the importer: under <strong><span class="leg-ref" data-act="CUST">Section 25</span></strong> the <strong><span class="tt-key">Postmaster-General</span></strong> must report, by manifest or other approved manner, all goods or parcels arriving by post from outside Zimbabwe and produce them to an officer for examination. ZIMRA's examination power over the mail stream is broad — <strong><span class="leg-ref" data-act="CUST">Section 12</span></strong> lets an officer open and examine any inbound or outbound postal article to check for goods liable to seizure, seizing under <strong><span class="leg-ref" data-act="CUST">Section 193</span></strong> where necessary and otherwise releasing the article on payment of any duty. The operational detail is in <strong>regulation 21</strong> of the <strong>Customs and Excise General Regulations</strong> (the project copy is the <strong>General Regulations — 2021</strong>), which requires parcels to be held by the postal authorities for examination at places where there are custom houses, has the officer record the <strong>nature, quantity, country of origin, value and duty</strong> on the form or label affixed to the parcel, and then releases the assessed parcel back to the postal authorities for delivery and collection of duty.</p>
+<p>The charge structure is the same cascade you have already met, applied through the postal mechanism. Duty is charged at the <strong>rate for the tariff line in the current Tariff Notice (SI 203 of 2022, the HS 2022 Tariff Handbook)</strong> as fixed by <strong><span class="leg-ref" data-act="CUST">Section 226</span></strong> at the time of importation or entry for consumption; <strong>surtax</strong> on posted goods other than cigarettes is, by <strong><span class="leg-ref" data-act="CUST">Section 144(2)</span></strong>, collected in the manner <span class="def-ref">prescribed</span> for customs duty; and <strong>VAT on importation</strong> under <strong><span class="leg-ref" data-act="VAT">Section 6(1)(b)</span> read with <span class="leg-ref" data-act="VAT">Section 12</span> of the VAT Act [Chapter 23:12]</strong> is levied on the <strong>Duty Paid Value (DPV) = customs value + duty, excluding surtax</strong>, at the standard rate of <strong>15.5% in force from 1 January 2026</strong>. Valuation has one postal-specific twist that you must learn precisely: under the <strong>First Schedule, <span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong>, the additions to FOB for <strong>postage and <span class="def-ref">insurance</span></strong> are taken from the figures shown on the document accompanying the postal article, <strong>and only where they cannot be ascertained that way are they deemed to be 15% of the FOB value</strong>. This is narrower and differently worded than the air-freight deeming (15% of FOB for freight-plus-insurance) and the non-air deeming (insurance 1%, freight 5%/7.5%) you met in <em>Imports by Air</em> — for post it is a single postage-and-insurance figure, actual first, 15% only as a fallback.</p>
+<p>Two thresholds and two carve-outs matter in daily practice. First, the <strong>de minimis remission of duty on consignments of negligible value</strong> — duty is remitted where the <strong>FOB value does not exceed US$10</strong> under <strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> (inserted by Act 17 of 1999) — keeps trivial letter-packet imports out of the <span class="def-ref">assessment</span> machinery, though it does not switch off import controls. Second, <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong> and the proviso to <strong>regulation 21(2)</strong> require that posted goods destined for <strong>warehousing without payment of duty, removal or export in bond, entry under rebate, or entry under any tariff item that requires a certificate or condition</strong> must be entered in the ordinary way under <strong><span class="leg-ref" data-act="CUST">Section 40</span></strong> (a full bill of entry) — the simplified form-or-label route is not available for those purposes unless the <span class="def-ref">Commissioner</span> specifically approves it. The officer also retains a discretion under the proviso to <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong> to call for a full <span class="leg-ref" data-act="CUST">Section 40</span> entry on any postal consignment.</p>
+<p>The integrity controls are sharp because the postal channel is a known smuggling and under-declaration vector. Under <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong>, if the goods found in the parcel do not agree with the <strong>value, nature, quantity or origin</strong> declared on the accompanying form or label, the goods are <strong>liable to forfeiture</strong> and the importer is exposed to the same <span class="tt-key">under-valuation</span> and false-declaration penalties as if a full <span class="leg-ref" data-act="CUST">Section 40</span> entry had been made — the convenience of the postal route does not dilute the honesty obligation. Corrections to a postal assessment are made under <strong>regulation 21(5)</strong> through <strong>Form No. 31</strong> (the voucher for official correction of entry for a petty consignment, baggage or postal parcel) or <strong>Form No. 31 (Refund)</strong>. Because <strong><span class="leg-ref" data-act="CUST">Section 45(6)</span></strong> expressly provides that "duty" in the postal-entry section <strong>includes the VAT import tax</strong>, every postal release, refund and forfeiture moves the import VAT with the duty.</p>
+<p>This lesson sits alongside <em>Imports by Air</em> (the <strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>/<strong><span class="leg-ref" data-act="CUST">Section 45</span></strong>/<strong><span class="leg-ref" data-act="CUST">Section 46</span></strong> sibling) and <em>Documentation &amp; Bills of Entry</em> (<strong><span class="leg-ref" data-act="CUST">Section 25</span></strong> postal reporting), and feeds forward into <em>Travellers &amp; Returning Residents</em>, <em>Form 49 &amp; PCW Clearance</em>, and <em>E-commerce Imports</em>, where the explosion of online ordering has pushed enormous volumes of low-value consignments through exactly this channel. Having mastered how cargo is cleared when it lands at a customs aerodrome, we now turn to the parallel question of how the same legal cascade — classification, valuation, origin, duty, surtax, excise, import VAT — is delivered when the goods arrive not as air cargo on an Air Waybill but as a postal article on a UPU customs declaration.</p>
+</div>
+</details><details class="lesson-details" id="a-lesson-context-the-postal-channel-as-a-distinct-import-stream">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">A. Lesson Context — the postal channel as a distinct import stream</h2><p class="lesson-section-desc">Every consignment answers the same chain of questions — post answers them differently.</p></div>
+</summary>
+<div class="section-content">
+<p>Customs law is built around a simple chain of questions that every imported consignment must answer: <em>what is it</em> (classification), <em>what is it worth</em> (valuation), <em>where is it from</em> (origin and preference), <em>how much is payable</em> (duty, surtax, excise, import VAT), and <em>by what procedure is it cleared and released</em>. In the modules so far we have answered those questions for <span class="def-ref">goods</span> that arrive as commercial cargo — on a ship's manifest, on an aircraft's Air Waybill, on a road manifest at Beitbridge, on a train consignment note. <strong>Imports by post are the same chain answered through a different conduit</strong>, and the conduit changes the procedure profoundly even though the substantive charge is identical.</p>
+<p>A <strong>postal article</strong> is, in the Act's own borrowing (<strong><span class="leg-ref" data-act="CUST">Section 12(3)</span></strong>), a thing carried through the post as defined in <strong><span class="leg-ref" data-act="CUST">Section 2</span> of the Postal and Telecommunication <span class="def-ref">Services</span> Act [Chapter 12:02]</strong> — in ordinary terms, a letter, a letter packet, a postcard, a printed-paper packet, a small packet, or a postal parcel handled by the designated postal operator within the UPU framework. The defining features that make the postal channel special are that the goods travel <strong>without a commercial carrier acting as importer's <span class="def-ref">agent</span></strong>, that they are <strong>accompanied by a standardised international customs declaration completed by the sender abroad</strong> (the UPU <strong><span class="tt-key">CN22</span></strong> for low-value items and <strong>CN23</strong>/dispatch note for higher-value parcels — discussed in Section C, and flagged below), and that <strong>the postal operator, not a <span class="def-ref">clearing agent</span>, physically holds and presents the goods to ZIMRA</strong>. There is, in the ordinary postal case, no licensed clearing agent, no Air Waybill, no container, and frequently no commercial <span class="def-ref">invoice</span> — only the sender's declared description and value on the postal label.</p>
+<p>This matters in Zimbabwe for three practical reasons. First, <strong>volume</strong>: the growth of cross-border e-commerce means that a very large number of consignments — phones, computer accessories, clothing, cosmetics, supplements, spare parts, books, gifts from the diaspora — now reach ordinary Zimbabweans through Zimpost and EMS rather than through freight forwarders. Second, <strong>risk</strong>: precisely because the postal route is cheap, high-volume and lightly documented, it is a favoured channel for <strong>under-declaration, mis-description, and the movement of restricted goods</strong> (medicines, telecommunications equipment, and the like), which is why ZIMRA's examination powers over the mail are deliberately wide. Third, <strong><span class="def-ref">taxpayer</span> profile</strong>: the typical postal importer is an <strong><span class="def-ref">individual</span> or a micro-trader with no customs sophistication</strong>, who often believes — wrongly — that a parcel marked "gift" or sent by a relative is free of duty. A central teaching aim of this lesson is to dismantle that belief and replace it with the correct legal position.</p>
+<p>Where ZIMRA's enforcement interest is highest is exactly at the <strong>postal <span class="def-ref">assessment</span> offices</strong> attached to custom houses (historically the parcel post offices in Harare and Bulawayo, and the EMS/express hubs), where officers exercise the <strong><span class="leg-ref" data-act="CUST">Section 12</span></strong> opening power and the <strong>regulation 21</strong> examination-and-assessment routine. The lesson therefore teaches not only the charge but the <em>control</em> — how the Postmaster-General's manifest, the officer's examination, the form-or-label assessment, and the release-and-collect mechanics combine to bring a posted parcel lawfully into home use, and how that machinery is abused and policed.</p>
+</div>
+</details><details class="lesson-details" id="b-legislative-and-regulatory-framework">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">B. Legislative and Regulatory Framework</h2><p class="lesson-section-desc">A small, tightly connected set of postal provisions.</p></div>
+</summary>
+<div class="section-content">
+<p>The postal channel is governed by a small, tightly connected set of provisions in the <strong>Customs and Excise Act [Chapter 23:02]</strong> and the <strong>Customs and Excise General Regulations</strong>, read with the <strong>VAT Act [Chapter 23:12]</strong> for import VAT and the international postal instruments of the <strong>UPU</strong> and the <strong>WCO</strong>. We march through each in the order in which it bites on a posted consignment.</p>
+<h4>B.1 The Customs and Excise Act [Chapter 23:02]</h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 2</span> — "place of importation".</strong> The interpretation section draws the first dividing line. For <span class="def-ref">goods</span> <em>other than</em> goods imported by post, the place of importation is the ship's first port of call, the aircraft's first landing, the point where road or rail goods cross the border, or the first metered point on a pipeline (paragraph (a) of the definition of ‘place of importation’ in <span class="leg-ref" data-act="CUST">Section 2</span>). <strong>For goods imported by post, the place of importation "means the post office in Zimbabwe where duty payable on the goods is assessed"</strong> (paragraph (b) of the definition of ‘place of importation’ in <span class="leg-ref" data-act="CUST">Section 2</span>). This is not a geographic border point at all — it is wherever the postal <span class="def-ref">assessment</span> is done. The consequence runs through the whole cascade: it fixes where the goods are "imported", which post office's officer assesses them, and (with <span class="leg-ref" data-act="CUST">Section 37(2)</span>) when the charge crystallises.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 12</span> — opening of postal articles.</strong> "Notwithstanding the provisions of any other law", an officer may <strong>open and examine any postal article</strong> that is to be sent outside Zimbabwe or has been received from outside Zimbabwe, for the purpose of ascertaining whether it contains goods liable to seizure (<strong><span class="leg-ref" data-act="CUST">Section 12(1)</span></strong>). If, on examination, the officer finds goods he has reasonable grounds to believe are <strong>liable to seizure</strong> he may seize both the goods and the article and <strong><span class="leg-ref" data-act="CUST">Section 193</span></strong> (seizure procedure) applies <em>mutatis mutandis</em> (<strong><span class="leg-ref" data-act="CUST">Section 12(2)(a)</span></strong>); if he finds no such goods he must <strong>release the article for delivery on payment of the duty, if any</strong> (<strong><span class="leg-ref" data-act="CUST">Section 12(2)(b)</span></strong>). The phrase "liable to seizure" carries the meaning given in <strong><span class="leg-ref" data-act="CUST">Section 193</span></strong> (<strong><span class="leg-ref" data-act="CUST">Section 12(3)</span></strong>), and "postal article" the meaning in the <strong>Postal and Telecommunication <span class="def-ref">Services</span> Act [Chapter 12:02]</strong>. This section is the statutory foundation of ZIMRA's right to physically inspect the mail — a power that would otherwise collide with postal secrecy, which is why it opens with the "notwithstanding any other law" override.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 25</span> — Postmaster-General to report goods imported by post.</strong> The reporting duty on arrival, which for ships sits in <strong><span class="leg-ref" data-act="CUST">Section 29</span></strong>, for aircraft in <strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>, and for road vehicles in <strong><span class="leg-ref" data-act="CUST">Section 26</span></strong>, sits for the post on the <strong>Postmaster-General</strong>: he "shall report by means of a manifest or in any other approved manner, all goods or parcels that arrive by post from outside Zimbabwe and shall produce them to an officer for examination." The importer makes no report; the operator does. This is the postal analogue of the carrier's report and the trigger for ZIMRA's examination.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 37(2)</span> — time of importation by post.</strong> <span class="leg-ref" data-act="CUST">Section 37(1)</span> fixes the time of importation for every other mode (unloading or arrival, whichever is earlier, for ship/air/train; border crossing for road; discharge or first metered point for pipeline). <strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong> carves post out and provides that "the time of importation of any goods imported into Zimbabwe by post shall be deemed to be the time when the goods arrive at the post office where duty is assessed." Time and place of importation for post therefore coincide at the assessment office — a neat, internally consistent rule that you must be able to state precisely.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 38</span> — no importation without entry.</strong> The universal rule that no goods may be imported without <strong>entry being made and duty being paid or secured</strong> applies to post as to everything else; what changes for post is <em>how</em> entry is made (<span class="leg-ref" data-act="CUST">Section 45</span>), not <em>whether</em> it must be made.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 45</span> — form or label affixed to parcels imported through the post.</strong> This is the heart of the postal regime and must be learned subsection by subsection:
+- <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span>:</strong> for the purpose of entry and the collection of duty on goods imported by post, <strong>any form or label affixed to or accompanying the parcel, package or letter packet</strong> — together with the statement of value and the particulars of the nature, quantity and origin of the goods shown on it — <strong>takes the place of the bill of entry, the importer's declaration, and the other <span class="leg-ref" data-act="CUST">Section 40</span> documents</strong>. The <strong>proviso</strong> preserves the officer's discretion to "call upon the importer to make entry in terms of section forty" of any posted goods, or to furnish the <span class="leg-ref" data-act="CUST">Section 40</span> supporting documents. So the form-or-label is the default; full entry is the officer's fallback.
+- <strong><span class="leg-ref" data-act="CUST">Section 45(2)</span>:</strong> the duty payable on posted goods "shall be paid in the manner <span class="def-ref">prescribed</span>" — i.e. through the postal collection mechanism in regulation 21, not at a customs cashier in the ordinary case.
+- <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span>:</strong> if the goods are <strong>found not to agree with the value, nature, quantity or origin</strong> declared on the form, label or declaration, they are <strong>liable to forfeiture</strong>, and the importer is "as liable to the penalties prescribed for under-valuation or false declaration … as if the entry and declaration had been made in the manner prescribed in section forty." This is the anti-abuse hinge: simplified entry, full liability.
+- <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span>:</strong> notwithstanding subsection (1), posted goods to be entered <strong>(a) for warehousing without payment of duty; (b) for removal or export in bond; (c) under rebate of duty; or (d) under any tariff item requiring a certificate or condition</strong> must be <strong>entered under <span class="leg-ref" data-act="CUST">Section 40</span></strong>, unless the <span class="def-ref">Commissioner</span> has approved <span class="leg-ref" data-act="CUST">Section 45(1)</span> entry. (Amended by Act 17 of 1999.) The simplified route is for straightforward home-consumption parcels; anything involving suspension, bond, rebate or a conditional tariff item demands a real bill of entry.
+- <strong><span class="leg-ref" data-act="CUST">Section 45(5)</span>:</strong> if any particular or <span class="def-ref">amount</span> on the form/label/declaration is <strong>not true and correct</strong> (by <span class="def-ref">credit</span>, debit or any other change), the importer must <strong>forthwith report</strong> and produce an amended <span class="def-ref">invoice</span> or document — the postal mirror of the <span class="leg-ref" data-act="CUST">Section 44(4)</span> duty to amend.
+- <strong><span class="leg-ref" data-act="VAT">Section 45(6)</span>:</strong> in this section <strong>"duty" includes any import tax payable under the VAT Act [Chapter 23:12]</strong> — so the postal-entry rules govern import VAT exactly as they govern customs duty.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span> — postal valuation adjustment (First Schedule).</strong> Within the valuation rules (WTO Valuation Agreement / GATT Article VII, transposed in <strong>Part X, <span class="leg-ref" data-act="CUST">Sections 104–116</span></strong> and the First Schedule), the adjustments that build CIF from FOB are mode-specific. For air there is the 15%-of-FOB freight-and-insurance deeming; for non-air there are the 1% <span class="def-ref">insurance</span> and 5%/7.5% freight deemings. <strong>For post, <span class="leg-ref" data-act="CUST">Section 113(2)(d)</span> provides that the additions are "all charges for postage and insurance which are reflected on or in any document accompanying the postal article", with a proviso that "where the postage and insurance cannot be ascertained in this manner, the postage and insurance shall be deemed to be fifteen per centum of the free on board value of the goods to be valued."</strong> Actual first, 15% only as a fallback — and note it is a single combined postage-and-insurance figure, not separate freight and insurance lines.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 144(2)</span> — surtax on posted goods.</strong> Where goods other than cigarettes that are liable to <strong>surtax</strong> are imported through the post, "the surtax shall be collected in the manner prescribed for the collection of customs duty." Surtax therefore rides the same postal collection rail as duty.</p>
+<p><strong><span class="leg-ref" data-act="CUST">Section 226</span> — time at which duty is determined.</strong> The rate of duty is the rate in force at the <strong>time of importation or the time of entry for consumption</strong>, which for post is anchored by the <span class="leg-ref" data-act="CUST">Section 37(2)</span> assessment-office time. <strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> (inserted by Act 17 of 1999) supplies the <strong>de minimis remission</strong> where the <strong>FOB value does not exceed US$10</strong>, keeping negligible-value mail out of the charge (subject to import controls).</p>
+<h4>B.2 The Customs and Excise General Regulations (General Regulations — 2021)</h4>
+<p><strong>Regulation 21 — entry of goods imported by post</strong> is the operational code:
+- <strong>Reg 21(1):</strong> all parcels or packages of goods imported by post must be <strong>(a) held by the postal authorities for examination at places within Zimbabwe at which there are custom houses; and (b) made available to officers for examination and assessment of duty.</strong>
+- <strong>Reg 21(2):</strong> the officer examining posted goods <strong>enters on a form or label affixed to the parcel the particulars of the nature, quantity, country of origin and value of the goods and the amount of duty payable.</strong> The <strong>proviso</strong> repeats the statute: if the importer wants the goods <strong>warehoused without payment of duty, removed or <span class="def-ref">exported</span> in bond, or entered under rebate</strong>, or if the officer considers a full entry necessary, the goods must be <strong>entered in the manner of <span class="leg-ref" data-act="CUST">Section 18</span> (entry on importation — the regulations' internal cross-reference to the Form 21 bill of entry)</strong> and the label endorsed with the entry particulars instead.
+- <strong>Reg 21(3):</strong> except for parcels required to be detained, examined-and-assessed (or section-18-entered) parcels are <strong>released to the postal authorities, who are responsible for delivery and for collecting any duty.</strong>
+- <strong>Reg 21(4):</strong> all duties collected by postal officials on posted goods are <strong>paid over to the customs office in the area where the postal assessment office is situated</strong>, in the manner agreed between the Commissioner-General and the Postmaster-General.
+- <strong>Reg 21(5):</strong> <strong>correction</strong> of a postal duty assessment, or of the nature/quantity/origin/value particulars on the form or label, is effected through <strong>Form No. 31</strong> or <strong>Form No. 31 (Refund)</strong> under conditions the Commissioner may impose.</p>
+<p><strong>Regulation 31 / Form No. 31</strong> is the "voucher for official correction of entry for petty consignment, baggage or postal parcel" — the standard instrument for fixing a postal assessment, and the postal cousin of the Form 45/46 amendment vouchers used on ordinary bills of entry. On the export side, <strong>Form No. 38</strong> is the "customs declaration for postal parcels and letter packets exported from Zimbabwe" (regulation 62, export entry by post) — relevant for contrast and for the <em>Exportation</em> module, where <strong><span class="leg-ref" data-act="CUST">Section 60(2)</span></strong> dates a postal export at the time of posting or the time the export document is accepted, whichever is earlier.</p>
+<h4>B.3 The VAT Act [Chapter 23:12]</h4>
+<p>Import VAT is charged on posted goods under <strong><span class="leg-ref" data-act="CUST">Section 6(1)(b)</span></strong> as a tax on the importation of goods, with the <strong>value of the import determined under <span class="leg-ref" data-act="CUST">Section 12(2)</span></strong> as the <strong>customs value plus customs duty, but excluding surtax</strong>, and the <strong>rate set at 15.5% with effect from 1 January 2026</strong>. Because <strong><span class="leg-ref" data-act="CUST">Section 45(6)</span></strong> of the <span class="def-ref">Customs Act</span> folds import VAT into "duty" for postal-entry purposes, the import VAT is assessed, collected, refunded and (on forfeiture) dealt with by the same postal machinery as the customs duty. <strong><span class="leg-ref" data-act="VAT">Section 12A</span></strong> deferment of import VAT on <span class="def-ref">capital goods</span> is, in practice, irrelevant to the ordinary postal stream (capital plant does not arrive by parcel post) but remains available in principle.</p>
+<h4>B.4 International instruments</h4>
+<p>The postal channel is the most internationally standardised of all import modes because it rides the <strong>Universal Postal Union (UPU)</strong> network. The UPU's customs-declaration forms (CN22/CN23) are designed precisely to be the "form or label" that <span class="leg-ref" data-act="CUST">Section 45(1)</span> elevates to the status of a bill of entry. The <strong>WCO–UPU Postal Customs Guidelines</strong> and the <strong>WCO Revised Kyoto Convention (RKC)</strong> — General Annex (risk management, simplified procedures, maximum use of information technology) and the relevant specific-annex provisions — frame how customs administrations should clear the mail, and the <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong>, especially <strong>Article 7.4 (risk management)</strong>, <strong>7.5 (post-clearance audit)</strong> and <strong>7.8 (expedited shipments)</strong>, drives the modern treatment of low-value and express postal consignments. Zimbabwe's accession dates and the precise current text of these annexes should be confirmed against the instruments themselves.</p>
+</div>
+</details><details class="lesson-details" id="c-detailed-conceptual-explanation">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">C. Detailed Conceptual Explanation</h2><p class="lesson-section-desc">The regime built concept by concept, each term defined before use.</p></div>
+</summary>
+<div class="section-content">
+<p>We now build the postal regime up concept by concept, defining each term before using it and tracing how the law operates in practice at a Zimbabwean postal <span class="def-ref">assessment</span> office.</p>
+<h4>C.1 What "imported by post" means, and the postal article</h4>
+<p>To be "imported by post" the <span class="def-ref">goods</span> must travel through the <strong>designated postal operator</strong> within the international postal network, not merely be carried by a private courier. This distinction is sharper than it looks. A consignment moving through <strong>Zimpost</strong> or <strong>EMS (Express Mail Service, the UPU's expedited postal product)</strong> is "imported by post" and is governed by <strong><span class="leg-ref" data-act="CUST">Sections 25, 37(2) and 45</span></strong> and <strong>regulation 21</strong>. A consignment moving through a <strong>private express integrator</strong> (DHL, FedEx, UPS and the like) that is <em>not</em> using the postal network is, in law, <strong>air freight</strong> — it is reported under <strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>, deemed imported under <strong><span class="leg-ref" data-act="CUST">Sections 36/37(1)(b)</span></strong>, and entered against the <strong>Air Waybill</strong> under <strong><span class="leg-ref" data-act="CUST">Sections 45–46</span></strong> as taught in <em>Imports by Air</em>. The practical confusion arises because both deliver small parcels to the door; the legal test is the <strong>channel</strong>, not the size of the box. A <strong>postal article</strong> is, by the borrowing in <strong><span class="leg-ref" data-act="CUST">Section 12(3)</span></strong>, what the <strong>Postal and Telecommunication <span class="def-ref">Services</span> Act [Chapter 12:02]</strong> defines it to be — letters, postcards, printed papers, small packets, literature for the blind, and postal parcels.</p>
+<h4>C.2 Place and time of importation: why post is different</h4>
+<p>For every non-postal mode, the place of importation is a <strong>border or arrival point</strong> and the time of importation is <strong>arrival or unloading</strong>. For post, both collapse onto the <strong>post office where duty is assessed</strong> — <strong>place</strong> by <strong><span class="leg-ref" data-act="CUST">Section 2(b)</span></strong> and <strong>time</strong> by <strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong>. The reason is structural: a posted parcel may cross the physical border days before any officer ever sees it, sitting in an international mail bag until it reaches the parcel-post office in Harare or Bulawayo. The law sensibly refuses to fix importation at the unobserved border crossing and instead fixes it at the <strong>observable, controllable assessment event</strong>. This is doctrinally important for the <strong><span class="leg-ref" data-act="CUST">Section 226</span></strong> rate question: the duty rate is the rate in force when the parcel is assessed at the post office, not when it slipped across the frontier in a mail sack.</p>
+<h4>C.3 The form-or-label as bill of entry — the core mechanism</h4>
+<p>In ordinary cargo clearance the importer (through a licensed <span class="def-ref">clearing agent</span>) lodges a <strong>bill of entry (Form 21 / the electronic Single Administrative Document in ASYCUDA World)</strong>, subscribes a <strong>declaration of correctness under <span class="leg-ref" data-act="CUST">Section 40</span></strong>, and attaches the commercial <span class="def-ref">invoice</span>, packing list, transport document and certificate of origin. Posted goods rarely carry any of this. <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong> solves the problem by <strong>deeming the form or label affixed to the parcel — together with the statement of value and the particulars of nature, quantity and origin shown on it — to be the bill of entry, the importer's declaration, and the supporting documents.</strong> In the international system that form or label is the UPU <strong>CN22</strong> (a small green label for low-value items) or the <strong>CN23</strong> dispatch declaration (a fuller form for parcels), completed by the <em>sender</em> abroad. The Zimbabwean officer then, under <strong>regulation 21(2)</strong>, writes the assessed <strong>nature, quantity, country of origin, value and duty</strong> onto the form or label affixed to the parcel — converting the sender's declaration into an assessment.</p>
+<p>Two practitioner terms attach to this examination-and-assessment event. A <strong>PERO — Postal Examination Receipt Order</strong> is the document raised on examination of a postal or parcel import recording the officer's assessment and the duty to be collected on delivery; a <strong>CPD — Certificate of Posting Document</strong> is the evidence that an item was posted, relevant chiefly on the export and proof-of-dispatch side. In the Zimbabwean source instruments the mechanism is expressed not by those acronyms but by the <strong><span class="leg-ref" data-act="CUST">Section 45</span> / regulation 21(2) "form or label" and the Form No. 31 correction voucher</strong>; the PERO/CPD labels describe the same operational reality and should be understood as the practical names for the postal examination-and-receipt paperwork.</p>
+<h4>C.4 When the simplified route is NOT available</h4>
+<p>The form-or-label route is a facilitation for simple home-consumption parcels. It is switched off in four situations by <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong>, echoed in the proviso to <strong>regulation 21(2)</strong>: goods to be <strong>warehoused without payment of duty</strong>, goods to be <strong>removed or <span class="def-ref">exported</span> in bond</strong>, goods to be <strong>entered under rebate of duty</strong>, and goods entered <strong>under any tariff item that requires a certificate to be given or a condition to be complied with</strong>. In each, a full <strong><span class="leg-ref" data-act="CUST">Section 40</span> bill of entry (Form 21)</strong> is required unless the <span class="def-ref">Commissioner</span> has specifically approved the simplified entry. The logic is that suspension, bond, rebate and conditional-tariff treatment all generate <strong>post-entry obligations and audit trails</strong> that a sender's postal label cannot carry. A parcel of pharmaceutical raw material destined for a manufacturer-under-rebate, or a posted item to be warehoused pending re-export, cannot ride the green CN22 label; it must be formally entered.</p>
+<h4>C.5 Valuation of posted goods — the <span class="leg-ref" data-act="CUST">Section 113(2)(d)</span> deeming</h4>
+<p>Valuation of posted goods follows the ordinary hierarchy — <strong>transaction value first (<span class="leg-ref" data-act="CUST">Section 106</span>)</strong>, then the fallbacks (<span class="leg-ref" data-act="CUST">Sections 107–111</span>) — but with the postal-specific build-up of CIF. <strong>FOB (Free On Board)</strong> is the price of the goods at the point of export. To reach <strong>CIF (Cost, <span class="def-ref">Insurance</span>, Freight)</strong> and then the <strong>Value for Duty Purposes (VDP, the customs value)</strong> you must add the cost of getting the goods to the place of importation. For post, <strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong> says those additions are the <strong>actual postage and insurance shown on the document accompanying the article</strong>; only if they cannot be ascertained that way are they <strong>deemed to be 15% of FOB</strong>. Contrast the air rule (15% of FOB for combined freight-and-insurance, with the air-baggage variant being mandatory) and the non-air rule (insurance 1% of FOB, freight 5% of FOB from the named neighbouring states or 7.5% from elsewhere in Africa). The postal rule is its own animal: a <strong>single postage-and-insurance figure</strong>, taken from the parcel paperwork if visible (most CN23 forms and EMS waybills show the postage paid), and 15% of FOB only as a true fallback. The officer cannot ignore a visible postage figure and reach straight for 15%.</p>
+<h4>C.6 The charge cascade applied to a parcel</h4>
+<p>Once the customs value is fixed, the cascade is identical to every other mode and must be computed and shown in order: <strong>(1) FOB; (2) + postage and insurance → CIF; (3) First Schedule adjustments → Customs Value (VDP); (4) customs duty = Customs Value × tariff-line rate (less any preference or rebate); (5) surtax where the line is listed, collected per <span class="leg-ref" data-act="CUST">Section 144(2)</span> as for duty; (6) excise where applicable; (7) DPV = Customs Value + duty + surtax + excise; (8) VAT on importation = DPV-minus-surtax base × 15.5% (<span class="leg-ref" data-act="CUST">Sections 6(1)(b)/12(2)</span> VAT Act, the surtax being excluded from the VAT base); (9) any other levy; (10) total payable to ZIMRA.</strong> Where a tariff line is <strong>ad valorem only</strong> (e.g. smartphones, <strong>8517.13.00</strong>, at <strong>25%</strong>), step 4 is a single percentage. Where it is <strong>compound</strong> (e.g. cotton T-shirts, <strong>6109.10.00</strong>, at <strong>40% + US$3.00/Kg</strong>), step 4 has an ad valorem component <em>and</em> a specific component keyed to weight — and the parcel's weight, shown on the postal label, becomes a live figure in the computation. Where it is <strong>free (0%)</strong> (e.g. portable computers, <strong>8471.30.00</strong>; most printed books, <strong>4901.10.00 / 4901.91.00 / 4901.99.10 textbooks</strong>), there is no duty — but, crucially, <strong>import VAT at 15.5% still applies</strong>, so a zero-rated-for-duty parcel is not "free to clear".</p>
+<h4>C.7 De minimis and the gift fallacy</h4>
+<p><strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> remits duty where the <strong>FOB value does not exceed US$10</strong>. This keeps trivial letter-packet imports out of the assessment machinery. It is a <strong>value threshold, not a "gift" exemption</strong>: nothing in the Act exempts goods merely because the sender wrote "gift" on the CN22 label or because they came from a relative in the diaspora. A US$400 phone sent as a birthday present from a cousin in the United Kingdom is fully dutiable; the "gift" marking has no fiscal effect and, if used to disguise a commercial transaction, is a false declaration under <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong>. Equally, the de minimis remits <strong>duty</strong>; it does not switch off <strong>import controls</strong> — a posted item below US$10 that is a restricted medicine still needs <strong>MCAZ</strong> clearance, and a posted telecom device still needs <strong>POTRAZ</strong> type-approval and may need <strong>CBCA (Consignment-Based Conformity Assessment, SI 124 of 2020)</strong> treatment depending on its classification.</p>
+</div>
+</details><details class="lesson-details" id="d-procedural-walkthrough-zimra-practice">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">D. Procedural Walkthrough (ZIMRA Practice)</h2><p class="lesson-section-desc">A posted consignment followed end to end, numbered throughout.</p></div>
+</summary>
+<div class="section-content">
+<p>This is the end-to-end clearance of a posted consignment, numbered so a learner can follow it from the foreign post office to the Zimbabwean doorstep.</p>
+<ol>
+<li>
+<p><strong>Posting abroad and the UPU declaration.</strong> The foreign sender lodges the item with their postal operator and completes the <strong>UPU customs declaration — CN22 for low-value items, or CN23 with the CP72 dispatch note for parcels</strong> — stating the description, quantity, value, weight and (often) whether it is a gift, sample or merchandise. This is the document that <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong> will treat as the bill of entry.</p>
+</li>
+<li>
+<p><strong>International conveyance and arrival in the mail stream.</strong> The item travels through the UPU network and physically enters Zimbabwe — frequently across the border in a sealed mail bag — but, by <strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong>, it is <em>not yet</em> "imported" for customs timing purposes; importation will be fixed at the <span class="def-ref">assessment</span> office.</p>
+</li>
+<li>
+<p><strong>Postmaster-General's report (<span class="leg-ref" data-act="CUST">Section 25</span>).</strong> The designated postal operator reports the arriving <span class="def-ref">goods</span> or parcels <strong>by manifest or other approved manner</strong> and produces them to a ZIMRA officer for examination. This is the postal carrier's report, the trigger for customs intervention.</p>
+</li>
+<li>
+<p><strong>Holding for examination at a custom-house place (reg 21(1)).</strong> The parcels are <strong>held by the postal authorities at a place where there is a custom house</strong> (the parcel-post / EMS assessment office) and <strong>made available to officers</strong> for examination and assessment.</p>
+</li>
+<li>
+<p><strong>Examination and opening (<span class="leg-ref" data-act="CUST">Section 12</span>; reg 21(1)(b)).</strong> The officer may <strong>open and examine any postal article</strong> under <strong><span class="leg-ref" data-act="CUST">Section 12(1)</span></strong> to check for goods liable to seizure and to verify the declared description, quantity, origin and value. Risk targeting in the modern environment may route items to physical examination, X-ray, or release without opening, but the legal <em>power</em> to open the mail is plenary.</p>
+</li>
+<li>
+<p><strong>Classification, valuation and assessment on the form or label (reg 21(2)).</strong> For a parcel cleared on the simplified route, the officer <strong>classifies</strong> the goods to a tariff line under the Tariff Notice (SI 203 of 2022), <strong>values</strong> them under <span class="leg-ref" data-act="CUST">Sections 104–113</span> (building CIF with the <span class="leg-ref" data-act="CUST">Section 113(2)(d)</span> postage-and-insurance addition), determines <strong>origin/preference</strong>, computes <strong>duty, surtax, excise and import VAT</strong>, and <strong>records the nature, quantity, country of origin, value and duty on the form or label affixed to the parcel</strong>. The completed form/label is, in operational terms, the <strong>PERO</strong> — the postal examination receipt and assessment.</p>
+</li>
+<li>
+<p><strong>Diversion to full entry where required (<span class="leg-ref" data-act="CUST">Section 45(4)</span> / reg 21(2) proviso).</strong> If the goods are for <strong>warehousing, bond, rebate, or a conditional tariff item</strong>, or if the officer exercises the <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span> proviso</strong> discretion, the importer is required to lodge a <strong>full <span class="leg-ref" data-act="CUST">Section 40</span> bill of entry (Form 21 / electronic SAD in ASYCUDA World) with the appropriate Customs Procedure Code (CPC)</strong> and supporting documents, and the label is endorsed with the entry particulars. This is where the postal stream rejoins the mainstream ASYCUDA workflow — capture of the SAD, the <strong>Green / Yellow / Red / Blue selectivity lanes</strong>, assessment, payment and release as taught in <em>ASYCUDA World</em>.</p>
+</li>
+<li>
+<p><strong>Release to the postal authorities and collection of duty (reg 21(3)–(4)).</strong> Except where the parcel must be detained, the <strong>assessed parcel is released to the postal authorities, who deliver it and collect the duty</strong> (and import VAT, by <strong><span class="leg-ref" data-act="CUST">Section 45(6)</span></strong>) from the addressee on delivery. The <strong>duty collected by postal officials is paid over to the customs office</strong> in the area of the assessment office (<strong>reg 21(4)</strong>). In practice the addressee pays the assessed charges at the post office or to the EMS courier on delivery.</p>
+</li>
+<li>
+<p><strong>Payment, or refusal and abandonment.</strong> If the addressee pays, the goods are released into home use. If the addressee disputes or refuses, the item may be held, the assessment corrected, or the goods ultimately treated as unentered/abandoned and dealt with through the <strong>State warehouse and auction</strong> machinery (the postal analogue of the <span class="leg-ref" data-act="CUST">Section 39</span> default), subject to the addressee's right to seek correction.</p>
+</li>
+<li>
+<p><strong>Correction of assessment (reg 21(5); Form No. 31).</strong> Any correction to the postal duty assessment, or to the declared nature/quantity/origin/value, is effected on <strong>Form No. 31</strong> (or <strong>Form No. 31 (Refund)</strong> where <span class="def-ref">money</span> is to be returned), under conditions the <span class="def-ref">Commissioner</span> may impose. Where the importer discovers that a particular or <span class="def-ref">amount</span> on the form/label was not true and correct, <strong><span class="leg-ref" data-act="CUST">Section 45(5)</span></strong> obliges him to <strong>report forthwith</strong> and produce an amended document.</p>
+</li>
+<li>
+<p><strong>Forfeiture and penalty where the goods do not agree (<span class="leg-ref" data-act="CUST">Section 45(3)</span>).</strong> If examination shows the goods <strong>do not match the declared value, nature, quantity or origin</strong>, the goods are <strong>liable to forfeiture</strong> and the importer faces the <strong>under-valuation / false-declaration penalties as if a full <span class="leg-ref" data-act="CUST">Section 40</span> entry had been made</strong> — the simplified route gives no penalty discount.</p>
+</li>
+<li>
+<p><strong>Post-clearance obligations.</strong> The ordinary record-keeping and post-clearance audit regime applies: under <strong><span class="leg-ref" data-act="CUST">Section 223</span></strong> records must be kept (the standard retention period), and ZIMRA may conduct <strong>post-clearance audit (<span class="leg-ref" data-act="CUST">Section 223A</span>)</strong> on postal imports, particularly where a pattern of low-value declarations on commercial-looking goods suggests systematic under-declaration.</p>
+</li>
+</ol>
+<pre><code class="language-text">Postal clearance at a glance (CPC-driven where full entry is required)
+Sender CN22/CN23 -&gt; UPU network -&gt; PMG manifest (s25) -&gt; held at custom-house post office (reg 21(1))
+ -&gt; officer opens/examines (s12) -&gt; classify + value (<span class="leg-ref" data-act="CUST">Section 113(2)(d)</span>) + assess on form/label (reg 21(2) = PERO)
+ -&gt; [simple] release to post for delivery + collect duty/VAT (reg 21(3)-(4), <span class="leg-ref" data-act="CUST">Section 45(6)</span>)
+ -&gt; [warehouse/bond/rebate/conditional] full Form 21 entry under s40 in ASYCUDA (<span class="leg-ref" data-act="CUST">Section 45(4)</span>)
+ -&gt; pay -&gt; release -&gt; records (s223) + PCA (s223A)
+</code></pre>
+</div>
+</details><details class="lesson-details" id="e-worked-computations">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">E. Worked Computations</h2><p class="lesson-section-desc">Using the confirmed tariff lines from earlier modules.</p></div>
+</summary>
+<div class="section-content">
+<p>All examples use the <strong>Tariff Notice SI 203 of 2022 (HS 2022)</strong> tariff lines confirmed in earlier modules, the <strong>VAT rate of 15.5% in force from 1 January 2026</strong>, and the <strong>VAT base of customs value + duty excluding surtax (<span class="leg-ref" data-act="CUST">Section 12(2)</span> VAT Act)</strong>. Where a figure must be converted, the <strong>ZIMRA Rates of Exchange for Customs Purposes</strong> for the fortnight of <span class="def-ref">assessment</span> are used; the illustrative rates below are labelled and should be replaced with the published rate for the actual <span class="def-ref">period of assessment</span>.</p>
+<h4>Example 1 — A smartphone ordered online and shipped by EMS (ad valorem 25%)</h4>
+<p>A Harare resident orders a smartphone online from a <span class="def-ref">supplier</span> in the United Kingdom for <strong>GBP 400 FOB</strong>, shipped by EMS. The EMS waybill shows <strong>postage and <span class="def-ref">insurance</span> of GBP 40</strong>. Assessment is at the Harare parcel-post office. Assume the published ZIMRA customs rate for the fortnight is <strong>US$1 = GBP 0.80</strong> (illustrative), so GBP 400 = <strong>US$500</strong> and GBP 40 = <strong>US$50</strong>.</p>
+<ul>
+<li><strong>Step 1 — FOB:</strong> GBP 400 → <strong>US$500.00</strong></li>
+<li><strong>Step 2 — postage and insurance (<span class="leg-ref" data-act="CUST">Section 113(2)(d)</span>, actual, shown on the waybill):</strong> GBP 40 → <strong>US$50.00</strong>; <strong>CIF = US$550.00</strong></li>
+<li><strong>Step 3 — First Schedule adjustments → Customs Value (VDP):</strong> no further adjustments → <strong>VDP = US$550.00</strong></li>
+<li><strong>Step 4 — customs duty:</strong> smartphone, <strong>HS 8517.13.00, 25%</strong> ad valorem → 550.00 × 25% = <strong>US$137.50</strong></li>
+<li><strong>Step 5 — surtax:</strong> no surtax line assumed for this item → <strong>US$0.00</strong> <em>(VERIFY)</em></li>
+<li><strong>Step 6 — excise:</strong> none → <strong>US$0.00</strong></li>
+<li><strong>Step 7 — DPV:</strong> 550.00 + 137.50 = <strong>US$687.50</strong></li>
+<li><strong>Step 8 — VAT on importation:</strong> base = customs value + duty (excl. surtax) = US$687.50; × <strong>15.5%</strong> = <strong>US$106.5625 ≈ US$106.56</strong></li>
+<li><strong>Step 9 — other levies:</strong> none</li>
+<li><strong>TOTAL PAYABLE TO ZIMRA = 137.50 + 0 + 0 + 106.56 = US$244.06</strong></li>
+</ul>
+<p>Teaching point: the postage-and-insurance addition is the <strong>actual GBP 40 shown on the waybill</strong>, not the 15% fallback. Had the waybill shown no postage figure, <span class="leg-ref" data-act="CUST">Section 113(2)(d)</span> would deem it <strong>15% of FOB = US$75.00</strong>, lifting CIF to US$575.00 and increasing both duty and VAT.</p>
+<h4>Example 2 — A laptop posted by a relative (duty-free line, VAT still bites)</h4>
+<p>A student in Bulawayo receives a laptop posted by a relative abroad, declared on the CN23 at <strong>US$900 FOB</strong>, with <strong>postage US$60</strong> shown on the dispatch note. Assessment is at the Bulawayo parcel office.</p>
+<ul>
+<li><strong>Step 1 — FOB:</strong> <strong>US$900.00</strong></li>
+<li><strong>Step 2 — postage and insurance (actual):</strong> <strong>US$60.00</strong>; <strong>CIF = US$960.00</strong></li>
+<li><strong>Step 3 — VDP:</strong> <strong>US$960.00</strong></li>
+<li><strong>Step 4 — customs duty:</strong> portable ADP machine (laptop), <strong>HS 8471.30.00, 0%</strong> → <strong>US$0.00</strong></li>
+<li><strong>Step 5–6 — surtax / excise:</strong> <strong>US$0.00</strong></li>
+<li><strong>Step 7 — DPV:</strong> <strong>US$960.00</strong></li>
+<li><strong>Step 8 — VAT on importation:</strong> 960.00 × <strong>15.5%</strong> = <strong>US$148.80</strong></li>
+<li><strong>TOTAL PAYABLE TO ZIMRA = US$148.80</strong></li>
+</ul>
+<p>Teaching point: this is the <strong>"0% ≠ free to clear"</strong> lesson. Duty is nil because the line is free, and the "gift from a relative" framing changes nothing, but <strong>import VAT of US$148.80 is still due</strong> before the post office will release the laptop. The de minimis does not help — the value is far above US$10.</p>
+<h4>Example 3 — A parcel of clothing (compound rate, weight matters)</h4>
+<p>A small cross-border trader receives a posted parcel of <strong>cotton T-shirts</strong> declared at <strong>US$300 FOB</strong>, <strong>weighing 12 kg</strong>, with <strong>postage US$45</strong> on the CN23.</p>
+<ul>
+<li><strong>Step 1 — FOB:</strong> <strong>US$300.00</strong></li>
+<li><strong>Step 2 — postage (actual):</strong> <strong>US$45.00</strong>; <strong>CIF = US$345.00</strong></li>
+<li><strong>Step 3 — VDP:</strong> <strong>US$345.00</strong></li>
+<li><strong>Step 4 — customs duty:</strong> cotton T-shirts, <strong>HS 6109.10.00, 40% + US$3.00/Kg</strong> (compound):</li>
+<li>ad valorem: 345.00 × 40% = <strong>US$138.00</strong></li>
+<li>specific: 12 kg × US$3.00 = <strong>US$36.00</strong></li>
+<li><strong>duty = 138.00 + 36.00 = US$174.00</strong></li>
+<li><strong>Step 5 — surtax:</strong> <em>(VERIFY whether the clothing line carries surtax; assumed nil here)</em> → <strong>US$0.00</strong></li>
+<li><strong>Step 7 — DPV:</strong> 345.00 + 174.00 = <strong>US$519.00</strong></li>
+<li><strong>Step 8 — VAT on importation:</strong> 519.00 × <strong>15.5%</strong> = <strong>US$80.445 ≈ US$80.45</strong></li>
+<li><strong>TOTAL PAYABLE TO ZIMRA = 174.00 + 80.45 = US$254.45</strong></li>
+</ul>
+<p>Teaching point: on a <strong>compound line the weight printed on the postal label is a fiscal figure</strong>. Under-stating the weight understates the specific duty just as under-stating value understates the ad valorem duty and the VAT — both are false declarations under <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong>.</p>
+<h4>Example 4 — A negligible-value letter packet (de minimis)</h4>
+<p>A reader receives a posted item — a small accessory — declared at <strong>US$8 FOB</strong>.</p>
+<ul>
+<li>FOB <strong>US$8.00</strong> does not exceed <strong>US$10</strong>, so under <strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> the <strong>duty is remitted</strong>. No customs duty, surtax, excise or import VAT is collected on the consignment value.</li>
+<li><strong>TOTAL PAYABLE TO ZIMRA = US$0.00</strong>, <em>provided</em> the item is not subject to an import control (e.g. a restricted medicine or a telecom device requiring POTRAZ type-approval), which the de minimis does <strong>not</strong> waive.</li>
+</ul>
+<p>Teaching point: de minimis is a <strong>value relief, not a controls relief</strong>, and applies on the FOB value of the consignment.</p>
+<h4>Example 5 — Printed books, the textbook-vs-other contrast</h4>
+<p>A parcel contains <strong>textbooks</strong> declared at <strong>US$200 FOB</strong> (postage US$25). Textbooks fall under <strong>HS 4901.99.10</strong> at <strong>0%</strong>, as do single-sheet printed matter (<strong>4901.10.00</strong>) and dictionaries/encyclopaedias (<strong>4901.91.00</strong>).</p>
+<ul>
+<li><strong>Step 1–3:</strong> FOB US$200 + postage US$25 = <strong>CIF/VDP US$225.00</strong></li>
+<li><strong>Step 4 — duty:</strong> <strong>0%</strong> → <strong>US$0.00</strong></li>
+<li><strong>Step 8 — VAT on importation:</strong> 225.00 × 15.5% = <strong>US$34.875 ≈ US$34.88</strong> <em>(unless the <span class="def-ref">goods</span> qualify for a VAT exemption/zero-rating for educational materials — confirm against the VAT Act schedules)</em></li>
+<li><strong>TOTAL (duty side) = US$0.00</strong></li>
+</ul>
+<p>Contrast: "<strong>other</strong>" printed matter under <strong>HS 4901.99.90</strong> is <strong>40% + US$1.00/Kg</strong>, not free. A parcel mis-described as "textbooks" to claim the 0% line, when the contents are dutiable "other" printed matter, is both a <strong>mis-classification</strong> and, on these facts, a <strong>false declaration of nature</strong> triggering <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong> forfeiture and penalty.</p>
+</div>
+</details><details class="lesson-details" id="f-real-world-applicability">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">F. Real-World Applicability</h2><p class="lesson-section-desc">The documentary burden differs sharply between sender types.</p></div>
+</summary>
+<div class="section-content">
+<p>The postal channel touches <span class="def-ref">taxpayer</span> groups very differently, and the compliance burden, documentary expectation and risk profile shift sharply across them.</p>
+<p><strong><span class="def-ref">Individual</span> online shoppers and diaspora recipients.</strong> This is the dominant postal population. A Harare professional buying a phone, a laptop accessory, cosmetics or supplements online, or a Bulawayo family receiving clothing and small electronics posted by relatives abroad, will meet customs at the <strong>post office <span class="def-ref">assessment</span> counter</strong>, not at a border. Their consignment is cleared on the <strong>CN22/CN23 form-or-label route</strong> under <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong>, the officer assesses on the label under <strong>regulation 21(2)</strong>, and the <strong>post office collects the duty and 15.5% import VAT on delivery</strong>. The recurring real-world shocks for this group are (i) discovering that a <strong>0%-duty item still carries import VAT</strong> (Example 2), (ii) discovering that a <strong>"gift" is fully dutiable</strong>, and (iii) discovering that <strong>the declared value on the parcel governs</strong> — a low value written by an obliging overseas seller does not bind ZIMRA, which can revalue and, where the <span class="def-ref">goods</span> do not match the declaration, <strong>forfeit under <span class="leg-ref" data-act="CUST">Section 45(3)</span></strong>.</p>
+<p><strong>Small cross-border traders.</strong> Micro and informal traders increasingly use the post and EMS to bring in stock — clothing, phone accessories, beauty products — precisely because it avoids a trip to Beitbridge and a <span class="def-ref">clearing agent</span>. For them the <strong>compound-rate lines (e.g. 6109.10.00 at 40% + US$3.00/Kg)</strong> are decisive: duty is driven by both value and weight, so the economics of a posted clothing parcel are very different from the ad valorem-only lines. They are also the group most tempted by <strong>consignment fragmentation</strong> — splitting one commercial order into several below-threshold parcels — which is a recognised abuse (Section H). The simplified <span class="def-ref">trade</span> facilitation available at land borders does not translate neatly to the post; a trader using the post is on the ordinary <strong><span class="leg-ref" data-act="CUST">Section 45</span></strong> route unless and until a full <strong><span class="leg-ref" data-act="CUST">Section 40</span></strong> entry is required.</p>
+<p><strong>SMEs.</strong> A small manufacturer or retailer may receive <strong>samples, spare parts, or small input quantities</strong> by post. Where these are ordinary home-consumption items, the form-or-label route works. But the moment the SME wants <strong>rebate treatment</strong> (e.g. inputs for a manufacturer-under-rebate), <strong>warehousing</strong>, or entry under a <strong>conditional tariff item</strong>, <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong> forces a <strong>full Form 21 entry</strong> with the correct <strong>CPC</strong> — the posted sample of pharmaceutical raw material cannot be cleared on a green label if it is to enter under rebate. SMEs must also watch <strong>import controls</strong>: posted telecom devices need <strong>POTRAZ</strong> type-approval, posted medicines need <strong>MCAZ</strong> authorisation, and CBCA-scope goods may need conformity treatment regardless of the small postal quantity.</p>
+<p><strong>Large corporates.</strong> Large mining houses, manufacturers and retail chains rarely use the post for production volumes — they import as containerised sea or road freight, or as air cargo on Air Waybills. The post becomes relevant to them at the margins: <strong>urgent small spares, prototypes, documents of value, and samples</strong>. Where it is used, the corporate's customs department will normally elect or be required to make a <strong>full <span class="leg-ref" data-act="CUST">Section 40</span> entry</strong> so that the import is captured in its ASYCUDA records and its <strong>post-clearance audit (<span class="leg-ref" data-act="CUST">Section 223A</span>)</strong> trail, rather than leaving it on a postal label.</p>
+</div>
+</details><details class="lesson-details" id="g-case-law-integration">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">G. Case Law Integration</h2><p class="lesson-section-desc">No on-point reported decision in the source set.</p></div>
+</summary>
+<div class="section-content">
+<p>There is, in the source set, <strong>no on-point reported Zimbabwean decision dealing specifically with the postal-import provisions (<span class="leg-ref" data-act="CUST">Sections 12, 25, 37(2) or 45</span>)</strong>. This is unsurprising: postal disputes are typically about <strong>classification and valuation</strong> of the contents, and they are resolved on the same principles as any other import, with the postal mechanism merely supplying the procedural frame. The governing law is therefore <strong>statutory and regulatory</strong> — <span class="leg-ref" data-act="CUST">Sections 12, 25, 37(2), 45 and 113(2)(d)</span> and regulation 21 — rather than judge-made.</p>
+<p>Where the dispute is about <strong>what the posted <span class="def-ref">goods</span> are</strong> (classification), the persuasive, non-binding South African <span class="def-ref">authority</span> taught in <em>Tariff Classification</em> applies with equal force to posted goods. <strong>Secretary for Customs and Excise v Thomas Barlow &amp; Sons Ltd 1970 (2) SA 660 (A)</strong> establishes the three-stage classification enquiry (the meaning of the tariff headings and notes, the nature of the goods, and the selection of the appropriate heading), and <strong>International Business Machines SA (Pty) Ltd v <span class="def-ref">Commissioner</span> for Customs and Excise 1985 (4) SA 852 (A)</strong> establishes that goods are classified by their <strong>objective characteristics</strong> at the time of importation, not by the importer's description or intended use. These bear directly on <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong> postal forfeiture: where the contents' objective characteristics do not match the CN22/CN23 description, the goods "do not agree" with the declaration and the forfeiture-and-penalty consequence follows.</p>
+<p>Where the dispute is about <strong>what the posted goods are worth</strong> (valuation), the WTO Valuation Agreement jurisprudence applies: the customs value is the <strong>transaction value (the price actually paid or payable, <span class="leg-ref" data-act="CUST">Section 106</span>)</strong> unless one of the conditions for rejecting it is met, and a bare assertion of low value on a postal label does not displace ZIMRA's power to test and, under <strong><span class="leg-ref" data-act="CUST">Section 111A</span></strong>, to require information and revalue where it has reasonable doubt. Any importer aggrieved by a postal classification or valuation has the ordinary route of objection to the officer, then to the <strong>Commissioner</strong>, then appeal to the <strong>Fiscal Appeal Court [Chapter 23:05]</strong>, as taught in <em>Customs Appeals</em>.</p>
+</div>
+</details><details class="lesson-details" id="h-common-pitfalls">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">H. Common Pitfalls</h2><p class="lesson-section-desc">Under-declaration on the customs declaration form — the characteristic postal abuse.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Under-declaration of value on the CN22/CN23.</strong> The single most common postal abuse: an overseas seller (often at the buyer's request) writes a low value to reduce duty and VAT. The declared value does not bind ZIMRA; on examination and revaluation the <span class="def-ref">goods</span> are <strong>liable to forfeiture and the importer to under-valuation penalties under <span class="leg-ref" data-act="CUST">Section 45(3)</span></strong>, exactly as if a false bill of entry had been lodged.</li>
+<li><strong>The "gift" fallacy.</strong> Marking a parcel "gift" has <strong>no fiscal effect</strong>. There is no gift exemption; only the <strong>US$10 FOB de minimis (<span class="leg-ref" data-act="CUST">Section 120(3)(a)</span>)</strong> relieves duty, and only on value. Treating "gift" as duty-free is both wrong and, where used to disguise a purchase, a false declaration.</li>
+<li><strong>The "0% means free" fallacy.</strong> A duty-free tariff line (laptops 8471.30.00; textbooks 4901.99.10) still attracts <strong>15.5% import VAT</strong> on the customs value. Recipients are repeatedly surprised by a VAT bill on a "duty-free" item.</li>
+<li><strong>Mis-description / mis-classification of contents.</strong> Declaring dutiable "other" printed matter (4901.99.90, 40% + US$1.00/Kg) as "textbooks" (0%), or commercial clothing as "used personal effects", is a <strong>false declaration of nature</strong> with forfeiture exposure.</li>
+<li><strong>Consignment fragmentation.</strong> Splitting one commercial order into several small parcels to stay under thresholds (or to look like personal gifts) is a recognised evasion technique that <strong>post-clearance audit (<span class="leg-ref" data-act="CUST">Section 223A</span>)</strong> is designed to detect by reference to the importer's overall pattern of receipts.</li>
+<li><strong>Using the simplified route where a full entry is mandatory.</strong> Trying to clear <strong>warehousing, in-bond, rebate, or conditional-tariff</strong> goods on the postal form-or-label, contrary to <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong>, produces an invalid clearance and downstream liability; these require a full <strong><span class="leg-ref" data-act="CUST">Section 40</span> Form 21 entry</strong>.</li>
+<li><strong>Ignoring the actual postage figure and defaulting to 15%.</strong> Officers and agents sometimes reach for the <strong>15% FOB postage deeming</strong> when the accompanying document actually shows the postage and <span class="def-ref">insurance</span>; <strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong> requires the <strong>actual figure first</strong>, with 15% only as a fallback.</li>
+<li><strong>Understating weight on compound-rate parcels.</strong> On lines like <strong>6109.10.00 (40% + US$3.00/Kg)</strong> the <strong>weight</strong> drives the specific component; understating the kilograms understates the duty and is as much a false declaration as understating value.</li>
+<li><strong>Overlooking import controls.</strong> The de minimis and the small size of a parcel do <strong>not</strong> waive <strong>CBCA (SI 124 of 2020)</strong>, <strong>MCAZ</strong> (medicines), <strong>POTRAZ</strong> (telecom type-approval) or other restrictions; posted restricted goods can be <strong>seized under <span class="leg-ref" data-act="CUST">Section 12(2)(a)</span> / <span class="leg-ref" data-act="CUST">Section 193</span></strong> regardless of value.</li>
+<li><strong>Missing the duty to amend.</strong> Where a particular on the form/label is wrong, <strong><span class="leg-ref" data-act="CUST">Section 45(5)</span></strong> requires the importer to <strong>report forthwith</strong> and obtain an amended document; sitting on a known error converts a correctable slip into an offence.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="i-knowledge-check">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">I. Practice Questions — Test Yourself, Every Answer Reveals An Instant Explanation</h2><p class="lesson-section-desc">Interactive multiple-choice questions, graded as you go, with the explanation and source reference revealed on every answer.</p></div>
+</summary>
+<div class="section-content">
+<p>Work through the questions one at a time. Choose an answer and it is graded immediately, with an explanation and the provision it comes from. Your progress is saved, so you can stop and resume.</p>
+<div id="mcq-widget" data-lesson="customs-imports-post"></div>
+</div>
+</details><details class="lesson-details" id="j-key-takeaways">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">J. Key Takeaways</h2><p class="lesson-section-desc">For posted goods the place of importation is the post office, not the frontier.</p></div>
+</summary>
+<div class="section-content">
+<ul>
+<li><strong>Post is a distinct import stream.</strong> For posted <span class="def-ref">goods</span> the <strong>place of importation is the post office where duty is assessed (<span class="leg-ref" data-act="CUST">Section 2(b)</span>)</strong> and the <strong>time of importation is when the goods arrive there (<span class="leg-ref" data-act="CUST">Section 37(2)</span>)</strong> — not the border crossing.</li>
+<li><strong>The form or label is the bill of entry.</strong> <strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong> deems the <strong>form or label affixed to or accompanying the parcel (UPU CN22/CN23)</strong> to be the bill of entry, the importer's declaration and the <span class="leg-ref" data-act="CUST">Section 40</span> documents; the officer assesses on it under <strong>regulation 21(2)</strong>.</li>
+<li><strong>The Postmaster-General reports; the post office collects.</strong> <strong><span class="leg-ref" data-act="CUST">Section 25</span></strong> puts the report on the postal operator; <strong>regulation 21(3)–(4)</strong> has the post office deliver the goods and collect the duty and import VAT (which <strong><span class="leg-ref" data-act="CUST">Section 45(6)</span></strong> folds into "duty") for payover to ZIMRA.</li>
+<li><strong>Simplified, but not soft.</strong> <strong><span class="leg-ref" data-act="CUST">Section 45(3)</span></strong> exposes mis-matched parcels to <strong>forfeiture and full under-valuation/false-declaration penalties</strong>, and <strong><span class="leg-ref" data-act="CUST">Section 12</span></strong> gives ZIMRA a plenary power to <strong>open and examine the mail</strong>.</li>
+<li><strong>Four cases demand full entry.</strong> <strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong> requires a full <strong><span class="leg-ref" data-act="CUST">Section 40</span> Form 21 entry</strong> for posted goods going to <strong>warehousing, in-bond, rebate, or a conditional tariff item</strong> — the green label cannot carry those.</li>
+<li><strong>Postal valuation has its own deeming.</strong> <strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong> adds the <strong>actual postage and <span class="def-ref">insurance</span></strong> from the accompanying document, and only <strong>15% of FOB</strong> where they cannot be ascertained — distinct from the air (15% combined) and non-air (1% insurance / 5%–7.5% freight) deemings.</li>
+<li><strong>The charge is the same cascade.</strong> Classification (SI 203 of 2022) → valuation → origin/preference → <strong>duty</strong> → <strong>surtax (<span class="leg-ref" data-act="CUST">Section 144(2)</span>, collected as for duty)</strong> → excise → <strong>DPV</strong> → <strong>import VAT at 15.5% on customs value + duty excluding surtax (VAT Act <span class="leg-ref" data-act="VAT">Sections 6(1)(b)/12(2)</span>)</strong>.</li>
+<li><strong>De minimis is a value relief, not a controls relief.</strong> <strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> remits duty where <strong>FOB ≤ US$10</strong>, but never waives CBCA, MCAZ, POTRAZ or other import controls, and confers no "gift" exemption.</li>
+<li><strong>Big-picture.</strong> The postal channel is where customs meets the ordinary Zimbabwean and the e-commerce economy. It is governed by the most internationally standardised paperwork in customs (the UPU CN22/CN23) and is a front line for <strong>revenue protection</strong> against low-value under-declaration — which is why <strong>WTO TFA Article 7.8 (expedited shipments)</strong> and the <strong>WCO–UPU postal customs framework</strong> push administrations toward risk-based, automated treatment of the mail while preserving the <span class="leg-ref" data-act="CUST">Section 12</span> power to open it.</li>
+</ul>
+</div>
+</details><details class="lesson-details" id="tables-and-diagrams">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">Tables and diagrams</h2><p class="lesson-section-desc">How post differs from the other import modes.</p></div>
+</summary>
+<div class="section-content">
+<h3>Table 1 — How the postal channel differs from other import modes</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">By post</th>
+<th style="text-align: left;">By air (cargo)</th>
+<th style="text-align: left;">By road / rail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Who reports on arrival</td>
+<td style="text-align: left;">Postmaster-General, by manifest (<strong><span class="leg-ref" data-act="CUST">Section 25</span></strong>)</td>
+<td style="text-align: left;">Pilot/<span class="def-ref">agent</span> — report of aircraft (<strong><span class="leg-ref" data-act="CUST">Section 28</span></strong>)</td>
+<td style="text-align: left;"><span class="def-ref">Person</span> in charge of vehicle / train manifest (<strong><span class="leg-ref" data-act="CUST">Section 26</span> / <span class="leg-ref" data-act="CUST">Section 24</span></strong>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Place of importation</td>
+<td style="text-align: left;">Post office where duty assessed (<strong><span class="leg-ref" data-act="CUST">Section 2(b)</span></strong>)</td>
+<td style="text-align: left;">Place of aircraft's first landing (<strong><span class="leg-ref" data-act="CUST">Section 2(a)(ii)</span></strong>)</td>
+<td style="text-align: left;">Where <span class="def-ref">goods</span> cross the border (<strong><span class="leg-ref" data-act="CUST">Section 2(a)(iii)</span></strong>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Time of importation</td>
+<td style="text-align: left;">Arrival at <span class="def-ref">assessment</span> post office (<strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong>)</td>
+<td style="text-align: left;">Unloading or first landing, earlier (<strong><span class="leg-ref" data-act="CUST">Section 37(1)(b)</span></strong>)</td>
+<td style="text-align: left;">Unloading/border crossing (<strong><span class="leg-ref" data-act="CUST">Sections 37(1)(c)/37(1)(e)</span></strong>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Entry document</td>
+<td style="text-align: left;">Form or label = bill of entry (<strong><span class="leg-ref" data-act="CUST">Section 45(1)</span></strong>)</td>
+<td style="text-align: left;">AWB + Form 21/SAD; <span class="leg-ref" data-act="CUST">Sections 45–46</span></td>
+<td style="text-align: left;">Form 21/SAD bill of entry (<strong><span class="leg-ref" data-act="CUST">Section 40</span></strong>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Who clears</td>
+<td style="text-align: left;">Postal operator presents; addressee pays on delivery</td>
+<td style="text-align: left;"><span class="def-ref">Clearing agent</span> / licensed pilot-owner (<strong><span class="leg-ref" data-act="CUST">Section 46</span></strong>)</td>
+<td style="text-align: left;">Clearing agent</td>
+</tr>
+<tr>
+<td style="text-align: left;">Valuation freight/<span class="def-ref">insurance</span> add</td>
+<td style="text-align: left;">Actual postage &amp; insurance; else 15% FOB (<strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong>)</td>
+<td style="text-align: left;">15% FOB freight+insurance</td>
+<td style="text-align: left;">Insurance 1% FOB; freight 5%/7.5% FOB</td>
+</tr>
+<tr>
+<td style="text-align: left;">When full entry forced</td>
+<td style="text-align: left;">Warehousing/bond/rebate/conditional item (<strong><span class="leg-ref" data-act="CUST">Section 45(4)</span></strong>)</td>
+<td style="text-align: left;">Per CPC</td>
+<td style="text-align: left;">Per CPC</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 2 — Postal valuation deeming compared (First Schedule, <span class="leg-ref" data-act="CUST">Section 113(2)</span>)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Mode</th>
+<th style="text-align: left;">What is added to FOB</th>
+<th style="text-align: left;">Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Post</strong></td>
+<td style="text-align: left;">Postage <strong>and</strong> insurance (single figure)</td>
+<td style="text-align: left;">Actual from accompanying document; <strong>15% of FOB</strong> only if not ascertainable — <strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Air</td>
+<td style="text-align: left;">Freight <strong>and</strong> insurance</td>
+<td style="text-align: left;"><strong>15% of FOB</strong> (air-baggage variant mandatory) — proviso (i)/(ii)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Non-air (road/rail/sea)</td>
+<td style="text-align: left;">Insurance</td>
+<td style="text-align: left;"><strong>1% of FOB</strong> where unevidenced — proviso (iii)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Non-air (road/rail/sea)</td>
+<td style="text-align: left;">Freight</td>
+<td style="text-align: left;"><strong>5% of FOB</strong> (BW/ZA/LS/SZ/MZ/ZM/NA/MW) or <strong>7.5%</strong> (rest of Africa) — proviso (iv)</td>
+</tr>
+</tbody>
+</table>
+<h3>Table 3 — Worked-example summary (SI 203 of 2022; VAT 15.5%)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">HS line</th>
+<th style="text-align: left;">Rate</th>
+<th style="text-align: left;">FOB</th>
+<th style="text-align: left;">Postage</th>
+<th style="text-align: left;">VDP</th>
+<th style="text-align: left;">Duty</th>
+<th style="text-align: left;">Import VAT</th>
+<th style="text-align: left;">Total to ZIMRA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Smartphone</td>
+<td style="text-align: left;">8517.13.00</td>
+<td style="text-align: left;">25%</td>
+<td style="text-align: left;">US$500</td>
+<td style="text-align: left;">US$50</td>
+<td style="text-align: left;">US$550</td>
+<td style="text-align: left;">US$137.50</td>
+<td style="text-align: left;">US$106.56</td>
+<td style="text-align: left;"><strong>US$244.06</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Laptop</td>
+<td style="text-align: left;">8471.30.00</td>
+<td style="text-align: left;">0%</td>
+<td style="text-align: left;">US$900</td>
+<td style="text-align: left;">US$60</td>
+<td style="text-align: left;">US$960</td>
+<td style="text-align: left;">US$0</td>
+<td style="text-align: left;">US$148.80</td>
+<td style="text-align: left;"><strong>US$148.80</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Cotton T-shirts</td>
+<td style="text-align: left;">6109.10.00</td>
+<td style="text-align: left;">40% + US$3/Kg</td>
+<td style="text-align: left;">US$300 (12 kg)</td>
+<td style="text-align: left;">US$45</td>
+<td style="text-align: left;">US$345</td>
+<td style="text-align: left;">US$174.00</td>
+<td style="text-align: left;">US$80.45</td>
+<td style="text-align: left;"><strong>US$254.45</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Small accessory</td>
+<td style="text-align: left;">(de minimis)</td>
+<td style="text-align: left;">n/a</td>
+<td style="text-align: left;">US$8</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">remitted</td>
+<td style="text-align: left;">remitted</td>
+<td style="text-align: left;"><strong>US$0.00</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Textbooks</td>
+<td style="text-align: left;">4901.99.10</td>
+<td style="text-align: left;">0%</td>
+<td style="text-align: left;">US$200</td>
+<td style="text-align: left;">US$25</td>
+<td style="text-align: left;">US$225</td>
+<td style="text-align: left;">US$0</td>
+<td style="text-align: left;">US$34.88*</td>
+<td style="text-align: left;"><strong>US$0.00 (duty)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>* VAT shown subject to confirmation of any educational-materials VAT relief (VERIFY).</p>
+<h3>Diagram — Postal clearance flow</h3>
+<pre class="mermaid">
+flowchart TD
+ A[Sender lodges item abroad with CN22 or CN23 declaration] --&gt; B[Item travels via UPU network into Zimbabwe]
+ B --&gt; C[Postmaster-General reports goods by manifest s25]
+ C --&gt; D[Parcels held at custom-house post office reg 21 1]
+ D --&gt; E[Officer opens and examines postal article s12]
+ E --&gt; F{Simplified route available}
+ F --&gt;|Warehouse bond rebate or conditional item| G[Full Form 21 entry under s40 with CPC in ASYCUDA]
+ F --&gt;|Ordinary home consumption| H[Assess on form or label reg 21 2 classify value s113 2 d]
+ G --&gt; I{Risk lane Green Yellow Red Blue}
+ I --&gt; J[Assess duty surtax excise import VAT]
+ H --&gt; J
+ J --&gt; K[Release to postal authorities reg 21 3]
+ K --&gt; L[Post office delivers and collects duty and VAT s45 6 reg 21 4]
+ L --&gt; M[Records s223 and post-clearance audit s223A]
+ E --&gt; N{Goods agree with declaration}
+ N --&gt;|No| O[Seizure s12 2 a and s193 forfeiture and penalty s45 3]
+ N --&gt;|Yes| F
+</pre>
+</div>
+</details><details class="lesson-details" id="references">
+<summary class="lesson-summary">
+<div class="lesson-summary-text"><h2 style="display: inline;">References</h2><p class="lesson-section-desc">The postal definitions and clearance provisions.</p></div>
+</summary>
+<div class="section-content">
+<p><strong>Statutes &amp; sections — Customs and Excise Act [Chapter 23:02]</strong>
+- <strong><span class="leg-ref" data-act="CUST">Section 2</span></strong> — definition of "place of importation", paragraph (b): post = the post office in Zimbabwe where duty is assessed.
+- <strong><span class="leg-ref" data-act="CUST">Section 12</span></strong> — opening of postal articles; officer's power to open/examine inbound and outbound mail; seizure (<span class="leg-ref" data-act="CUST">Section 193</span>) or release on payment of duty.
+- <strong><span class="leg-ref" data-act="CUST">Section 25</span></strong> — Postmaster-General to report <span class="def-ref">goods</span> imported by post, by manifest or approved manner, and produce them for examination.
+- <strong><span class="leg-ref" data-act="CUST">Section 37(2)</span></strong> — time of importation by post = arrival at the post office where duty is assessed.
+- <strong><span class="leg-ref" data-act="CUST">Section 38</span></strong> — no importation without entry and payment or securing of duty (applies to post).
+- <strong><span class="leg-ref" data-act="CUST">Section 45</span></strong> — form or label affixed to parcels imported through the post: (1) form/label = bill of entry + declaration + <span class="leg-ref" data-act="CUST">Section 40</span> documents (officer may call for full entry); (2) duty paid as <span class="def-ref">prescribed</span>; (3) goods not agreeing with declared value/nature/quantity/origin liable to forfeiture + under-valuation/false-declaration penalties; (4) warehousing/bond/rebate/conditional-item goods must be entered under <span class="leg-ref" data-act="CUST">Section 40</span> unless <span class="def-ref">Commissioner</span> approves; (5) duty to report and amend on error; (6) "duty" includes VAT import tax.
+- <strong><span class="leg-ref" data-act="CUST">Section 113(2)(d)</span></strong> (First Schedule, valuation) — postage and <span class="def-ref">insurance</span> added from the accompanying document, else deemed 15% of FOB.
+- <strong><span class="leg-ref" data-act="CUST">Section 144(2)</span></strong> — surtax on posted goods (other than cigarettes) collected as for customs duty.
+- <strong><span class="leg-ref" data-act="CUST">Section 120(3)(a)</span></strong> — de minimis remission of duty where FOB value ≤ US$10 (inserted by Act 17 of 1999).
+- <strong><span class="leg-ref" data-act="CUST">Section 226</span></strong> — rate of duty determined at time of importation or entry for consumption.
+- <strong><span class="leg-ref" data-act="CUST">Section 223</span> / <span class="leg-ref" data-act="CUST">Section 223A</span></strong> — record-keeping and post-clearance audit.
+- <strong><span class="leg-ref" data-act="CUST">Section 193</span></strong> — seizure of goods liable to seizure (applied via <span class="leg-ref" data-act="CUST">Section 12(2)(a)</span>).
+- <strong><span class="leg-ref" data-act="CUST">Section 60(2)</span></strong> — time of exportation by post (contrast, export side).</p>
+<p><strong>Regulations &amp; Statutory Instruments</strong>
+- <strong>Customs and Excise General Regulations (General Regulations — 2021), regulation 21</strong> — entry of goods imported by post: holding for examination at custom-house places (21(1)); <span class="def-ref">assessment</span> recorded on the form/label (21(2)) with the warehousing/bond/rebate/full-entry proviso; release to postal authorities for delivery and collection (21(3)); payover of collected duty (21(4)); correction of assessment via Form No. 31 / Form No. 31 (Refund) (21(5)).
+- <strong>Form No. 31</strong> — voucher for official correction of entry for petty consignment, baggage or postal parcel; <strong>Form No. 31 (Refund)</strong>.
+- <strong>Form No. 38</strong> — customs declaration for postal parcels and letter packets <span class="def-ref">exported</span> from Zimbabwe (export side; regulation 62).
+- <strong>SI 124 of 2020</strong> — Consignment-Based Conformity Assessment (CBCA), an import control unaffected by postal de minimis.</p>
+<p><strong>Tariff Notice</strong>
+- <strong>SI 203 of 2022 — Customs and Excise (Tariff) Notice, 2022 (HS 2022 Tariff Handbook)</strong> — tariff lines relied on: <strong>8517.13.00</strong> smartphones <strong>25%</strong>; <strong>8471.30.00</strong> portable ADP machines (laptops) <strong>0%</strong>; <strong>6109.10.00</strong> cotton T-shirts <strong>40% + US$3.00/Kg</strong>; <strong>4901.10.00 / 4901.91.00 / 4901.99.10</strong> (single-sheet / dictionaries / textbooks) <strong>0%</strong>; <strong>4901.99.90</strong> other printed matter <strong>40% + US$1.00/Kg</strong>.</p>
+<p><strong>VAT Act [Chapter 23:12]</strong>
+- <strong><span class="leg-ref" data-act="VAT">Section 6(1)(b)</span></strong> — charge of VAT on importation of goods; <strong><span class="leg-ref" data-act="CUST">Section 12(2)</span></strong> — value of import = customs value + duty, excluding surtax; <strong>standard rate 15.5% from 1 January 2026</strong>; <strong><span class="leg-ref" data-act="VAT">Section 12A</span></strong> — deferment of import VAT on <span class="def-ref">capital goods</span> (peripheral to post).</p>
+<p><strong>International instruments</strong>
+- <strong>Universal Postal Union (UPU)</strong> — CN22 / CN23 customs declarations and the CP72 dispatch note (the "form or label" of <span class="leg-ref" data-act="CUST">Section 45(1)</span>); WCO–UPU Postal Customs Guidelines.
+- <strong>WCO Revised Kyoto Convention (RKC)</strong> — General Annex (risk management, simplified procedures, maximum use of IT).
+- <strong>WTO <span class="def-ref">Trade</span> Facilitation Agreement (TFA)</strong> — Article 7.4 (risk management), 7.5 (post-clearance audit), 7.8 (expedited shipments).</p>
+<p><strong>Case law (persuasive, non-binding — South African)</strong>
+- <strong>Secretary for Customs and Excise v Thomas Barlow &amp; Sons Ltd 1970 (2) SA 660 (A)</strong> — the three-stage classification enquiry. <em>(VERIFY citation.)</em>
+- <strong>International Business Machines SA (Pty) Ltd v Commissioner for Customs and Excise 1985 (4) SA 852 (A)</strong> — classification by objective characteristics at importation. <em>(VERIFY citation.)</em></p>
+<p><strong>ZIMRA guidance</strong>
+- ZIMRA <strong>Rates of Exchange for Customs Purposes</strong> (fortnightly) — used to convert FOB and postage to the declaration <span class="def-ref">currency</span> for the <span class="def-ref">period of assessment</span>.
+- ZIMRA public guidance on <strong>parcel post / EMS clearance, duty-free thresholds and the assessment of postal imports</strong> <em>(confirm current edition; some figures flagged).</em></p>
+</div>
+</details></div>
+<p style="margin-top:30px;color:#6b7670;font-size:13px;font-style:italic;">Educational content only — not legal or tax advice. For your specific facts, consult a registered Zimbabwean tax practitioner. See our <a href="ai-use-policy.html" style="color:#2c724f;">AI Use Policy</a>.</p>
+</div>
+<aside class="dom-sidebar">
+<div class="dom-sidebar-header"><h3>All TaxTami Lessons</h3><p>Income Tax · VAT · CGT · Debt · TaRMS · Calculators · Customs</p><a href="domestictaxesmenu.html">Open course menus →</a></div>
+<!-- tt-nav:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M1</span> Income Tax</div>
+<a class="dom-sidebar-item" href="itcsources.html"><span class="lesson-tag">L1</span><span class="icon ti-files"></span><span class="lesson-text">Sources of Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcfoundations.html"><span class="lesson-tag">L2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Introduction to Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcliablepersons.html"><span class="lesson-tag">L3</span><span class="icon ti-user"></span><span class="lesson-text">Persons Liable to Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcresidence.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Tax Residence and Source of Income</span></a>
+<a class="dom-sidebar-item" href="itcgrossincome.html"><span class="lesson-tag">L5</span><span class="icon ti-book"></span><span class="lesson-text">Gross Income Definition and Case Law</span></a>
+<a class="dom-sidebar-item" href="itccapitalvsrevenue.html"><span class="lesson-tag">L6</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Capital vs Revenue Receipts</span></a>
+<a class="dom-sidebar-item" href="itcspecificinclusions.html"><span class="lesson-tag">L7</span><span class="icon ti-layers"></span><span class="lesson-text">Specific Inclusions in Gross Income</span></a>
+<a class="dom-sidebar-item" href="itcfringebenefits.html"><span class="lesson-tag">L8</span><span class="icon ti-briefcase"></span><span class="lesson-text">Fringe Benefits Taxation in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcexemptincome.html"><span class="lesson-tag">L9</span><span class="icon ti-shield"></span><span class="lesson-text">Exempt Income under Zimbabwean Tax Law</span></a>
+<a class="dom-sidebar-item" href="itcdeductions.html"><span class="lesson-tag">L10</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Allowable Deductions and General Formula</span></a>
+<a class="dom-sidebar-item" href="itcspecificdeductions.html"><span class="lesson-tag">L11</span><span class="icon ti-check-box"></span><span class="lesson-text">Specific Allowable Deductions (Section 15(2))</span></a>
+<a class="dom-sidebar-item" href="itccapitalallowances.html"><span class="lesson-tag">L12</span><span class="icon ti-stats-up"></span><span class="lesson-text">Capital Allowances — Fourth Schedule</span></a>
+<a class="dom-sidebar-item" href="itcprohibited.html"><span class="lesson-tag">L13</span><span class="icon ti-lock"></span><span class="lesson-text">Prohibited Deductions under Section 16</span></a>
+<a class="dom-sidebar-item" href="itcmining.html"><span class="lesson-tag">L14</span><span class="icon ti-map"></span><span class="lesson-text">Taxation of Mining Operations in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcfarming.html"><span class="lesson-tag">L15</span><span class="icon ti-map-alt"></span><span class="lesson-text">Taxation of Farmers in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcemploymenttax.html"><span class="lesson-tag">L16</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxation of Employment Income and PAYE</span></a>
+<a class="dom-sidebar-item" href="itctaxindividuals.html"><span class="lesson-tag">L17</span><span class="icon ti-user"></span><span class="lesson-text">Taxation of Individuals in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itcpartnerships.html"><span class="lesson-tag">L18</span><span class="icon ti-share-alt"></span><span class="lesson-text">Taxation of Partnerships in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itctrustsestates.html"><span class="lesson-tag">L19</span><span class="icon ti-files"></span><span class="lesson-text">Taxation of Trusts and Deceased Estates</span></a>
+<a class="dom-sidebar-item" href="itccorporate.html"><span class="lesson-tag">L20</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Income Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="itccalculation.html"><span class="lesson-tag">L21</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Calculation of Income Tax and Tax Credits</span></a>
+<a class="dom-sidebar-item" href="itcwithholding.html"><span class="lesson-tag">L22</span><span class="icon ti-money"></span><span class="lesson-text">Withholding Taxes — Residents and Non-Residents</span></a>
+<a class="dom-sidebar-item" href="itcdta.html"><span class="lesson-tag">L23</span><span class="icon ti-world"></span><span class="lesson-text">Double Taxation Agreements and Relief</span></a>
+<a class="dom-sidebar-item" href="itctransferpricing.html"><span class="lesson-tag">L24</span><span class="icon ti-reload"></span><span class="lesson-text">Transfer Pricing and Anti-Avoidance</span></a>
+<a class="dom-sidebar-item" href="itcretkeep.html"><span class="lesson-tag">L25</span><span class="icon ti-clipboard"></span><span class="lesson-text">Returns and Record-Keeping Compliance</span></a>
+<a class="dom-sidebar-item" href="itcadministration.html"><span class="lesson-tag">L26</span><span class="icon ti-settings"></span><span class="lesson-text">Provisional Tax, QPDs and PAYE Administration</span></a>
+<a class="dom-sidebar-item" href="itczimraprocedures.html"><span class="lesson-tag">L27</span><span class="icon ti-announcement"></span><span class="lesson-text">Tax Administration, Returns and Appeals</span></a>
+<a class="dom-sidebar-item" href="itcrepresentativetaxpayers.html"><span class="lesson-tag">L28</span><span class="icon ti-id-badge"></span><span class="lesson-text">Representative Taxpayers</span></a>
+<a class="dom-sidebar-item" href="itclevies.html"><span class="lesson-tag">L29</span><span class="icon ti-stamp"></span><span class="lesson-text">Other Income-Based Levies (IMTT, Carbon Tax, etc.)</span></a>
+<a class="dom-sidebar-item" href="itcobjections.html"><span class="lesson-tag">L30</span><span class="icon ti-flag"></span><span class="lesson-text">Objections and Appeals under Income Tax</span></a>
+<a class="dom-sidebar-item" href="itcrecovery.html"><span class="lesson-tag">L31</span><span class="icon ti-truck"></span><span class="lesson-text">Tax Recovery and Collection Procedures</span></a>
+<a class="dom-sidebar-item" href="itcdigitaltax.html"><span class="lesson-tag">L32</span><span class="icon ti-server"></span><span class="lesson-text">Digital Tax Administration Systems (ZIMRA TaRMS)</span></a>
+<a class="dom-sidebar-item" href="itcpresumptive.html"><span class="lesson-tag">L33</span><span class="icon ti-book"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="itcestateduty.html"><span class="lesson-tag">L34</span><span class="icon ti-book"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="itcstampduty.html"><span class="lesson-tag">L35</span><span class="icon ti-book"></span><span class="lesson-text">Stamp Duty</span></a>
+<a class="dom-sidebar-item" href="itcwealthtax.html"><span class="lesson-tag">L36</span><span class="icon ti-book"></span><span class="lesson-text">Wealth Tax</span></a>
+<a class="dom-sidebar-item" href="itcbettinggaming.html"><span class="lesson-tag">L37</span><span class="icon ti-book"></span><span class="lesson-text">Betting and Gaming Tax</span></a>
+<a class="dom-sidebar-item" href="itcdigitalservicestax.html"><span class="lesson-tag">L38</span><span class="icon ti-book"></span><span class="lesson-text">Digital Services Tax</span></a>
+<a class="dom-sidebar-item" href="itctopuptax.html"><span class="lesson-tag">L39</span><span class="icon ti-book"></span><span class="lesson-text">Domestic Minimum Top-Up Tax</span></a>
+<a class="dom-sidebar-item" href="itcincentives.html"><span class="lesson-tag">L40</span><span class="icon ti-book"></span><span class="lesson-text">Tax Incentives and SEZs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M2</span> Value Added Tax</div>
+<a class="dom-sidebar-item" href="vatfoundations.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Zimbabwe VAT Foundations and Conceptual Fram…</span></a>
+<a class="dom-sidebar-item" href="vatdefinitions.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Interpretation and Key VAT Definitions</span></a>
+<a class="dom-sidebar-item" href="vatimposition.html"><span class="lesson-tag">L3</span><span class="icon ti-stamp"></span><span class="lesson-text">Imposition and Scope of VAT</span></a>
+<a class="dom-sidebar-item" href="vatrates.html"><span class="lesson-tag">L4</span><span class="icon ti-stats-up"></span><span class="lesson-text">VAT Rates and Types of Supplies</span></a>
+<a class="dom-sidebar-item" href="vattimeofsupply.html"><span class="lesson-tag">L5</span><span class="icon ti-timer"></span><span class="lesson-text">Time of Supply Rules</span></a>
+<a class="dom-sidebar-item" href="vatvalueofsupply.html"><span class="lesson-tag">L6</span><span class="icon ti-money"></span><span class="lesson-text">Value of Supply and Valuation Rules</span></a>
+<a class="dom-sidebar-item" href="vatimportexport.html"><span class="lesson-tag">L7</span><span class="icon ti-truck"></span><span class="lesson-text">VAT on Imports and Exports</span></a>
+<a class="dom-sidebar-item" href="vatspeciallevies.html"><span class="lesson-tag">L8</span><span class="icon ti-layers"></span><span class="lesson-text">Special VAT Charges and Statutory Levies</span></a>
+<a class="dom-sidebar-item" href="vatregistration.html"><span class="lesson-tag">L9</span><span class="icon ti-id-badge"></span><span class="lesson-text">VAT Registration Requirements (ZIMRA)</span></a>
+<a class="dom-sidebar-item" href="vataccountingbasis.html"><span class="lesson-tag">L10</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">VAT Accounting Basis (Invoice vs Cash)</span></a>
+<a class="dom-sidebar-item" href="vatinputtax.html"><span class="lesson-tag">L11</span><span class="icon ti-shopping-cart-full"></span><span class="lesson-text">Input Tax Deep Dive (Capital Goods &amp; Pre-Reg)</span></a>
+<a class="dom-sidebar-item" href="vatadjustments.html"><span class="lesson-tag">L12</span><span class="icon ti-reload"></span><span class="lesson-text">VAT Adjustments and Change-in-Use</span></a>
+<a class="dom-sidebar-item" href="vatdocumentation.html"><span class="lesson-tag">L13</span><span class="icon ti-files"></span><span class="lesson-text">Documentation and Record-Keeping</span></a>
+<a class="dom-sidebar-item" href="vatcompliance.html"><span class="lesson-tag">L14</span><span class="icon ti-alert"></span><span class="lesson-text">Returns, Payments, Interest and Penalties</span></a>
+<a class="dom-sidebar-item" href="vatrefunds.html"><span class="lesson-tag">L15</span><span class="icon ti-money"></span><span class="lesson-text">VAT Refunds and Exporter Refunds</span></a>
+<a class="dom-sidebar-item" href="vatassessments.html"><span class="lesson-tag">L16</span><span class="icon ti-search"></span><span class="lesson-text">Assessments and Self-Assessment System</span></a>
+<a class="dom-sidebar-item" href="vatobjections.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">VAT Objections and Appeals</span></a>
+<a class="dom-sidebar-item" href="vataudits.html"><span class="lesson-tag">L18</span><span class="icon ti-lock"></span><span class="lesson-text">Compliance, Audits and Enforcement</span></a>
+<a class="dom-sidebar-item" href="vatdigital.html"><span class="lesson-tag">L19</span><span class="icon ti-desktop"></span><span class="lesson-text">Digital VAT, Fiscalisation and Technology</span></a>
+<a class="dom-sidebar-item" href="vatrepresentative.html"><span class="lesson-tag">L20</span><span class="icon ti-user"></span><span class="lesson-text">Representative Persons and Withholding Agents</span></a>
+<a class="dom-sidebar-item" href="vatindustryrules.html"><span class="lesson-tag">L21</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special VAT Rules and Industry Provisions</span></a>
+<a class="dom-sidebar-item" href="vatantiavoidance.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">VAT Anti-Avoidance Rules and ZIMRA Powers</span></a>
+<a class="dom-sidebar-item" href="vatpractical.html"><span class="lesson-tag">L23</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">Practical VAT Application for Businesses</span></a>
+<a class="dom-sidebar-item" href="vattoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT Exam Prep and Practitioner Toolkit</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M3</span> Capital Gains Tax</div>
+<a class="dom-sidebar-item" href="introductiontocapitalgains.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Capital Gains Tax in Zimbabwe: Introduction, Purpose and Legal…</span></a>
+<a class="dom-sidebar-item" href="cgtlegalframework.html"><span class="lesson-tag">L2</span><span class="icon ti-book"></span><span class="lesson-text">Legal Framework of Capital Gains Tax in Zimbabwe</span></a>
+<a class="dom-sidebar-item" href="cgtspecifiedassets.html"><span class="lesson-tag">L3</span><span class="icon ti-home"></span><span class="lesson-text">Specified Assets Under Zimbabwe Capital Gains Tax Law</span></a>
+<a class="dom-sidebar-item" href="cgtdisposalofassets.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Disposal of Assets and Taxable Events</span></a>
+<a class="dom-sidebar-item" href="calculationofcapitalgains.html"><span class="lesson-tag">L5</span><span class="icon ti-stats-up"></span><span class="lesson-text">How to Determine Capital Gains</span></a>
+<a class="dom-sidebar-item" href="cgtdeductions.html"><span class="lesson-tag">L6</span><span class="icon ti-minus-circle"></span><span class="lesson-text">Allowable Deductions When Calculating CGT</span></a>
+<a class="dom-sidebar-item" href="ratesofcapitalgains.html"><span class="lesson-tag">L7</span><span class="icon ti-bar-chart"></span><span class="lesson-text">How to Calculate Capital Gains Tax (Step-by-Step)</span></a>
+<a class="dom-sidebar-item" href="cgtexemptions.html"><span class="lesson-tag">L8</span><span class="icon ti-shield"></span><span class="lesson-text">Capital Gains Tax Exemptions</span></a>
+<a class="dom-sidebar-item" href="cgtspecialrules.html"><span class="lesson-tag">L9</span><span class="icon ti-briefcase"></span><span class="lesson-text">Special CGT Rules for Business and Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtwth.html"><span class="lesson-tag">L10</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Withholding Tax</span></a>
+<a class="dom-sidebar-item" href="cgtintermediaries.html"><span class="lesson-tag">L11</span><span class="icon ti-id-badge"></span><span class="lesson-text">Role of Intermediaries and Depositaries</span></a>
+<a class="dom-sidebar-item" href="cgtreturnsandassessments.html"><span class="lesson-tag">L12</span><span class="icon ti-clipboard"></span><span class="lesson-text">CGT Returns and Assessments</span></a>
+<a class="dom-sidebar-item" href="cgtpaymentandrecoveryoftax.html"><span class="lesson-tag">L13</span><span class="icon ti-stamp"></span><span class="lesson-text">Payment of CGT and Clearance Certificates</span></a>
+<a class="dom-sidebar-item" href="cgtobjectionsandappeals.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">How to Object and Appeal a CGT Assessment</span></a>
+<a class="dom-sidebar-item" href="cgtenforcement.html"><span class="lesson-tag">L15</span><span class="icon ti-lock"></span><span class="lesson-text">Enforcement and Recovery of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtcorporaterestructuring.html"><span class="lesson-tag">L16</span><span class="icon ti-reload"></span><span class="lesson-text">CGT Treatment of Corporate Restructuring</span></a>
+<a class="dom-sidebar-item" href="saleofprincipalprivateresidenceppr.html"><span class="lesson-tag">L17</span><span class="icon ti-home"></span><span class="lesson-text">CGT on Property Sales</span></a>
+<a class="dom-sidebar-item" href="cgtsharessecurities.html"><span class="lesson-tag">L18</span><span class="icon ti-layers"></span><span class="lesson-text">CGT on Shares and Securities</span></a>
+<a class="dom-sidebar-item" href="cgtcrossborder.html"><span class="lesson-tag">L19</span><span class="icon ti-world"></span><span class="lesson-text">CGT on Cross-Border Asset Transfers</span></a>
+<a class="dom-sidebar-item" href="cgtcomplianceplanning.html"><span class="lesson-tag">L20</span><span class="icon ti-ruler-pencil"></span><span class="lesson-text">CGT Compliance, Planning and Audit Risks</span></a>
+<a class="dom-sidebar-item" href="cgtcaselaw.html"><span class="lesson-tag">L21</span><span class="icon ti-files"></span><span class="lesson-text">Zimbabwe CGT Case Law and Judicial Interpretation</span></a>
+<a class="dom-sidebar-item" href="cgtadministration.html"><span class="lesson-tag">L22</span><span class="icon ti-settings"></span><span class="lesson-text">Administration of CGT by ZIMRA</span></a>
+<a class="dom-sidebar-item" href="cgtpracticalapplications.html"><span class="lesson-tag">L23</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Practical CGT Applications</span></a>
+<a class="dom-sidebar-item" href="cgtdemedsales.html"><span class="lesson-tag">L21</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Deemed Sales</span></a>
+<a class="dom-sidebar-item" href="cgtnonpermissibledeductions.html"><span class="lesson-tag">L22</span><span class="icon ti-na"></span><span class="lesson-text">Non-Permissible Deductions</span></a>
+<a class="dom-sidebar-item" href="cgtsuspensivesales.html"><span class="lesson-tag">L23</span><span class="icon ti-time"></span><span class="lesson-text">Suspensive Sales</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M4</span> Debt Management</div>
+<a class="dom-sidebar-item" href="debtintroduction.html"><span class="lesson-tag">L1</span><span class="icon ti-blackboard"></span><span class="lesson-text">Foundations of Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtcreation.html"><span class="lesson-tag">L2</span><span class="icon ti-stats-up"></span><span class="lesson-text">Creation of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtassessments.html"><span class="lesson-tag">L3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Tax Assessments and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtidentification.html"><span class="lesson-tag">L4</span><span class="icon ti-search"></span><span class="lesson-text">Tax Debt Identification and Classification</span></a>
+<a class="dom-sidebar-item" href="debttaxpayeraccount.html"><span class="lesson-tag">L5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Taxpayer Account Management</span></a>
+<a class="dom-sidebar-item" href="debtinterestpenalties.html"><span class="lesson-tag">L6</span><span class="icon ti-alert"></span><span class="lesson-text">Interest and Penalties on Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtpaymentliabilities.html"><span class="lesson-tag">L7</span><span class="icon ti-credit-card"></span><span class="lesson-text">Payment of Tax Liabilities</span></a>
+<a class="dom-sidebar-item" href="debtclearance.html"><span class="lesson-tag">L8</span><span class="icon ti-stamp"></span><span class="lesson-text">Tax Clearance Certificates and Debt Status</span></a>
+<a class="dom-sidebar-item" href="debtcollection.html"><span class="lesson-tag">L9</span><span class="icon ti-flag"></span><span class="lesson-text">Debt Collection Strategies</span></a>
+<a class="dom-sidebar-item" href="debtpaymentplans.html"><span class="lesson-tag">L10</span><span class="icon ti-calendar"></span><span class="lesson-text">Payment Plans and Instalment Arrangements</span></a>
+<a class="dom-sidebar-item" href="debtenforcement.html"><span class="lesson-tag">L11</span><span class="icon ti-lock"></span><span class="lesson-text">Tax Debt Enforcement Powers</span></a>
+<a class="dom-sidebar-item" href="debtgarnishee.html"><span class="lesson-tag">L12</span><span class="icon ti-share-alt"></span><span class="lesson-text">Garnishee Orders and Third-Party Collection</span></a>
+<a class="dom-sidebar-item" href="debtattachment.html"><span class="lesson-tag">L13</span><span class="icon ti-home"></span><span class="lesson-text">Attachment and Sale of Property</span></a>
+<a class="dom-sidebar-item" href="debtcivilrecovery.html"><span class="lesson-tag">L14</span><span class="icon ti-announcement"></span><span class="lesson-text">Civil Recovery Through Courts</span></a>
+<a class="dom-sidebar-item" href="debtinsolvency.html"><span class="lesson-tag">L15</span><span class="icon ti-reload"></span><span class="lesson-text">Tax Debt in Insolvency</span></a>
+<a class="dom-sidebar-item" href="debtbusinessclosure.html"><span class="lesson-tag">L16</span><span class="icon ti-close"></span><span class="lesson-text">Tax Debt and Business Closure</span></a>
+<a class="dom-sidebar-item" href="debtdisputes.html"><span class="lesson-tag">L17</span><span class="icon ti-flag"></span><span class="lesson-text">Tax Disputes and Debt Collection</span></a>
+<a class="dom-sidebar-item" href="debtwriteoffs.html"><span class="lesson-tag">L18</span><span class="icon ti-eraser"></span><span class="lesson-text">Write-Offs and Remission of Tax Debt</span></a>
+<a class="dom-sidebar-item" href="debtengagement.html"><span class="lesson-tag">L19</span><span class="icon ti-agenda"></span><span class="lesson-text">Taxpayer Engagement and Compliance</span></a>
+<a class="dom-sidebar-item" href="debttechnology.html"><span class="lesson-tag">L20</span><span class="icon ti-desktop"></span><span class="lesson-text">Technology in Tax Debt Management</span></a>
+<a class="dom-sidebar-item" href="debtspecialsituations.html"><span class="lesson-tag">L21</span><span class="icon ti-layers"></span><span class="lesson-text">Special Tax Debt Situations</span></a>
+<a class="dom-sidebar-item" href="debtethics.html"><span class="lesson-tag">L22</span><span class="icon ti-shield"></span><span class="lesson-text">Ethics and Professional Conduct</span></a>
+<a class="dom-sidebar-item" href="debtcasestudies.html"><span class="lesson-tag">L23</span><span class="icon ti-files"></span><span class="lesson-text">Practical Debt Management Case Studies</span></a>
+<a class="dom-sidebar-item" href="debttoolkit.html"><span class="lesson-tag">L24</span><span class="icon ti-briefcase"></span><span class="lesson-text">Debt Management Practitioner Toolkit</span></a>
+<a class="dom-sidebar-item" href="interestcalculation.html"><span class="lesson-tag">L25</span><span class="icon ti-stats-up"></span><span class="lesson-text">Calculation of Interest on Tax Debt</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M5</span> TaRMS Essentials</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Getting Started in TaRMS</div>
+<a class="dom-sidebar-item" href="tarmsintroduction.html"><span class="lesson-tag">L1.1</span><span class="icon ti-world"></span><span class="lesson-text">Introduction to TaRMS and the SSP</span></a>
+<a class="dom-sidebar-item" href="tarmslogin.html"><span class="lesson-tag">L1.2</span><span class="icon ti-key"></span><span class="lesson-text">Logging In, Dashboard, and Switching TINs</span></a>
+<a class="dom-sidebar-item" href="tarmscertificates.html"><span class="lesson-tag">L1.3</span><span class="icon ti-files"></span><span class="lesson-text">Downloading TIN and VAT Certificates</span></a>
+<a class="dom-sidebar-item" href="tarmssspregistration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-plus"></span><span class="lesson-text">SSP Self-Registration</span></a>
+<a class="dom-sidebar-item" href="tarmspassword.html"><span class="lesson-tag">L1.5</span><span class="icon ti-lock"></span><span class="lesson-text">Password Management</span></a>
+<a class="dom-sidebar-item" href="tarmsuserprofile.html"><span class="lesson-tag">L1.6</span><span class="icon ti-id-badge"></span><span class="lesson-text">User Profile &amp; Sessions</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Taxpayer Profile &amp; Lifecycle</div>
+<a class="dom-sidebar-item" href="tarmsprofile.html"><span class="lesson-tag">L2.1</span><span class="icon ti-user"></span><span class="lesson-text">Anatomy of the Taxpayer Profile</span></a>
+<a class="dom-sidebar-item" href="tarmsvatapplication.html"><span class="lesson-tag">L2.2</span><span class="icon ti-tag"></span><span class="lesson-text">Adding a New Tax Type: VAT Application</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypederegistration.html"><span class="lesson-tag">L2.3</span><span class="icon ti-na"></span><span class="lesson-text">Tax Type Deregistration / Status Change</span></a>
+<a class="dom-sidebar-item" href="tarmstinderegistration.html"><span class="lesson-tag">L2.4</span><span class="icon ti-trash"></span><span class="lesson-text">TIN Deregistration</span></a>
+<a class="dom-sidebar-item" href="tarmsfirsttimereg.html"><span class="lesson-tag">L2.5</span><span class="icon ti-pencil-alt2"></span><span class="lesson-text">First-Time Taxpayer Registration</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Tax Agents &amp; Assignees</div>
+<a class="dom-sidebar-item" href="tarmstaxagentregistration.html"><span class="lesson-tag">L3.1</span><span class="icon ti-user"></span><span class="lesson-text">Tax Agent Registration</span></a>
+<a class="dom-sidebar-item" href="tarmsagentlicence.html"><span class="lesson-tag">L3.2</span><span class="icon ti-id-badge"></span><span class="lesson-text">Tax Agent Licence Management</span></a>
+<a class="dom-sidebar-item" href="tarmsassignagent.html"><span class="lesson-tag">L3.3</span><span class="icon ti-link"></span><span class="lesson-text">Assigning and Removing Tax Agents</span></a>
+<a class="dom-sidebar-item" href="tarmsroles.html"><span class="lesson-tag">L3.4</span><span class="icon ti-layers"></span><span class="lesson-text">Roles and Assignees</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Tax Return Management</div>
+<a class="dom-sidebar-item" href="tarmsreturnsubmission.html"><span class="lesson-tag">L4.1</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Return Submission Fundamentals</span></a>
+<a class="dom-sidebar-item" href="tarmspayereturn.html"><span class="lesson-tag">L4.2</span><span class="icon ti-money"></span><span class="lesson-text">PAYE Return Submission</span></a>
+<a class="dom-sidebar-item" href="tarmsamendcurrent.html"><span class="lesson-tag">L4.3</span><span class="icon ti-reload"></span><span class="lesson-text">Amending Current-Period Returns</span></a>
+<a class="dom-sidebar-item" href="tarmsbackfile.html"><span class="lesson-tag">L4.4</span><span class="icon ti-back-left"></span><span class="lesson-text">Filing Past Returns and Back-Filing</span></a>
+<a class="dom-sidebar-item" href="tarmseagreement.html"><span class="lesson-tag">L4.5</span><span class="icon ti-write"></span><span class="lesson-text">E-Agreement Filings</span></a>
+<a class="dom-sidebar-item" href="tarmsoldperiod.html"><span class="lesson-tag">L4.6</span><span class="icon ti-archive"></span><span class="lesson-text">Old Period Documents</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Tax Clearance (ITF 263)</div>
+<a class="dom-sidebar-item" href="tarmsautoclearance.html"><span class="lesson-tag">L5.1</span><span class="icon ti-check-box"></span><span class="lesson-text">Automatic Tax Clearance Generation</span></a>
+<a class="dom-sidebar-item" href="tarmsmanualclearance.html"><span class="lesson-tag">L5.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Manual Tax Clearance Application</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Payments &amp; Single Account</div>
+<a class="dom-sidebar-item" href="tarmssingleaccount.html"><span class="lesson-tag">L6.1</span><span class="icon ti-wallet"></span><span class="lesson-text">The Single Account Concept</span></a>
+<a class="dom-sidebar-item" href="tarmschangebank.html"><span class="lesson-tag">L6.2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Changing the Single Account Bank</span></a>
+<a class="dom-sidebar-item" href="tarmssearchtransactions.html"><span class="lesson-tag">L6.3</span><span class="icon ti-search"></span><span class="lesson-text">Searching Single Account Transactions</span></a>
+<a class="dom-sidebar-item" href="tarmsbalance.html"><span class="lesson-tag">L6.4</span><span class="icon ti-tablet"></span><span class="lesson-text">Balance Lookup</span></a>
+<a class="dom-sidebar-item" href="tarmsnewpayment.html"><span class="lesson-tag">L6.5</span><span class="icon ti-credit-card"></span><span class="lesson-text">New Payment Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmsebanking.html"><span class="lesson-tag">L6.6</span><span class="icon ti-direction"></span><span class="lesson-text">E-Banking &amp; Payment History</span></a>
+<a class="dom-sidebar-item" href="tarmswithdrawal.html"><span class="lesson-tag">L6.7</span><span class="icon ti-back-right"></span><span class="lesson-text">Withdrawal &amp; History</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Taxpayer Accounting</div>
+<a class="dom-sidebar-item" href="tarmssummaryreport.html"><span class="lesson-tag">L7.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">The Summary Report</span></a>
+<a class="dom-sidebar-item" href="tarmstaxtypereport.html"><span class="lesson-tag">L7.2</span><span class="icon ti-stats-up"></span><span class="lesson-text">The Tax Type Report</span></a>
+<a class="dom-sidebar-item" href="tarmsassessmentnotices.html"><span class="lesson-tag">L7.3</span><span class="icon ti-clipboard"></span><span class="lesson-text">Assessment Notices and Reconciliation</span></a>
+<a class="dom-sidebar-item" href="tarmsauditnotices.html"><span class="lesson-tag">L7.4</span><span class="icon ti-alert"></span><span class="lesson-text">Audit Assessment Notices</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Capstone Workflows</div>
+<a class="dom-sidebar-item" href="tarmsvatworkflow.html"><span class="lesson-tag">L8.1</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End VAT Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspayeworkflow.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">End-to-End PAYE Compliance Workflow</span></a>
+<a class="dom-sidebar-item" href="tarmspitfalls.html"><span class="lesson-tag">L8.3</span><span class="icon ti-alert"></span><span class="lesson-text">Common Pitfalls and ZIMRA Audit Triggers</span></a>
+<a class="dom-sidebar-item" href="tarmsroutine.html"><span class="lesson-tag">L8.4</span><span class="icon ti-time"></span><span class="lesson-text">Your Monthly and Quarterly TaRMS Routine</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Specialised SSP Modules</div>
+<a class="dom-sidebar-item" href="tarmsemployees.html"><span class="lesson-tag">L9.1</span><span class="icon ti-user"></span><span class="lesson-text">Employee Management</span></a>
+<a class="dom-sidebar-item" href="tarmsrefund.html"><span class="lesson-tag">L9.2</span><span class="icon ti-back-left"></span><span class="lesson-text">Refund Management</span></a>
+<a class="dom-sidebar-item" href="tarmsinvoices.html"><span class="lesson-tag">L9.3</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice Management &amp; Diplomatic / DP Invoices</span></a>
+<a class="dom-sidebar-item" href="tarmsaudit.html"><span class="lesson-tag">L9.4</span><span class="icon ti-eye"></span><span class="lesson-text">Audit Management — Voluntary Disclosure (VDA01)</span></a>
+<a class="dom-sidebar-item" href="tarmscase.html"><span class="lesson-tag">L9.5</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Case Management — Objections, Appeals, Schemes</span></a>
+<a class="dom-sidebar-item" href="tarmsmessaging.html"><span class="lesson-tag">L9.6</span><span class="icon ti-email"></span><span class="lesson-text">E-Messaging with ZIMRA Officers</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M6</span> Zimbabwe Tax Calculators</div>
+<a class="dom-sidebar-item" href="calculator-bonus.html"><span class="lesson-tag">C1</span><span class="icon ti-gift"></span><span class="lesson-text">Bonus / 13th Cheque Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt-suspensive.html"><span class="lesson-tag">C2</span><span class="icon ti-time"></span><span class="lesson-text">CGT Suspensive Sale</span></a>
+<a class="dom-sidebar-item" href="calculator-cgt.html"><span class="lesson-tag">C3</span><span class="icon ti-money"></span><span class="lesson-text">Capital Gains Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-corporate.html"><span class="lesson-tag">C4</span><span class="icon ti-briefcase"></span><span class="lesson-text">Corporate Tax &amp; QPD</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-duty.html"><span class="lesson-tag">C5</span><span class="icon ti-truck"></span><span class="lesson-text">General Customs Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-nonresident.html"><span class="lesson-tag">C6</span><span class="icon ti-world"></span><span class="lesson-text">Non-Resident Shareholders Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-dividend-resident.html"><span class="lesson-tag">C7</span><span class="icon ti-hand-point-up"></span><span class="lesson-text">Resident Dividend Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-estate-duty.html"><span class="lesson-tag">C8</span><span class="icon ti-key"></span><span class="lesson-text">Estate Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-excise.html"><span class="lesson-tag">C9</span><span class="icon ti-cup"></span><span class="lesson-text">Excise &amp; Surtax</span></a>
+<a class="dom-sidebar-item" href="calculator-fbt.html"><span class="lesson-tag">C10</span><span class="icon ti-car"></span><span class="lesson-text">Fringe Benefit Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-fx.html"><span class="lesson-tag">C11</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">USD ↔ ZiG Conversion</span></a>
+<a class="dom-sidebar-item" href="calculator-imtt.html"><span class="lesson-tag">C12</span><span class="icon ti-credit-card"></span><span class="lesson-text">IMTT</span></a>
+<a class="dom-sidebar-item" href="calculator-itf1.html"><span class="lesson-tag">C13</span><span class="icon ti-clipboard"></span><span class="lesson-text">ITF1 Annual Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-mining-royalties.html"><span class="lesson-tag">C14</span><span class="icon ti-stamp"></span><span class="lesson-text">Mining Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-nr-fees.html"><span class="lesson-tag">C15</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-Resident Fees &amp; Royalties</span></a>
+<a class="dom-sidebar-item" href="calculator-objection-deadline.html"><span class="lesson-tag">C16</span><span class="icon ti-time"></span><span class="lesson-text">Objection Deadline</span></a>
+<a class="dom-sidebar-item" href="calculator-paye-itf16.html"><span class="lesson-tag">C17</span><span class="icon ti-write"></span><span class="lesson-text">PAYE → ITF 16 Reconciliation</span></a>
+<a class="dom-sidebar-item" href="calculator-paye.html"><span class="lesson-tag">C18</span><span class="icon ti-wallet"></span><span class="lesson-text">PAYE &amp; Net Salary</span></a>
+<a class="dom-sidebar-item" href="calculator-penalty.html"><span class="lesson-tag">C19</span><span class="icon ti-alert"></span><span class="lesson-text">Penalty &amp; Interest</span></a>
+<a class="dom-sidebar-item" href="calculator-presumptive.html"><span class="lesson-tag">C20</span><span class="icon ti-package"></span><span class="lesson-text">Presumptive Tax</span></a>
+<a class="dom-sidebar-item" href="calculator-refund.html"><span class="lesson-tag">C21</span><span class="icon ti-reload"></span><span class="lesson-text">Refund / Credit Position</span></a>
+<a class="dom-sidebar-item" href="calculator-stamp-duty.html"><span class="lesson-tag">C22</span><span class="icon ti-home"></span><span class="lesson-text">Stamp Duty / Property Transfer</span></a>
+<a class="dom-sidebar-item" href="calculator-tarms-duedate.html"><span class="lesson-tag">C23</span><span class="icon ti-calendar"></span><span class="lesson-text">TaRMS Return Due-Date</span></a>
+<a class="dom-sidebar-item" href="calculator-tcc-eligibility.html"><span class="lesson-tag">C24</span><span class="icon ti-check-box"></span><span class="lesson-text">TCC Eligibility Checker</span></a>
+<a class="dom-sidebar-item" href="calculator-vat-apportionment.html"><span class="lesson-tag">C25</span><span class="icon ti-pie-chart"></span><span class="lesson-text">VAT Apportionment</span></a>
+<a class="dom-sidebar-item" href="calculator-vat.html"><span class="lesson-tag">C26</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">VAT (15.5%)</span></a>
+<a class="dom-sidebar-item" href="calculator-vat7.html"><span class="lesson-tag">C27</span><span class="icon ti-clipboard"></span><span class="lesson-text">VAT 7 Pre-Submission</span></a>
+<a class="dom-sidebar-item" href="calculator-vehicle-import.html"><span class="lesson-tag">C28</span><span class="icon ti-car"></span><span class="lesson-text">Vehicle Import Duty</span></a>
+<a class="dom-sidebar-item" href="calculator-wht-tenders.html"><span class="lesson-tag">C29</span><span class="icon ti-target"></span><span class="lesson-text">WHT on Tenders</span></a>
+<a class="dom-sidebar-item" href="calculator-wht.html"><span class="lesson-tag">C30</span><span class="icon ti-layers"></span><span class="lesson-text">WHT on Contracts</span></a>
+<a class="dom-sidebar-item" href="calculator-customs-tariff.html"><span class="lesson-tag">C31</span><span class="icon ti-search"></span><span class="lesson-text">Customs Tariff Tool</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M7</span> Customs</div>
+<div class="dom-sidebar-submodule"><span class="mod-num">M1</span> Foundations of Customs</div>
+<a class="dom-sidebar-item" href="customs-tariff-classification.html"><span class="lesson-tag">L1.1</span><span class="icon ti-bookmark-alt"></span><span class="lesson-text">Tariff Classification</span></a>
+<a class="dom-sidebar-item" href="customs-valuation.html"><span class="lesson-tag">L1.2</span><span class="icon ti-tag"></span><span class="lesson-text">Customs Valuation</span></a>
+<a class="dom-sidebar-item" href="customs-origin-preference.html"><span class="lesson-tag">L1.3</span><span class="icon ti-world"></span><span class="lesson-text">Origin &amp; Preference</span></a>
+<a class="dom-sidebar-item" href="customs-registration.html"><span class="lesson-tag">L1.4</span><span class="icon ti-clipboard"></span><span class="lesson-text">Customs Registration &amp; Licensing</span></a>
+<a class="dom-sidebar-item" href="customs-documentation.html"><span class="lesson-tag">L1.5</span><span class="icon ti-files"></span><span class="lesson-text">Documentation &amp; Bills of Entry</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M2</span> Duty Computation &amp; Reliefs</div>
+<a class="dom-sidebar-item" href="customs-duty-calculation.html"><span class="lesson-tag">L2.1</span><span class="icon ti-calculator"></span><span class="lesson-text">Calculation of Duty, Surtax &amp; VAT</span></a>
+<a class="dom-sidebar-item" href="customs-rebates.html"><span class="lesson-tag">L2.2</span><span class="icon ti-medall"></span><span class="lesson-text">Rebates &amp; Suspensions</span></a>
+<a class="dom-sidebar-item" href="customs-export-drawback.html"><span class="lesson-tag">L2.3</span><span class="icon ti-back-left"></span><span class="lesson-text">Export Drawback of Duty</span></a>
+<a class="dom-sidebar-item" href="customs-refunds-bonds.html"><span class="lesson-tag">L2.4</span><span class="icon ti-money"></span><span class="lesson-text">Refunds, Remissions &amp; Bonds</span></a>
+<a class="dom-sidebar-item" href="customs-deferred-clearances.html"><span class="lesson-tag">L2.5</span><span class="icon ti-time"></span><span class="lesson-text">Deferred Clearances</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M3</span> Modes of Entry: Imports</div>
+<a class="dom-sidebar-item" href="customs-motor-traffic.html"><span class="lesson-tag">L3.1</span><span class="icon ti-car"></span><span class="lesson-text">Motor Traffic &amp; Vehicle Imports</span></a>
+<a class="dom-sidebar-item" href="customs-imports-rail.html"><span class="lesson-tag">L3.2</span><span class="icon ti-vector"></span><span class="lesson-text">Imports by Rail</span></a>
+<a class="dom-sidebar-item" href="customs-imports-air.html"><span class="lesson-tag">L3.3</span><span class="icon ti-package"></span><span class="lesson-text">Imports by Air</span></a>
+<a class="dom-sidebar-item active" href="customs-imports-post.html"><span class="lesson-tag">L3.4</span><span class="icon ti-email"></span><span class="lesson-text">Imports by Post</span></a>
+<a class="dom-sidebar-item" href="customs-form49-pcw.html"><span class="lesson-tag">L3.5</span><span class="icon ti-id-badge"></span><span class="lesson-text">Form 49 &amp; PCW</span></a>
+<a class="dom-sidebar-item" href="customs-asycuda.html"><span class="lesson-tag">L3.6</span><span class="icon ti-desktop"></span><span class="lesson-text">ASYCUDA World Declarations</span></a>
+<a class="dom-sidebar-item" href="customs-ecommerce.html"><span class="lesson-tag">L3.7</span><span class="icon ti-shopping-cart"></span><span class="lesson-text">E-commerce &amp; Online Shopping</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M4</span> Bonded Movement, Exports &amp; SEZs</div>
+<a class="dom-sidebar-item" href="customs-bonded-warehouses.html"><span class="lesson-tag">L4.1</span><span class="icon ti-archive"></span><span class="lesson-text">Bonded Warehouses &amp; Deferred Clearances</span></a>
+<a class="dom-sidebar-item" href="customs-containerisation.html"><span class="lesson-tag">L4.2</span><span class="icon ti-package"></span><span class="lesson-text">Containerisation</span></a>
+<a class="dom-sidebar-item" href="customs-exportation.html"><span class="lesson-tag">L4.3</span><span class="icon ti-share-alt"></span><span class="lesson-text">Exportation of Goods</span></a>
+<a class="dom-sidebar-item" href="customs-sezs.html"><span class="lesson-tag">L4.4</span><span class="icon ti-target"></span><span class="lesson-text">Free Trade Zones &amp; SEZs</span></a>
+<a class="dom-sidebar-item" href="customs-temporary-imports.html"><span class="lesson-tag">L4.5</span><span class="icon ti-time"></span><span class="lesson-text">Temporary Imports &amp; ATA Carnets</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M5</span> Control &amp; Enforcement</div>
+<a class="dom-sidebar-item" href="customs-controls.html"><span class="lesson-tag">L5.1</span><span class="icon ti-shield"></span><span class="lesson-text">Customs Controls Framework</span></a>
+<a class="dom-sidebar-item" href="customs-searches.html"><span class="lesson-tag">L5.2</span><span class="icon ti-search"></span><span class="lesson-text">Searches — Your Rights &amp; Obligations</span></a>
+<a class="dom-sidebar-item" href="customs-offences.html"><span class="lesson-tag">L5.3</span><span class="icon ti-alert"></span><span class="lesson-text">Customs Offences &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="customs-appeals.html"><span class="lesson-tag">L5.4</span><span class="icon ti-comments"></span><span class="lesson-text">Customs Appeals Process</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M6</span> Risk-Based Compliance &amp; Audit</div>
+<a class="dom-sidebar-item" href="customs-risk-management.html"><span class="lesson-tag">L6.1</span><span class="icon ti-bar-chart"></span><span class="lesson-text">Risk Management &amp; AEO</span></a>
+<a class="dom-sidebar-item" href="customs-pca.html"><span class="lesson-tag">L6.2</span><span class="icon ti-clipboard"></span><span class="lesson-text">Preparing for a Post-Clearance Audit</span></a>
+<a class="dom-sidebar-item" href="customs-minerals-id.html"><span class="lesson-tag">L6.3</span><span class="icon ti-shine"></span><span class="lesson-text">Minerals Identification</span></a>
+<a class="dom-sidebar-item" href="customs-audit-techniques.html"><span class="lesson-tag">L6.4</span><span class="icon ti-pencil-alt"></span><span class="lesson-text">Audit Techniques</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M7</span> Special Persons &amp; Goods</div>
+<a class="dom-sidebar-item" href="customs-returning-residents.html"><span class="lesson-tag">L7.1</span><span class="icon ti-home"></span><span class="lesson-text">Returning Residents Rebate</span></a>
+<a class="dom-sidebar-item" href="customs-diplomatic-ngo.html"><span class="lesson-tag">L7.2</span><span class="icon ti-flag"></span><span class="lesson-text">Diplomatic &amp; NGO Privileged Imports</span></a>
+<a class="dom-sidebar-item" href="customs-strategic-cbrn.html"><span class="lesson-tag">L7.3</span><span class="icon ti-key"></span><span class="lesson-text">Strategic Goods &amp; Permits</span></a>
+<a class="dom-sidebar-item" href="customs-prohibited-restricted.html"><span class="lesson-tag">L7.4</span><span class="icon ti-na"></span><span class="lesson-text">Prohibited &amp; Restricted Goods</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M8</span> Regional &amp; International Trade</div>
+<a class="dom-sidebar-item" href="customs-regional-ftas.html"><span class="lesson-tag">L8.1</span><span class="icon ti-world"></span><span class="lesson-text">SADC, COMESA &amp; AfCFTA</span></a>
+<a class="dom-sidebar-item" href="customs-tfa-rkc.html"><span class="lesson-tag">L8.2</span><span class="icon ti-loop"></span><span class="lesson-text">WTO TFA &amp; Revised Kyoto Convention</span></a>
+<a class="dom-sidebar-item" href="customs-green.html"><span class="lesson-tag">L8.3</span><span class="icon ti-leaf"></span><span class="lesson-text">Green Customs — CITES &amp; MEAs</span></a>
+<a class="dom-sidebar-item" href="customs-mea.html"><span class="lesson-tag">L8.4</span><span class="icon ti-flag-alt"></span><span class="lesson-text">Multilateral Environmental Agreements</span></a>
+<a class="dom-sidebar-item" href="customs-border-control.html"><span class="lesson-tag">L8.5</span><span class="icon ti-flag"></span><span class="lesson-text">Border Control &amp; IBM</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M9</span> Disputes &amp; Recourse</div>
+<a class="dom-sidebar-item" href="customs-fiscal-appeal.html"><span class="lesson-tag">L9.1</span><span class="icon ti-comment-alt"></span><span class="lesson-text">Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="customs-judicial-review.html"><span class="lesson-tag">L9.2</span><span class="icon ti-blackboard"></span><span class="lesson-text">Judicial Review in the High Court</span></a>
+<div class="dom-sidebar-submodule"><span class="mod-num">M10</span> Professional Standards</div>
+<a class="dom-sidebar-item" href="customs-integrity-ethics.html"><span class="lesson-tag">L10.1</span><span class="icon ti-heart"></span><span class="lesson-text">Integrity &amp; Ethics in Customs</span></a>
+<a class="dom-sidebar-item" href="customs-report-writing.html"><span class="lesson-tag">L10.2</span><span class="icon ti-pencil"></span><span class="lesson-text">Customs Report Writing</span></a>
+<!-- tt-specialist-sidebar -->
+<div class="dom-sidebar-module"><span class="mod-num">M8</span> Transfer Pricing</div>
+<a class="dom-sidebar-item" href="tp-foundations.html"><span class="lesson-tag">L1</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Foundations &amp; the Arm's Length Principle</span></a>
+<a class="dom-sidebar-item" href="tp-methods.html"><span class="lesson-tag">L2</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">The Six Approved TP Methods</span></a>
+<a class="dom-sidebar-item" href="tp-documentation-penalties.html"><span class="lesson-tag">L3</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">TP Documentation, Disclosure Return &amp; Penalties</span></a>
+<a class="dom-sidebar-item" href="tp-intangibles-services.html"><span class="lesson-tag">L4</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Intangibles &amp; Intra-group Services</span></a>
+<a class="dom-sidebar-item" href="tp-apa-dispute.html"><span class="lesson-tag">L5</span><span class="icon ti-exchange-vertical"></span><span class="lesson-text">Advance Pricing Agreements &amp; TP Dispute Resolution</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M9</span> International Tax &amp; DTAs</div>
+<a class="dom-sidebar-item" href="inttax-residence-source-pe.html"><span class="lesson-tag">L1</span><span class="icon ti-world"></span><span class="lesson-text">Residence, Source &amp; Permanent Establishment</span></a>
+<a class="dom-sidebar-item" href="inttax-dtas.html"><span class="lesson-tag">L2</span><span class="icon ti-world"></span><span class="lesson-text">Double Tax Agreements &amp; Treaty Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-foreign-tax-credits.html"><span class="lesson-tag">L3</span><span class="icon ti-world"></span><span class="lesson-text">Foreign Tax Credits &amp; Double Taxation Relief</span></a>
+<a class="dom-sidebar-item" href="inttax-treaty-anti-avoidance.html"><span class="lesson-tag">L4</span><span class="icon ti-world"></span><span class="lesson-text">Treaty Anti-Avoidance — Treaty Shopping, PPT, LOB &amp; the MLI</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M10</span> Withholding Taxes</div>
+<a class="dom-sidebar-item" href="wht-resident.html"><span class="lesson-tag">L1</span><span class="icon ti-receipt"></span><span class="lesson-text">Resident Withholding Taxes</span></a>
+<a class="dom-sidebar-item" href="wht-nonresident.html"><span class="lesson-tag">L2</span><span class="icon ti-receipt"></span><span class="lesson-text">Non-resident Withholding Taxes + treaty rates</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M11</span> Tax in Financial Statements</div>
+<a class="dom-sidebar-item" href="taxfs-current-tax.html"><span class="lesson-tag">L1</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Current Tax — From Accounting Profit to Tax Payable</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-tax-basics.html"><span class="lesson-tag">L2</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Temporary Differences &amp; the Balance-Sheet Method</span></a>
+<a class="dom-sidebar-item" href="taxfs-deferred-advanced.html"><span class="lesson-tag">L3</span><span class="icon ti-pie-chart"></span><span class="lesson-text">Deferred Tax — Losses, Recognition &amp; Measurement</span></a>
+<a class="dom-sidebar-item" href="taxfs-etr-reconciliation.html"><span class="lesson-tag">L4</span><span class="icon ti-pie-chart"></span><span class="lesson-text">The Effective Tax Rate Reconciliation &amp; Disclosures</span></a>
+<a class="dom-sidebar-item" href="taxfs-ifric23-uncertain-tax.html"><span class="lesson-tag">L5</span><span class="icon ti-pie-chart"></span><span class="lesson-text">IFRIC 23 — Accounting for Uncertain Tax Positions</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M12</span> Mining Taxation</div>
+<a class="dom-sidebar-item" href="mining-fiscal-regime.html"><span class="lesson-tag">L1</span><span class="icon ti-anchor"></span><span class="lesson-text">The Zimbabwe Mining Fiscal Regime — Overview</span></a>
+<a class="dom-sidebar-item" href="mining-royalties.html"><span class="lesson-tag">L2</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining Royalties by Mineral</span></a>
+<a class="dom-sidebar-item" href="mining-capital-redemption.html"><span class="lesson-tag">L3</span><span class="icon ti-anchor"></span><span class="lesson-text">Capital Redemption Allowances &amp; Unredeemed Capital</span></a>
+<a class="dom-sidebar-item" href="mining-special-lease-apt.html"><span class="lesson-tag">L4</span><span class="icon ti-anchor"></span><span class="lesson-text">Special Mining Lease &amp; Additional Profits Tax</span></a>
+<a class="dom-sidebar-item" href="mining-mineral-marketing-export.html"><span class="lesson-tag">L5</span><span class="icon ti-anchor"></span><span class="lesson-text">Mineral Marketing, Export Levies &amp; the Fiscal Collection Point</span></a>
+<a class="dom-sidebar-item" href="mining-asm.html"><span class="lesson-tag">L6</span><span class="icon ti-anchor"></span><span class="lesson-text">Taxing Artisanal &amp; Small-Scale Mining</span></a>
+<a class="dom-sidebar-item" href="mining-vat-customs.html"><span class="lesson-tag">L7</span><span class="icon ti-anchor"></span><span class="lesson-text">Mining VAT &amp; Customs</span></a>
+<div class="dom-sidebar-module"><span class="mod-num">M13</span> Tax Audits &amp; Disputes</div>
+<a class="dom-sidebar-item" href="dispute-audits-triggers.html"><span class="lesson-tag">L1</span><span class="icon ti-shield"></span><span class="lesson-text">ZIMRA Audits &amp; Investigations — Selection, Triggers &amp; Powers</span></a>
+<a class="dom-sidebar-item" href="dispute-assessments.html"><span class="lesson-tag">L2</span><span class="icon ti-shield"></span><span class="lesson-text">Assessments — Original, Additional &amp; Estimated</span></a>
+<a class="dom-sidebar-item" href="dispute-objections.html"><span class="lesson-tag">L3</span><span class="icon ti-shield"></span><span class="lesson-text">The Objection Process</span></a>
+<a class="dom-sidebar-item" href="dispute-appeals.html"><span class="lesson-tag">L4</span><span class="icon ti-shield"></span><span class="lesson-text">Appeals — Special Court &amp; Fiscal Appeal Court</span></a>
+<a class="dom-sidebar-item" href="dispute-vda-adr.html"><span class="lesson-tag">L5</span><span class="icon ti-shield"></span><span class="lesson-text">Voluntary Disclosure, Amnesty &amp; ADR</span></a>
+<!-- fiscalisation-module:sidebar:start -->
+<div class="dom-sidebar-module"><span class="mod-num">M14</span> Fiscalisation</div>
+<a class="dom-sidebar-item" href="fiscalisation.html"><span class="lesson-tag">F1</span><span class="icon ti-home"></span><span class="lesson-text">Hub</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checker.html"><span class="lesson-tag">F2</span><span class="icon ti-help-alt"></span><span class="lesson-text">Do I need to fiscalise?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-route-picker.html"><span class="lesson-tag">F3</span><span class="icon ti-direction"></span><span class="lesson-text">Hardware or virtual?</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-hardware.html"><span class="lesson-tag">F4</span><span class="icon ti-printer"></span><span class="lesson-text">Hardware route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-virtual.html"><span class="lesson-tag">F5</span><span class="icon ti-cloud"></span><span class="lesson-text">Virtual route</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-developers.html"><span class="lesson-tag">F6</span><span class="icon ti-server"></span><span class="lesson-text">Developer corner</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-checklist.html"><span class="lesson-tag">F7</span><span class="icon ti-check-box"></span><span class="lesson-text">Your checklist</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-readiness.html"><span class="lesson-tag">F8</span><span class="icon ti-dashboard"></span><span class="lesson-text">Readiness check</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-invoice.html"><span class="lesson-tag">F9</span><span class="icon ti-receipt"></span><span class="lesson-text">Invoice, input tax &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-law.html"><span class="lesson-tag">F10</span><span class="icon ti-shield"></span><span class="lesson-text">Law &amp; penalties</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-daily.html"><span class="lesson-tag">F11</span><span class="icon ti-calendar"></span><span class="lesson-text">Daily operations</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-errors.html"><span class="lesson-tag">F12</span><span class="icon ti-alert"></span><span class="lesson-text">Error guide</span></a>
+<a class="dom-sidebar-item" href="fiscalisation-sandbox.html"><span class="lesson-tag">F13</span><span class="icon ti-control-play"></span><span class="lesson-text">Practise a fiscal day</span></a>
+<!-- fiscalisation-module:sidebar:end -->
+<!-- /tt-specialist-sidebar -->
+<!-- tt-nav:sidebar:end -->
+</aside>
+</div>
+</div></section>
+<footer class="tt-footer">
+<div class="tt-footer-inner">
+<div class="tt-footer-top">
+<!-- Brand: logo + description + social -->
+<div class="tt-footer-brand">
+<div class="tt-footer-logo-row">
+<a href="index.html"><img alt="TaxTami" src="images/logotami.png"/></a>
+</div>
+<p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+<ul class="tt-footer-social">
+<li><a aria-label="Instagram" href="https://www.instagram.com/taxtami"><span class="icofont-instagram"></span></a></li>
+<li><a aria-label="Facebook" href="https://facebook.com/taxtami"><span class="icofont-facebook"></span></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/taxtami"><span class="icofont-twitter"></span></a></li>
+<li><a aria-label="YouTube" href="https://www.youtube.com/@taxtami"><span class="icofont-youtube-play"></span></a></li>
+</ul>
+</div>
+<!-- Link columns — every link below points to a page that exists on disk -->
+<div class="tt-footer-links-grid">
+<div>
+<h3 class="tt-footer-col-heading">Courses</h3>
+<ul class="tt-footer-col-links">
+<li><a href="itcmenu.html">Income Tax</a></li>
+<li><a href="vatmenu.html">Value Added Tax</a></li>
+<li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+<li><a href="debtmenu.html">Debt Management</a></li>
+<li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+<li><a href="customsmenu.html">Customs</a></li>
+<li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Library</h3>
+<ul class="tt-footer-col-links">
+<li><a href="all-lessons.html">All Lessons</a></li>
+<li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Account</h3>
+<ul class="tt-footer-col-links">
+<li><a href="sign-in.html">Sign In</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+</ul>
+</div>
+<div>
+<h3 class="tt-footer-col-heading">Company</h3>
+<ul class="tt-footer-col-links">
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom bar -->
+<div class="tt-footer-bottom">
+<p class="tt-footer-copyright">©
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+<ul class="tt-footer-legal">
+<li><a href="ai-use-policy.html">AI Use Policy</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<script id="all-lessons-sidebar-script">
+(function(){
+ function initAllLessonsSidebar(){
+ var sidebar = document.querySelector('aside.dom-sidebar');
+ if (!sidebar) return;
+ var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+ var items = sidebar.querySelectorAll('a.dom-sidebar-item');
+ var active = null;
+ items.forEach(function(a){
+ var href = (a.getAttribute('href') || '').toLowerCase();
+ if (href === here) { a.classList.add('active'); active = a; }
+ else { a.classList.remove('active'); }
+ });
+ if (active) {
+ // Position the active item near the top of the scrollable sidebar.
+ var sidebarRect = sidebar.getBoundingClientRect();
+ var itemRect = active.getBoundingClientRect();
+ sidebar.scrollTop = (itemRect.top - sidebarRect.top) + sidebar.scrollTop - 60;
+ }
+ }
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initAllLessonsSidebar);
+ } else {
+ initAllLessonsSidebar();
+ }
+})();
+</script>
+<script src="js/lang-toggle.js"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<button aria-label="Search TaxTami" id="tt-floating-search" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" title="Search TaxTami (Ctrl+K)" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="display:block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" x2="16.65" y1="20.5" y2="16.65"></line></svg></button>
+<script defer="" src="search-index.js?v=10"></script>
+<script defer="" src="js/search.js?v=5"></script>
+<script defer="" src="js/sidebar-spy.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){mermaid.initialize({startOnLoad:true,theme:"base"});});</script><script src="js/mcq-widget.js?v=4"></script>
+<script src="js/lesson-features.js?v=37"></script>
+<script src="js/lesson-previews.js?v=38"></script>
+<script src="js/lesson-preview-hover.js?v=38"></script>
+<script src="js/concept-map.js?v=37"></script>
+<script src="js/ai-tutor.js?v=37"></script>
+<script src="js/legislation-data.js"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/leg-index.js?v=45"></script>
+<!-- legislation: Act text fetched on demand by js/leg-loader.js -->
+<script src="js/leg-loader.js?v=45"></script>
+<script src="js/legislation-viewer.js?v=50"></script>
+<script src="js/definitions-data.js?v=2"></script>
+<script src="js/definitions-hover.js?v=2"></script>
+
+<script src="js/keyterms-data.js?v=3"></script>
+<script src="js/keyterms-hover.js?v=4"></script>
+</body></html>

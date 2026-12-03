@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Your Study Plan | TaxTami - Tax Training Zimbabwe</title>
+  <meta content="Build a personal TaxTami study plan: choose your courses and a finishing date, and the lessons are laid out week by week." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="https://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://www.taxtami.com/study-plan.html" rel="canonical" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/brand-logo.css?v=13"/>
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/lang-toggle.css" rel="stylesheet" />
+  <link href="css/footer-theme.css?v=42" rel="stylesheet" />
+  <link href="css/calculators.css" rel="stylesheet" />
+  <meta content="en_US" property="og:locale" />
+  <meta content="website" property="og:type">
+  <meta content="Your Study Plan | TaxTami" property="og:title" />
+  <meta content="https://www.taxtami.com/study-plan.html" property="og:url" />
+  <meta content="TaxTami" property="og:site_name" />
+  <meta content="https://www.taxtami.com/images/logotami.png" property="og:image" />
+  <meta content="Build a personal TaxTami study plan: choose your courses and a finishing date, and the lessons are laid out week by week." property="og:description" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;500;600;700;900&amp;family=Libre+Baskerville:wght@400;700&amp;family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Sacramento&amp;display=swap" rel="stylesheet" />
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="images/favicon.png" rel="icon" type="image/x-icon" />
+
+  <style>
+    .dash-hero {
+      background: linear-gradient(135deg, #2c724f 0%, #1a5038 100%);
+      color: #ffffff; padding: 48px 0 38px;
+    }
+    .dash-hero .greeting { font-size: 14px; opacity: 0.85; margin: 0 0 6px; letter-spacing: 0.5px; text-transform: uppercase; }
+    .dash-hero .greeting a { color: #fff; text-decoration: underline; }
+    /* css/main.css sets every heading to 16px !important, so heading sizes here need it too. */
+    .dash-hero h1 { color: #fff; font-size: 34px !important; font-weight: 700; margin: 0 0 8px; }
+    .dash-hero .sub { color: #d6e8de; font-size: 15px; margin: 0; max-width: 60ch; }
+    .dash-section { padding: 32px 0 72px; background: #f8faf9; color: #2a3530; }
+    .dash-h2 { color: #1a5038; font-size: 20px !important; font-weight: 700; margin: 34px 0 14px; }
+    .dash-card { background: #fff; border: 1px solid #e6ebe8; border-radius: 12px; }
+    .dash-note { color: #5a6b62; font-size: 13.5px; line-height: 1.55; margin: 8px 0 0; max-width: 85ch; }
+    .dash-note a, .plan-consent a { color: #1a5038; text-decoration: underline; }
+
+    .plan-form { padding: 22px 24px 24px; max-width: 860px; }
+    .plan-label { color: #1a5038; font-size: 15px; font-weight: 700; margin: 22px 0 10px; }
+    .plan-label:first-child { margin-top: 0; }
+    .plan-sublabel { font-size: 14px; font-weight: 600; margin: 16px 0 8px; }
+    .plan-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .plan-chip {
+      background: #fff; color: #2a3530; border: 1px solid #b9c7c0; border-radius: 8px;
+      padding: 8px 12px; font-size: 14px; line-height: 1.3; cursor: pointer; text-align: left;
+    }
+    .plan-chip:hover { border-color: #2c724f; background: #f6faf7; }
+    .plan-chip:focus-visible { outline: 2px solid #1a5038; outline-offset: 2px; }
+    .plan-chip[aria-pressed="true"] { background: #1a5038; border-color: #1a5038; color: #fff; font-weight: 600; }
+    .plan-summary { background: #e9f1ed; border-radius: 10px; padding: 14px 16px; margin: 20px 0 0; }
+    .plan-summary p { margin: 0 0 4px; font-size: 14.5px; }
+    .plan-summary p:first-child { font-weight: 700; color: #1a5038; }
+    .plan-summary p:last-child { margin: 0; font-size: 13px; color: #5a6b62; }
+    .plan-consent { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 0; font-size: 14px; line-height: 1.5; }
+    .plan-consent input { margin-top: 4px; width: 18px; height: 18px; flex: 0 0 auto; }
+    .plan-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; }
+    .plan-msg { margin: 14px 0 0; font-size: 14px; font-weight: 600; color: #1a5038; min-height: 20px; }
+    .plan-msg.bad { color: #a3260f; }
+
+    .dash-btn {
+      background: #2c724f; color: #fff; border: 1px solid #2c724f; padding: 10px 18px; border-radius: 7px;
+      font-size: 14.5px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block;
+    }
+    .dash-btn:hover { background: #1a5038; border-color: #1a5038; color: #fff; text-decoration: none; }
+    .dash-btn[disabled] { opacity: 0.45; cursor: default; }
+    .dash-btn.outline { background: transparent; color: #2c724f; }
+    .dash-btn.outline:hover { background: #f0f7f3; color: #1a5038; }
+    .dash-btn.quiet { background: transparent; color: #8a2a17; border-color: #d9b7ae; }
+    .dash-btn.quiet:hover { background: #fbf1ee; color: #8a2a17; }
+
+    /* The plan, week by week */
+    .plan-status { font-size: 16px; margin: 0 0 6px; }
+    .plan-week { margin: 26px 0 0; }
+    .plan-week h3 { color: #1a5038; font-size: 16.5px !important; font-weight: 700; margin: 0 0 3px; }
+    .plan-week .meta { color: #5a6b62; font-size: 13.5px; margin: 0 0 10px; }
+    .plan-week .none { color: #5a6b62; font-size: 14.5px; margin: 0; }
+    .plan-lessons { display: grid; gap: 8px; max-width: 860px; }
+    a.plan-lesson { display: flex; align-items: center; gap: 12px; padding: 12px 16px; text-decoration: none; color: inherit; }
+    a.plan-lesson:hover, a.plan-lesson:focus-visible { border-color: #2c724f; background: #f6faf7; text-decoration: none; }
+    .plan-lesson .main { flex: 1; min-width: 0; }
+    .plan-lesson .title { font-size: 15px; font-weight: 600; color: #1a5038; margin: 0 0 2px; }
+    .plan-lesson .title .tag { color: #5a6b62; font-weight: 700; margin-right: 8px; }
+    .plan-lesson .sub { font-size: 13px; color: #5a6b62; margin: 0; }
+    .plan-lesson .done { color: #1a5038; font-size: 13px; font-weight: 700; white-space: nowrap; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 640px) {
+      .dash-hero h1 { font-size: 28px !important; }
+      .plan-form { padding: 18px 16px 20px; }
+    }
+  </style>
+
+  <!-- TaxTami account-nav state — uses /me.php (no Firebase) -->
+  <script>
+    (function () {
+      fetch("/me.php", { credentials: "same-origin" })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          var user = data && data.user ? data.user : null;
+          var link = document.getElementById("ttAccountLink");
+          var label = document.getElementById("ttAccountLabel");
+          if (!link || !label) return;
+          if (user) {
+            link.href = "dashboard.html";
+            var first = (user.display_name || (user.email ? user.email.split("@")[0] : "Account")).split(" ")[0];
+            label.textContent = "Hi, " + first;
+          } else {
+            link.href = "sign-in.html";
+            label.textContent = "Sign In";
+          }
+        })
+        .catch(function () { /* let the link stay as Sign In */ });
+    })();
+  </script>
+  <link href="css/account-nav.css" rel="stylesheet" />
+<link href="css/search.css?v=5" rel="stylesheet">
+</head>
+<body>
+  
+  <div class="page-wrapper">
+    <header class="main-header style-three">
+      <div class="header-top">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="top-left">
+              <ul class="info-list">
+                <li class="tt-account-chip-li"><a href="sign-in.html" id="ttAccountLink" class="tt-account-chip" aria-label="Sign in to your TaxTami account"><span class="tt-acc-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.6-9.8 4.9v2.7h19.6v-2.7c0-3.3-6.5-4.9-9.8-4.9z"/></svg></span><span id="ttAccountLabel">Sign In</span></a></li>
+                <li><a href="mailto:info@taxtami.com"><span class="icon icofont-envelope"></span> info@taxtami.com</a></li>
+                <li><a href="tel:+263 716 663 800"><span class="icon icofont-phone"></span> +263 716 663 800</a></li>
+                <li class="lang-toggle-li">
+                  <div class="lang-toggle" id="lang-toggle">
+                    <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="sn" onclick="setLang('sn')">Shona</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="nr" onclick="setLang('nr')">Ndebele</button>
+                  </div>
+                  <div id="google_translate_element" style="display:none;"></div>
+                </li>
+              </ul>
+            </div>
+            <div class="top-right pull-right">
+              <ul class="social-box">
+                <li class="share">Our Social</li>
+                <li><a class="icofont-twitter" href="https://twitter.com/taxtami"></a></li>
+                <li><a class="icofont-facebook" href="https://facebook.com/taxtami"></a></li>
+                <li><a class="icofont-instagram" href="https://www.instagram.com/taxtami"></a></li>
+<li><a class="icofont-play-alt-1" href="https://www.youtube.com/@taxtami"></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-upper">
+        <div class="auto-container">
+          <div class="inner-container clearfix">
+            <div class="pull-left logo-box">
+              <div class="logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+            </div>
+            <div class="nav-outer pull-left clearfix">
+              <nav class="main-menu navbar-expand-md">
+                <div class="navbar-header">
+                  <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+                <div class="navbar-collapse show collapse clearfix" id="navbarSupportedContent">
+                  <ul class="navigation clearfix">
+                    <li><a href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li class="dropdown"><a href="domestictaxesmenu.html" data-i18n="nav-domestic">Domestic Tax
+                        Courses</a>
+                      <ul>
+<!-- tt-nav:nav-domestic:start -->
+<li><a href="tarmsmenu.html" class="tt-mi tt-mi--black">TaRMS Essentials<span class="tt-mi-n">44&nbsp;lessons</span></a></li>
+<li><a href="itcmenu.html" data-i18n="nav-income" class="tt-mi tt-mi--green">Income Tax Courses<span class="tt-mi-n">40&nbsp;lessons</span></a></li>
+<li><a href="vatmenu.html" data-i18n="nav-vat" class="tt-mi tt-mi--gold">Value Added Tax Courses (VAT)<span class="tt-mi-n">24&nbsp;lessons</span></a></li>
+<li><a href="debtmenu.html" data-i18n="nav-debt" class="tt-mi tt-mi--red">ZIMRA Debt Management Courses<span class="tt-mi-n">25&nbsp;lessons</span></a></li>
+<li><a href="cgtmenu.html" data-i18n="nav-cgt" class="tt-mi tt-mi--gold">Capital Gains Tax (CGT)<span class="tt-mi-n">26&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-mining" class="tt-mi tt-mi--green">Mining Taxation<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-wht" class="tt-mi tt-mi--black">Withholding Taxes<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-taxfs" class="tt-mi tt-mi--green">Tax in Financial Statements<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-dispute" class="tt-mi tt-mi--red">Tax Audits &amp; Disputes<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-tp" class="tt-mi tt-mi--white">Transfer Pricing<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="domestictaxesmenu.html#course-inttax" class="tt-mi tt-mi--white">International Tax &amp; DTAs<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="fiscalisationmenu.html" class="tt-mi tt-mi--gold">Fiscalisation (FDMS)<span class="tt-mi-n">13&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-domestic:end -->
+</ul>
+                    </li>
+                    <li class="dropdown"><a href="customsmenu.html">Customs Course</a>
+                      <ul>
+<!-- tt-nav:nav-customs:start -->
+<li><a href="customsmenu.html#m1" class="tt-mi tt-mi--green">Foundations of Customs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m2" class="tt-mi tt-mi--green">Duty Computation &amp; Reliefs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m3" class="tt-mi tt-mi--gold">Modes of Entry: Imports<span class="tt-mi-n">7&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m4" class="tt-mi tt-mi--gold">Bonded Movement, Exports &amp; SEZs<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m5" class="tt-mi tt-mi--red">Control &amp; Enforcement<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m6" class="tt-mi tt-mi--red">Risk-Based Compliance &amp; Audit<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m7" class="tt-mi tt-mi--black">Special Persons &amp; Goods<span class="tt-mi-n">4&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m8" class="tt-mi tt-mi--white">Regional &amp; International Trade<span class="tt-mi-n">5&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m9" class="tt-mi tt-mi--red">Disputes &amp; Recourse<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<li><a href="customsmenu.html#m10" class="tt-mi tt-mi--black">Professional Standards<span class="tt-mi-n">2&nbsp;lessons</span></a></li>
+<!-- tt-nav:nav-customs:end -->
+</ul>
+                    </li>
+<li class="current dropdown"><a href="caselaw.html">Case Law</a>
+<ul class="cl-menu from-right">
+<li><a href="caselawrecent.html" class="tt-mi tt-mi--green">Recent Zimbabwe Tax Cases<span class="tt-mi-n">26&nbsp;judgments</span></a></li>
+<li><a href="leadingcaselaw.html" class="tt-mi tt-mi--green">Leading Income Tax Cases<span class="tt-mi-n">101&nbsp;cases</span></a></li>
+<li><a href="cgtcaselaw.html" class="tt-mi tt-mi--gold">Capital Gains Tax Cases<span class="tt-mi-n">Lesson&nbsp;17</span></a></li>
+<li><a href="debtcasestudies.html" class="tt-mi tt-mi--red">Debt Management Case Studies<span class="tt-mi-n">Lesson&nbsp;23</span></a></li>
+<li><a href="tarmscase.html" class="tt-mi tt-mi--black">Objections, Appeals &amp; Schemes<span class="tt-mi-n">Lesson&nbsp;9.5</span></a></li>
+<li><a href="caselaw-navigator.html" class="tt-mi tt-mi--white">Objection &amp; Appeal Navigator<span class="tt-mi-n">decision&nbsp;tool</span></a></li>
+<li><a href="caselaw.html" class="tt-mi tt-mi--white">All case law<span class="tt-mi-n">130&nbsp;pages</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="calculators.html">Tax Calculators</a>
+<ul class="from-right">
+<!-- tt-nav:nav-calculators:start -->
+<li><a href="calculators.html#m1" class="tt-mi tt-mi--green">Salary &amp; Employment<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m2" class="tt-mi tt-mi--green">Business, Corporate &amp; Withholding<span class="tt-mi-n">7&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m3" class="tt-mi tt-mi--gold">VAT &amp; Transaction Taxes<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m4" class="tt-mi tt-mi--gold">Capital, Property &amp; Estate<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m5" class="tt-mi tt-mi--red">Compliance, Penalties &amp; Currency<span class="tt-mi-n">5&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m6" class="tt-mi tt-mi--black">Filing &amp; Reconciliation Tools<span class="tt-mi-n">3&nbsp;calculators</span></a></li>
+<li><a href="calculators.html#m7" class="tt-mi tt-mi--white">Customs &amp; Trade<span class="tt-mi-n">4&nbsp;calculators</span></a></li>
+<li><a href="calculators.html">All calculators</a></li>
+<!-- tt-nav:nav-calculators:end -->
+</ul>
+</li>
+<li><a href="about.html" data-i18n="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+              </nav>
+            </div>
+            <div class="outer-box">
+              <div class="search-box-btn search-box-outer"><span class="icon icofont-search"></span></div>
+              <div class="mobile-nav-toggler"><span class="icon ti-menu"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon lnr lnr-cross"></span></div>
+        <nav class="menu-box">
+          <div class="nav-logo"><a href="index.html"><img alt="" src="images/logotami.png" title="" /></a></div>
+          <div class="menu-outer"></div>
+        </nav>
+      </div>
+    </header>
+    <section class="dash-hero">
+      <div class="auto-container">
+        <p class="greeting"><a href="dashboard.html">Your dashboard</a></p>
+        <h1 id="planHeading">Your study plan</h1>
+        <p class="sub">Tell TaxTami what you want to learn and by when, and it lays the lessons out week by week.</p>
+      </div>
+    </section>
+    <section class="dash-section">
+      <div class="auto-container">
+
+        <noscript><p>The study plan needs JavaScript switched on, because the plan is worked out in your browser.</p></noscript>
+
+        <form class="dash-card plan-form" id="planForm" novalidate>
+          <p class="plan-label" id="lblCourses">What do you want to learn?</p>
+          <div class="plan-chips" id="chipsCourses" role="group" aria-labelledby="lblCourses"></div>
+
+          <p class="plan-label" id="lblWeeks">Finish in</p>
+          <div class="plan-chips" id="chipsWeeks" role="group" aria-labelledby="lblWeeks"></div>
+
+          <p class="plan-label" id="lblDays">Study days a week</p>
+          <div class="plan-chips" id="chipsDays" role="group" aria-labelledby="lblDays"></div>
+
+          <div class="plan-summary" id="planSummary" aria-live="polite" hidden></div>
+
+          <p class="plan-label">About you (optional)</p>
+          <div id="aboutSignedOut">
+            <p class="dash-note" style="margin-top:0;">Your plan works without this. To tell TaxTami what describes you and where you work or study, <a href="sign-in.html?returnTo=study-plan.html">sign in</a> first: these answers are kept on a TaxTami account, and only if you agree.</p>
+          </div>
+          <div id="aboutSignedIn" hidden>
+            <p class="dash-note" style="margin-top:0;">Pick what fits, or leave these empty. There is nothing to type: TaxTami does not ask for your employer's name.</p>
+            <p class="plan-sublabel" id="lblRole">What describes you best?</p>
+            <div class="plan-chips" id="chipsRole" role="group" aria-labelledby="lblRole"></div>
+            <p class="plan-sublabel" id="lblOrg">Where do you work or study?</p>
+            <div class="plan-chips" id="chipsOrg" role="group" aria-labelledby="lblOrg"></div>
+            <label class="plan-consent">
+              <input type="checkbox" id="planConsent" />
+              <span>Save these answers and my study plan to my TaxTami account. TaxTami uses them to keep my plan when I sign in on another device and to understand who its learners are. See the <a href="privacy-policy.html">privacy policy</a>.</span>
+            </label>
+            <p class="dash-note">Without the tick, your answers stay in this browser and are not sent to TaxTami. If they are already on your account, saving without the tick removes them.</p>
+          </div>
+
+          <div class="plan-actions">
+            <button type="submit" class="dash-btn" id="planSave" disabled>Create my study plan</button>
+            <button type="button" class="dash-btn outline" id="planRemove" hidden>Remove my study plan</button>
+            <button type="button" class="dash-btn quiet" id="planForget" hidden>Delete what TaxTami holds about me</button>
+          </div>
+          <p class="plan-msg" id="planMsg" role="status"></p>
+        </form>
+
+        <div id="planWrap" hidden>
+          <h2 class="dash-h2">The plan, week by week</h2>
+          <p class="plan-status" id="planStatus"></p>
+          <div id="planWeeks"></div>
+          <p class="dash-note" style="margin-top:28px;">Times are estimates from the length of each lesson and its practice questions. The Easier, Moderate and Harder labels come from each lesson's own practice questions and compare TaxTami lessons with each other. The plan does not move if you fall behind; it tells you how many lessons behind you are.</p>
+        </div>
+
+      </div>
+    </section>
+    <footer class="tt-footer">
+        <div class="tt-footer-inner">
+          <div class="tt-footer-top">
+            <!-- Brand: logo + description + social -->
+            <div class="tt-footer-brand">
+              <div class="tt-footer-logo-row">
+                <a href="index.html"><img src="images/logotami.png" alt="TaxTami" /></a>
+              </div>
+              <p class="tt-footer-desc">Zimbabwe's leading tax education platform, making Zimbabwean tax law simple for
+                students, professionals and business owners.</p>
+              <ul class="tt-footer-social">
+                <li><a href="https://www.instagram.com/taxtami" aria-label="Instagram"><span
+                      class="icofont-instagram"></span></a></li>
+                <li><a href="https://facebook.com/taxtami" aria-label="Facebook"><span class="icofont-facebook"></span></a></li>
+                <li><a href="https://twitter.com/taxtami" aria-label="Twitter"><span class="icofont-twitter"></span></a></li>
+                <li><a href="https://www.youtube.com/@taxtami" aria-label="YouTube"><span class="icofont-youtube-play"></span></a></li>
+              </ul>
+            </div>
+            <!-- Link columns — every link below points to a page that exists on disk -->
+            <div class="tt-footer-links-grid">
+              <div>
+                <h3 class="tt-footer-col-heading">Courses</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="itcmenu.html">Income Tax</a></li>
+                  <li><a href="vatmenu.html">Value Added Tax</a></li>
+                  <li><a href="cgtmenu.html">Capital Gains Tax</a></li>
+                  <li><a href="debtmenu.html">Debt Management</a></li>
+                  <li><a href="tarmsmenu.html">TaRMS Essentials</a></li>
+                  <li><a href="customsmenu.html">Customs</a></li>
+                  <li><a href="calculators.html">Zimbabwe Tax Calculators</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Library</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="all-lessons.html">All Lessons</a></li>
+                  <li><a href="legislationbank.html">Legislation Bank</a></li>
+</ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Account</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="sign-in.html">Sign In</a></li>
+                  <li><a href="dashboard.html">Dashboard</a></li>
+                  <li><a href="profile.html">Profile</a></li>
+                  <li><a href="certificate.html">Certificate</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="tt-footer-col-heading">Company</h3>
+                <ul class="tt-footer-col-links">
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                  <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom bar -->
+        <div class="tt-footer-bottom">
+          <p class="tt-footer-copyright">&#169;
+            <script>document.write(new Date().getFullYear());</script> TaxTami. All rights reserved.
+          </p>
+          <ul class="tt-footer-legal">
+            <li><a href="ai-use-policy.html">AI Use Policy</a></li>
+          </ul>
+        </div>
+      </footer>
+  </div>
+  <div class="search-popup">
+    <button class="close-search style-two"><span class="icofont-brand-nexus"></span></button>
+    <button class="close-search"><span class="icofont-arrow-up"></span></button>
+    <form action="#" method="post">
+      <div class="form-group">
+        <input name="search-field" placeholder="Search Here" required="" type="search" value="" />
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </div>
+    </form>
+  </div>
+  <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-circle-up"></span></div>
+  <script src="js/vendor/modernizr-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="js/jquery.fancybox.js"></script>
+  <script src="js/appear.js"></script>
+  <script src="js/owl.js"></script>
+  <script src="js/wow.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/lang-toggle.js"></script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+  <script src="js/script.js"></script>
+
+<script src="js/dashboard-data.js?v=2"></script>
+<script src="js/study-store.js?v=2"></script>
+<script src="js/study-plan.js?v=1"></script>
+<script>
+  // ── TaxTami study plan: onboarding form and the plan week by week ────────
+  // The plan is worked out in the browser (js/study-plan.js, the Android app's planner) and is
+  // kept in this browser for everyone. A signed-in learner may also keep the plan and the two
+  // "about you" answers on their account, but only by ticking the consent box (study-profile.php).
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var S = window.TTStudy, P = window.TTPlan, DATA = window.TT_DASH_DATA;
+    if (!S || !P || !DATA) { $("planMsg").textContent = "The study plan could not load. Refresh the page to try again."; return; }
+
+    var today = S.dayOf(Date.now());
+    var stored = P.readProfile();          // what is saved in this browser
+    var draft = P.cleanProfile(stored);    // what the form shows
+    var signedIn = false;
+    var courses = DATA.modules.filter(function (m) { return m.kind === "lessons"; });
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function say(text, bad) { $("planMsg").textContent = text; $("planMsg").className = "plan-msg" + (bad ? " bad" : ""); }
+
+    // ---- Chips: a row of toggle buttons
+    function chips(boxId, options, isOn, onPick) {
+      var box = $(boxId);
+      box.innerHTML = options.map(function (o, i) {
+        return '<button type="button" class="plan-chip" data-i="' + i + '" aria-pressed="' + (isOn(o.value) ? "true" : "false") + '">' + esc(o.label) + '</button>';
+      }).join("");
+      box.onclick = function (e) {
+        var b = e.target.closest ? e.target.closest(".plan-chip") : null;
+        if (!b) return;
+        onPick(options[+b.getAttribute("data-i")].value);
+        [].forEach.call(box.children, function (c, i) { c.setAttribute("aria-pressed", isOn(options[i].value) ? "true" : "false"); });
+        refresh();
+      };
+    }
+    function drawChips() {
+      chips("chipsCourses", courses.map(function (m) { return { value: m.id, label: m.title + " (" + m.items.length + " lessons)" }; }),
+        function (v) { return draft.courses.indexOf(v) >= 0; },
+        function (v) {
+          var at = draft.courses.indexOf(v);
+          if (at >= 0) draft.courses.splice(at, 1); else draft.courses.push(v);
+        });
+      chips("chipsWeeks", P.CHOICES.WEEKS.map(function (w) { return { value: w, label: w + " weeks" }; }),
+        function (v) { return draft.weeks === v; }, function (v) { draft.weeks = v; });
+      chips("chipsDays", P.CHOICES.DAYS.map(function (d) { return { value: d, label: String(d) }; }),
+        function (v) { return draft.days === v; }, function (v) { draft.days = v; });
+      chips("chipsRole", P.CHOICES.ROLES.map(function (r) { return { value: r, label: r }; }),
+        function (v) { return draft.role === v; }, function (v) { draft.role = draft.role === v ? "" : v; });
+      chips("chipsOrg", P.CHOICES.ORGANISATIONS.map(function (o) { return { value: o, label: o }; }),
+        function (v) { return draft.org === v; }, function (v) { draft.org = draft.org === v ? "" : v; });
+    }
+
+    // ---- The live summary and the buttons
+    function refresh() {
+      var lessons = P.lessonsFor(DATA, draft.courses), minutes = 0;
+      lessons.forEach(function (l) { minutes += l.minutes; });
+      var ready = lessons.length > 0 && draft.weeks > 0;
+      var box = $("planSummary");
+      box.hidden = !ready;
+      if (ready) {
+        var perWeek = Math.floor(minutes / draft.weeks);
+        box.innerHTML =
+          '<p>' + lessons.length + ' lessons, about ' + S.studyTime(minutes) + ' of study.</p>' +
+          '<p>Over ' + draft.weeks + ' weeks that is about ' + S.studyTime(perWeek) + ' a week, or ' +
+            S.studyTime(Math.floor(perWeek / Math.max(draft.days, 1))) + ' on each of ' + draft.days + ' study days. Finishing ' +
+            esc(P.dayText(today + draft.weeks * 7 - 1)) + '.</p>' +
+          '<p>Times are estimates from the length of each lesson and its practice questions. Lessons you have already finished are left out.</p>';
+      }
+      var has = P.hasPlan(stored);
+      $("planSave").disabled = !ready;
+      $("planSave").textContent = has ? "Save my study plan" : "Create my study plan";
+      $("planHeading").textContent = has ? "Change your study plan" : "Your study plan";
+      $("planRemove").hidden = !has;
+      $("planForget").hidden = !(signedIn && stored.saved);
+    }
+
+    // ---- The whole plan, week by week
+    function drawPlan() {
+      var plan = P.build(DATA, stored, S.read().pages, today, S.dayOf);
+      $("planWrap").hidden = !plan;
+      if (!plan) return;
+      $("planStatus").textContent = P.status(plan).replace(/\.$/, "") + ". " + plan.done + " of " + plan.total +
+        " lessons done, about " + S.studyTime(plan.totalMinutes) + " of study in all.";
+      $("planWeeks").innerHTML = plan.weeks.map(function (w) {
+        var meta = [P.dayText(w.startDay) + " to " + P.dayText(w.startDay + 6)];
+        if (w.lessons.length) {
+          meta.push("about " + S.studyTime(w.minutes));
+          if (w.courses.length) meta.push(w.courses.join(", "));
+          meta.push(w.doneCount + " of " + w.lessons.length + " done");
+        }
+        var body = w.lessons.length
+          ? '<div class="plan-lessons">' + w.lessons.map(function (l) {
+              var sub = [l.module, "about " + S.studyTime(l.minutes)]; if (l.difficulty) sub.push(l.difficulty);
+              return '<a class="dash-card plan-lesson" href="' + encodeURIComponent(l.slug) + '.html"><div class="main">' +
+                     '<p class="title">' + (l.tag ? '<span class="tag">' + esc(l.tag) + '</span>' : '') + esc(l.title) + '</p>' +
+                     '<p class="sub">' + esc(sub.join(" · ")) + '</p></div>' +
+                     (l.done ? '<span class="done">✓ Completed</span>' : '') + '</a>';
+            }).join("") + '</div>'
+          : '<p class="none">Nothing new planned. Catch up or practise.</p>';
+        return '<div class="plan-week"><h3>Week ' + w.number + (w.number === plan.currentIndex + 1 ? " (this week)" : "") + '</h3>' +
+               '<p class="meta">' + esc(meta.join(" · ")) + '</p>' + body + '</div>';
+      }).join("");
+    }
+
+    // ---- The account: only for a signed-in learner, only with consent
+    function server(body) {
+      return fetch("/study-profile.php", body
+        ? { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }
+        : { credentials: "same-origin" })
+        .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); });
+    }
+    function showAccount() {
+      $("aboutSignedOut").hidden = signedIn;
+      $("aboutSignedIn").hidden = !signedIn;
+      $("planConsent").checked = stored.saved;
+    }
+
+    // ---- Save, remove, forget
+    $("planForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if ($("planSave").disabled) return;
+      // Changing the courses or the time starts the plan afresh from today.
+      var same = P.hasPlan(stored) && draft.weeks === stored.weeks &&
+                 draft.courses.slice().sort().join("|") === stored.courses.slice().sort().join("|");
+      var next = P.cleanProfile(draft);
+      next.start = same ? stored.start : today;
+      var consent = signedIn && $("planConsent").checked;
+      if (!signedIn) { next.role = ""; next.org = ""; }
+      var wasSaved = stored.saved;
+      next.saved = false;
+      P.saveProfile(next); stored = P.readProfile(); draft = P.cleanProfile(stored);
+      drawChips(); refresh(); drawPlan();
+
+      if (consent) {
+        say("Plan saved in this browser. Saving to your account…");
+        server({ consent: true, role: next.role, org: next.org, courses: next.courses, weeks: next.weeks, days: next.days, start: next.start })
+          .then(function () { stored.saved = true; P.saveProfile(stored); stored = P.readProfile(); refresh(); say("Your study plan is saved in this browser and on your account."); })
+          .catch(function () { say("Your plan is saved in this browser, but it could not be saved to your account. Try again in a moment.", true); });
+      } else if (signedIn && wasSaved) {
+        server({ "delete": true })
+          .then(function () { refresh(); say("Your study plan is saved in this browser. Your answers were removed from your account."); })
+          .catch(function () { stored.saved = true; P.saveProfile(stored); stored = P.readProfile(); showAccount(); refresh(); say("Your plan is saved in this browser, but your answers could not be removed from your account. Try again in a moment.", true); });
+      } else {
+        say("Your study plan is saved in this browser.");
+      }
+    });
+
+    $("planRemove").addEventListener("click", function () {
+      var next = P.cleanProfile(stored);
+      next.courses = []; next.weeks = 0; next.start = 0;
+      P.saveProfile(next); stored = P.readProfile(); draft = P.cleanProfile(stored);
+      drawChips(); refresh(); drawPlan();
+      say("Your study plan was removed. Your study record is untouched.");
+      if (signedIn && stored.saved) {
+        server({ consent: true, role: stored.role, org: stored.org, courses: [], weeks: 0, days: stored.days, start: 0 }).catch(function () {});
+      }
+    });
+
+    $("planForget").addEventListener("click", function () {
+      if (!window.confirm("Delete your study plan and your “about you” answers from your TaxTami account? Your plan stays in this browser.")) return;
+      server({ "delete": true })
+        .then(function () {
+          stored.saved = false; stored.role = ""; stored.org = "";
+          P.saveProfile(stored); stored = P.readProfile(); draft = P.cleanProfile(stored);
+          drawChips(); showAccount(); refresh();
+          say("Deleted from your account. Your plan is still in this browser.");
+        })
+        .catch(function () { say("That could not be deleted just now. Try again in a moment.", true); });
+    });
+
+    drawChips(); showAccount(); refresh(); drawPlan();
+
+    // ---- Who is here? A signed-in learner's saved plan follows them to this browser.
+    fetch("/me.php", { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.user) return;
+        signedIn = true; showAccount(); refresh();
+        return server(null).then(function (d) {
+          var remote = d && d.profile;
+          if (!remote) {
+            if (stored.saved) { stored.saved = false; P.saveProfile(stored); stored = P.readProfile(); showAccount(); refresh(); }
+            return;
+          }
+          var fromServer = P.cleanProfile({ courses: remote.courses, weeks: remote.weeks, days: remote.days, start: remote.start, role: remote.role, org: remote.org, saved: true });
+          if (!P.hasPlan(stored)) stored = fromServer;                     // nothing here yet: take the account's plan
+          else { stored.saved = true; if (!stored.role) stored.role = fromServer.role; if (!stored.org) stored.org = fromServer.org; }
+          P.saveProfile(stored); stored = P.readProfile(); draft = P.cleanProfile(stored);
+          drawChips(); showAccount(); refresh(); drawPlan();
+        });
+      })
+      .catch(function () { /* not signed in, or no server (local preview): the plan still works in this browser */ });
+  })();
+</script>
+
+<button id="tt-floating-search" type="button" aria-label="Search TaxTami" title="Search TaxTami (Ctrl+K)" style="position:fixed;top:90px;right:22px;z-index:99999;width:54px;height:54px;border-radius:50%;background:#1a5038;color:#ffffff;border:2px solid #ffffff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(20,50,35,0.28),0 0 0 1px #1a5038;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:0;line-height:1;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;" onclick="if(window.__ttOpenSearch){window.__ttOpenSearch();}else{alert('Search is loading. Please reload the page.');}"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><circle cx="11" cy="11" r="7"></circle><line x1="20.5" y1="20.5" x2="16.65" y2="16.65"></line></svg></button>
+<script src="search-index.js?v=10" defer></script>
+<script src="js/search.js?v=5" defer></script>
+</body>
+</html>
