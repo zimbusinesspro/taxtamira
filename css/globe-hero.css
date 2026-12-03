@@ -94,6 +94,21 @@
     pointer-events: none;
 }
 
+/* ===== Fallback state (CDN import failed or network unavailable) ===== */
+/* When JS adds .globe-fallback, show a static globe-like illustration   */
+.globe-hero-canvas-wrap.globe-fallback::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 38% 38%, rgba(110,193,228,0.28) 0%, transparent 55%),
+        radial-gradient(circle at 62% 62%, rgba(44,114,79,0.18) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(110,193,228,0.10) 0%, rgba(13,27,42,0.85) 70%);
+    border: 1px solid rgba(110,193,228,0.18);
+    box-shadow: 0 0 40px rgba(110,193,228,0.12);
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 991px) {
     .globe-hero {
@@ -127,7 +142,8 @@
 @media (max-width: 575px) {
     .globe-hero {
         padding: 24px 16px;
-        min-height: 400px;
+        min-height: 340px;
+        justify-content: center;
     }
 
     .globe-hero-content .hero-title {
@@ -138,8 +154,16 @@
         font-size: 13px;
     }
 
+    /* On small screens keep the canvas-wrap present but compact;
+       the fallback ::after pseudo-element fills it if JS/WebGL fails */
     .globe-hero-canvas-wrap {
-        width: 220px;
-        height: 220px;
+        width: 180px;
+        height: 180px;
+        min-height: 180px;
+    }
+
+    /* Ensure fallback is always visible on mobile even without the class */
+    .globe-hero-canvas-wrap canvas {
+        min-height: 180px;
     }
 }

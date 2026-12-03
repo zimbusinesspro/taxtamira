@@ -1,0 +1,65 @@
+// TaxTami — auth gate
+// Drop this on any page that requires login. Unauthenticated users are
+// redirected to sign-in.html with a return-to query parameter.
+
+import { auth } from "./firebase-config.js";
+import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import { PUBLIC_PAGES, currentPageName } from "./firebase-config.js";
+
+const page = currentPageName();
+
+// Public pages skip the gate entirely.
+if (PUBLIC_PAGES.has(page)) {
+  // No-op — the page is public.
+} else {
+  // While the auth state resolves, hide the page so we don't leak content.
+  // We add a class to <html> (the only element that exists synchronously).
+  document.documentElement.classList.add("tt-auth-pending");
+
+  // Inject a tiny stylesheet so the gate works before the rest of the CSS loads.
+  const style = document.createElement("style");
+  style.textContent = `
+    html.tt-auth-pending body { visibility: hidden; }
+    .tt-auth-loader {
+      position: fixed; inset: 0; background: #f8faf9;
+      display: flex; align-items: center; justify-content: center;
+      z-index: 99999; font-family: 'Heebo', sans-serif;
+      color: #1a5038; font-size: 16px;
+    }
+    .tt-auth-loader .spin {
+      width: 40px; height: 40px; border-radius: 50%;
+      border: 3px solid #d9e2dd; border-top-color: #2c724f;
+      animation: tt-spin 0.8s linear infinite; margin-right: 14px;
+    }
+    @keyframes tt-spin { to { transform: rotate(360deg); } }
+  `;
+  document.documentElement.appendChild(style);
+
+  // Show a loader while we wait for Firebase.
+  const loader = document.createElement("div");
+  loader.className = "tt-auth-loader";
+  loader.innerHTML = '<div class="spin"></div><span>Checking your sign-in&hellip;</span>';
+  // We need to wait until <body> exists to attach the loader.
+  function showLoader() {
+    if (document.body) {
+      document.body.appendChild(loader);
+    } else {
+      window.addEventListener("DOMContentLoaded", () => document.body.appendChild(loader), { once: true });
+    }
+  }
+  showLoader();
+
+  onAuthStateChanged(auth, (user) => {
+    if (user) {
+      // Authed — reveal the page.
+      document.documentElement.classList.remove("tt-auth-pending");
+      loader.remove();
+      // Stamp lastSeen on the user doc, fire the lesson tracker hook.
+      window.dispatchEvent(new CustomEvent("tt-auth-ready", { detail: { user } }));
+    } else {
+      // Not authed — bounce to sign-in with a return-to parameter.
+      const returnTo = encodeURIComponent(window.location.pathname + window.location.search + window.location.hash);
+      window.location.replace(`sign-in.html?returnTo=${returnTo}`);
+    }
+  });
+}

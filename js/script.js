@@ -81,7 +81,12 @@
 
 		//Disable dropdown parent link
 		$('.main-header .navigation li.dropdown > a,.hidden-bar .side-menu li.dropdown > a').on('click', function (e) {
-			e.preventDefault();
+			// Only block default navigation if the link has no real destination
+			// (e.g. href="#"), so dropdown parents with a real href navigate properly.
+			var href = $(this).attr('href');
+			if (!href || href === '#') {
+				e.preventDefault();
+			}
 		});
 
 	}

@@ -1,0 +1,200 @@
+/* ═══════════════════════════════════════════════════════════════
+   TaxTami Footer — Footer7 layout, green brand theme
+   ═══════════════════════════════════════════════════════════════ */
+
+.tt-footer {
+    background: #2c724f;
+    color: #ffffff;
+    font-family: 'Work Sans', sans-serif;
+}
+
+.tt-footer-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 80px 32px 0;
+}
+
+/* ── Top section: logo+desc+social  |  link columns ─────────── */
+.tt-footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+@media (min-width: 992px) {
+    .tt-footer-top {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    /* Swap: link columns on the LEFT, brand block on the RIGHT */
+    .tt-footer-links-grid { order: 1; }
+    .tt-footer-brand      { order: 2; }
+}
+
+/* Brand panel (logo + tagline + social) */
+.tt-footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .tt-footer-brand { max-width: 340px; flex-shrink: 0; }
+}
+
+.tt-footer-logo-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+@media (min-width: 992px) {
+    /* Left edge of the logo lines up with the left edge of the description
+       beneath it. Both start at the same 0 offset inside .tt-footer-brand, so
+       flex-start is all it takes; the 70% cap stays to match .tt-footer-desc
+       and keep the row from stretching wider than the text block. */
+    .tt-footer-logo-row {
+        justify-content: flex-start;
+        max-width: 70%;
+    }
+    /* No order swap. The swap existed to put the bird on the outer right of a
+       right-aligned row; now the row reads left-to-right from the same edge as
+       the description, so the logo comes first and the wordmark follows it —
+       which is the source order. 19 pages carry a <span>TaxTami</span> here and
+       would otherwise render the word before the logo. */
+}
+
+.tt-footer-logo-row img {
+    /* two-thirds of the previous 64px — the wordmark was competing with the
+       description beneath it */
+    height: 42px;
+    width: auto;
+}
+
+.tt-footer-logo-row span {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.tt-footer-desc {
+    font-size: 0.875rem;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.6;
+    max-width: 70%;
+    margin: 0;
+}
+
+.tt-footer-social {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.tt-footer-social a {
+    color: rgba(255,255,255,0.65);
+    font-size: 1.15rem;
+    text-decoration: none;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+}
+.tt-footer-social a:hover { color: #ffffff; }
+
+/* Right panel — link columns grid */
+.tt-footer-links-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px 60px;
+    width: 100%;
+}
+
+@media (max-width: 767px) {
+    .tt-footer-links-grid { grid-template-columns: 1fr 1fr; gap: 32px 24px; }
+}
+
+@media (max-width: 480px) {
+    .tt-footer-links-grid { grid-template-columns: 1fr; }
+}
+
+.tt-footer-col-heading {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 16px 0;
+    letter-spacing: 0.03em;
+}
+
+.tt-footer-col-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tt-footer-col-links a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.tt-footer-col-links a:hover { color: #ffffff; }
+
+/* ── Bottom bar ──────────────────────────────────────────────── */
+.tt-footer-bottom {
+    max-width: 1280px;
+    margin: 32px auto 0;
+    padding: 24px 32px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.55);
+}
+
+@media (min-width: 768px) {
+    .tt-footer-bottom {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.tt-footer-copyright { margin: 0; order: 2; }
+
+@media (min-width: 992px) { .tt-footer-copyright { order: 1; } }
+
+.tt-footer-legal {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    order: 1;
+}
+
+@media (min-width: 768px) {
+    .tt-footer-legal { flex-direction: row; gap: 20px; order: 2; }
+}
+
+@media (min-width: 992px) { .tt-footer-legal { order: 2; } }
+
+.tt-footer-legal a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.tt-footer-legal a:hover { color: #ffffff; }

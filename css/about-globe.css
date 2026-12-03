@@ -1,0 +1,69 @@
+/* ==========================================================================
+   TaxTami — globe layer for about-globe.html (experiment)
+   --------------------------------------------------------------------------
+   Additive only. about.html never loads this file, so nothing here can reach
+   the live page.
+
+   The globe and the province map are siblings in .zw-map; `is-globe` on the
+   stage decides which is shown. Both stay in the flow — swapping display
+   would make the panel jump as the reader moves between stop 2 and stop 3.
+   ========================================================================== */
+
+body.tt-zw-page .zw-globe {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .3s ease, visibility 0s linear .3s;
+  pointer-events: none;
+}
+body.tt-zw-page .zw-globe canvas { display: block; }
+
+body.tt-zw-page .zw-stage.is-globe .zw-globe {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .35s ease, visibility 0s;
+}
+/* the province map steps aside rather than unmounting */
+body.tt-zw-page .zw-stage.is-globe .zw-map-figure {
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+body.tt-zw-page .zw-map-figure { transition: opacity .3s ease; }
+
+/* the map is the positioning context for the globe overlay */
+body.tt-zw-page .zw-map { position: relative; }
+
+/* The legend describes provinces, which the globe stops do not have. */
+body.tt-zw-page .zw-stage.is-globe .zw-legend-keys,
+body.tt-zw-page .zw-stage.is-globe .zw-legend-note { display: none; }
+
+/* Tokens the base stylesheet has no need for.
+
+   --zw-land   the province map fills with brand green; a globe needs a quiet
+               continent behind the countries that matter.
+   --zw-blue*  Paris and France at the 1850 stop. Blue, not a second green, so
+               the two ends of the arc are told apart at a glance — the point
+               of the stop is that the idea is foreign and the tax base is not.
+   The canvas reads these once at startup; it cannot use CSS on its own paths. */
+body.tt-zw-page .zw-stage {
+  --zw-land: #dde8e1;
+  --zw-blue: #1f6fd0;
+  --zw-blue-2: #14508f;
+  --zw-blue-soft: #bcd6f2;
+}
+body.tt-zw-page .zw-stage[data-zw-theme="dark"] {
+  --zw-land: #24352c;
+  --zw-blue: #5aa2f0;
+  --zw-blue-2: #8cc2fb;
+  --zw-blue-soft: #23405f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* the canvas draws a still globe; only the cross-fade is suppressed here */
+  body.tt-zw-page .zw-globe,
+  body.tt-zw-page .zw-map-figure { transition: none !important; }
+}

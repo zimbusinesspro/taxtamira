@@ -30,24 +30,36 @@
 
 /* ── CSS custom properties ─────────────────────────────────────────────── */
 :root {
-    --primary-color:    #2c724f;
-    --primary-mid:      #3d8f65;
-    --primary-light:    #e9f1ed;
-    --secondary-color:  #f7b731;
-    --text-dark:        #2d3436;
-    --text-muted:       #636e72;
-    --bg-light:         #f9f9f9;
-    --white:            #ffffff;
-    --shadow:           0 4px 6px rgba(0, 0, 0, 0.1);
-    --border-radius:    12px;
-    --header-band-pad:  30px;     /* must match .lesson-section padding    */
+    --primary-color: #2c724f;
+    --primary-mid: #3d8f65;
+    --primary-light: #e9f1ed;
+    --secondary-color: #f7b731;
+    --text-dark: #2d3436;
+    --text-muted: #636e72;
+    --bg-light: #f9f9f9;
+    --white: #ffffff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+    --header-band-pad: 30px;
+    /* must match .lesson-section padding    */
 }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 /* ==========================================================================
    1 · LESSON CONTAINER
    ========================================================================== */
+
+/* Debt / newer lesson pages wrap content in div.section (no built-in padding).
+   Match the 90px top / 70px bottom spacing of .sidebar-page-container used
+   by Income Taxs so all lesson page types have identical vertical breathing room. */
+.section>.container {
+    padding-top: 90px;
+    padding-bottom: 70px;
+}
+
 .lesson-container {
     font-family: 'Work Sans', sans-serif;
     line-height: 1.8;
@@ -59,34 +71,98 @@ html { scroll-behavior: smooth; }
    ========================================================================== */
 .lesson-nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+    flex-direction: column;
+    gap: 0;
     margin-bottom: 30px;
-    padding: 15px;
-    background: var(--bg-light);
-    border-radius: var(--border-radius);
+    padding: 18px 20px 16px;
+    background: #e8f3ec;
+    border: 1px solid #c5ddd0;
+    border-radius: 10px;
     position: relative;
     z-index: 10;
-    box-shadow: var(--shadow);
+}
+
+/* "Section navigation" label — uses data-navlabel if set, else falls back */
+.lesson-nav::before {
+    content: attr(data-navlabel, "Section Navigation");
+    display: block;
+    font-size: 0.70rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #1a5038;
+    margin-bottom: 12px;
+    font-family: 'Work Sans', Heebo, sans-serif;
+    flex-basis: 100%;
+}
+
+/* pill wrapper — the nav children are inline-flex pills */
+.lesson-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    row-gap: 0;
+}
+
+/* Override the column direction back to row after ::before */
+.lesson-nav::before {
+    flex-basis: 100%;    /* pushes pills onto their own line */
+    margin-bottom: 10px;
 }
 
 .lesson-nav a {
-    background: var(--white);
-    padding: 8px 15px;
-    border-radius: 20px;
-    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 13px;
+    margin: 0 7px 7px 0;
+    border-radius: 7px;
+    background: #1a5038;
+    border: 1.5px solid #1a5038;
+    color: #ffffff;
+    font-size: 0.80rem;
     font-weight: 600;
-    color: var(--text-muted);
-    transition: all 0.25s ease;
-    border: 1px solid #dde8e3;
-    text-decoration: none;
+    font-family: 'Work Sans', Heebo, sans-serif;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: background 0.18s, border-color 0.18s, color 0.18s, box-shadow 0.18s, transform 0.15s;
+    line-height: 1;
 }
 
-.lesson-nav a:hover,
+.lesson-nav a:hover {
+    background: #143d2a;
+    color: #ffffff !important;
+    border-color: #143d2a;
+    text-decoration: none !important;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(20,61,42,0.30);
+}
+
 .lesson-nav a.active {
-    background: var(--primary-color);
-    color: var(--white);
-    border-color: var(--primary-color);
+    background: #143d2a;
+    color: #ffffff !important;
+    border-color: #143d2a;
+    box-shadow: 0 2px 10px rgba(20,61,42,0.35);
+}
+
+/* ── Legislation references inside the section-nav pills ──
+   The dark-green pill background was making the default
+   dark-green .leg-ref text unreadable. Switch to Zimbabwe-flag
+   yellow (#FDD116) so the statute cite pops against the green. */
+.lesson-nav a .leg-ref,
+.lesson-nav .leg-ref {
+    background: transparent;
+    color: #fdd116 !important;
+    border-bottom: 2px solid #fdd116;
+    padding: 0 2px;
+    font-weight: 700;
+}
+.lesson-nav a:hover .leg-ref,
+.lesson-nav a.active .leg-ref {
+    color: #ffe066 !important;
+    border-bottom-color: #ffe066;
+    background: transparent;
 }
 
 /* ==========================================================================
@@ -100,7 +176,8 @@ html { scroll-behavior: smooth; }
     border-radius: var(--border-radius);
     border-left: 5px solid var(--primary-color);
     box-shadow: var(--shadow);
-    overflow: hidden;              /* clips the header band to rounded corners */
+    overflow: hidden;
+    /* clips the header band to rounded corners */
     transition: box-shadow 0.3s ease;
 }
 
@@ -125,7 +202,9 @@ html { scroll-behavior: smooth; }
 }
 
 /* Remove browser default markers */
-.lesson-summary::-webkit-details-marker { display: none; }
+.lesson-summary::-webkit-details-marker {
+    display: none;
+}
 
 /* Custom chevron arrow */
 .lesson-summary::after {
@@ -169,7 +248,8 @@ html { scroll-behavior: smooth; }
 
 /* Small extra space when accordion is open */
 .lesson-details[open] {
-    padding-bottom: 0;             /* section-content already has its own   */
+    padding-bottom: 0;
+    /* section-content already has its own   */
 }
 
 /* ==========================================================================
@@ -186,7 +266,8 @@ html { scroll-behavior: smooth; }
     border-radius: var(--border-radius);
     border-left: 5px solid var(--primary-color);
     box-shadow: var(--shadow);
-    overflow: hidden;              /* required: clips breakout header band   */
+    overflow: hidden;
+    /* required: clips breakout header band   */
     transition: box-shadow 0.3s ease;
 }
 
@@ -194,21 +275,30 @@ html { scroll-behavior: smooth; }
     box-shadow: 0 8px 20px rgba(44, 114, 79, 0.15);
 }
 
+/* ── Collapsed state: remove bottom padding so no empty space shows ─────── */
+.lesson-section.section-is-collapsed {
+    padding-bottom: 0;
+    margin-bottom: 6px;
+}
+.lesson-section.section-is-collapsed > h2,
+.lesson-section.section-is-collapsed > h3 {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
 /* ── Section header band mixin (applied to both h2 and h3) ─────────────── */
 /* The negative margins exactly cancel the parent's 30px padding so the
    heading stretches edge-to-edge and sits flush with the card top.        */
-.lesson-section > h2,
-.lesson-section > h3 {
+.lesson-section>h2,
+.lesson-section>h3 {
     /* positioning — break out of card padding */
-    margin: calc(-1 * var(--header-band-pad))
-            calc(-1 * var(--header-band-pad))
-            24px
-            calc(-1 * var(--header-band-pad));
+    margin: calc(-1 * var(--header-band-pad)) calc(-1 * var(--header-band-pad)) 24px calc(-1 * var(--header-band-pad));
     padding: 18px var(--header-band-pad);
     /* appearance — matches lesson-summary */
     background: var(--primary-light);
     border-bottom: 2px solid var(--primary-color);
-    border-radius: 0;              /* parent overflow:hidden handles corners */
+    border-radius: 0;
+    /* parent overflow:hidden handles corners */
     /* typography */
     color: var(--primary-color);
     font-weight: 700;
@@ -220,8 +310,8 @@ html { scroll-behavior: smooth; }
 }
 
 /* Section-letter circle badge (A, B, C …) — used in Type C pages */
-.lesson-section > h3 .section-letter,
-.lesson-section > h2 .section-letter {
+.lesson-section>h3 .section-letter,
+.lesson-section>h2 .section-letter {
     background: var(--primary-color);
     color: var(--white);
     width: 34px;
@@ -244,8 +334,8 @@ html { scroll-behavior: smooth; }
    the main heading in lesson-section)                                      */
 .section-content h2,
 .section-content h3,
-.lesson-section > .section-content h2,
-.lesson-section > .section-content h3 {
+.lesson-section>.section-content h2,
+.lesson-section>.section-content h3 {
     color: var(--primary-color);
     font-weight: 700;
     font-size: 1.15rem;
@@ -286,8 +376,8 @@ html { scroll-behavior: smooth; }
 .section-content h4:first-child,
 .section-content h5:first-child,
 .section-content h6:first-child,
-.lesson-section p:first-of-type + h4,
-.lesson-section p:first-of-type + h5 {
+.lesson-section p:first-of-type+h4,
+.lesson-section p:first-of-type+h5 {
     margin-top: 0.5em;
 }
 
@@ -394,23 +484,171 @@ html { scroll-behavior: smooth; }
     margin-bottom: 6px;
 }
 
-/* ── G. Quiz questions ───────────────────────────────────────────────────*/
+/* ==========================================================================
+   6b · PROBLEM CARDS & QUIZ COMPONENTS
+   Shared across all lesson page types.  Two families of component:
+
+   Family 1 — Problem / Solution cards  (itcfoundations-style)
+   ─────────────────────────────────────────────────────────────
+   .problem-card        outer card wrapper
+   .problem-header      green title bar
+   .problem-body        question / scenario area
+   .solution            answer / working area (light green)
+   .solution-label      "SOLUTION" uppercase label
+   .computation         monospace working block with result line
+
+   Family 2 — Quiz question & explanation divs  (standard lesson pages)
+   ─────────────────────────────────────────────────────────────────────
+   .quiz-question       auto-inserts "KNOWLEDGE CHECK" green header via ::before
+   .quiz-explanation    auto-inserts "ANSWER" green header via ::before
+   ========================================================================== */
+
+/* ── Family 1: Problem / Solution cards ─────────────────────────────────*/
+.problem-card {
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(44, 114, 79, 0.10);
+}
+
+.problem-header {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.problem-body {
+    padding: 16px 18px;
+    background: var(--white);
+}
+
+.problem-body p:last-child {
+    margin-bottom: 0;
+}
+
+.solution {
+    background: #f0fdf4;
+    border-top: 1px solid #bbf7d0;
+    padding: 14px 18px;
+}
+
+.solution-label {
+    font-size: 11px;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.computation {
+    background: var(--white);
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.computation .result {
+    font-weight: 700;
+    color: var(--primary-color);
+    border-top: 1px solid #cbd5e1;
+    margin-top: 6px;
+    padding-top: 6px;
+}
+
+/* ── Family 2: Quiz question / explanation divs ─────────────────────────*/
+/* These apply to pages using the .quiz-question / .quiz-explanation pattern.
+   A green header is injected via ::before so no HTML changes are needed.  */
+
 .quiz-question {
-    background: #f5f6fa;
-    padding: 18px 22px;
-    border-radius: 8px;
-    margin: 14px 0;
-    border: 1px solid #dde3ea;
-    border-left: 4px solid var(--primary-mid);
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    margin: 16px 0;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 2px 6px rgba(44, 114, 79, 0.10);
+}
+
+.quiz-question::before {
+    content: 'Knowledge Check';
+    display: block;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 9px 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    font-family: 'Work Sans', Heebo, sans-serif;
+}
+
+.quiz-question > *,
+.quiz-question p,
+.quiz-question ul,
+.quiz-question ol {
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.quiz-question > p:first-of-type {
+    padding-top: 14px;
+}
+
+.quiz-question > p:last-child,
+.quiz-question > ul:last-child,
+.quiz-question > ol:last-child {
+    padding-bottom: 14px;
+    margin-bottom: 0;
 }
 
 /* ── H. Quiz answer / explanation ────────────────────────────────────────*/
 .quiz-explanation {
-    background: #edfaf4;
-    padding: 18px 22px;
-    border-radius: 8px;
-    margin: 12px 0;
-    border-left: 4px solid var(--primary-color);
+    border: 1px solid #a7c4b5;
+    border-radius: 6px;
+    margin: 16px 0;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 2px 6px rgba(44, 114, 79, 0.08);
+}
+
+.quiz-explanation::before {
+    content: 'Answer & Explanation';
+    display: block;
+    background: var(--primary-mid);
+    color: var(--white);
+    padding: 9px 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    font-family: 'Work Sans', Heebo, sans-serif;
+}
+
+.quiz-explanation > *,
+.quiz-explanation p,
+.quiz-explanation ul,
+.quiz-explanation ol {
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.quiz-explanation > p:first-of-type {
+    padding-top: 14px;
+}
+
+.quiz-explanation > p:last-child,
+.quiz-explanation > ul:last-child,
+.quiz-explanation > ol:last-child {
+    padding-bottom: 14px;
+    margin-bottom: 0;
 }
 
 /* ── I. Key takeaway sections (dark green panel, white text) ─────────────*/
@@ -423,13 +661,20 @@ html { scroll-behavior: smooth; }
     margin-top: 10px;
 }
 
-.takeaway-list p,   .takeaway-box p,
-.takeaway-list li,  .takeaway-box li,
-.takeaway-list strong, .takeaway-box strong,
-.takeaway-list div, .takeaway-box div,
-.takeaway-list table, .takeaway-box table,
-.takeaway-list th,  .takeaway-box th,
-.takeaway-list td,  .takeaway-box td {
+.takeaway-list p,
+.takeaway-box p,
+.takeaway-list li,
+.takeaway-box li,
+.takeaway-list strong,
+.takeaway-box strong,
+.takeaway-list div,
+.takeaway-box div,
+.takeaway-list table,
+.takeaway-box table,
+.takeaway-list th,
+.takeaway-box th,
+.takeaway-list td,
+.takeaway-box td {
     color: var(--white) !important;
 }
 
@@ -463,47 +708,83 @@ html { scroll-behavior: smooth; }
    Consistent green-palette styling across all section types.
    ========================================================================== */
 
-/* ── Tables ──────────────────────────────────────────────────────────────*/
-.lesson-section table,
-.section-content table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 18px 0;
-    font-size: 0.95rem;
+/* ── Table scroll wrapper ─────────────────────────────────────────────────*/
+/* Wrap any <table> in <div class="table-wrap"> for horizontal scroll on
+   small screens.  The wrapper is optional — bare tables still display fine. */
+.lesson-section .table-wrap,
+.section-content .table-wrap,
+.lesson-content-wrapper .table-wrap {
+    overflow-x: auto;
+    margin: 20px 0;
     border-radius: 8px;
-    overflow: hidden;
     box-shadow: 0 2px 8px rgba(44, 114, 79, 0.10);
 }
 
+/* ── Tables ──────────────────────────────────────────────────────────────*/
+/* Selectors cover every wrapper class used across lesson pages:
+   .lesson-section    — Type B/C static section cards
+   .section-content   — content areas inside accordion or static cards
+   .lesson-content-wrapper — outer wrapper used on ITC/VAT/CGT pages  */
+.lesson-section table,
+.section-content table,
+.lesson-content-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+/* Header row */
 .lesson-section table thead tr,
-.section-content table thead tr {
+.section-content table thead tr,
+.lesson-content-wrapper table thead tr {
     background: var(--primary-color);
 }
 
 .lesson-section table thead th,
-.section-content table thead th {
-    padding: 12px 16px;
+.section-content table thead th,
+.lesson-content-wrapper table thead th {
+    padding: 10px 14px;
+    font-size: 13px;
     font-weight: 600;
     text-align: left;
     color: var(--white);
     border: none;
 }
 
-.lesson-section table tbody tr:nth-child(even),
-.section-content table tbody tr:nth-child(even) {
-    background: var(--primary-light);
+/* Body rows — zebra striping */
+.lesson-section table tbody tr:nth-child(even) td,
+.section-content table tbody tr:nth-child(even) td,
+.lesson-content-wrapper table tbody tr:nth-child(even) td {
+    background: #f4faf7;
 }
 
-.lesson-section table tbody tr:nth-child(odd),
-.section-content table tbody tr:nth-child(odd) {
+.lesson-section table tbody tr:nth-child(odd) td,
+.section-content table tbody tr:nth-child(odd) td,
+.lesson-content-wrapper table tbody tr:nth-child(odd) td {
     background: var(--white);
 }
 
+/* Body cells */
 .lesson-section table tbody td,
-.section-content table tbody td {
-    padding: 10px 16px;
-    border-bottom: 1px solid #d8eae2;
+.section-content table tbody td,
+.lesson-content-wrapper table tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e5e7eb;
     vertical-align: top;
+}
+
+/* Row hover */
+.lesson-section table tbody tr:hover td,
+.section-content table tbody tr:hover td,
+.lesson-content-wrapper table tbody tr:hover td {
+    background: #e9f5ee;
+}
+
+/* Tables that live inside .table-wrap — remove their own margin since the
+   wrapper handles spacing, and remove radius (wrapper clips it instead). */
+.table-wrap > table {
+    margin: 0;
 }
 
 /* ── Definition lists ────────────────────────────────────────────────────*/
@@ -545,7 +826,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Paragraph spacing ───────────────────────────────────────────────────*/
 .section-content p,
-.lesson-section > p {
+.lesson-section>p {
     margin-bottom: 1em;
     line-height: 1.85;
 }
@@ -553,16 +834,16 @@ html { scroll-behavior: smooth; }
 /* ── Unordered/ordered list styling inside content ───────────────────────*/
 .section-content ul,
 .section-content ol,
-.lesson-section > ul,
-.lesson-section > ol {
+.lesson-section>ul,
+.lesson-section>ol {
     padding-left: 1.6em;
     margin-bottom: 1em;
 }
 
 .section-content ul li,
 .section-content ol li,
-.lesson-section > ul li,
-.lesson-section > ol li {
+.lesson-section>ul li,
+.lesson-section>ol li {
     margin-bottom: 0.4em;
 }
 
@@ -583,16 +864,138 @@ html { scroll-behavior: smooth; }
     color: var(--primary-color);
 }
 
-/* Category boxed sidebar links */
-.category-boxed.current,
-.category-boxed.current a {
+/* Sidebar lesson number label */
+.sidebar-lesson-num {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #2c724f;
+    margin-bottom: 4px;
+    line-height: 1;
+}
+
+/* Category boxed sidebar links — active/current state
+   NOTE: .overlay-link has z-index:1 in main.css; .boxed-inner has none (z-index:auto).
+   Applying background to .current a would paint the overlay-link solid green OVER
+   the text content. Fix: background only on the container; overlay stays transparent;
+   boxed-inner raised to z-index 2 so it sits above the overlay. */
+.category-boxed.current {
     background: var(--primary-color);
     border-color: var(--primary-color);
-    color: var(--white);
+}
+
+/* Keep the overlay-link transparent so it doesn't mask the text */
+.category-boxed.current .overlay-link {
+    background: transparent !important;
+}
+
+/* Raise content above the overlay-link (z-index:1) */
+.category-boxed.current .boxed-inner {
+    position: relative;
+    z-index: 2;
+}
+
+/* Make all text elements white against the green background */
+.category-boxed.current .boxed-inner h6,
+.category-boxed.current .boxed-inner .icon,
+.category-boxed.current .boxed-inner .sidebar-lesson-num {
+    color: #ffffff !important;
+}
+
+/* ── Sticky sidebar fix ────────────────────────────────────────────────────
+   Bootstrap 5 rows use align-items:stretch by default, so sidebar columns
+   stretch to the full height of the content column.  With position:sticky on
+   the inner .sidebar element this can cause the panel to appear "displaced"
+   on shorter pages because the sticky container is taller than the sidebar's
+   own content.  Setting align-self:flex-start limits the sidebar column's
+   height to its own content, allowing sticky to anchor correctly.
+
+   Covers two sidebar patterns used across lesson pages:
+     · ITC / VAT / CGT pages  →  .sidebar-page-container  .sidebar-side
+     · Debt pages              →  .section > .container > .row  aside.col-lg-3 */
+.sidebar-page-container .sidebar-side,
+.section > .container > .row > aside.col-lg-3 {
+    align-self: flex-start;
+}
+
+/* Remove all underlines from sidebar links globally */
+.sidebar a,
+.sidebar a:hover,
+.sidebar a:focus,
+.sidebar a:active,
+.sidebar-widget a,
+.sidebar-widget a:hover,
+.category-boxed a,
+.category-boxed a:hover,
+.category-boxed .overlay-link {
+    text-decoration: none !important;
 }
 
 /* ==========================================================================
-   9 · READABILITY HIGHLIGHTS  (applied by readability_enhancer.py)
+   9 · LESSON PAGE HEADER
+   Replaces the old .service-title-box (pink) and plain feature-steps-title h2.
+   Displayed above the feature-steps grid, showing:
+   lesson number tag · lesson title · short excerpt.
+   ========================================================================== */
+
+.lesson-page-header {
+    display: block;
+    background: none;
+    padding: 0 0 28px;
+    margin-bottom: 8px;
+    max-width: 80%;
+}
+
+.lesson-page-header .lesson-number {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    margin-bottom: 6px;
+}
+
+.lesson-page-header .lesson-name {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    line-height: 1.15;
+    margin: 0 0 10px;
+}
+
+.lesson-page-header .lesson-excerpt {
+    display: block;
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Suppress key-term italic inside the lesson header — the header uses plain
+   text in ITC/VAT lessons; CGT lessons embed key-term spans which must not
+   render in italic here to maintain visual consistency. */
+.lesson-page-header .key-term {
+    font-style: normal;
+}
+
+/* Responsive: full-width on smaller screens */
+@media (max-width: 768px) {
+    .lesson-page-header {
+        max-width: 100%;
+    }
+
+    .lesson-page-header .lesson-name {
+        font-size: 1.5rem;
+    }
+}
+
+/* ==========================================================================
+   10 · READABILITY HIGHLIGHTS  (applied by readability_enhancer.py)
    Two inline highlight types to improve scan-ability of lesson content.
 
    .leg-ref  — legislative references (section numbers, act names, schedules,
@@ -612,7 +1015,7 @@ html { scroll-behavior: smooth; }
     font-weight: 700;
     font-size: 0.94em;
     display: inline;
-    cursor: default;
+    cursor: pointer;
     transition: background 0.2s ease;
 }
 
@@ -630,27 +1033,25 @@ html { scroll-behavior: smooth; }
 
 /* ── Key defined tax term / concept ───────────────────────────────────────── */
 .key-term {
-    background: rgba(247, 183, 49, 0.15);
-    color: #6b4000;
+    background: none;
+    color: inherit;
     border-bottom: 2px dotted var(--secondary-color);
-    padding: 1px 4px;
-    border-radius: 3px;
+    padding: 0 2px;
+    border-radius: 0;
     font-weight: 700;
     font-style: italic;
     display: inline;
     cursor: default;
-    transition: background 0.2s ease;
 }
 
 .key-term:hover {
-    background: rgba(247, 183, 49, 0.30);
+    background: none;
 }
 
 /* Invert colours inside dark takeaway panels */
 .takeaway-list .key-term,
 .takeaway-box .key-term {
-    background: rgba(255, 255, 255, 0.15);
-    color: #ffe8a0;
+    color: inherit;
     border-bottom-color: var(--secondary-color);
 }
 
@@ -662,12 +1063,33 @@ html { scroll-behavior: smooth; }
     background: transparent;
 }
 
+/* ── Quoted text ("direct quotes / scare-quoted terms") ──────────────────── */
+.quoted-text {
+    font-weight: 700;
+    font-style: italic;
+    color: #1a3a4f;
+    border-left: 3px solid var(--primary-color);
+    padding: 0 5px 0 6px;
+    background: rgba(44, 114, 79, 0.06);
+    border-radius: 0 3px 3px 0;
+    display: inline;
+}
+
+/* Inside dark takeaway panels */
+.takeaway-list .quoted-text,
+.takeaway-box .quoted-text {
+    color: #cbe8d8;
+    background: rgba(255, 255, 255, 0.10);
+    border-left-color: var(--secondary-color);
+}
+
 /* ==========================================================================
-   10 · RESPONSIVE ADJUSTMENTS
+   11 · RESPONSIVE ADJUSTMENTS
    ========================================================================== */
 @media (max-width: 992px) {
-    .lesson-section > h2,
-    .lesson-section > h3 {
+
+    .lesson-section>h2,
+    .lesson-section>h3 {
         font-size: 1.1rem;
     }
 }
@@ -693,8 +1115,8 @@ html { scroll-behavior: smooth; }
         font-size: 1rem;
     }
 
-    .lesson-section > h2,
-    .lesson-section > h3 {
+    .lesson-section>h2,
+    .lesson-section>h3 {
         font-size: 1rem;
         padding: 14px var(--header-band-pad);
     }
@@ -705,8 +1127,9 @@ html { scroll-behavior: smooth; }
     }
 
     .lesson-section table,
-    .section-content table {
-        font-size: 0.88rem;
+    .section-content table,
+    .lesson-content-wrapper table {
+        font-size: 12px;
     }
 
     .applicability-grid {

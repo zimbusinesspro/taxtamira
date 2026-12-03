@@ -1,0 +1,203 @@
+// TaxTami — lesson tracker
+// Loaded on every lesson page. Records lastViewedAt on load, exposes a
+// "Mark as complete" button that writes to Firestore, and captures
+// quiz scores from section G when the user submits a knowledge check.
+
+import { auth, db, serverTimestamp, currentLessonId, lessonToCourse } from "./firebase-config.js";
+import {
+  doc, setDoc, getDoc, updateDoc, increment
+} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+const lessonId = currentLessonId();
+const courseId = lessonToCourse(lessonId);
+
+// Lesson title — pulled from the page <title> or first <h1>
+function lessonTitle() {
+  const t = document.title.split("|")[0].trim();
+  if (t) return t;
+  const h1 = document.querySelector("h1");
+  return h1 ? h1.textContent.trim() : lessonId;
+}
+
+let currentUser = null;
+
+function refDoc(path) {
+  return doc(db, path);
+}
+
+async function ensureUserDoc(user) {
+  const uref = refDoc(`users/${user.uid}`);
+  const snap = await getDoc(uref);
+  if (!snap.exists()) {
+    await setDoc(uref, {
+      email: user.email || "",
+      displayName: user.displayName || "",
+      createdAt: serverTimestamp(),
+      lastSeen: serverTimestamp()
+    });
+  } else {
+    await updateDoc(uref, { lastSeen: serverTimestamp() });
+  }
+}
+
+async function recordView(user) {
+  if (!lessonId || !courseId) return;
+  const pref = refDoc(`users/${user.uid}/progress/${lessonId}`);
+  const snap = await getDoc(pref);
+  if (!snap.exists()) {
+    await setDoc(pref, {
+      lessonId,
+      courseId,
+      title: lessonTitle(),
+      completed: false,
+      lastViewedAt: serverTimestamp(),
+      attempts: 0,
+      bestQuizScore: 0
+    });
+  } else {
+    await updateDoc(pref, { lastViewedAt: serverTimestamp() });
+  }
+}
+
+async function markComplete(user) {
+  if (!lessonId || !courseId) return;
+  const pref = refDoc(`users/${user.uid}/progress/${lessonId}`);
+  await setDoc(pref, {
+    lessonId,
+    courseId,
+    title: lessonTitle(),
+    completed: true,
+    completedAt: serverTimestamp(),
+    lastViewedAt: serverTimestamp()
+  }, { merge: true });
+}
+
+async function recordQuizScore(user, scorePct) {
+  if (!lessonId || !courseId) return;
+  const pref = refDoc(`users/${user.uid}/progress/${lessonId}`);
+  const snap = await getDoc(pref);
+  const cur = snap.exists() ? snap.data() : {};
+  const best = Math.max(cur.bestQuizScore || 0, scorePct);
+  await setDoc(pref, {
+    lessonId,
+    courseId,
+    title: lessonTitle(),
+    bestQuizScore: best,
+    lastQuizScore: scorePct,
+    lastQuizAt: serverTimestamp(),
+    attempts: (cur.attempts || 0) + 1
+  }, { merge: true });
+  return best;
+}
+
+// Inject a "Mark as complete" floating action bar at the bottom of every lesson.
+function injectActionBar() {
+  if (document.getElementById("tt-lesson-bar")) return;
+  const bar = document.createElement("div");
+  bar.id = "tt-lesson-bar";
+  bar.innerHTML = `
+    <style>
+      #tt-lesson-bar {
+        position: fixed; bottom: 18px; right: 18px; z-index: 50;
+        background: #ffffff; border: 1px solid #d9e2dd; border-radius: 12px;
+        padding: 10px 14px; box-shadow: 0 8px 24px rgba(20,50,35,0.10);
+        font-family: 'Heebo', sans-serif; display: flex; gap: 10px; align-items: center;
+        max-width: 360px;
+      }
+      #tt-lesson-bar .tt-status { font-size: 13px; color: #6b7670; margin-right: 4px; }
+      #tt-lesson-bar .tt-mark-btn {
+        background: #2c724f; color: #ffffff; border: 0; padding: 9px 16px;
+        border-radius: 7px; font-size: 13px; font-weight: 700; cursor: pointer;
+        transition: background .15s;
+      }
+      #tt-lesson-bar .tt-mark-btn:hover { background: #1a5038; }
+      #tt-lesson-bar .tt-mark-btn.done { background: #6b7670; cursor: default; }
+      #tt-lesson-bar .tt-dash-link { font-size: 12px; color: #2c724f; text-decoration: none; }
+      #tt-lesson-bar .tt-dash-link:hover { text-decoration: underline; }
+      @media (max-width: 540px) {
+        #tt-lesson-bar { left: 12px; right: 12px; max-width: none; bottom: 12px; }
+      }
+    </style>
+    <span class="tt-status" id="tt-lesson-status">Tracking</span>
+    <button class="tt-mark-btn" id="tt-mark-btn" type="button">Mark complete</button>
+    <a href="dashboard.html" class="tt-dash-link">Dashboard</a>
+  `;
+  document.body.appendChild(bar);
+
+  const btn = document.getElementById("tt-mark-btn");
+  const status = document.getElementById("tt-lesson-status");
+
+  btn.addEventListener("click", async () => {
+    if (!currentUser) return;
+    btn.disabled = true; btn.textContent = "Saving…";
+    try {
+      await markComplete(currentUser);
+      btn.textContent = "Completed ✓";
+      btn.classList.add("done");
+      status.textContent = "Saved to your dashboard";
+      window.dispatchEvent(new CustomEvent("tt-lesson-completed", { detail: { lessonId, courseId } }));
+    } catch (e) {
+      btn.disabled = false; btn.textContent = "Mark complete";
+      status.textContent = "Error — try again";
+      console.error(e);
+    }
+  });
+
+  // Reflect existing completion state if present
+  if (currentUser) {
+    getDoc(refDoc(`users/${currentUser.uid}/progress/${lessonId}`)).then(snap => {
+      if (snap.exists() && snap.data().completed) {
+        btn.textContent = "Completed ✓";
+        btn.classList.add("done");
+        btn.disabled = true;
+        status.textContent = "You finished this lesson";
+      }
+    }).catch(() => {});
+  }
+}
+
+// Auto-detect quiz forms and capture scores.
+// We look for any form/element with class "tt-quiz" containing radio groups;
+// if no such markup exists, no quiz tracking happens.
+function wireQuiz() {
+  const quiz = document.querySelector(".tt-quiz");
+  if (!quiz) return;
+  const submitBtn = quiz.querySelector(".tt-quiz-submit");
+  const resultEl = quiz.querySelector(".tt-quiz-result");
+  if (!submitBtn) return;
+  submitBtn.addEventListener("click", async (e) => {
+    e.preventDefault();
+    const groups = quiz.querySelectorAll("[data-correct]");
+    if (groups.length === 0) return;
+    let correct = 0;
+    groups.forEach(g => {
+      const ans = g.dataset.correct;
+      const sel = g.querySelector("input[type=radio]:checked");
+      if (sel && sel.value === ans) correct++;
+    });
+    const pct = Math.round((correct / groups.length) * 100);
+    if (resultEl) resultEl.textContent = `You scored ${correct}/${groups.length} (${pct}%)`;
+    if (currentUser) {
+      const best = await recordQuizScore(currentUser, pct);
+      if (resultEl) resultEl.textContent += ` · Best: ${best}%`;
+    }
+  });
+}
+
+// Wait for auth-gate to fire its ready event (or run immediately if already authed)
+window.addEventListener("tt-auth-ready", async (e) => {
+  currentUser = e.detail.user;
+  try {
+    await ensureUserDoc(currentUser);
+    await recordView(currentUser);
+    injectActionBar();
+    wireQuiz();
+  } catch (err) {
+    console.error("tracker error", err);
+  }
+});
+
+// If auth already resolved before this script loaded (race), kick it off.
+if (auth.currentUser) {
+  window.dispatchEvent(new CustomEvent("tt-auth-ready", { detail: { user: auth.currentUser } }));
+}
