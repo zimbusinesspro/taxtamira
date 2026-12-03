@@ -1,0 +1,556 @@
+{
+ "lesson_slug": "tarmscertificates",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Certificates in TaRMS: the Taxpayer Certificates Module and the ITF 263",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3727,
+   "qref": "TT-003727",
+   "id": "tarmscertificates-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The Taxpayer Certificates module manages which document?",
+   "options": {
+    "A": "the Tax Clearance Certificate (ITF 263)",
+    "B": "the VAT 7 return",
+    "C": "the ITF 12C self-assessment"
+   },
+   "correct": "A",
+   "explanation": "The Taxpayer Certificates module manages the Tax Clearance Certificate (ITF 263) - the document with the sharpest commercial teeth in Zimbabwean tax. The VAT 7 (B) and ITF 12C (C) are returns handled in Tax Return Management.",
+   "source_ref": "Executive Summary; Section A",
+   "tags": [
+    "ITF263",
+    "Taxpayer-Certificates",
+    "module"
+   ]
+  },
+  {
+   "qid": 3728,
+   "qref": "TT-003728",
+   "id": "tarmscertificates-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The Taxpayer Certificates module has two pages. What are they?",
+   "options": {
+    "A": "Certificates (search/view/download every certificate, any status) and Certificate Requests (submit and track requests)",
+    "B": "Inbox and Outbox",
+    "C": "Drafts and Submitted"
+   },
+   "correct": "A",
+   "explanation": "The module's two pages are Certificates (the archive - search, view and download every certificate issued, whatever its status: valid, invalid, cancelled or expired) and Certificate Requests (the workflow - submit a new request and track lodged ones). Inbox/Outbox (B) and Drafts/Submitted (C) are not these pages.",
+   "source_ref": "Executive Summary; Section C.1",
+   "tags": [
+    "Certificates",
+    "Certificate-Requests",
+    "pages"
+   ]
+  },
+  {
+   "qid": 3729,
+   "qref": "TT-003729",
+   "id": "tarmscertificates-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 80, a paying officer must withhold what proportion of a contract payment from a payee with no valid ITF 263?",
+   "options": {
+    "A": "30%",
+    "B": "15%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "Section 80 requires the paying officer to withhold 30% of the gross payment unless the payee furnishes a valid ITF 263; the withheld 30% is a provisional credit, not a final tax. 15% (B) and 5% (C) are not the s 80 rate.",
+   "source_ref": "Section B.1 (s 80)",
+   "tags": [
+    "s80",
+    "30%",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 3730,
+   "qref": "TT-003730",
+   "id": "tarmscertificates-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A s 80 'contract' is an agreement to pay a person at least how much, in a year of assessment?",
+   "options": {
+    "A": "US$1,000 or more (threshold per Finance Act 13 of 2023)",
+    "B": "US$25,000 or more",
+    "C": "US$100 or more"
+   },
+   "correct": "A",
+   "explanation": "A s 80 contract is an agreement under which the State, a statutory body, a quasi-Governmental institution or a registered taxpayer is obliged to pay US$1,000 or more in a year of assessment (Finance Act 13/2023). US$25,000 (B) is the VAT registration threshold; US$100 (C) is not the figure.",
+   "source_ref": "Section B.1 (contract definition)",
+   "tags": [
+    "s80",
+    "US$1000",
+    "contract"
+   ]
+  },
+  {
+   "qid": 3731,
+   "qref": "TT-003731",
+   "id": "tarmscertificates-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An ITF 263 is normally valid for how long?",
+   "options": {
+    "A": "one calendar year, expiring 31 December (shorter or conditional periods possible)",
+    "B": "five years from issue",
+    "C": "indefinitely, until cancelled"
+   },
+   "correct": "A",
+   "explanation": "Validity is normally 12 months to 31 December, though ZIMRA may issue shorter or conditional periods where compliance has been irregular; renewals historically open from October. It is not five years (B) or indefinite (C).",
+   "source_ref": "Section C.2; Section C.6",
+   "tags": [
+    "validity",
+    "31-December",
+    "renewal"
+   ]
+  },
+  {
+   "qid": 3732,
+   "qref": "TT-003732",
+   "id": "tarmscertificates-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The 30% withheld under s 80 is:",
+   "options": {
+    "A": "a final tax the payee can never recover",
+    "B": "a provisional (advance) credit against the payee's final income tax - locking working capital with ZIMRA until assessment",
+    "C": "a penalty for non-compliance"
+   },
+   "correct": "B",
+   "explanation": "The withheld 30% is remitted to ZIMRA and stands as a provisional credit against the payee's final income tax - an advance, not a final tax or penalty, but its cash-flow cost is borne by the payee until the year's assessment is finalised. So it is neither a final tax (A) nor a penalty (C).",
+   "source_ref": "Section B.1; Section A",
+   "tags": [
+    "provisional-credit",
+    "working-capital",
+    "s80"
+   ]
+  },
+  {
+   "qid": 3733,
+   "qref": "TT-003733",
+   "id": "tarmscertificates-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When you are the paying officer, how should you confirm a supplier's certificate before paying at gross?",
+   "options": {
+    "A": "use the portal's public verification facility (certificate number -> Valid/Invalid); if invalid, withhold 30%",
+    "B": "trust the PDF copy they emailed at onboarding",
+    "C": "phone ZIMRA's head office"
+   },
+   "correct": "A",
+   "explanation": "Use the public verification facility (certificate number -> Valid/Invalid) to confirm current status before paying at gross; if invalid (expired, revoked, or holder out of compliance), withhold 30%. A stale onboarding copy (B) may be revoked; phoning head office (C) is not the verification route.",
+   "source_ref": "Section C.4; Section H Answer 4",
+   "tags": [
+    "verification",
+    "paying-officer",
+    "Valid-Invalid"
+   ]
+  },
+  {
+   "qid": 3734,
+   "qref": "TT-003734",
+   "id": "tarmscertificates-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the issued ITF 263 itself carry?",
+   "options": {
+    "A": "the taxpayer's TIN and registered name, a unique certificate number, the validity period, and a QR/verification code",
+    "B": "the taxpayer's bank PIN and password",
+    "C": "a list of the taxpayer's customers"
+   },
+   "correct": "A",
+   "explanation": "The certificate shows the TIN and registered name, a unique certificate number per issue, the validity period (start and end dates), and a QR/verification code for portal verification. It does not carry bank credentials (B) or a customer list (C).",
+   "source_ref": "Section C.2",
+   "tags": [
+    "certificate-contents",
+    "QR-code",
+    "certificate-number"
+   ]
+  },
+  {
+   "qid": 3735,
+   "qref": "TT-003735",
+   "id": "tarmscertificates-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the SSP, how is the ITF 263 issued?",
+   "options": {
+    "A": "by a manual Checking Officer and Supervisor as the default route",
+    "B": "by an automated real-time compliance check across every registered revenue head - issued immediately if clean, else a Compliance Status panel lists the gaps",
+    "C": "by random selection each quarter"
+   },
+   "correct": "B",
+   "explanation": "On the SSP the application is largely automated: TaRMS runs a real-time check across every revenue head and either issues immediately or surfaces a Compliance Status panel listing each missing return or payment. The manual Checking Officer/Supervisor route (A) survives only by exception; issuance is not random (C).",
+   "source_ref": "Executive Summary; Section B.4; Section C.3",
+   "tags": [
+    "automated",
+    "real-time",
+    "Compliance-Status-panel"
+   ]
+  },
+  {
+   "qid": 3736,
+   "qref": "TT-003736",
+   "id": "tarmscertificates-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which payments are EXCLUDED from the s 80 'contract' definition (so no ITF 263 is needed for gross payment)?",
+   "options": {
+    "A": "employment contracts, shop sales in the ordinary course of business, and specified agricultural/small-scale gold deliveries",
+    "B": "all payments by registered companies",
+    "C": "any payment above US$1,000"
+   },
+   "correct": "A",
+   "explanation": "Section 80 excludes employment contracts (PAYE governs remuneration), sales effected in shops in the ordinary course of business, and specified agricultural deliveries (e.g. to GMB) and small-scale gold deliveries to Fidelity, among others. It does not exclude all company payments (B), and large payments are within - not outside - the definition (C).",
+   "source_ref": "Section B.1; Section H Answer 1",
+   "tags": [
+    "s80",
+    "exclusions",
+    "employment"
+   ]
+  },
+  {
+   "qid": 3737,
+   "qref": "TT-003737",
+   "id": "tarmscertificates-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the application, the 'withholding taxes' revenue-head tick refers to:",
+   "options": {
+    "A": "whether the taxpayer is an appointed withholding AGENT - not whether its own receipts suffer WHT",
+    "B": "whether the taxpayer wants to opt out of withholding",
+    "C": "whether the taxpayer has ever paid VAT"
+   },
+   "correct": "A",
+   "explanation": "The withholding-tax tick concerns the taxpayer's role as an appointed withholding agent, not WHT suffered on its own receipts; ticking it wrongly triggers a query. It is not an opt-out (B) or a VAT question (C).",
+   "source_ref": "Section C.3 step 4; Section F pitfall 5",
+   "tags": [
+    "withholding-agent",
+    "tick",
+    "revenue-head"
+   ]
+  },
+  {
+   "qid": 3738,
+   "qref": "TT-003738",
+   "id": "tarmscertificates-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 80A extends the reach of tax clearance by:",
+   "options": {
+    "A": "tying clearance into licensing and registration processes, so the certificate gates operating-licence and renewal eligibility",
+    "B": "doubling the withholding rate to 60%",
+    "C": "exempting parastatals from withholding"
+   },
+   "correct": "A",
+   "explanation": "Section 80A ties tax clearance into licensing and registration, so the certificate's reach extends past invoices into the ability to obtain and renew operating licences (tenders, banks and border processes add further practical demand). It does not change the rate (B) or exempt parastatals (C).",
+   "source_ref": "Section B.2 (s 80A)",
+   "tags": [
+    "s80A",
+    "licensing",
+    "reach"
+   ]
+  },
+  {
+   "qid": 3739,
+   "qref": "TT-003739",
+   "id": "tarmscertificates-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Can ZIMRA revoke an ITF 263 mid-year, and from when does revocation take effect?",
+   "options": {
+    "A": "no - once issued, a certificate is immune for the year",
+    "B": "yes - on triggers like a missed in-year P2/VAT 7/QPD or an audit under-declaration; revocation takes effect from the date of the revocation notice",
+    "C": "yes, but only retroactively to 1 January"
+   },
+   "correct": "B",
+   "explanation": "A certificate is a statement of continuing good standing; ZIMRA may revoke it mid-year on triggers such as a missed in-year P2/VAT 7/QPD or an audit under-declaration, effective from the date of the revocation notice (watch Notifications). It is not immune for the year (A) or retroactive to 1 January (C).",
+   "source_ref": "Section C.5",
+   "tags": [
+    "revocation",
+    "mid-year",
+    "notice-date"
+   ]
+  },
+  {
+   "qid": 3740,
+   "qref": "TT-003740",
+   "id": "tarmscertificates-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The compliance grid behind issuance is described as 'the compliance calendar restated as a checklist'. What follows from this?",
+   "options": {
+    "A": "a taxpayer who keeps the monthly/quarterly filing calendar keeps the grid, so renewal becomes a formality - each grid row is a free-standing statutory duty",
+    "B": "the grid is unrelated to the taxpayer's returns",
+    "C": "only VAT-registered taxpayers face a grid"
+   },
+   "correct": "A",
+   "explanation": "Each grid row (P2/PAYE monthly, VAT 7 per period, REV 5s, ITF 12B/QPDs quarterly, prior-year ITF 12C, ITF 16, PT4) enforces a free-standing statutory duty, so keeping the calendar keeps the grid and renewal is a formality. The grid reads the returns/payments modules (B), and applies across every head a taxpayer is registered for (C).",
+   "source_ref": "Section B.3; Section H Answer 5",
+   "tags": [
+    "compliance-grid",
+    "calendar",
+    "checklist"
+   ]
+  },
+  {
+   "qid": 3741,
+   "qref": "TT-003741",
+   "id": "tarmscertificates-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where the SSP compliance check blocks issuance, the certificate is cured by:",
+   "options": {
+    "A": "filing the missing return in Tax Return Management and paying the arrears (with penalty and interest) in Payments, then re-running the request - the Certificates module fixes nothing itself",
+    "B": "re-submitting the certificate request repeatedly until it passes",
+    "C": "emailing ZIMRA a screenshot of the blocked panel"
+   },
+   "correct": "A",
+   "explanation": "The Compliance Status panel is a worklist: cure each item in the relevant module - file the return in Tax Return Management, pay arrears with penalty and interest in Payments - then re-run the request. The certificate module only reads what the returns/payments modules have done; re-submitting alone (B) or emailing a screenshot (C) cures nothing.",
+   "source_ref": "Section C.3 Outcome B; Section H Answer 2",
+   "tags": [
+    "cure",
+    "Compliance-Status-panel",
+    "modules"
+   ]
+  },
+  {
+   "qid": 3742,
+   "qref": "TT-003742",
+   "id": "tarmscertificates-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must the application header use the registered LEGAL name, not the trade name?",
+   "options": {
+    "A": "the header pre-populates from Taxpayer Information and ZIMRA cross-checks it; the trade name has its own field, and putting it in the legal-name field stalls the request",
+    "B": "trade names are banned in Zimbabwe",
+    "C": "the legal name is only used for VAT"
+   },
+   "correct": "A",
+   "explanation": "The application pre-populates from Taxpayer Information, and the form requires the registered legal name (the trade name has its own field); treating the trade name as the registered name (pitfall 8) stalls the request. Trade names are lawful (B), and the legal name is needed for the clearance generally (C).",
+   "source_ref": "Section C.3 step 3; Section F pitfall 8",
+   "tags": [
+    "legal-name",
+    "trade-name",
+    "profile"
+   ]
+  },
+  {
+   "qid": 3743,
+   "qref": "TT-003743",
+   "id": "tarmscertificates-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the application's bank-details step, where the taxpayer holds both USD and ZiG accounts, it should:",
+   "options": {
+    "A": "list both accounts, because refunds are paid in the currency of the overpayment",
+    "B": "list only the ZiG account",
+    "C": "leave bank details blank"
+   },
+   "correct": "A",
+   "explanation": "Both accounts should be listed because refunds are paid in the currency of the overpayment. Listing only ZiG (B) can misdirect a USD refund, and bank details are required, not optional (C).",
+   "source_ref": "Section C.3 step 5",
+   "tags": [
+    "bank-details",
+    "currency",
+    "refund"
+   ]
+  },
+  {
+   "qid": 3744,
+   "qref": "TT-003744",
+   "id": "tarmscertificates-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A salaried employee with no business receipts usually does NOT need an ITF 263 because:",
+   "options": {
+    "A": "employment contracts are excluded from the s 80 contract definition (PAYE governs remuneration)",
+    "B": "employees are exempt from all tax",
+    "C": "employers never make payments over US$1,000"
+   },
+   "correct": "A",
+   "explanation": "Employment contracts are excluded from the s 80 definition - remuneration is governed by PAYE, not s 80 - so a salaried employee with no business receipts rarely needs the certificate. Employees are not tax-exempt (B), and the exclusion is by definition, not by payment size (C).",
+   "source_ref": "Section D.1",
+   "tags": [
+    "employment",
+    "s80-exclusion",
+    "PAYE"
+   ]
+  },
+  {
+   "qid": 3745,
+   "qref": "TT-003745",
+   "id": "tarmscertificates-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme Cables' ITF 263 lapsed. A State parastatal pays a USD 200,000 invoice and a registered private taxpayer pays USD 80,000; a small unregistered consumer pays USD 5,000. How much is withheld in total?",
+   "options": {
+    "A": "USD 85,500",
+    "B": "USD 84,000",
+    "C": "USD 25,500"
+   },
+   "correct": "B",
+   "explanation": "30% is withheld only by s 80 payers: parastatal 200,000 x 30% = 60,000; registered private taxpayer 80,000 x 30% = 24,000; the unregistered consumer is outside the definition (not State/statutory/quasi-Govt/registered taxpayer), so USD 0. Total withheld = 60,000 + 24,000 = USD 84,000. The other figures wrongly include or exclude the consumer.",
+   "source_ref": "Section D.4 (Acme Cables worked example)",
+   "tags": [
+    "calculation",
+    "30%",
+    "s80-payers"
+   ]
+  },
+  {
+   "qid": 3746,
+   "qref": "TT-003746",
+   "id": "tarmscertificates-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On total invoices of USD 285,000 during Acme's lapse (of which USD 84,000 was withheld), how much cash did Acme actually receive?",
+   "options": {
+    "A": "USD 201,000",
+    "B": "USD 285,000",
+    "C": "USD 84,000"
+   },
+   "correct": "A",
+   "explanation": "Cash received = invoiced 285,000 - withheld 84,000 = USD 201,000; the USD 84,000 sits with ZIMRA as a provisional credit until the 2026 assessment is finalised. USD 285,000 (B) ignores the withholding; USD 84,000 (C) is the amount withheld, not received.",
+   "source_ref": "Section D.4 (Acme Cables totals)",
+   "tags": [
+    "calculation",
+    "cash-received",
+    "lapse-cost"
+   ]
+  },
+  {
+   "qid": 3747,
+   "qref": "TT-003747",
+   "id": "tarmscertificates-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A parastatal pays Acme USD 120,000 under a supply contract while Acme's ITF 263 is lapsed. What is withheld, its character, and how is it recovered?",
+   "options": {
+    "A": "USD 36,000 withheld; a provisional/advance credit (not a final tax or penalty) claimed against Acme's final income tax for the year, with any excess refundable",
+    "B": "USD 18,000 withheld; a non-recoverable penalty",
+    "C": "USD 0 withheld; parastatals never withhold"
+   },
+   "correct": "A",
+   "explanation": "120,000 x 30% = USD 36,000 withheld (Acme paid USD 84,000) because no valid ITF 263 was furnished; it is a provisional/advance credit - not a final tax or penalty - claimed against Acme's final income tax when the ITF 12C is finalised, with any excess refundable. So it is not 18,000/non-recoverable (B), and parastatals are core s 80 payers (C).",
+   "source_ref": "Section G/H Question and Answer 3",
+   "tags": [
+    "calculation",
+    "provisional-credit",
+    "recovery",
+    "parastatal"
+   ]
+  },
+  {
+   "qid": 3748,
+   "qref": "TT-003748",
+   "id": "tarmscertificates-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chipo Catering applies for renewal on 15 October; the panel lists an unfiled August VAT 7 and an unpaid QPD 3 (25 September). What is the correct module-by-module sequence to certificate-in-hand?",
+   "options": {
+    "A": "re-run the certificate request repeatedly until it passes",
+    "B": "file the August VAT 7 (Tax Return Management -> Pending Tax Returns), pay the August VAT and QPD 3 with penalty/interest (Payments -> New Payment), confirm both settled (Summary/Tax Type Report, watching oldest-first allocation), then re-run the request and download from Certificates",
+    "C": "email an officer to override the panel"
+   },
+   "correct": "B",
+   "explanation": "The certificate module fixes nothing itself: file the August VAT 7 in Tax Return Management, pay the August VAT and QPD 3 (with penalty and interest) in Payments, confirm both show settled via the Summary/Tax Type Report (an old debt elsewhere can swallow the payment under oldest-first allocation), then re-run the request and download the issued certificate. Re-running alone (A) or emailing for an override (C) cures nothing.",
+   "source_ref": "Section G/H Question and Answer 2",
+   "tags": [
+    "scenario",
+    "cure-sequence",
+    "modules"
+   ]
+  },
+  {
+   "qid": 3749,
+   "qref": "TT-003749",
+   "id": "tarmscertificates-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "You are the paying officer; a supplier presents an ITF 263 issued in January, and it is now July. Before paying at gross you must:",
+   "options": {
+    "A": "verify the certificate's CURRENT status via the portal (number -> Valid/Invalid); the January copy proves only validity at issue, and a mid-year revocation would shift the unwithheld-30% exposure onto your company",
+    "B": "pay at gross - a January certificate covers the whole year",
+    "C": "withhold 30% regardless, since the certificate is six months old"
+   },
+   "correct": "A",
+   "explanation": "Verify current status before paying gross, because ZIMRA may have revoked the certificate mid-year (missed in-year P2/VAT 7/QPD, audit findings) with effect from the revocation notice; the January copy proves only validity at issue, and paying gross on a revoked certificate breaches s 80 and shifts the unwithheld-30% exposure onto the paying officer. A January copy does not cover the year (B), and a valid-on-verification certificate means you pay gross, not withhold regardless (C).",
+   "source_ref": "Section G/H Question and Answer 4; Section C.5",
+   "tags": [
+    "scenario",
+    "verification",
+    "paying-officer",
+    "revocation"
+   ]
+  },
+  {
+   "qid": 3750,
+   "qref": "TT-003750",
+   "id": "tarmscertificates-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is renewing AFTER expiry costly?",
+   "options": {
+    "A": "the gap between expiry and renewal is uncovered, so every qualifying payment in it suffers the 30% withholding - diary 1 October, renew before December, distribute the new certificate before the old one dies",
+    "B": "ZIMRA charges a late-renewal fee equal to the tax",
+    "C": "the taxpayer is deregistered"
+   },
+   "correct": "A",
+   "explanation": "A renewal lodged after expiry leaves an uncovered gap during which every qualifying payment suffers 30% withholding; the professional standard is a 1 October reminder, renewal before December, and distribution of the new certificate before the old one expires. There is no late-renewal fee equal to the tax (B), and the taxpayer is not deregistered (C).",
+   "source_ref": "Section C.6; Section F pitfall 1",
+   "tags": [
+    "renewal",
+    "October",
+    "gap"
+   ]
+  },
+  {
+   "qid": 3751,
+   "qref": "TT-003751",
+   "id": "tarmscertificates-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is tax clearance issued per group or per taxpayer for a large corporate with multiple entities?",
+   "options": {
+    "A": "per taxpayer/TIN - each group entity needs its own certificate, and treasury tracks every entity's expiry",
+    "B": "one group certificate covers all entities",
+    "C": "only the parent needs a certificate"
+   },
+   "correct": "A",
+   "explanation": "Clearance is per-taxpayer/TIN, not per-group, so each group entity needs its own certificate and treasury tracks every entity's expiry; as paying officer, accounts payable must verify supplier certificates and withhold from uncleared suppliers. A single group certificate (B) or parent-only certificate (C) does not exist.",
+   "source_ref": "Section D.3",
+   "tags": [
+    "per-taxpayer",
+    "group",
+    "TIN"
+   ]
+  },
+  {
+   "qid": 3752,
+   "qref": "TT-003752",
+   "id": "tarmscertificates-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under TaRMS, the legacy Business Partner Number (BPN) on the printed ITF 263 is replaced by:",
+   "options": {
+    "A": "the TIN (Taxpayer Identification Number)",
+    "B": "the certificate's QR code",
+    "C": "the VAT registration number"
+   },
+   "correct": "A",
+   "explanation": "Under TaRMS the TIN replaces the legacy BPN as the taxpayer identifier, and the SSP automates the compliance check. The QR code (B) is for verification, not identification; the VAT number (C) is a separate head-specific identifier.",
+   "source_ref": "Section B.4 (old versus new)",
+   "tags": [
+    "TIN",
+    "BPN",
+    "identifier"
+   ]
+  }
+ ]
+}

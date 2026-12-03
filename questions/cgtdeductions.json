@@ -1,0 +1,676 @@
+{
+ "lesson_slug": "cgtdeductions",
+ "module": "Capital Gains Tax (CGT)",
+ "lesson_title": "Allowable Deductions in the Determination of a Capital Gain",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1982,
+   "qref": "TT-001982",
+   "id": "cgtdeductions-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section of the Capital Gains Tax Act lists the allowable deductions in determining a capital gain?",
+   "options": {
+    "A": "Section 8",
+    "B": "Section 11",
+    "C": "Section 38"
+   },
+   "correct": "B",
+   "explanation": "Section 11 ('Deductions allowed in determination of capital gain') is the governing provision. Section 8 defines the three amounts (gross capital amount, capital amount, capital gain); section 38 is the Finance Act rate.",
+   "source_ref": "Executive Summary; Section B; CGT Act s 11",
+   "tags": [
+    "section 11",
+    "deductions",
+    "framework"
+   ]
+  },
+  {
+   "qid": 1983,
+   "qref": "TT-001983",
+   "id": "cgtdeductions-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the CGT funnel, deductions under section 11 are subtracted from which amount?",
+   "options": {
+    "A": "The gross capital amount",
+    "B": "The capital amount (after exemptions)",
+    "C": "The capital gain"
+   },
+   "correct": "B",
+   "explanation": "Section 11(1) subtracts the allowable deductions from the capital amount (i.e. after exemptions are removed under s 8(1)(b)) to arrive at the capital gain (s 8(1)(c)). Order matters: exemptions first, then deductions.",
+   "source_ref": "Section A; Section B; CGT Act ss 8(1), 11(1)",
+   "tags": [
+    "funnel",
+    "capital amount",
+    "order"
+   ]
+  },
+  {
+   "qid": 1984,
+   "qref": "TT-001984",
+   "id": "cgtdeductions-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 11 is best described as:",
+   "options": {
+    "A": "An open list — any business-like expense may be deducted",
+    "B": "A closed list — only amounts within paragraphs (a)-(h) (or another express provision) are deductible",
+    "C": "A list that applies only to companies"
+   },
+   "correct": "B",
+   "explanation": "Section 11(1) allows only the amounts 'in terms of this section' — a closed list. If an outlay is not within paragraphs (a)-(h) of subsection (2) or another express provision, it is not deductible.",
+   "source_ref": "Section B; CGT Act s 11(1)-(2)",
+   "tags": [
+    "closed list",
+    "deductions"
+   ]
+  },
+  {
+   "qid": 1985,
+   "qref": "TT-001985",
+   "id": "cgtdeductions-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 11(2)(a) allows a deduction for:",
+   "options": {
+    "A": "The cost of acquisition or construction of the asset sold",
+    "B": "The seller's general business overheads",
+    "C": "Interest on borrowings used for any purpose"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(a) deducts the cost of acquiring or constructing the asset sold — the return of the taxpayer's own capital. Overheads and general financing costs are not within the closed list.",
+   "source_ref": "Section B; Section C; CGT Act s 11(2)(a)",
+   "tags": [
+    "acquisition cost",
+    "section 11(2)(a)"
+   ]
+  },
+  {
+   "qid": 1986,
+   "qref": "TT-001986",
+   "id": "cgtdeductions-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The section 11(2)(h) de minimis allowance wipes out a year's capital gain where the total gains are:",
+   "options": {
+    "A": "US$50 or less",
+    "B": "US$500 or less",
+    "C": "US$5,000 or less"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(h) allows an amount equal to the year's total capital gains where those gains are US$50 or less (an administrative-convenience threshold), wiping out the small gain. It is disapplied for suspensive (s 18(3)) and credit (s 19(2)) sales.",
+   "source_ref": "Section B; Section C; CGT Act s 11(2)(h)",
+   "tags": [
+    "de minimis",
+    "US$50"
+   ]
+  },
+  {
+   "qid": 1987,
+   "qref": "TT-001987",
+   "id": "cgtdeductions-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For a specified asset acquired before 22 February 2019, the CGT charge under Finance Act section 38(a) is:",
+   "options": {
+    "A": "5% of the gross capital amount",
+    "B": "20% of the capital gain",
+    "C": "2.5% of the cost"
+   },
+   "correct": "A",
+   "explanation": "Section 38(a) charges 5% of the gross capital amount for pre-22 February 2019 assets. Because the charge falls on gross proceeds, section 11 deductions do not reduce the tax at all.",
+   "source_ref": "Section B; Section D Scenario 2; Finance Act s 38(a)",
+   "tags": [
+    "rate",
+    "5% gross",
+    "pre-2019"
+   ]
+  },
+  {
+   "qid": 1988,
+   "qref": "TT-001988",
+   "id": "cgtdeductions-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 12 of the CGT Act provides that, for a specified asset whose sale is exempt:",
+   "options": {
+    "A": "Double deductions are allowed",
+    "B": "No deduction may be made for expenditure on or in relation to it",
+    "C": "Only the inflation allowance is allowed"
+   },
+   "correct": "B",
+   "explanation": "Section 12 states that, notwithstanding section 11, no deduction is made for expenditure on or in relation to an exempt-sale asset. The logic is symmetry: exempt gain, no deduction — you cannot use the costs of an exempt asset to shelter a taxable gain.",
+   "source_ref": "Section B; Section E; CGT Act s 12",
+   "tags": [
+    "section 12",
+    "exempt",
+    "symmetry"
+   ]
+  },
+  {
+   "qid": 1989,
+   "qref": "TT-001989",
+   "id": "cgtdeductions-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does section 11(4) prevent?",
+   "options": {
+    "A": "Deducting the same amount more than once across provisions (it forces an election)",
+    "B": "Any deduction for improvements",
+    "C": "Carrying forward an assessed capital loss"
+   },
+   "correct": "A",
+   "explanation": "Section 11(4) is the anti-duplication rule: an amount deductible under more than one provision cannot be deducted more than once; where two provisions overlap in the same year, the taxpayer must elect which to use.",
+   "source_ref": "Section B; Section F; CGT Act s 11(4)",
+   "tags": [
+    "no double deduction",
+    "election"
+   ]
+  },
+  {
+   "qid": 1990,
+   "qref": "TT-001990",
+   "id": "cgtdeductions-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the law grant an inflation allowance under section 11(2)(c)?",
+   "options": {
+    "A": "To tax only the real gain, removing the inflationary (currency-debasement) component of a nominal price rise",
+    "B": "To increase the tax on long-held assets",
+    "C": "To exempt the first US$50 of any gain"
+   },
+   "correct": "A",
+   "explanation": "In a high-inflation environment a nominal price rise may reflect currency debasement rather than genuine enrichment. Indexing the cost base to CPI removes that inflationary illusion so tax falls only on the real gain.",
+   "source_ref": "Section A; Section C; CGT Act s 11(2)(c)",
+   "tags": [
+    "inflation allowance",
+    "real gain",
+    "purpose"
+   ]
+  },
+  {
+   "qid": 1991,
+   "qref": "TT-001991",
+   "id": "cgtdeductions-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which three variables define the section 11(2)(c) CPI inflation allowance?",
+   "options": {
+    "A": "A = CPI at disposal; B = CPI at month of purchase/improvement; C = purchase price or revalued amount",
+    "B": "A = sale price; B = cost; C = years held",
+    "C": "A = rate; B = base; C = gain"
+   },
+   "correct": "A",
+   "explanation": "The Act defines A as the All Items CPI at the time of disposal, B as the CPI in the month of purchase or of effecting improvements, and C as the purchase price (or revalued amount including improvements). The allowance indexes cost C by the rise in the index from B to A.",
+   "source_ref": "Section C; CGT Act s 11(2)(c)",
+   "tags": [
+    "CPI",
+    "variables",
+    "inflation allowance"
+   ]
+  },
+  {
+   "qid": 1992,
+   "qref": "TT-001992",
+   "id": "cgtdeductions-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a gain received or accrued in foreign currency (USD), Finance Act section 39A(9a) replaces the CPI allowance with:",
+   "options": {
+    "A": "No inflation relief at all",
+    "B": "A flat 2.5% per year of cost (and of improvements) from acquisition to sale",
+    "C": "A 10% flat allowance"
+   },
+   "correct": "B",
+   "explanation": "Section 39A(9a) switches off the s 11(2)(c) CPI formula for USD gains and substitutes an allowance of 2.5% per year of the purchase price (and 2.5%/year of improvement cost) from acquisition (or improvement) to sale. Only s 11(2)(a),(b),(d),(e),(f),(g) survive.",
+   "source_ref": "Section B; Section C; Section F Pitfall 3; Finance Act s 39A(9a)",
+   "tags": [
+    "USD",
+    "2.5%",
+    "currency override"
+   ]
+  },
+  {
+   "qid": 1993,
+   "qref": "TT-001993",
+   "id": "cgtdeductions-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 39A(10) creates a punitive 'dead zone'. For an asset acquired in which window (and disposed of after 22 February 2019) are ALL section 11 deductions denied?",
+   "options": {
+    "A": "Acquired before 1 February 2009",
+    "B": "Acquired on or after 1 February 2009 but before 22 February 2019",
+    "C": "Acquired on or after 22 February 2019"
+   },
+   "correct": "B",
+   "explanation": "Section 39A(10) denies every section 11 deduction for an asset acquired on/after 1 February 2009 but before 22 February 2019 and disposed of after that date — so the 20% rate bites on essentially the full proceeds. Pre-2009 assets get the 5%-of-gross rate; post-22 Feb 2019 assets get deductions.",
+   "source_ref": "Section B; Section D Scenario 5; Finance Act s 39A(10)",
+   "tags": [
+    "dead zone",
+    "39A(10)",
+    "no deductions"
+   ]
+  },
+  {
+   "qid": 1994,
+   "qref": "TT-001994",
+   "id": "cgtdeductions-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the property-company look-through in section 11(2)(b)?",
+   "options": {
+    "A": "On a sale of shares in a company owning immovable property, the seller's expenditure on improvements to that property is deemed expenditure on the shares",
+    "B": "A rule exempting share sales from CGT",
+    "C": "A rule that treats all shares as immovable property"
+   },
+   "correct": "A",
+   "explanation": "The look-through deems improvements to a property-owning company's land to be expenditure on the shares, so it is deductible against the share-sale proceeds. It defeats the avoidance idea of wrapping land in a company and selling the shares: the shares are still a specified asset and the improvements still reduce the gain.",
+   "source_ref": "Section C; Section H Answer 3; CGT Act s 11(2)(b)",
+   "tags": [
+    "look-through",
+    "property company",
+    "section 11(2)(b)"
+   ]
+  },
+  {
+   "qid": 1995,
+   "qref": "TT-001995",
+   "id": "cgtdeductions-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The income-tax carve-out in section 11(2)(a) and (b) excludes expenditure that:",
+   "options": {
+    "A": "Was incurred more than five years ago",
+    "B": "Is allowable as a deduction in determining the seller's taxable income (e.g. trading-stock cost, capital allowances)",
+    "C": "Relates to immovable property"
+   },
+   "correct": "B",
+   "explanation": "The carve-out is the anti-double-dip rule: expenditure already deductible against income tax cannot be deducted again against the capital gain, enforcing the mutual exclusivity of income tax and CGT.",
+   "source_ref": "Section C; Section F Pitfall 4; CGT Act s 11(2)(a)-(b)",
+   "tags": [
+    "anti-double-dip",
+    "carve-out",
+    "mutual exclusivity"
+   ]
+  },
+  {
+   "qid": 1996,
+   "qref": "TT-001996",
+   "id": "cgtdeductions-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 11(2)(a), where a specified asset was acquired by inheritance, the deemed cost is:",
+   "options": {
+    "A": "Nil",
+    "B": "The value placed on the asset in the deceased estate",
+    "C": "The current fair market value at sale"
+   },
+   "correct": "B",
+   "explanation": "Section 11(2)(a)(i) deems the heir's cost to equal the value placed on the asset in the deceased estate. The executor's own realisation is exempt under s 10(b), but the heir's later sale is taxable on the gain above the estate value.",
+   "source_ref": "Section C; CGT Act s 11(2)(a)(i)",
+   "tags": [
+    "inheritance",
+    "deemed cost",
+    "estate value"
+   ]
+  },
+  {
+   "qid": 1997,
+   "qref": "TT-001997",
+   "id": "cgtdeductions-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 11(3) deducts a prior-year assessed capital loss. Proviso (i) (anti-loss-trafficking) denies the loss where:",
+   "options": {
+    "A": "The asset was held for over ten years",
+    "B": "There is a change in the company's shareholding effected solely or mainly to take advantage of the loss",
+    "C": "The company converts into a PBC"
+   },
+   "correct": "B",
+   "explanation": "Proviso (i) blocks loss-trafficking: where a change in the shareholding of a loss company (or a company controlling it) is, in the Commissioner's view, effected solely or mainly to exploit the loss, the pre-change loss is not deductible. A PBC conversion (proviso (iii)) actually preserves the loss.",
+   "source_ref": "Section B; Section H Answer 5; CGT Act s 11(3) proviso (i)",
+   "tags": [
+    "assessed capital loss",
+    "loss-trafficking",
+    "proviso"
+   ]
+  },
+  {
+   "qid": 1998,
+   "qref": "TT-001998",
+   "id": "cgtdeductions-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 11(3) proviso (iii), when a company with an assessed capital loss converts into a private business corporation (or vice versa):",
+   "options": {
+    "A": "The loss is forfeited on conversion",
+    "B": "The new entity is allowed the assessed capital loss as a deduction after the conversion",
+    "C": "The loss may be set against ordinary income"
+   },
+   "correct": "B",
+   "explanation": "Proviso (iii) preserves the loss across a mere change of legal form: the converted entity (company to PBC or vice versa, under [Chapter 24:31]) keeps the assessed capital loss as a deduction. An assessed capital loss can only be set against future capital gains, never ordinary income.",
+   "source_ref": "Section B; CGT Act s 11(3) proviso (iii)",
+   "tags": [
+    "PBC conversion",
+    "loss survives",
+    "proviso (iii)"
+   ]
+  },
+  {
+   "qid": 1999,
+   "qref": "TT-001999",
+   "id": "cgtdeductions-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 11(2)(e) allows a deduction for a bad debt only if the amount:",
+   "options": {
+    "A": "Was previously included in the taxpayer's capital amount",
+    "B": "Is owed by a connected person",
+    "C": "Exceeds US$50"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(e) deducts debts proved bad, but only where the amount was previously included in the capital amount (because the gain accrued on entitlement, not receipt). If the bad debt is later recovered, the recovery is added back to the gross capital amount under s 8(1)(a).",
+   "source_ref": "Section C; Section D Scenario 4; CGT Act ss 11(2)(e), 8(1)(a)",
+   "tags": [
+    "bad debt",
+    "accrual",
+    "recoupment"
+   ]
+  },
+  {
+   "qid": 2000,
+   "qref": "TT-002000",
+   "id": "cgtdeductions-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rumbi deducts a US$15,000 bad debt under section 11(2)(e) in 2026; in 2027 the buyer unexpectedly pays the US$15,000. What is the 2027 treatment?",
+   "options": {
+    "A": "Nothing — the recovery is tax-free",
+    "B": "The US$15,000 is brought back into the gross capital amount under section 8(1)(a) and taxed",
+    "C": "She must amend the 2026 return to remove the deduction"
+   },
+   "correct": "B",
+   "explanation": "The symmetry is exact: relief when the money is lost, charge when it returns. Section 8(1)(a) expressly includes recovered/recouped s 11(2) deductions, so the recovered US$15,000 re-enters the gross capital amount in 2027. The 2026 deduction stands.",
+   "source_ref": "Section D Scenario 4; CGT Act ss 11(2)(e), 8(1)(a)",
+   "tags": [
+    "bad debt recovery",
+    "recoupment",
+    "section 8(1)(a)"
+   ]
+  },
+  {
+   "qid": 2001,
+   "qref": "TT-002001",
+   "id": "cgtdeductions-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the purpose of section 11(5) (the lessor's deemed cost)?",
+   "options": {
+    "A": "To prevent double taxation by giving a CGT cost equal to a lease premium/improvement already taxed as the lessor's income",
+    "B": "To exempt all lease income from CGT",
+    "C": "To deny any deduction to a lessor"
+   },
+   "correct": "A",
+   "explanation": "Section 11(5) deems a lessor (previously taxed under the para (e) gross-income inclusion for lease premiums/lessee improvements) to have incurred s 11(2)(a)/(b) expenditure equal to the amount already taxed as income — so it is not taxed again as part of the capital gain.",
+   "source_ref": "Section B; CGT Act s 11(5)",
+   "tags": [
+    "lessor",
+    "deemed cost",
+    "double taxation"
+   ]
+  },
+  {
+   "qid": 2002,
+   "qref": "TT-002002",
+   "id": "cgtdeductions-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 13(3), where a specified asset is damaged or destroyed and the receipt is spent within two years on a like replacement or on repair:",
+   "options": {
+    "A": "The deemed-sale charge does not apply to the amount so spent (only any unspent portion is taxed)",
+    "B": "The full receipt is always taxed immediately",
+    "C": "The asset is exempt forever"
+   },
+   "correct": "A",
+   "explanation": "Section 13(3) grants a two-year replacement rollover: the deemed-sale charge does not apply to the receipt spent within two years on a like-nature replacement or on repairing the asset; only the unspent portion is taxed. Section 13(4) then locks that expenditure out of any future s 11 deduction.",
+   "source_ref": "Section B; CGT Act s 13(3)-(4)",
+   "tags": [
+    "damage/destruction",
+    "rollover",
+    "two years"
+   ]
+  },
+  {
+   "qid": 2003,
+   "qref": "TT-002003",
+   "id": "cgtdeductions-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai (USD, asset acquired March 2020) sells a flat for USD 160,000: cost USD 80,000, improvements USD 20,000, selling costs USD 10,000, plus the 2.5%/yr allowance (USD 12,000 on cost + USD 2,000 on improvements). What is the capital gain?",
+   "options": {
+    "A": "USD 36,000",
+    "B": "USD 50,000",
+    "C": "USD 60,000"
+   },
+   "correct": "A",
+   "explanation": "Gain = 160,000 - 80,000 - 20,000 - 10,000 - 12,000 - 2,000 = USD 36,000. (USD 50,000 omits the 2.5% allowances; USD 60,000 also omits selling costs.) The asset is post-22 Feb 2019 USD, so s 39A(9a) governs the deductions.",
+   "source_ref": "Section D Scenario 1; Finance Act s 39A(9a); CGT Act s 11",
+   "tags": [
+    "calculation",
+    "USD gain",
+    "2.5% allowance"
+   ]
+  },
+  {
+   "qid": 2004,
+   "qref": "TT-002004",
+   "id": "cgtdeductions-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On Tendai's capital gain of USD 36,000 (asset acquired March 2020), what is the CGT?",
+   "options": {
+    "A": "USD 1,800",
+    "B": "USD 7,200",
+    "C": "USD 8,000"
+   },
+   "correct": "B",
+   "explanation": "Acquired after 22 February 2019, so 20% of the gain: 20% x 36,000 = USD 7,200. USD 1,800 wrongly applies 5%; USD 8,000 would be 5% of the USD 160,000 gross (the pre-2019 treatment, which does not apply here).",
+   "source_ref": "Section D Scenario 1; Finance Act s 38(b)",
+   "tags": [
+    "calculation",
+    "CGT",
+    "20%"
+   ]
+  },
+  {
+   "qid": 2005,
+   "qref": "TT-002005",
+   "id": "cgtdeductions-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "The same flat, but acquired in 2015 (before 22 February 2019) and sold for USD 160,000. What is the CGT, and do the section 11 deductions matter?",
+   "options": {
+    "A": "USD 8,000; deductions are economically irrelevant (charge is 5% of gross)",
+    "B": "USD 7,200; deductions reduce the gain to USD 36,000",
+    "C": "USD 40,000; no deductions allowed"
+   },
+   "correct": "A",
+   "explanation": "A pre-22 Feb 2019 asset is taxed at 5% of the gross capital amount: 5% x 160,000 = USD 8,000. Because the charge falls on gross proceeds, the section 11 deductions never enter the computation and cannot reduce the tax.",
+   "source_ref": "Section D Scenario 2; Finance Act s 38(a)",
+   "tags": [
+    "calculation",
+    "pre-2019",
+    "deductions irrelevant"
+   ]
+  },
+  {
+   "qid": 2006,
+   "qref": "TT-002006",
+   "id": "cgtdeductions-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kuda sells shares in a property company for USD 300,000 (post-2019, USD): cost of shares USD 120,000, improvements to the company's land USD 60,000 (look-through), brokerage USD 9,000, and 2.5%/yr on cost USD 15,000. What is the capital gain?",
+   "options": {
+    "A": "USD 96,000",
+    "B": "USD 111,000",
+    "C": "USD 156,000"
+   },
+   "correct": "A",
+   "explanation": "Using the property-company look-through, gain = 300,000 - 120,000 - 60,000 - 9,000 - 15,000 = USD 96,000. (USD 111,000 omits the 2.5% allowance and reduces another item; USD 156,000 wrongly drops the look-through improvements.)",
+   "source_ref": "Section D Scenario 3; CGT Act s 11(2)(b); Finance Act s 39A(9a)",
+   "tags": [
+    "calculation",
+    "look-through",
+    "share sale"
+   ]
+  },
+  {
+   "qid": 2007,
+   "qref": "TT-002007",
+   "id": "cgtdeductions-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Farai bought commercial land in 2014 for USD 50,000, improved it for USD 30,000, and sells in 2026 for USD 200,000 with USD 12,000 selling costs. What section 11 deductions are allowed and what is the CGT?",
+   "options": {
+    "A": "Deductions NIL (s 39A(10)); CGT = 20% x 200,000 = USD 40,000",
+    "B": "Deductions USD 92,000; CGT on USD 108,000 = USD 21,600",
+    "C": "Deductions allowed; CGT = 5% x 200,000 = USD 10,000"
+   },
+   "correct": "A",
+   "explanation": "The 2014 acquisition falls in the s 39A(10) dead zone (1 Feb 2009 - 22 Feb 2019) and the disposal is after 22 Feb 2019, so NO section 11 deductions are allowed and the 20% rate bites on the full USD 200,000 = USD 40,000. This is the most punitive interaction in the CGT deduction rules.",
+   "source_ref": "Section D Scenario 5; Finance Act ss 38(b), 39A(10)",
+   "tags": [
+    "calculation",
+    "dead zone",
+    "no deductions"
+   ]
+  },
+  {
+   "qid": 2008,
+   "qref": "TT-002008",
+   "id": "cgtdeductions-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Nyasha buys a building April 2021 for USD 150,000, extends it 2023 for USD 50,000, sells 2026 for USD 400,000 with USD 18,000 fees; 2.5%/yr gives USD 18,750 on cost and USD 3,750 on the extension. What is the capital gain and CGT?",
+   "options": {
+    "A": "Capital gain USD 159,500; CGT USD 31,900",
+    "B": "Capital gain USD 182,000; CGT USD 36,400",
+    "C": "Capital gain USD 250,000; CGT USD 50,000"
+   },
+   "correct": "A",
+   "explanation": "Gain = 400,000 - 150,000 - 50,000 - 18,000 - 18,750 - 3,750 = USD 159,500; CGT at 20% (post-22 Feb 2019) = USD 31,900. Option C ignores all deductions; option B omits the 2.5% allowances.",
+   "source_ref": "Section G Q1; Section H Answer 1; Finance Act ss 38(b), 39A(9a)",
+   "tags": [
+    "calculation",
+    "USD gain",
+    "full computation"
+   ]
+  },
+  {
+   "qid": 2009,
+   "qref": "TT-002009",
+   "id": "cgtdeductions-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An unrelated group buys a company that holds a large assessed capital loss and then routes its property gains through that company. Can the group use the loss?",
+   "options": {
+    "A": "Yes, the loss transfers automatically with the shares",
+    "B": "No — section 11(3) proviso (i) denies a pre-change loss where the shareholding change was effected solely or mainly to exploit it",
+    "C": "Only half the loss may be used"
+   },
+   "correct": "B",
+   "explanation": "Section 11(3) proviso (i) (anti-loss-trafficking) bars the loss: where a change of shareholding in the loss company is effected solely or mainly to take advantage of the loss, no assessed capital loss incurred before the change is deductible. Buying a loss shell to shelter unrelated gains is exactly the abuse it defeats.",
+   "source_ref": "Section D; Section H Answer 5; CGT Act s 11(3) proviso (i)",
+   "tags": [
+    "loss-trafficking",
+    "M&A",
+    "proviso"
+   ]
+  },
+  {
+   "qid": 2010,
+   "qref": "TT-002010",
+   "id": "cgtdeductions-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 11(2)(d) (selling costs) is controlled by which word, limiting it to costs with a direct nexus to the sale?",
+   "options": {
+    "A": "'Reasonably'",
+    "B": "'Directly'",
+    "C": "'Annually'"
+   },
+   "correct": "B",
+   "explanation": "Section 11(2)(d) allows expenditure 'directly' incurred for the purposes of or in connection with the sale — agent's commission, conveyancing, brokerage, advertising, valuation fees. The word 'directly' excludes general overheads, financing costs and remote expenses.",
+   "source_ref": "Section C; Section F Pitfall 7; CGT Act s 11(2)(d)",
+   "tags": [
+    "selling costs",
+    "directly",
+    "section 11(2)(d)"
+   ]
+  },
+  {
+   "qid": 2011,
+   "qref": "TT-002011",
+   "id": "cgtdeductions-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Sections 11(2)(f) and (g) allow a deduction for taxed legal costs of a tax appeal only where:",
+   "options": {
+    "A": "The appeal is successful (wholly or substantially favourable) with a direction that costs be allowed, and the costs are unrecovered",
+    "B": "The taxpayer files any appeal, win or lose",
+    "C": "The Commissioner consents in writing"
+   },
+   "correct": "A",
+   "explanation": "Paragraphs (f) (High/Special Court) and (g) (Supreme Court) allow the Registrar-taxed costs of a successful appeal — allowed in full or substantially, with a direction that costs be allowed — that are not recovered from any source. A losing taxpayer gets no deduction.",
+   "source_ref": "Section C; CGT Act s 11(2)(f)-(g)",
+   "tags": [
+    "appeal costs",
+    "successful appeal",
+    "taxed costs"
+   ]
+  },
+  {
+   "qid": 2012,
+   "qref": "TT-002012",
+   "id": "cgtdeductions-q31",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer carefully documents acquisition cost, improvements and selling costs for an asset acquired in 2016 and sold in 2026. Why does this effort yield no tax saving?",
+   "options": {
+    "A": "Because 2016 is pre-22 February 2019, so the charge is 5% of gross (s 38(a)) and the deductions never enter the computation",
+    "B": "Because deductions are capped at US$50",
+    "C": "Because only companies may claim deductions"
+   },
+   "correct": "A",
+   "explanation": "A 2016 (pre-22 Feb 2019) asset is taxed at 5% of the gross capital amount under s 38(a). The charge falls on gross proceeds, so the section 11 deductions cannot reduce the tax — documenting them is wasted effort. (Had 2016 been in the s 39A(10) window with a later disposal, deductions would be denied and 20% applied to near-full proceeds.)",
+   "source_ref": "Section D Scenario 2; Section H Answer 2; Finance Act ss 38(a), 39A(10)",
+   "tags": [
+    "pre-2019",
+    "deductions irrelevant",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 2013,
+   "qref": "TT-002013",
+   "id": "cgtdeductions-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the section 11(1) foreign-exchange proviso, where an exchange-rate movement makes the amount actually paid differ from the liability incurred, the deduction is:",
+   "options": {
+    "A": "The historic book liability",
+    "B": "The amount actually paid in Zimbabwean currency",
+    "C": "The higher of the two figures"
+   },
+   "correct": "B",
+   "explanation": "Section 11(1)'s FX proviso ties the deduction to the real cash actually parted with (the amount actually paid in Zimbabwean currency), not the historic book liability; if liability and payment fall in different years, the adjustment is given effect in the year the liability was incurred.",
+   "source_ref": "Section B; CGT Act s 11(1)",
+   "tags": [
+    "FX proviso",
+    "actually paid",
+    "timing"
+   ]
+  }
+ ]
+}

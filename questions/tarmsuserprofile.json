@@ -1,0 +1,596 @@
+{
+ "lesson_slug": "tarmsuserprofile",
+ "module": "TaRMS Essentials",
+ "lesson_title": "User Profile Management in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4645,
+   "qref": "TT-004645",
+   "id": "tarmsuserprofile-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which three fields does the SSP User Profile (Getting Started) let a user maintain?",
+   "options": {
+    "A": "Username, phone number and email address",
+    "B": "TIN, revenue heads and bank details",
+    "C": "Registered business address, trade name and tax periods"
+   },
+   "correct": "A",
+   "explanation": "The SSP User Profile carries the user's username, phone number and email address — the self-editable account/contact data. TIN, revenue heads, bank details and registered particulars belong to the taxpayer profile (Taxpayer Information), not here.",
+   "source_ref": "Executive Summary; Section C.1–C.2",
+   "tags": [
+    "fields",
+    "username",
+    "phone",
+    "email"
+   ]
+  },
+  {
+   "qid": 4646,
+   "qref": "TT-004646",
+   "id": "tarmsuserprofile-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the central distinction the lesson drills?",
+   "options": {
+    "A": "User profile (the human who logs in) versus taxpayer profile (the legal person whose tax affairs are managed)",
+    "B": "Username versus password",
+    "C": "Email versus phone as the recovery channel"
+   },
+   "correct": "A",
+   "explanation": "The lesson turns on user profile vs taxpayer profile: the SSP User Profile describes the human who logs in; the taxpayer profile (Taxpayer Information module) describes the legal person whose tax affairs are administered. B and C are sub-points, not the central distinction.",
+   "source_ref": "Executive Summary; Section A; Master comparison table",
+   "tags": [
+    "user-vs-taxpayer",
+    "distinction"
+   ]
+  },
+  {
+   "qid": 4647,
+   "qref": "TT-004647",
+   "id": "tarmsuserprofile-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the email address described as the single most important field in the SSP user's world?",
+   "options": {
+    "A": "It is the recovery anchor — password-creation/reset links and (where used) verification codes and Notification echoes all land there",
+    "B": "It is the field ZIMRA uses to assess the taxpayer's income tax",
+    "C": "It determines the taxpayer's registered business address"
+   },
+   "correct": "A",
+   "explanation": "The email is the recovery anchor: password-creation links, password-reset links, verification codes and Notification echoes are delivered there. It has no role in assessing tax (B) or in the taxpayer's registered address (C).",
+   "source_ref": "Section A; Section C.2 (email)",
+   "tags": [
+    "email",
+    "recovery-anchor",
+    "password"
+   ]
+  },
+  {
+   "qid": 4648,
+   "qref": "TT-004648",
+   "id": "tarmsuserprofile-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are identity fields (name, ID, date of birth) not freely self-editable while contact fields are?",
+   "options": {
+    "A": "Identity fields were verified against official records and anchor the attribution chain the Act's machinery (ss 53–61, s 37A(10)–(11), s 5) depends on",
+    "B": "Identity fields are simply harder to type than contact fields",
+    "C": "ZIMRA charges a fee to edit contact fields but not identity fields"
+   },
+   "correct": "A",
+   "explanation": "Identity fields were proven once at Sign Up and anchor attribution — ss 53–61 and s 37A(10)–(11) fix acts on a named person and s 5 polices disclosure; free self-editing would sever that chain. B and C are not the reasons.",
+   "source_ref": "Section B (identity/attribution); Section C.1; Section H Answer 3",
+   "tags": [
+    "identity-fields",
+    "attribution",
+    "section-53-61",
+    "section-37A"
+   ]
+  },
+  {
+   "qid": 4649,
+   "qref": "TT-004649",
+   "id": "tarmsuserprofile-q05",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A user needs to update where browser-verification codes are sent at login. Which field carries that, and on which page?",
+   "options": {
+    "A": "The phone number (and email) on Getting Started → SSP User Profile",
+    "B": "The taxpayer's registered address in Taxpayer Information",
+    "C": "The bank-account field on the Taxpayer Profile"
+   },
+   "correct": "A",
+   "explanation": "Browser-verification codes ride on the phone number (and email) maintained on the SSP User Profile under Getting Started. The taxpayer's registered address (B) and bank details (C) are unrelated taxpayer-side particulars.",
+   "source_ref": "Section A; Section C.2 (phone)",
+   "tags": [
+    "verification-codes",
+    "phone",
+    "getting-started"
+   ]
+  },
+  {
+   "qid": 4650,
+   "qref": "TT-004650",
+   "id": "tarmsuserprofile-q06",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "The company moves to new factory premises. Where is this changed?",
+   "options": {
+    "A": "Taxpayer Information → Taxpayer Profile, by an amendment application ZIMRA processes",
+    "B": "Getting Started → SSP User Profile, as a self-service edit",
+    "C": "Assignee Management → Assignees"
+   },
+   "correct": "A",
+   "explanation": "A taxpayer's registered address is a taxpayer-side particular changed via an amendment application in Taxpayer Information (processed by ZIMRA). It is not a user-profile self-service edit (B) nor an access grant (C).",
+   "source_ref": "Section C.4 boundary map; Section H Answer 1(a)",
+   "tags": [
+    "boundary-map",
+    "taxpayer-address",
+    "application"
+   ]
+  },
+  {
+   "qid": 4651,
+   "qref": "TT-004651",
+   "id": "tarmsuserprofile-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the key asymmetry between user-side and taxpayer-side changes?",
+   "options": {
+    "A": "User-side changes are self-service edits; taxpayer-side changes are applications ZIMRA processes",
+    "B": "Both are applications ZIMRA must approve",
+    "C": "Both are instant self-service edits"
+   },
+   "correct": "A",
+   "explanation": "User-side contact changes take effect as self-service edits; taxpayer-side particulars are applications processed by ZIMRA (the Applications/Drafts pattern). The asymmetry is principled: your phone is your business; the taxpayer's particulars are the Commissioner's too.",
+   "source_ref": "Section C.4",
+   "tags": [
+    "asymmetry",
+    "self-service",
+    "application"
+   ]
+  },
+  {
+   "qid": 4652,
+   "qref": "TT-004652",
+   "id": "tarmsuserprofile-q08",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A user is changing the email on their profile. What is the safe sequence?",
+   "options": {
+    "A": "Change the profile email while the old mailbox is still accessible and prove the new address is reachable before treating it done — never let the old address die first",
+    "B": "Let the old mailbox close first, then update the profile from the new address",
+    "C": "Update the email only after the next password reset fails"
+   },
+   "correct": "A",
+   "explanation": "Sequence matters: change the email while the old mailbox is still accessible and confirm the new address receives mail before considering it done; never abandon the old address first (afterwards recovery is support-only). B and C invite an unrecoverable account.",
+   "source_ref": "Section C.3; Pitfall 2; Lifecycle table",
+   "tags": [
+    "email-change",
+    "sequence",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 4653,
+   "qref": "TT-004653",
+   "id": "tarmsuserprofile-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When a user updates their profile contacts, how widely does the change apply?",
+   "options": {
+    "A": "It propagates to the user's dealings across all taxpayers they represent — there is nothing to update per-taxpayer",
+    "B": "It must be re-entered separately for each taxpayer the user represents",
+    "C": "It only applies to the first taxpayer the user ever registered"
+   },
+   "correct": "A",
+   "explanation": "Because one user may represent many taxpayers, a profile update propagates across all of them — one of the efficiencies of the user/taxpayer split. There is no per-taxpayer re-entry (B, C).",
+   "source_ref": "Section C.3 (operational notes)",
+   "tags": [
+    "propagation",
+    "one-user-many-taxpayers"
+   ]
+  },
+  {
+   "qid": 4654,
+   "qref": "TT-004654",
+   "id": "tarmsuserprofile-q10",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An individual practitioner whose SSP account will be theirs for life across future ventures is choosing an email. What is recommended?",
+   "options": {
+    "A": "A personal, long-lived address never anchored to an employer's domain",
+    "B": "Whatever corporate domain their current employer provides",
+    "C": "A shared team mailbox so colleagues can help recover it"
+   },
+   "correct": "A",
+   "explanation": "For individual practitioners the email-durability rule points to a personal, long-lived address, since the account is theirs for life. An employer domain (B) dies on exit; a shared mailbox (C) breaks the one-person-one-account/secrecy design.",
+   "source_ref": "Section C.2 (email); Section D.1; Key takeaways",
+   "tags": [
+    "email-durability",
+    "individual",
+    "personal-email"
+   ]
+  },
+  {
+   "qid": 4655,
+   "qref": "TT-004655",
+   "id": "tarmsuserprofile-q11",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employed accountant uses a corporate email on her SSP profile and is moving jobs. What is her correct move regarding the account?",
+   "options": {
+    "A": "Update her profile email before her last day — otherwise she orphans her own account; her new employer's access comes via fresh Assignee Management grants",
+    "B": "Hand her login to her successor so the company keeps continuity",
+    "C": "Do nothing — the company owns the account because it owns the mailbox"
+   },
+   "correct": "A",
+   "explanation": "The account is hers but anchored to a mailbox she loses on exit, so she should update the profile email before her last day; her new employer grants access afresh. Handing over the login (B) and the company commandeering it (C) both breach attribution/secrecy.",
+   "source_ref": "Section D.2; Pitfall 5; Section H Answer 2",
+   "tags": [
+    "job-change",
+    "orphaned-account",
+    "grants"
+   ]
+  },
+  {
+   "qid": 4656,
+   "qref": "TT-004656",
+   "id": "tarmsuserprofile-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What lever does an employer legitimately control when a staff member with SSP access leaves?",
+   "options": {
+    "A": "Grant revocation in Assignee Management on the leaver's last day — across every taxpayer they could shift into",
+    "B": "Continued use of the leaver's login because the mailbox is corporate",
+    "C": "Editing the leaver's identity fields to the successor's name"
+   },
+   "correct": "A",
+   "explanation": "The employer controls grants, not the account: revoke them in Assignee Management on exit (enumerated across every TIN). Reusing the login (B) or rewriting identity to a successor (C) are control failures under s 5 and ss 53–61/s 37A.",
+   "source_ref": "Section D.2; Section D.3; Pitfall 5",
+   "tags": [
+    "assignee-management",
+    "grant-revocation",
+    "leaver"
+   ]
+  },
+  {
+   "qid": 4657,
+   "qref": "TT-004657",
+   "id": "tarmsuserprofile-q13",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "What is the “double-stale” failure mode, and what control prevents it?",
+   "options": {
+    "A": "Both the primary and backup users cannot actually authenticate (dead phone/abandoned email) at once; the quarterly sweep with a live login test prevents it",
+    "B": "Two taxpayers share one TIN; merging the records prevents it",
+    "C": "A single user holds too many grants; reducing grants prevents it"
+   },
+   "correct": "A",
+   "explanation": "Double-stale is when the primary user loses access and the backup user's profile has silently rotted — so the two-user redundancy evaporates when needed. The standing control is the quarterly sweep including a live login test for every relied-upon user. B and C describe different problems.",
+   "source_ref": "Section D.2; Section H Answer 4; Key takeaways",
+   "tags": [
+    "double-stale",
+    "quarterly-sweep",
+    "live-login-test"
+   ]
+  },
+  {
+   "qid": 4658,
+   "qref": "TT-004658",
+   "id": "tarmsuserprofile-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the quarterly sweep fold the user profile check into, and what does it confirm?",
+   "options": {
+    "A": "The Assignee Management grant review — confirming email/phone currency, that the person can actually log in, and that each grant is still needed",
+    "B": "The annual financial-statement audit only",
+    "C": "The taxpayer's VAT 7 reconciliation"
+   },
+   "correct": "A",
+   "explanation": "The profile check joins the quarterly Assignee Management sweep: confirm current corporate-compliant email and phone, a live login test, and that each grant is still needed. It is not the financial-statement audit (B) or VAT reconciliation (C).",
+   "source_ref": "Section C.5; Section D.3",
+   "tags": [
+    "quarterly-sweep",
+    "assignee-management",
+    "control"
+   ]
+  },
+  {
+   "qid": 4659,
+   "qref": "TT-004659",
+   "id": "tarmsuserprofile-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does s 5 (secrecy) argue against a shared or role mailbox as the registered email?",
+   "options": {
+    "A": "It converts personal recovery links and verification codes into something multiple people can intercept — a standing breach of the one-person-one-account design",
+    "B": "Because role mailboxes cannot receive HTML email",
+    "C": "Because ZIMRA charges extra for shared mailboxes"
+   },
+   "correct": "A",
+   "explanation": "A shared mailbox makes every recovery link and verification code team-readable, undermining the secrecy/attribution design that s 5 depends on. Technical capability (B) and fees (C) are not the issue.",
+   "source_ref": "Section B (secrecy); Section D.3; Pitfall 3",
+   "tags": [
+    "section-5",
+    "secrecy",
+    "role-mailbox",
+    "anti-pattern"
+   ]
+  },
+  {
+   "qid": 4660,
+   "qref": "TT-004660",
+   "id": "tarmsuserprofile-q16",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where is the change made when a new accountant needs filing access for a taxpayer?",
+   "options": {
+    "A": "Assignee Management — granting the accountant's own SSP account a role (or Tax Agent Assignment for a registered agent)",
+    "B": "By sharing the existing user's username and password",
+    "C": "Getting Started → SSP User Profile"
+   },
+   "correct": "A",
+   "explanation": "Access is granted through Assignee Management (or Tax Agent Assignment) to the accountant's own account — never by sharing credentials (B), and not via the user profile page (C).",
+   "source_ref": "Section C.4 boundary map; Section H Answer 1(c)",
+   "tags": [
+    "assignee-management",
+    "access-grant",
+    "boundary-map"
+   ]
+  },
+  {
+   "qid": 4661,
+   "qref": "TT-004661",
+   "id": "tarmsuserprofile-q17",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A user finds their profile's contact details were changed without their doing. What is the correct response?",
+   "options": {
+    "A": "Treat it as an active compromise: re-secure the mailbox, correct the profile, rotate the password, and review recent submissions and bank-detail changes",
+    "B": "Ignore it — the system sometimes resets contacts automatically",
+    "C": "Simply re-enter the old details and carry on as normal"
+   },
+   "correct": "A",
+   "explanation": "An unexplained contact change is an incident, not a glitch — a changed recovery email is the classic persistence move. The response is: re-secure mailbox → fix profile → rotate password → review activity. B and C ignore the threat.",
+   "source_ref": "Pitfall 7; Section D.3; Key takeaways",
+   "tags": [
+    "compromise",
+    "incident-response",
+    "security"
+   ]
+  },
+  {
+   "qid": 4662,
+   "qref": "TT-004662",
+   "id": "tarmsuserprofile-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does updating the SSP User Profile change anything about the taxpayer's registered particulars?",
+   "options": {
+    "A": "No — it tells ZIMRA how to reach you; the taxpayer's registered address and details are changed separately in Taxpayer Information",
+    "B": "Yes — editing your email also updates the taxpayer's registered address",
+    "C": "Yes — it updates both the user and the taxpayer in one step"
+   },
+   "correct": "A",
+   "explanation": "Changing your user profile reaches you; it does nothing to the taxpayer's registered particulars, which are maintained separately in Taxpayer Information (and ZIMRA cross-checks ITF 263 against the taxpayer profile). B and C conflate the two pages.",
+   "source_ref": "Executive Summary; Section B (what is not here); Pitfall 1",
+   "tags": [
+    "user-vs-taxpayer",
+    "no-crossover",
+    "ITF-263"
+   ]
+  },
+  {
+   "qid": 4663,
+   "qref": "TT-004663",
+   "id": "tarmsuserprofile-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under which provision does a submitted self-assessment return, made under a user's login, become legally operative — underscoring why attribution matters?",
+   "options": {
+    "A": "s 37A(10)–(11) — the return constitutes the assessment",
+    "B": "s 5 — preservation of secrecy",
+    "C": "s 72 — quarterly payment dates"
+   },
+   "correct": "A",
+   "explanation": "Section 37A(10)–(11) makes a submitted self-assessment return constitute the assessment, so the system must record which user performed the act — hence attribution. Section 5 is secrecy; s 72 is QPD dates.",
+   "source_ref": "Section B (identity/attribution); References",
+   "tags": [
+    "section-37A",
+    "attribution",
+    "self-assessment"
+   ]
+  },
+  {
+   "qid": 4664,
+   "qref": "TT-004664",
+   "id": "tarmsuserprofile-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A married user wants to update her surname, which was verified against official records at Sign Up. What is the correct route?",
+   "options": {
+    "A": "An identity-record change through the supported (verified) process — not a routine self-service edit",
+    "B": "A self-service edit on the SSP User Profile like a phone change",
+    "C": "An amendment application in Taxpayer Information"
+   },
+   "correct": "A",
+   "explanation": "A name change touches a verified identity field anchoring the attribution chain, so it goes through the supported identity-change process — not a routine self-service edit (B) and not a taxpayer-side application (C).",
+   "source_ref": "Section C.4 boundary map; Pitfall 6; Section H Answer 1(e)",
+   "tags": [
+    "identity-change",
+    "surname",
+    "verified-process"
+   ]
+  },
+  {
+   "qid": 4665,
+   "qref": "TT-004665",
+   "id": "tarmsuserprofile-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the silent failure mode of a stale SSP User Profile?",
+   "options": {
+    "A": "Nothing breaks on the day it goes stale; the break surfaces weeks later as an unrecoverable account on a filing deadline",
+    "B": "The taxpayer is immediately deregistered",
+    "C": "All past returns are deleted at once"
+   },
+   "correct": "A",
+   "explanation": "The failure is silent and time-shifted: nothing breaks when the email/phone goes stale; it surfaces later as a locked, unrecoverable account at a deadline — hence updating while you can still log in. B and C are not consequences of a stale profile.",
+   "source_ref": "Executive Summary; Section A; Pitfall 4",
+   "tags": [
+    "silent-failure",
+    "time-shifted",
+    "anticipatory"
+   ]
+  },
+  {
+   "qid": 4666,
+   "qref": "TT-004666",
+   "id": "tarmsuserprofile-q22",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How many SSP user accounts should one human have, and what handles organisational continuity?",
+   "options": {
+    "A": "One account per person, for ever; organisational continuity runs through grants in Assignee Management",
+    "B": "One shared account per department, edited as staff change",
+    "C": "A new account for each taxpayer the person represents"
+   },
+   "correct": "A",
+   "explanation": "The one-person-one-account doctrine: each human has a single durable account; everything organisational happens through Assignee Management grants, never through editing someone's identity or sharing accounts. B and C contradict the doctrine.",
+   "source_ref": "Section A; Master comparison table (plurality)",
+   "tags": [
+    "one-person-one-account",
+    "grants",
+    "continuity"
+   ]
+  },
+  {
+   "qid": 4667,
+   "qref": "TT-004667",
+   "id": "tarmsuserprofile-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on SSP user-profile mechanics?",
+   "options": {
+    "A": "No — none turns on a stale email, username or verification code; the profile's importance is preventative",
+    "B": "Yes — Nestlé Zimbabwe is the leading case on stale profile emails",
+    "C": "Yes — Sabeta decided that usernames cannot be changed"
+   },
+   "correct": "A",
+   "explanation": "The lesson states plainly there is no case law on profile mechanics — the cases it would feature in are those good hygiene prevents. Nestlé concerns time-limit rigidity, and Sabeta concerns clearance bindingness, both only contextual.",
+   "source_ref": "Section E",
+   "tags": [
+    "no-case-law",
+    "preventative"
+   ]
+  },
+  {
+   "qid": 4668,
+   "qref": "TT-004668",
+   "id": "tarmsuserprofile-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tafadzwa, a sole trader, replaced a stolen handset and changed his number in April. What should he do, and why?",
+   "options": {
+    "A": "Update the phone field on his SSP User Profile the same week, because login verification codes can go to the phone",
+    "B": "Wait until his next filing to update it, since the change is cosmetic",
+    "C": "Open a second SSP account tied to the new number"
+   },
+   "correct": "A",
+   "explanation": "He should update the phone field the same week — verification codes can route to the phone, and a dead number removes one recovery rail. Delaying (B) risks a deadline-day lockout; a second account (C) breaks one-person-one-account.",
+   "source_ref": "Section D.1; Lifecycle table",
+   "tags": [
+    "phone-change",
+    "same-week",
+    "individual"
+   ]
+  },
+  {
+   "qid": 4669,
+   "qref": "TT-004669",
+   "id": "tarmsuserprofile-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company's VAT 7 is due on the 25th. An accountant resigned on the 10th (mailbox disabled, grants NOT revoked) and the backup director let his own profile go stale. The return files late. What is the root cause and the cure?",
+   "options": {
+    "A": "Two profiles went stale simultaneously (double-stale); the quarterly sweep with live login tests is the control that prevents it",
+    "B": "The VAT rate changed without notice, causing the delay",
+    "C": "The company should have shared one login among all staff"
+   },
+   "correct": "A",
+   "explanation": "The late filing flows from two profiles failing at once — exactly the double-stale failure the quarterly sweep (with live login tests) exists to prevent. It is not a rate issue (B), and sharing a login (C) would breach attribution/secrecy and worsen control.",
+   "source_ref": "Section D.2 (worked timing); Section H Answer 4",
+   "tags": [
+    "double-stale",
+    "vat7",
+    "quarterly-sweep"
+   ]
+  },
+  {
+   "qid": 4670,
+   "qref": "TT-004670",
+   "id": "tarmsuserprofile-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Although s 51 assessment notices attach to the taxpayer's registered particulars, why do stale user contacts still matter?",
+   "options": {
+    "A": "The human who must act on a notice learns of it through the user-profile channels, so stale user contacts degrade effective notice even where formal service is unaffected",
+    "B": "Because s 51 notices are served only to the user's personal email",
+    "C": "Because stale user contacts cancel the 30-day objection clock"
+   },
+   "correct": "A",
+   "explanation": "Formal service rides on the taxpayer's particulars, but the person who must act learns through user-profile channels, so stale user contacts degrade effective notice. They do not change where formal service goes (B) nor cancel the objection clock (C).",
+   "source_ref": "Section B (reachability)",
+   "tags": [
+    "reachability",
+    "section-51",
+    "effective-notice"
+   ]
+  },
+  {
+   "qid": 4671,
+   "qref": "TT-004671",
+   "id": "tarmsuserprofile-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which best describes the corporate-email governance trade-off for staff acting for an employer?",
+   "options": {
+    "A": "A corporate address means the employer's mail security and leaver process apply, so disabling the mailbox automatically degrades the leaver's recovery — a safety property for the company",
+    "B": "A corporate address gives the employer the right to use the leaver's login afterwards",
+    "C": "A corporate address is forbidden for all SSP accounts"
+   },
+   "correct": "A",
+   "explanation": "Corporate email brings the employer's security/retention/leaver process to bear, so disabling the mailbox on exit degrades the ex-staffer's recovery — a deliberate safety property. It does not license using the leaver's login (B), and corporate email is recommended, not forbidden (C).",
+   "source_ref": "Section D.2",
+   "tags": [
+    "corporate-email",
+    "governance",
+    "trade-off"
+   ]
+  },
+  {
+   "qid": 4672,
+   "qref": "TT-004672",
+   "id": "tarmsuserprofile-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A natural moment to also rotate the password is when?",
+   "options": {
+    "A": "When making profile changes, since you are already on the neighbouring Getting Started page",
+    "B": "Only after the account has been compromised",
+    "C": "Never — passwords and profiles must be handled months apart"
+   },
+   "correct": "A",
+   "explanation": "The lesson recommends pairing profile changes with the annual password review, since both live in Getting Started. Waiting for a compromise (B) or deliberately separating them (C) is not advised.",
+   "source_ref": "Section C.3 (operational notes)",
+   "tags": [
+    "password-review",
+    "pairing",
+    "getting-started"
+   ]
+  }
+ ]
+}

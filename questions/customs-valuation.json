@@ -1,0 +1,723 @@
+{
+ "lesson_slug": "customs-valuation",
+ "module": "Customs & Excise",
+ "lesson_title": "Customs Valuation: Establishing the Value for Duty Purposes Under the First Schedule and the WTO Valuation Agreement",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6268,
+   "qref": "TT-006268",
+   "id": "customs-valuation-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Part X of the Customs and Excise Act, what does customs valuation determine?",
+   "options": {
+    "A": "The rate of duty applied to imported goods",
+    "B": "The value for duty purposes (the base on which ad valorem charges are applied)",
+    "C": "The Harmonized System classification code of the goods"
+   },
+   "correct": "B",
+   "explanation": "Valuation answers 'on what amount?' - it establishes the value for duty purposes (customs value), the base to which the tariff-line rate is applied. A is wrong because the rate is fixed by tariff classification (section 87), not valuation. C is wrong because the HS code is the product of classification, the previous pillar in the classification to valuation to origin to duty spine.",
+   "source_ref": "Section A; Section K; s 105 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "fundamentals",
+    "VDP",
+    "scope"
+   ]
+  },
+  {
+   "qid": 6269,
+   "qref": "TT-006269",
+   "id": "customs-valuation-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which method is the primary (first) method of customs valuation that must be used wherever it can be applied?",
+   "options": {
+    "A": "Deductive value",
+    "B": "Transaction value of identical goods",
+    "C": "Transaction value"
+   },
+   "correct": "C",
+   "explanation": "Section 106 makes transaction value - the price actually paid or payable for goods sold for export to Zimbabwe, adjusted under section 113 - the mandatory primary method. An officer may not skip it merely because another method is convenient or yields more revenue. A (deductive, section 109) and B (identical goods, section 107) are fallback methods used only in sequence when transaction value cannot be established.",
+   "source_ref": "Section B; Section C; s 105/106 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "transaction-value",
+    "method-hierarchy",
+    "s106"
+   ]
+  },
+  {
+   "qid": 6270,
+   "qref": "TT-006270",
+   "id": "customs-valuation-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the correct order of the six customs valuation methods?",
+   "options": {
+    "A": "Transaction value; identical goods; similar goods; deductive value; computed value; fall-back",
+    "B": "Transaction value; similar goods; identical goods; computed value; deductive value; fall-back",
+    "C": "Transaction value; computed value; deductive value; identical goods; similar goods; fall-back"
+   },
+   "correct": "A",
+   "explanation": "The fixed sequence is section 106 (transaction value), 107 (identical goods), 108 (similar goods), 109 (deductive value), 110 (computed value), 111 (fall-back). B wrongly swaps identical/similar and deductive/computed. C wrongly places computed and deductive ahead of the comparable-goods methods. The hierarchy is strict; methods 4 and 5 may be reversed only at the importer's request.",
+   "source_ref": "Section B; Section C; Table 1; ss 106-111 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "method-hierarchy",
+    "sequence",
+    "s106-111"
+   ]
+  },
+  {
+   "qid": 6271,
+   "qref": "TT-006271",
+   "id": "customs-valuation-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the single permitted departure from the strict order of the valuation methods?",
+   "options": {
+    "A": "The officer may use the fall-back method (section 111) whenever transaction value is rejected",
+    "B": "At the importer's request, computed value (section 110) may be tried before deductive value (section 109)",
+    "C": "The importer may always choose identical goods (section 107) before transaction value (section 106)"
+   },
+   "correct": "B",
+   "explanation": "The proviso to section 109(1) lets the importer request that computed value (method 5) be attempted before deductive value (method 4), recognising some traders find it easier to prove a producer's costs than reconstruct Zimbabwean resale prices. A is wrong - the officer cannot jump to fall-back, bypassing 107-110. C is wrong - transaction value is mandatory and primary; nothing precedes it.",
+   "source_ref": "Section C; Quiz Answer 2; proviso to s 109(1) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "method-hierarchy",
+    "computed-value",
+    "deductive-value",
+    "s109"
+   ]
+  },
+  {
+   "qid": 6272,
+   "qref": "TT-006272",
+   "id": "customs-valuation-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On what basis does Zimbabwe value imported goods for duty purposes?",
+   "options": {
+    "A": "On a CIF basis (FOB plus international transport and insurance to the place of importation)",
+    "B": "On an FOB basis (the export price only, excluding freight and insurance)",
+    "C": "On the Zimbabwean retail selling price of the goods"
+   },
+   "correct": "A",
+   "explanation": "Zimbabwe values on a CIF (Cost, Insurance, Freight) basis: section 113(2) pulls international transport and insurance to the Zimbabwean place of importation into the dutiable value. B is wrong - stopping at FOB ignores the CIF principle and is a common pitfall. C is wrong - the retail selling price is the starting point only for the deductive method, and even then prescribed deductions strip out Zimbabwean elements.",
+   "source_ref": "Section A; Section C; s 113(2) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "CIF",
+    "FOB",
+    "s113"
+   ]
+  },
+  {
+   "qid": 6273,
+   "qref": "TT-006273",
+   "id": "customs-valuation-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12(2) of the VAT Act, what is the base for VAT on importation?",
+   "options": {
+    "A": "Customs value plus customs duty plus surtax",
+    "B": "Customs value plus customs duty (and excise), excluding surtax",
+    "C": "Customs value only, with no duty added"
+   },
+   "correct": "B",
+   "explanation": "Section 12(2) of the VAT Act [Chapter 23:12] defines the import-VAT base as customs value plus any duty (including excise) levied under the Customs Act, but EXCLUDING surtax. A is the single most frequent computational error - including surtax over-charges VAT. C is wrong because duty was brought into the import-VAT base by the Finance (No. 3) Act 10 of 2009 from 1 January 2010.",
+   "source_ref": "Section B; Section E; Table 3; s 12(2) VAT Act [Chapter 23:12]",
+   "tags": [
+    "VAT-base",
+    "surtax",
+    "cascade"
+   ]
+  },
+  {
+   "qid": 6274,
+   "qref": "TT-006274",
+   "id": "customs-valuation-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "At what exchange rate are foreign-currency values converted for customs valuation purposes?",
+   "options": {
+    "A": "The interbank spot rate on the date the invoice was issued",
+    "B": "The customs exchange rate ruling at the time the goods were entered",
+    "C": "The average rate over the month of importation"
+   },
+   "correct": "B",
+   "explanation": "Section 115A requires conversion at the customs exchange rate at the time of entry - the selling rate designated by the Commissioner in consultation with the Reserve Bank, published fortnightly as Rates of Exchange for Customs Purposes. A and C are wrong: the date of entry governs (not invoice date or a monthly average), which is why the timing of entry can change the duty payable.",
+   "source_ref": "Section B; Section D; s 115A Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "currency-conversion",
+    "s115A",
+    "exchange-rate"
+   ]
+  },
+  {
+   "qid": 6275,
+   "qref": "TT-006275",
+   "id": "customs-valuation-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a genuine buying commission treated in computing the customs value?",
+   "options": {
+    "A": "It is added to the price as a commission under section 113(1)",
+    "B": "It is excluded from the customs value and deductible under section 113(3)(b)",
+    "C": "It is always added because all commissions are dutiable"
+   },
+   "correct": "B",
+   "explanation": "Buying commission is uniquely excluded: it is added back nowhere and is expressly deductible under section 113(3)(b), provided the agent is a true buying agent within the section 104(1) proviso. A and C are wrong - only commissions OTHER than buying commission are added under section 113(1); a disguised seller's commission is dutiable, but a genuine buying commission is not.",
+   "source_ref": "Section B; Section C; Section H; s 104(1)/113(3)(b) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "buying-commission",
+    "s113",
+    "commissions"
+   ]
+  },
+  {
+   "qid": 6276,
+   "qref": "TT-006276",
+   "id": "customs-valuation-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following must be ADDED to the price as an assist under section 113(1)(b)?",
+   "options": {
+    "A": "Design work undertaken in Zimbabwe and supplied to the foreign producer",
+    "B": "Moulds supplied by the importer to the foreign producer free of charge and used to produce the goods",
+    "C": "Internal transport of the goods within Zimbabwe after importation"
+   },
+   "correct": "B",
+   "explanation": "Assists under section 113(1)(b) include tools, dies and moulds supplied by the importer free of charge or at reduced cost and used to produce the imported goods; the apportioned value must be added. A is wrong - design work done IN Zimbabwe is expressly excluded (mirroring the identical/similar-goods definitions). C is wrong - internal Zimbabwean transport is a DEDUCTION under section 113(3), not an addition.",
+   "source_ref": "Section C; Section E; s 113(1)(b) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "assists",
+    "s113",
+    "additions"
+   ]
+  },
+  {
+   "qid": 6277,
+   "qref": "TT-006277",
+   "id": "customs-valuation-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On what two alternative bases may a related-party transaction value nonetheless be accepted under section 106(2)?",
+   "options": {
+    "A": "Either the relationship did not influence the price, or the value closely approximates a test value",
+    "B": "Either the goods are duty-free, or the consignment value does not exceed US$100",
+    "C": "Either the importer is an AEO, or the goods are entered at Beitbridge"
+   },
+   "correct": "A",
+   "explanation": "Section 106(2) saves a related-party transaction value if EITHER the Commissioner is satisfied the relationship did not influence the price, OR the importer proves the value closely approximates a test value (transaction value of identical/similar goods sold to unrelated Zimbabwean buyers, or a deductive value of such goods, at or about the same time). B and C describe declaration exemptions and procedural facilitation, which are irrelevant to the related-party price test.",
+   "source_ref": "Section B; Section C; Quiz Answer 4; s 106(2) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "related-parties",
+    "s106",
+    "test-value"
+   ]
+  },
+  {
+   "qid": 6278,
+   "qref": "TT-006278",
+   "id": "customs-valuation-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under the section 104(3) related-persons test, two bodies corporate are 'related' where one person owns or controls what proportion of the voting stock of both?",
+   "options": {
+    "A": "5% or more",
+    "B": "25% or more",
+    "C": "50% or more"
+   },
+   "correct": "A",
+   "explanation": "Section 104(3) treats bodies corporate as related where a person owns, controls or holds 5% or more of the voting stock of both. B (25%) and C (50%) are distractors at higher, more intuitive control thresholds; the Act sets the bar deliberately low at 5%. Relationship can disqualify the transaction value under section 106(1)(d) unless saved by section 106(2).",
+   "source_ref": "Section B; s 104(3) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "related-parties",
+    "s104",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 6279,
+   "qref": "TT-006279",
+   "id": "customs-valuation-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "ZIMRA suspects a declared transaction value is too low. What lawful procedure must the officer follow before substituting a higher value?",
+   "options": {
+    "A": "Immediately impose a reference value and assess duty on it",
+    "B": "First require further information to prove accuracy; only if doubt persists, reject the statement and revalue under sections 107-111",
+    "C": "Refer the matter straight to the Fiscal Appeal Court for a ruling"
+   },
+   "correct": "B",
+   "explanation": "Section 111A prescribes a two-step due-process sequence: first require further information; then, only if doubt persists after considering it, reject the statement and revalue using the appropriate method in sections 107-111. A is unlawful - imposing a reference value without the information-request step breaches section 111A (and domesticated WTO Decision 6.1). C is wrong - appeal arises only after a determination is made and objected to.",
+   "source_ref": "Section C; Section G; Quiz Answer 3; s 111A Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "s111A",
+    "doubt",
+    "due-process"
+   ]
+  },
+  {
+   "qid": 6280,
+   "qref": "TT-006280",
+   "id": "customs-valuation-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of section 114 on the acceptance of a bill of entry and release of goods?",
+   "options": {
+    "A": "Release is a final and binding determination of the customs value",
+    "B": "Release is never a determination of value, leaving value open to post-clearance audit",
+    "C": "Release fixes the value only for related-party importers"
+   },
+   "correct": "B",
+   "explanation": "Section 114 confirms that neither acceptance of a bill of entry stating a value nor release of the goods constitutes a determination of value. This preserves ZIMRA's right to revalue on post-clearance audit within the six-year record window (section 223). A directly contradicts section 114; C invents a related-party limitation that does not exist.",
+   "source_ref": "Section B; Section D; Section H; s 114/223 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "s114",
+    "post-clearance-audit",
+    "release"
+   ]
+  },
+  {
+   "qid": 6281,
+   "qref": "TT-006281",
+   "id": "customs-valuation-q14",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Which of the following is a PROHIBITED basis of valuation under section 111(3) when applying the fall-back method?",
+   "options": {
+    "A": "A previous determination of value consistent with the Agreements",
+    "B": "A system of minimum customs values",
+    "C": "Sections 106-109 applied with reasonable modification using information available in Zimbabwe"
+   },
+   "correct": "B",
+   "explanation": "Section 111(3) lists seven prohibited bases, including a system of minimum customs values (and also arbitrary or fictitious values, the Zimbabwean selling price of local goods, the export country's domestic price, etc.). A and C are EXPRESSLY permitted bases for the fall-back method under section 111 - a previous determination, or sections 106-109 applied with reasonable modification using Zimbabwean information.",
+   "source_ref": "Section B; Section C; s 111(3) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "s111",
+    "fall-back",
+    "prohibited-bases"
+   ]
+  },
+  {
+   "qid": 6282,
+   "qref": "TT-006282",
+   "id": "customs-valuation-q15",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A declaration of value on Form 52A/53A is NOT required under regulation 24 where the dutiable goods have a total VDP per consignment not exceeding what amount?",
+   "options": {
+    "A": "US$100",
+    "B": "US$500",
+    "C": "US$1,000"
+   },
+   "correct": "A",
+   "explanation": "Regulation 24 exempts the value declaration where the total VDP does not exceed US$100 per consignment (among other exemptions: duty-free goods, temporary imports, and non-merchandise goods). B and C are higher distractor thresholds not used in the regulation. This threshold is why fragmentation/split invoicing to stay under US$100 is a valuation-integrity offence.",
+   "source_ref": "Section B; Section D; reg 24 General Regulations",
+   "tags": [
+    "declaration",
+    "reg24",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 6283,
+   "qref": "TT-006283",
+   "id": "customs-valuation-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 107, where more than one transaction value of identical goods is found, which value is taken?",
+   "options": {
+    "A": "The highest value, to protect revenue",
+    "B": "The average of all values found",
+    "C": "The lowest value"
+   },
+   "correct": "C",
+   "explanation": "Section 107(4) directs that where more than one value is found, the lowest is used - a safeguard protecting the importer. A is wrong and reflects the revenue-driven 'higher of two values' approach that is in fact prohibited under section 111(3). B (averaging) is not provided for in the Act.",
+   "source_ref": "Section B; Section C; Table 1; s 107(4) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "identical-goods",
+    "s107",
+    "safeguard"
+   ]
+  },
+  {
+   "qid": 6284,
+   "qref": "TT-006284",
+   "id": "customs-valuation-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the deductive value method, if the goods are not sold in Zimbabwe at or about the time of importation, the unit price is taken at the earliest date after importation but not later than how many days?",
+   "options": {
+    "A": "30 days",
+    "B": "90 days",
+    "C": "180 days"
+   },
+   "correct": "B",
+   "explanation": "Section 109(3) provides that, failing a sale at or about the time of importation, the unit price is taken at the earliest date after importation but not later than 90 days. A (30) and C (180) are distractor windows; the 90-day rule is the one stated in the lesson and Table 1.",
+   "source_ref": "Section B; Section C; Table 1; s 109(3) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "deductive-value",
+    "s109",
+    "90-days"
+   ]
+  },
+  {
+   "qid": 6285,
+   "qref": "TT-006285",
+   "id": "customs-valuation-q18",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Tendai, a Harare retailer, imports 5,000 cotton T-shirts FOB Shanghai US$20,000. Ocean and road freight to Beitbridge is proved at US$2,500; no insurance figure is shown. Applying the section 113(2) deeming proviso for insurance, what is the value for duty purposes (VDP)?",
+   "options": {
+    "A": "US$22,500.00",
+    "B": "US$22,700.00",
+    "C": "US$23,000.00"
+   },
+   "correct": "B",
+   "explanation": "VDP = FOB 20,000 + proved freight 2,500 + deemed insurance (1% of FOB = 200) = US$22,700. A (22,500) wrongly omits the deemed insurance - a common pitfall of stopping after freight. C (23,000) is the AIR-freight figure (15% deeming), wrong for sea/road transport where insurance is deemed at 1%, not 15%.",
+   "source_ref": "Section E.1; s 106/113(2) proviso (iii) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "calculation",
+    "VDP",
+    "insurance-deeming"
+   ]
+  },
+  {
+   "qid": 6286,
+   "qref": "TT-006286",
+   "id": "customs-valuation-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On the same 5,000 T-shirts (VDP US$22,700; net weight 1,000 Kg), the tariff line 6109.10.00 bears duty of 40% + US$3.00/Kg. What is the total customs duty?",
+   "options": {
+    "A": "US$9,080.00",
+    "B": "US$12,080.00",
+    "C": "US$3,000.00"
+   },
+   "correct": "B",
+   "explanation": "The duty is compound: ad valorem 40% x 22,700 = 9,080, PLUS specific US$3 x 1,000 Kg = 3,000, totalling US$12,080. A (9,080) wrongly counts only the ad valorem component; C (3,000) wrongly counts only the specific component. The specific component is a deliberate anti-under-valuation floor for textiles.",
+   "source_ref": "Section E.1; s 86 Customs & Excise Act [Chapter 23:02]; SI 203 of 2022 (6109.10.00)",
+   "tags": [
+    "calculation",
+    "compound-duty",
+    "customs-duty"
+   ]
+  },
+  {
+   "qid": 6287,
+   "qref": "TT-006287",
+   "id": "customs-valuation-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Continuing the T-shirt import (VDP US$22,700; customs duty US$12,080; surtax nil), what is the VAT on importation at 15.5%?",
+   "options": {
+    "A": "US$3,518.50",
+    "B": "US$5,390.90",
+    "C": "US$5,357.90"
+   },
+   "correct": "B",
+   "explanation": "The import-VAT base is VDP + duty, excluding surtax = 22,700 + 12,080 = 34,780; VAT = 15.5% x 34,780 = US$5,390.90. A (3,518.50) wrongly applies 15.5% to the VDP alone, omitting duty from the base. C (5,357.90) is a near-miss distractor. The base correctly EXCLUDES surtax and INCLUDES customs duty.",
+   "source_ref": "Section E.1; Table 3; s 12(2) VAT Act [Chapter 23:12]",
+   "tags": [
+    "calculation",
+    "VAT",
+    "cascade"
+   ]
+  },
+  {
+   "qid": 6288,
+   "qref": "TT-006288",
+   "id": "customs-valuation-q21",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "For the T-shirt import (customs duty US$12,080; surtax nil; excise nil; import VAT US$5,390.90), what is the TOTAL payable to ZIMRA?",
+   "options": {
+    "A": "US$17,470.90",
+    "B": "US$5,390.90",
+    "C": "US$12,080.00"
+   },
+   "correct": "A",
+   "explanation": "Total payable = duty + surtax + excise + import VAT = 12,080 + 0 + 0 + 5,390.90 = US$17,470.90. B counts only the VAT and C only the duty; both omit the other charge. The total combines all border charges built on the customs value.",
+   "source_ref": "Section E.1; Table 3; ss 86/113 Customs & Excise Act [Chapter 23:02]; s 12(2) VAT Act",
+   "tags": [
+    "calculation",
+    "total-payable",
+    "cascade"
+   ]
+  },
+  {
+   "qid": 6289,
+   "qref": "TT-006289",
+   "id": "customs-valuation-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rumbi imports the same 5,000 T-shirts (FOB US$20,000, 1,000 Kg) but air-freighted, with no freight or insurance figures produced. Applying the air-transport deeming proviso, what is the VDP?",
+   "options": {
+    "A": "US$20,200.00",
+    "B": "US$23,000.00",
+    "C": "US$22,700.00"
+   },
+   "correct": "B",
+   "explanation": "Under section 113(2) proviso (i), air freight and insurance together are deemed 15% of FOB = 3,000, giving VDP = 20,000 + 3,000 = US$23,000. A (20,200) wrongly applies only the 1% non-air insurance deeming. C (22,700) is the sea/road figure (proved freight 2,500 + 1% insurance), wrong for air transport.",
+   "source_ref": "Section E.2; s 113(2) proviso (i) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "calculation",
+    "air-deeming",
+    "VDP"
+   ]
+  },
+  {
+   "qid": 6290,
+   "qref": "TT-006290",
+   "id": "customs-valuation-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Nyasha's company imports plastic components FOB US$30,000, sea freight proved US$1,500, no insurance shown. It earlier shipped moulds costing US$12,000 free of charge to the Chinese producer, expected to make four equal consignments. What is the VDP for this consignment?",
+   "options": {
+    "A": "US$31,500.00",
+    "B": "US$34,800.00",
+    "C": "US$43,800.00"
+   },
+   "correct": "B",
+   "explanation": "Apportioned assist = 12,000 / 4 = 3,000. VDP = FOB 30,000 + assist 3,000 + proved freight 1,500 + deemed insurance (1% of FOB = 300) = US$34,800. A (31,500) wrongly omits both the assist and the insurance. C (43,800) wrongly adds the FULL mould cost of 12,000 instead of the apportioned 3,000.",
+   "source_ref": "Section E.4; s 113(1)(b)(ii)/113(2)(iii) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "calculation",
+    "assists",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 6291,
+   "qref": "TT-006291",
+   "id": "customs-valuation-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Goods imported on consignment cannot be valued under sections 106-108. Identical imported goods are sold in Zimbabwe in the greatest aggregate quantity at US$100/unit (2,000 units imported); profit and general expenses are 25% of selling price, internal transport and insurance US$4/unit, and Zimbabwe duty and import VAT US$22/unit. What is the deductive customs value?",
+   "options": {
+    "A": "US$98,000.00",
+    "B": "US$100,000.00",
+    "C": "US$142,000.00"
+   },
+   "correct": "A",
+   "explanation": "Deductive unit value = 100 - 25 (profit/GE) - 4 (internal transport/insurance) - 22 (Zimbabwe duty/VAT) = US$49; VDP = 49 x 2,000 = US$98,000. B (100,000) wrongly uses the gross Zimbabwean retail price without the section 109(5) deductions. C (142,000) wrongly ADDS the deductions instead of stripping them out.",
+   "source_ref": "Section E.5; s 109(5) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "calculation",
+    "deductive-value",
+    "s109"
+   ]
+  },
+  {
+   "qid": 6292,
+   "qref": "TT-006292",
+   "id": "customs-valuation-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Farai imports machinery from an unrelated German supplier FOB Hamburg EUR40,000, freight to Forbes proved EUR3,000, no insurance shown, plus a separate EUR5,000 fee for designs prepared in Germany used to produce the machine. At the customs rate US$1 = EUR0.90, what is the VDP in USD?",
+   "options": {
+    "A": "US$53,777.78",
+    "B": "US$48,400.00",
+    "C": "US$48,222.22"
+   },
+   "correct": "A",
+   "explanation": "EUR VDP = FOB 40,000 + design assist 5,000 + freight 3,000 + deemed insurance (1% of 40,000 = 400) = EUR48,400. Convert at US$1 = EUR0.90: 48,400 / 0.90 = US$53,777.78. B (48,400) is the un-converted EUR figure. C (53,777.78 vs 48,222.22) - 48,222.22 wrongly omits the deemed insurance before conversion. The German design fee is a section 113(1)(b)(iv) assist.",
+   "source_ref": "Section I/J Quiz Answer 1; s 113(1)(b)(iv)/113(2)(iii)/115A Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "calculation",
+    "currency-conversion",
+    "assists"
+   ]
+  },
+  {
+   "qid": 6293,
+   "qref": "TT-006293",
+   "id": "customs-valuation-q26",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A Bulawayo distributor imports goods with customs value US$50,000 and MFN duty 40%. Comparing a non-preferential import with a valid SADC-originating import at 0%, the customs VALUE (base) in each case is:",
+   "options": {
+    "A": "US$70,000 non-preferential and US$50,000 preferential",
+    "B": "US$50,000 in both cases",
+    "C": "US$50,000 non-preferential and US$0 preferential"
+   },
+   "correct": "B",
+   "explanation": "Valuation fixes the base identically - US$50,000 - in both cases; only the duty RATE changes with origin. A confuses the VAT base (VDP + duty) with the customs value. C wrongly zeroes the base for the preferential import; preference removes the duty (and cascades to a lower VAT), but the customs value is unchanged.",
+   "source_ref": "Section E.3; reg 25 General Regulations; s 113 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "preference",
+    "value-base",
+    "SADC"
+   ]
+  },
+  {
+   "qid": 6294,
+   "qref": "TT-006294",
+   "id": "customs-valuation-q27",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "On goods of VDP US$80,000 at MFN duty 40% (surtax nil), what is the import-VAT base for the NON-preferential import?",
+   "options": {
+    "A": "US$80,000.00",
+    "B": "US$112,000.00",
+    "C": "US$32,000.00"
+   },
+   "correct": "B",
+   "explanation": "Customs duty = 40% x 80,000 = 32,000; import-VAT base = VDP + duty (excluding surtax) = 80,000 + 32,000 = US$112,000. A (80,000) wrongly omits the duty from the base. C (32,000) is the duty alone, not the VAT base. A valid COMESA certificate would reduce the rate to 0%, leaving a base of just US$80,000.",
+   "source_ref": "Section I/J Quiz Answer 5; s 12(2) VAT Act [Chapter 23:12]",
+   "tags": [
+    "calculation",
+    "VAT-base",
+    "COMESA"
+   ]
+  },
+  {
+   "qid": 6295,
+   "qref": "TT-006295",
+   "id": "customs-valuation-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For the same goods (VDP US$80,000, MFN 40%, VAT 15.5%, surtax nil), what is the TOTAL saving from a valid COMESA preference (0%) compared with the non-preferential import?",
+   "options": {
+    "A": "US$32,000.00",
+    "B": "US$36,960.00",
+    "C": "US$4,960.00"
+   },
+   "correct": "B",
+   "explanation": "Non-preferential total = duty 32,000 + VAT (15.5% x 112,000 = 17,360) = 49,360. COMESA total = VAT (15.5% x 80,000 = 12,400). Saving = 49,360 - 12,400 = US$36,960. A (32,000) counts only the duty saving and ignores the VAT cascade. C (4,960) is only the VAT portion of the saving. The preference removes duty AND, because the VAT base includes duty, cuts VAT too.",
+   "source_ref": "Section I/J Quiz Answer 5; s 12(2) VAT Act [Chapter 23:12]; reg 25 General Regulations",
+   "tags": [
+    "calculation",
+    "preference",
+    "cascade-saving"
+   ]
+  },
+  {
+   "qid": 6296,
+   "qref": "TT-006296",
+   "id": "customs-valuation-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A traveller arrives at Beitbridge with a laptop and clothing for personal use, with no sale and no invoice. Under which provision is the value of these goods determined?",
+   "options": {
+    "A": "Section 106 (transaction value), because the goods have a market price",
+    "B": "Section 112 (valuation of goods imported privately / non-merchandise goods)",
+    "C": "Section 116 (value for excise on locally manufactured goods)"
+   },
+   "correct": "B",
+   "explanation": "Goods imported by an individual for personal use, not for trade, are non-merchandise goods valued under section 112; with no sale there is no transaction value, so the Commissioner determines value from a previous determination or by adapting sections 106-110. A fails because section 106 requires a sale for export. C governs locally-manufactured goods for excise/surtax, not imports.",
+   "source_ref": "Section B; Section F; s 112 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "non-merchandise",
+    "s112",
+    "travellers"
+   ]
+  },
+  {
+   "qid": 6297,
+   "qref": "TT-006297",
+   "id": "customs-valuation-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following CANNOT be valued under the transaction value method (section 106)?",
+   "options": {
+    "A": "An arm's-length sale of goods from an unrelated foreign supplier to a Zimbabwean importer",
+    "B": "Goods supplied free of charge as samples, with no sale",
+    "C": "A chain sale where the price for the sale causing export to Zimbabwe is known"
+   },
+   "correct": "B",
+   "explanation": "Section 106 requires a sale for export to Zimbabwe. Free samples (like gifts, consignment stock, leased goods, and intra-company transfers without a sale) are not sold and must descend to the alternative methods. A is the classic transaction-value case. C is valuable under section 106 using the price for the sale that actually caused export to Zimbabwe.",
+   "source_ref": "Section C; s 106 Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "transaction-value",
+    "sold-for-export",
+    "s106"
+   ]
+  },
+  {
+   "qid": 6298,
+   "qref": "TT-006298",
+   "id": "customs-valuation-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Royalties and licence fees are added to the customs value under section 113(1) only when they are:",
+   "options": {
+    "A": "A condition of sale of the goods for export to Zimbabwe",
+    "B": "Charges for the right to reproduce the goods in Zimbabwe",
+    "C": "Paid after the goods are sold to the final Zimbabwean consumer"
+   },
+   "correct": "A",
+   "explanation": "Section 113(1) adds royalties and licence fees the buyer must pay, directly or indirectly, as a condition of sale of the goods for export to Zimbabwe. B is expressly EXCLUDED - charges for the right to reproduce the goods in Zimbabwe are not added. C describes downstream payments that are not a condition of the import sale.",
+   "source_ref": "Section C; s 113(1) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "royalties",
+    "s113",
+    "condition-of-sale"
+   ]
+  },
+  {
+   "qid": 6299,
+   "qref": "TT-006299",
+   "id": "customs-valuation-q32",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Where goods are transported by road from Mozambique with no documentary delivery cost, the section 113(2) proviso deems freight at what rate (in addition to proved primary freight)?",
+   "options": {
+    "A": "1% of FOB",
+    "B": "5% of FOB",
+    "C": "7.5% of FOB"
+   },
+   "correct": "B",
+   "explanation": "Proviso (iv)A deems freight at 5% of FOB (in addition to proved primary freight) for goods from Botswana, South Africa, Lesotho, Eswatini, Mozambique, Zambia, Namibia or Malawi. A (1%) is the non-air INSURANCE deeming, not freight. C (7.5%) applies to goods from OTHER African countries outside the listed neighbours.",
+   "source_ref": "Section C; Table 2; s 113(2) proviso (iv) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "freight-deeming",
+    "s113",
+    "regional"
+   ]
+  },
+  {
+   "qid": 6300,
+   "qref": "TT-006300",
+   "id": "customs-valuation-q33",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The six-method valuation hierarchy in Part X is the domestic face of which international instrument?",
+   "options": {
+    "A": "The WTO Valuation Agreement (Agreement on Implementation of Article VII of the GATT)",
+    "B": "The Revised Kyoto Convention alone",
+    "C": "The SADC Trade Protocol Rules of Origin"
+   },
+   "correct": "A",
+   "explanation": "Part X domesticates GATT Article VII and the WTO Valuation Agreement, which section 104(1) defines as 'the Agreements' - the source of the six-method hierarchy and the positive transaction-value standard. B (the RKC) concerns trade facilitation and advance rulings, not the valuation hierarchy. C (SADC Rules of Origin) changes the duty rate via origin, not the valuation base.",
+   "source_ref": "Section B; s 104(1) Customs & Excise Act [Chapter 23:02]; WTO Valuation Agreement",
+   "tags": [
+    "WTO",
+    "GATT",
+    "international"
+   ]
+  },
+  {
+   "qid": 6301,
+   "qref": "TT-006301",
+   "id": "customs-valuation-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 105(2), if the value of goods required to be entered separately is one dollar or less, the Commissioner:",
+   "options": {
+    "A": "Doubles the value as a penalty",
+    "B": "Takes no account of it (de minimis)",
+    "C": "Applies the fall-back method automatically"
+   },
+   "correct": "B",
+   "explanation": "Section 105(2) provides a de minimis rule: where the value of goods required to be entered separately is one dollar or less, no account is taken of it. A invents a penalty not in the Act. C is wrong - the fall-back method (section 111) is the last method in the hierarchy, unrelated to the de minimis rule.",
+   "source_ref": "Section B; s 105(2) Customs & Excise Act [Chapter 23:02]",
+   "tags": [
+    "de-minimis",
+    "s105",
+    "threshold"
+   ]
+  }
+ ]
+}

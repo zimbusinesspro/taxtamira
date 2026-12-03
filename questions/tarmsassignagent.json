@@ -1,0 +1,556 @@
+{
+ "lesson_slug": "tarmsassignagent",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Assigning an Agent",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3519,
+   "qref": "TT-003519",
+   "id": "tarmsassignagent-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the SSP, an 'assignment' is best described as:",
+   "options": {
+    "A": "the engagement letter signed between client and agent on paper",
+    "B": "the act by which a specific taxpayer appoints a specific registered agent and defines what that agent may do inside the portal",
+    "C": "ZIMRA's registration of a person as a tax agent"
+   },
+   "correct": "B",
+   "explanation": "Assignment is the system-layer transaction that connects an agent to a client: a specific taxpayer appoints a specific agent and defines the granted roles. The engagement letter (A) is the commercial/paper layer; becoming a registered agent (C) is the separate Tax Agent Registration process.",
+   "source_ref": "Executive Summary; Section A (system vs commercial layer)",
+   "tags": [
+    "assignment",
+    "definition"
+   ]
+  },
+  {
+   "qid": 3520,
+   "qref": "TT-003520",
+   "id": "tarmsassignagent-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which three pages make up the Assignee Management module?",
+   "options": {
+    "A": "Roles, Assignees, Tax Agent Assignment",
+    "B": "Returns, Payments, Notifications",
+    "C": "Profile, Requests, Certificates"
+   },
+   "correct": "A",
+   "explanation": "The Assignee Management module has three pages: Roles (configure grantable permission sets), Assignees (register/search/edit/deactivate/remove), and Tax Agent Assignment (set registered tax agents with predefined roles). The agent-side trace is the separate Taxpayer Information -> Requests page.",
+   "source_ref": "Executive Summary; Section H Answer 1",
+   "tags": [
+    "Assignee-Management",
+    "pages"
+   ]
+  },
+  {
+   "qid": 3521,
+   "qref": "TT-003521",
+   "id": "tarmsassignagent-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The Tax Agent Assignment page (as opposed to the general Assignees page) is reserved for:",
+   "options": {
+    "A": "any existing SSP user, including in-house bookkeepers",
+    "B": "ZIMRA-registered tax agents only, who are given predefined roles",
+    "C": "ZIMRA officers conducting an audit"
+   },
+   "correct": "B",
+   "explanation": "Tax Agent Assignment is reserved for ZIMRA-registered tax agents and works through predefined roles, signalling professional representation. The general Assignees page (A) takes any SSP user with custom roles (internal delegation). It is not for ZIMRA officers (C).",
+   "source_ref": "Section C.1 (the two appointment channels)",
+   "tags": [
+    "Tax-Agent-Assignment",
+    "registered-agent",
+    "channels"
+   ]
+  },
+  {
+   "qid": 3522,
+   "qref": "TT-003522",
+   "id": "tarmsassignagent-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 37(5) of the Income Tax Act permits a return to be signed by the taxpayer 'or by his agent':",
+   "options": {
+    "A": "duly authorized in that behalf",
+    "B": "of his own choosing without restriction",
+    "C": "provided the agent is a legal practitioner"
+   },
+   "correct": "A",
+   "explanation": "Section 37(5) requires the agent to be 'duly authorized in that behalf' - an actual grant of authority (not assumption or habit) that covers the specific tax function. The SSP assignment of a named role over a named taxpayer is the cleanest record that both elements existed. The agent need not be a legal practitioner (C).",
+   "source_ref": "Section B.1 (s 37(5))",
+   "tags": [
+    "s37(5)",
+    "authority"
+   ]
+  },
+  {
+   "qid": 3523,
+   "qref": "TT-003523",
+   "id": "tarmsassignagent-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where does an assignment request appear on the AGENT side of the SSP?",
+   "options": {
+    "A": "Taxpayer Accounting -> Assessment Notices",
+    "B": "Taxpayer Information -> Requests",
+    "C": "Payments -> New Payment"
+   },
+   "correct": "B",
+   "explanation": "The agent-side trace is the Taxpayer Information -> Requests page, which lists 'tax agent assignment requests submitted in the user's name'. Agents monitor it during onboarding seasons. Assessment Notices (A) and New Payment (C) are unrelated to assignment requests.",
+   "source_ref": "Section C.2 step 3; Section H Answer 1",
+   "tags": [
+    "Requests",
+    "agent-side",
+    "trace"
+   ]
+  },
+  {
+   "qid": 3524,
+   "qref": "TT-003524",
+   "id": "tarmsassignagent-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How often does the lesson (and the local guide) say the assignees/grant book should be reviewed?",
+   "options": {
+    "A": "once every six years",
+    "B": "at least quarterly",
+    "C": "only when an agent leaves"
+   },
+   "correct": "B",
+   "explanation": "The guide's hygiene rule is to review the assignees list at least quarterly - remove staff who have left, restrict permissions to the minimum needed, and never share an SSP account. Six years (A) is the s 37B records period, not the review cadence; waiting until an agent leaves (C) allows scope drift.",
+   "source_ref": "Section B.4; Section C.2 step 5; Section F pitfall 5",
+   "tags": [
+    "quarterly-review",
+    "hygiene",
+    "scope-drift"
+   ]
+  },
+  {
+   "qid": 3525,
+   "qref": "TT-003525",
+   "id": "tarmsassignagent-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The 'two-deep submission' rule means a taxpayer should always keep:",
+   "options": {
+    "A": "at least two submission-capable users so an agent transition never strands a deadline",
+    "B": "exactly two tax agents engaged at all times",
+    "C": "two copies of every return printed on paper"
+   },
+   "correct": "A",
+   "explanation": "The two-deep rule keeps at least two submission-capable users per taxpayer, so an agent's lock-out, leave or licence lapse never strands a filing deadline. It is about submission capability, not about engaging two agents (B) or printing duplicates (C).",
+   "source_ref": "Section C.4; Section F pitfall 3; Section I",
+   "tags": [
+    "two-deep",
+    "continuity",
+    "submission"
+   ]
+  },
+  {
+   "qid": 3526,
+   "qref": "TT-003526",
+   "id": "tarmsassignagent-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the self-assessment system (s 37A(10)-(11)), once an assigned agent submits the return:",
+   "options": {
+    "A": "nothing binds until ZIMRA separately issues an assessment",
+    "B": "the filed return IS the assessment",
+    "C": "the agent becomes personally liable for the tax"
+   },
+   "correct": "B",
+   "explanation": "Sections 37A(10)-(11) make the filed self-assessment return the assessment itself - so the moment the assigned agent submits, an assessment exists, attributed to the taxpayer. ZIMRA does not need to issue a separate assessment (A); and the s 6 charge stays with the taxpayer, not the agent (C).",
+   "source_ref": "Section B.2 (s 37A(10)-(11))",
+   "tags": [
+    "s37A",
+    "deemed-assessment",
+    "self-assessment"
+   ]
+  },
+  {
+   "qid": 3527,
+   "qref": "TT-003527",
+   "id": "tarmsassignagent-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 37(7), when a return filed by an assigned agent is challenged, the onus is on:",
+   "options": {
+    "A": "ZIMRA, to prove the taxpayer authorised the agent",
+    "B": "the taxpayer, to prove the return was NOT made or signed by him or on his behalf",
+    "C": "the agent, to prove he had instructions"
+   },
+   "correct": "B",
+   "explanation": "Section 37(7) deems the return duly made and signed by the taxpayer unless the taxpayer proves it was not made or signed by him or on his behalf - the taxpayer bears the onus of disowning it. With a live assignment granting submission rights, that proof effectively requires showing the agent acted outside any authority at all. The burden is not on ZIMRA (A) or the agent (C).",
+   "source_ref": "Section B.2 (s 37(7)); Section H Answer 2",
+   "tags": [
+    "s37(7)",
+    "attribution",
+    "onus"
+   ]
+  },
+  {
+   "qid": 3528,
+   "qref": "TT-003528",
+   "id": "tarmsassignagent-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An agent who files an understated return pleads 'I just typed what I was given.' Why is this no defence under s 37(6)?",
+   "options": {
+    "A": "s 37(6) deems the signatory cognizant of all statements in the return",
+    "B": "s 37(6) transfers the tax debt to the agent automatically",
+    "C": "s 37(6) only applies to VAT returns"
+   },
+   "correct": "A",
+   "explanation": "Section 37(6) deems the signatory cognizant of all statements in the return, so 'I just typed it' is no answer to the deeming; a knowing understatement can engage offence provisions (ss 81-83). It does not move the tax debt (the s 6 charge stays with the taxpayer) (B), and it is not VAT-only (C).",
+   "source_ref": "Section B.2 (s 37(6)); Section H Answer 2",
+   "tags": [
+    "s37(6)",
+    "cognizance",
+    "agent-accountability"
+   ]
+  },
+  {
+   "qid": 3529,
+   "qref": "TT-003529",
+   "id": "tarmsassignagent-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does an SSP assignment NOT by itself entitle an agent to represent the taxpayer before the Special Court?",
+   "options": {
+    "A": "because s 65(9) requires the agent to be authorised by the taxpayer in writing - a signed instrument, not a system permission",
+    "B": "because only legal practitioners may ever appear",
+    "C": "because the Special Court does not hear tax matters"
+   },
+   "correct": "A",
+   "explanation": "Section 65(9) permits Special Court appearance by an agent 'authorized by him in writing' - a signed instrument addressed to representation, which a system permission inside the SSP is not. The engagement pack must add a written authority clause covering objection and appeal representation. The provision does not restrict appearance to lawyers (B), and the Special Court does hear tax matters (C).",
+   "source_ref": "Section B.3 (s 65(9)); Section H Answer 4",
+   "tags": [
+    "s65(9)",
+    "Special-Court",
+    "written-authority"
+   ]
+  },
+  {
+   "qid": 3530,
+   "qref": "TT-003530",
+   "id": "tarmsassignagent-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the SSP insist on one-person-one-login rather than credential sharing?",
+   "options": {
+    "A": "to save on licence fees per account",
+    "B": "because of the s 5 secrecy architecture; assignment lets authority travel without credentials travelling",
+    "C": "because ZIMRA charges per login attempt"
+   },
+   "correct": "B",
+   "explanation": "Section 5 (preservation of secrecy, offences in s 5(5)/(5a)) is the statutory reason each human uses their own account; assignment is how authority travels without credentials travelling. Sharing a login also destroys the s 37(7) attribution record that protects the taxpayer. It is not about licence fees (A) or per-login charges (C).",
+   "source_ref": "Section B.4 (s 5); Section F pitfall 4",
+   "tags": [
+    "s5",
+    "secrecy",
+    "one-login"
+   ]
+  },
+  {
+   "qid": 3531,
+   "qref": "TT-003531",
+   "id": "tarmsassignagent-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following does assignment NOT do?",
+   "options": {
+    "A": "transfer the s 6 charge - the taxpayer remains liable for the tax however completely the work is outsourced",
+    "B": "create a system record of who may act for the taxpayer",
+    "C": "let authority travel without sharing login credentials"
+   },
+   "correct": "A",
+   "explanation": "No provision transfers the s 6 charge: the taxpayer stays liable however completely compliance is outsourced (the s 25D 'regardless' logic by analogy). Assignment DOES create the access record (B) and lets authority travel without credentials (C). It also does not make the agent a representative taxpayer (ss 53-56) or insulate the agent from s 58/VAT s 48 collection powers.",
+   "source_ref": "Section B.6 (what assignment does not do); Section H Answer 5",
+   "tags": [
+    "s6",
+    "liability",
+    "limits"
+   ]
+  },
+  {
+   "qid": 3532,
+   "qref": "TT-003532",
+   "id": "tarmsassignagent-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In an agent SWITCH, when should the outgoing agent's grant be revoked?",
+   "options": {
+    "A": "first, before anything else, to cut off access immediately",
+    "B": "last among the setup steps - after the new grant is raised and tested - but never deferred past cut-over",
+    "C": "only at the next quarterly review"
+   },
+   "correct": "B",
+   "explanation": "Revocation is the last step of a switch (sign new engagement -> raise and test new grant -> handover -> revoke old -> file), so authority stays continuous across the deadline; but it is never deferred past cut-over, because a terminated agent with live access is itself a risk. Revoking first (A) creates an authority gap; waiting for the quarterly review (C) leaves stale access live.",
+   "source_ref": "Section C.2 step 6; Section D.3; Section F pitfall 2",
+   "tags": [
+    "switch",
+    "revocation",
+    "sequence"
+   ]
+  },
+  {
+   "qid": 3533,
+   "qref": "TT-003533",
+   "id": "tarmsassignagent-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson stresses that the engagement letter and the SSP grant should be 'twins'. The practical rule is:",
+   "options": {
+    "A": "grant access first, then sign paper if there is time",
+    "B": "sign the engagement letter (scope mirroring the roles) BEFORE granting access - paper first, grant second",
+    "C": "the grant replaces the need for any engagement letter"
+   },
+   "correct": "B",
+   "explanation": "Pitfall 1: paper must lead, not lag - sign the engagement letter (with scope clauses mirroring the roles and the s 65(9) written authority) before granting access. Granting before signing (A) leaves the scope of s 37(5) authority to memory and goodwill; the grant does not replace the letter (C).",
+   "source_ref": "Section C.2 step 1; Section F pitfall 1",
+   "tags": [
+    "engagement-letter",
+    "twins",
+    "paper-first"
+   ]
+  },
+  {
+   "qid": 3534,
+   "qref": "TT-003534",
+   "id": "tarmsassignagent-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the SSP assignment operationalise the s 25B(6) resident-representative duty for a non-resident taxpayer?",
+   "options": {
+    "A": "by waiving the non-resident's tax liability entirely",
+    "B": "the representative (often a registered agent) is assigned over the non-resident's taxpayer record so it can actually register, file and pay",
+    "C": "by transferring the obligation to ZIMRA's internal officers"
+   },
+   "correct": "B",
+   "explanation": "Section 25B(6) creates the resident-representative duty (with written notice under s 25B(7) and default appointment powers under s 25B(8)); the assignment makes it operational by granting the representative roles over the non-resident's record so it can register, file and pay. It does not waive liability (A) or shift the obligation to ZIMRA (C).",
+   "source_ref": "Section B.5 (s 25B(6)-(8)); Section D.4 (Khanyisa Mining)",
+   "tags": [
+    "s25B",
+    "non-resident",
+    "resident-representative"
+   ]
+  },
+  {
+   "qid": 3535,
+   "qref": "TT-003535",
+   "id": "tarmsassignagent-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "At handover, why must the checklist specifically inventory items left in Drafts?",
+   "options": {
+    "A": "because drafts are automatically submitted on the due date",
+    "B": "because a draft discharges nothing - an outgoing agent's half-built return is invisible, undone work",
+    "C": "because drafts can only be opened by ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "A draft discharges nothing: anything left in Drafts is undone work (a half-built VAT 7 is invisible). Handover checklists must inventory Drafts, pending returns and open Case Management items, not just 'the files'. Drafts are not auto-submitted (A) and are not ZIMRA-only (C).",
+   "source_ref": "Section D.2; Section F pitfall 7",
+   "tags": [
+    "drafts",
+    "handover",
+    "discharge"
+   ]
+  },
+  {
+   "qid": 3536,
+   "qref": "TT-003536",
+   "id": "tarmsassignagent-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 37B, engagement and authority documents should be kept for:",
+   "options": {
+    "A": "two years from the engagement date",
+    "B": "six years, in English - as long as the returns they explain",
+    "C": "indefinitely, with no defined period"
+   },
+   "correct": "B",
+   "explanation": "Section 37B requires six-year records (in English), which comfortably covers engagement and authority documents - keep them as long as the returns they explain, so the assignment, submission metadata and engagement letter can answer the s 37(7) question years later. Two years (A) and an indefinite period (C) are not the rule.",
+   "source_ref": "Section C.5 (assignment as evidence; s 37B)",
+   "tags": [
+    "s37B",
+    "records",
+    "six-year"
+   ]
+  },
+  {
+   "qid": 3537,
+   "qref": "TT-003537",
+   "id": "tarmsassignagent-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the lesson resolve the tension between 'least privilege' and 'continuity'?",
+   "options": {
+    "A": "grant every agent all roles so nothing is ever blocked",
+    "B": "narrow each PERSON's grant, but ensure the SET of grants covers preparation, submission and payment with redundancy on submission",
+    "C": "abandon least privilege because deadlines matter more"
+   },
+   "correct": "B",
+   "explanation": "Resolve the tension deliberately: keep each person's grant narrow (least privilege), but make sure the overall set of grants covers preparation, submission and payment with redundancy on submission (two-deep). The taxpayer never grants its whole compliance existence to one external login. Granting everyone everything (A) and abandoning least privilege (C) both miss the design.",
+   "source_ref": "Section C.4 (scoping the grant)",
+   "tags": [
+    "least-privilege",
+    "continuity",
+    "scoping"
+   ]
+  },
+  {
+   "qid": 3538,
+   "qref": "TT-003538",
+   "id": "tarmsassignagent-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "If a purported 'agent' cannot be found in the Tax Agent Assignment lookup, the lesson advises that:",
+   "options": {
+    "A": "they are not a registered agent - use the general Assignees channel only with full knowledge that no ZIMRA professional gate stands behind them, or decline",
+    "B": "you should share the owner's login with them instead",
+    "C": "ZIMRA will automatically register them on first assignment"
+   },
+   "correct": "A",
+   "explanation": "Pitfall 8: absence from the Tax Agent Assignment lookup means the person is not a registered agent. The taxpayer may use the general Assignees channel only knowingly (no ZIMRA professional gate stands behind them), or decline. Sharing the owner's login (B) defeats s 5 and the s 37(7) protection; ZIMRA does not auto-register (C).",
+   "source_ref": "Section F pitfall 8",
+   "tags": [
+    "unverified-agent",
+    "lookup",
+    "registration"
+   ]
+  },
+  {
+   "qid": 3539,
+   "qref": "TT-003539",
+   "id": "tarmsassignagent-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tariro Logistics terminates its agent on 3 July; the July P2 is due the 10th. Which sequence is correct?",
+   "options": {
+    "A": "Revoke the old agent on the 3rd, then find and set up a new agent before the 10th",
+    "B": "Sign the new engagement on the 3rd, raise and TEST the new assignment on the 4th, confirm the new agent can see the pending P2, revoke the old agent on the 5th, file by the 8th",
+    "C": "Leave the old agent active indefinitely so the P2 is never at risk"
+   },
+   "correct": "B",
+   "explanation": "Revocation is the last setup step but is never deferred past cut-over: sign new engagement -> raise and test new grant -> confirm visibility of the pending P2 -> revoke old -> file. Revoking first (A) opens an authority gap across the deadline; leaving the terminated agent live (C) breaches same-day-revocation hygiene.",
+   "source_ref": "Section D.3 (Tariro Logistics); Section C.2 step 6",
+   "tags": [
+    "switch",
+    "P2-deadline",
+    "scenario",
+    "sequence"
+   ]
+  },
+  {
+   "qid": 3540,
+   "qref": "TT-003540",
+   "id": "tarmsassignagent-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi Hardware engages Rudo's practice to prepare and submit its VAT 7 and P2, with NO payment authorisation. After Rudo submits a P2, who pays the resulting liability and how?",
+   "options": {
+    "A": "Rudo pays automatically, since submission and payment are the same action",
+    "B": "The owner pays through Payments -> New Payment; Rudo's submission only creates the liability record",
+    "C": "No payment is needed once the return is submitted"
+   },
+   "correct": "B",
+   "explanation": "Because the grant excludes payment authorisation, payment stays with the owner: Rudo's submission of the P2 creates the liability record, and the owner pays through Payments -> New Payment. Submission and payment are distinct (A is wrong), and submitting a return does not discharge the liability (C).",
+   "source_ref": "Section D.1 (Pamberi Hardware); Section C.4",
+   "tags": [
+    "scenario",
+    "payment-authorisation",
+    "least-privilege"
+   ]
+  },
+  {
+   "qid": 3541,
+   "qref": "TT-003541",
+   "id": "tarmsassignagent-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A return filed by an assigned agent contains an understatement; the taxpayer says the agent exceeded instructions. The lesson's analysis is that:",
+   "options": {
+    "A": "the taxpayer escapes the assessment because internal instructions override s 37(7)",
+    "B": "ZIMRA's assessment target remains the taxpayer (the s 6 charge never moves); the dispute over instructions is private law, and the cure is amendment/objection plus a s 46(6) remission argument if no intent to evade",
+    "C": "the agent automatically becomes liable for the assessed tax"
+   },
+   "correct": "B",
+   "explanation": "Under s 37(7) the return is the taxpayer's unless disproved, and exceeding mere instructions (not all authority) does not displace it; the filed return is the assessment (s 37A(10)-(11)), so the cure is amendment/objection with s 46 exposure (remission under s 46(6) absent intent). The agent-taxpayer dispute is private law; ZIMRA's target stays the taxpayer (s 6). Internal instructions do not override s 37(7) (A), and the agent does not become liable for the tax (C).",
+   "source_ref": "Section H Answer 2; Section B.2; Section B.6",
+   "tags": [
+    "s37(7)",
+    "scenario",
+    "s6",
+    "remission"
+   ]
+  },
+  {
+   "qid": 3542,
+   "qref": "TT-003542",
+   "id": "tarmsassignagent-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Khanyisa Mining GmbH (non-resident) must grant its resident-representative agent firm broad operational roles because no Khanyisa employee resides in Zimbabwe. The lesson's recommended way to manage that breadth of delegation is:",
+   "options": {
+    "A": "trust the agent fully and avoid any oversight that might slow filing",
+    "B": "manage breadth by VISIBILITY - monthly reporting against the Summary Report, dual sign-off for payments inside the firm, and the parent's CFO holding a read-only-equivalent SSP account to watch the agent",
+    "C": "rotate to a new agent firm every month to limit exposure"
+   },
+   "correct": "B",
+   "explanation": "Where necessary delegation is broad, the lesson manages it by visibility, not trust: monthly reporting against the Summary Report (Taxpayer Accounting), dual sign-off for payments inside the firm, and the parent's CFO holding her own read-only-equivalent account so the principal can watch what its agent does. Blind trust (A) and constant agent churn (C) are not the prescribed controls.",
+   "source_ref": "Section D.4 (Khanyisa Mining)",
+   "tags": [
+    "non-resident",
+    "governance",
+    "visibility",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 3543,
+   "qref": "TT-003543",
+   "id": "tarmsassignagent-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "'A taxpayer who grants its external agent ALL roles has thereby delegated its tax liability.' This statement is:",
+   "options": {
+    "A": "True - granting all roles transfers the debt to the agent",
+    "B": "False - no grant of roles moves the s 6 charge; the grant delegates capability and creates the agent's own s 37(6) accountability, never the debt",
+    "C": "True - but only for VAT, not income tax"
+   },
+   "correct": "B",
+   "explanation": "False. No grant of roles moves the s 6 charge: liability for the tax, s 46 additional tax and penalty/interest stays the taxpayer's. The grant delegates capability (and creates the agent's own s 37(6) accountability), never the debt - the same principle the registration lessons expressed through s 25D. It is not true for any tax (A and C are wrong).",
+   "source_ref": "Section H Answer 5; Section B.6",
+   "tags": [
+    "s6",
+    "liability",
+    "scenario",
+    "true-false"
+   ]
+  },
+  {
+   "qid": 3544,
+   "qref": "TT-003544",
+   "id": "tarmsassignagent-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An owner lets an unregistered 'consultant' file returns through the owner's own SSP login instead of raising an assignment. Beyond breaching s 5, the deeper self-inflicted harm the lesson identifies is that:",
+   "options": {
+    "A": "it speeds up filing with no downside",
+    "B": "it destroys the attribution record that protects the taxpayer under s 37(7), and marks the consultant as unregistrable",
+    "C": "it automatically registers the consultant as a tax agent"
+   },
+   "correct": "B",
+   "explanation": "Pitfall 4: credential sharing defeats the s 5 architecture AND destroys the s 37(7) attribution record that protects the taxpayer (there is no clean 'which login, holding which role' trail), while marking the consultant as unregistrable. It is the cheap shortcut that proves expensive - not a costless speed-up (A) - and it does not register anyone (C).",
+   "source_ref": "Section C.5; Section F pitfall 4",
+   "tags": [
+    "credential-sharing",
+    "s37(7)",
+    "s5",
+    "scenario"
+   ]
+  }
+ ]
+}

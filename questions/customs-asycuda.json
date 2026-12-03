@@ -1,0 +1,730 @@
+{
+ "lesson_slug": "customs-asycuda",
+ "module": "Customs & Excise",
+ "lesson_title": "ASYCUDA World — Filing Bills of Entry in Zimbabwe's Automated Customs System",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4801,
+   "qref": "TT-004801",
+   "id": "customs-asycuda-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Part of the Customs and Excise Act provides the legal foundation for ASYCUDA World?",
+   "options": {
+    "A": "Part XA (sections 98A–98L)",
+    "B": "Part X (Value for Duty Purposes)",
+    "C": "Part VII (Bonded Warehouses)"
+   },
+   "correct": "A",
+   "explanation": "Part XA (ss 98A–98L) is the computerised-customs code that gives ASYCUDA its statutory foundation. Part X governs valuation; Part VII governs warehousing.",
+   "source_ref": "Executive Summary; Section B.1",
+   "tags": [
+    "part-XA",
+    "98A-98L",
+    "legal-foundation"
+   ]
+  },
+  {
+   "qid": 4802,
+   "qref": "TT-004802",
+   "id": "customs-asycuda-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 98C of the Customs and Excise Act authorise?",
+   "options": {
+    "A": "The Commissioner to establish and maintain a computer system for any customs process — the statutory licence for ASYCUDA World",
+    "B": "The seizure of goods on reasonable grounds",
+    "C": "The imposition of admission fines by delegated officers"
+   },
+   "correct": "A",
+   "explanation": "Section 98C empowers the Commissioner to establish and maintain a computer system applying IT to customs processes — the statutory licence for ASYCUDA (with 98C(e) anchoring AEO certification). Seizure (B) and admission fines (C) sit elsewhere in the Act.",
+   "source_ref": "Section B.1 (s 98C)",
+   "tags": [
+    "section-98C",
+    "establishment",
+    "statutory-licence"
+   ]
+  },
+  {
+   "qid": 4803,
+   "qref": "TT-004803",
+   "id": "customs-asycuda-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 98E(1), who may communicate electronically with ZIMRA's customs computer system?",
+   "options": {
+    "A": "Only a registered user (who has concluded a user agreement under s 98D and been registered)",
+    "B": "Anyone with an internet connection",
+    "C": "Only ZIMRA officers"
+   },
+   "correct": "A",
+   "explanation": "Section 98E(1) bars electronic communication unless the person is a registered user — which requires a user agreement (s 98D) and registration. It is not open to anyone (B), and traders, not only officers, file declarations (C).",
+   "source_ref": "Section B.1 (s 98E); Section C.2",
+   "tags": [
+    "section-98E",
+    "registered-user",
+    "user-agreement"
+   ]
+  },
+  {
+   "qid": 4804,
+   "qref": "TT-004804",
+   "id": "customs-asycuda-q04",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A clearing agency has two licensed clearing agents and three unlicensed clerks. Under s 98F(3), who may be allocated a digital signature?",
+   "options": {
+    "A": "Only the two licensed clearing agents — no unlicensed employee may be allocated a signature",
+    "B": "All five staff, as the agency decides",
+    "C": "Only the agency's directors, licensed or not"
+   },
+   "correct": "A",
+   "explanation": "Section 98F(3) is categorical: within a licensed clearing agent, no employee who is not a licensed clearing agent may be allocated a digital signature — so only the two licensed agents may hold one (clerks may capture data). B and C ignore the licence-linked restriction.",
+   "source_ref": "Section B.1 (s 98F(3)); Section J Answer 1",
+   "tags": [
+    "section-98F-3",
+    "digital-signature",
+    "licensed-agent-only"
+   ]
+  },
+  {
+   "qid": 4805,
+   "qref": "TT-004805",
+   "id": "customs-asycuda-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the legal effect of s 98H(6) on an electronically affixed signature on a bill of entry?",
+   "options": {
+    "A": "It has effect as if it were affixed in manuscript — making an electronic bill of entry legally equivalent to a signed paper one",
+    "B": "It is provisional until a paper copy is also signed",
+    "C": "It has no legal effect until an officer countersigns it"
+   },
+   "correct": "A",
+   "explanation": "Section 98H(6) gives an electronically affixed signature effect 'as if it was affixed in manuscript' — the provision that makes an electronic SAD legally equivalent to a signed paper entry. It is not provisional (B) and needs no officer countersignature (C).",
+   "source_ref": "Section B.1 (s 98H(6)); Section C.2; Key takeaways",
+   "tags": [
+    "section-98H-6",
+    "manuscript-effect",
+    "legal-equivalence"
+   ]
+  },
+  {
+   "qid": 4806,
+   "qref": "TT-004806",
+   "id": "customs-asycuda-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What presumption does s 98I(3) raise about a digital signature affixed to a declaration?",
+   "options": {
+    "A": "That it was used with the consent and authority of the registered user, absent proof to the contrary",
+    "B": "That it was forged unless ZIMRA proves otherwise",
+    "C": "That the importer, not the agent, is responsible for the declaration"
+   },
+   "correct": "A",
+   "explanation": "Section 98I(3) presumes the signature was used with the registered user's consent and authority unless the contrary is proved — so the agent is answerable for what is filed under their signature. It is not a forgery presumption (B), and the signing agent (not the importer) bears the presumption (C).",
+   "source_ref": "Section B.1 (s 98I(3)); Section C.2",
+   "tags": [
+    "section-98I-3",
+    "presumption",
+    "authority"
+   ]
+  },
+  {
+   "qid": 4807,
+   "qref": "TT-004807",
+   "id": "customs-asycuda-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 98K criminalise, and what is the maximum penalty?",
+   "options": {
+    "A": "Using another's digital signature without authority or falsifying an electronic record — a fine up to level twelve or up to ten years' imprisonment",
+    "B": "Filing a late return — a fixed US$30 penalty",
+    "C": "Paying duty in the wrong currency — a civil penalty only"
+   },
+   "correct": "A",
+   "explanation": "Section 98K criminalises misuse of another's digital signature and falsification of electronic records, punishable by a fine up to level twelve or up to ten years' imprisonment. B and C describe unrelated defaults.",
+   "source_ref": "Section B.1 (s 98K); Table 1",
+   "tags": [
+    "section-98K",
+    "offence",
+    "level-twelve",
+    "ten-years"
+   ]
+  },
+  {
+   "qid": 4808,
+   "qref": "TT-004808",
+   "id": "customs-asycuda-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 98L (inserted by Act 13 of 2023) require?",
+   "options": {
+    "A": "That financial institutions' automated payment systems interface with the customs computer system, enabling real-time electronic settlement of duty",
+    "B": "That all importers open a Zimbabwean bank account before importing",
+    "C": "That ASYCUDA be replaced by a new system by 2025"
+   },
+   "correct": "A",
+   "explanation": "Section 98L (Act 13/2023) compels banks' automated payment systems to interface with the customs computer system, enabling real-time settlement — supporting Step 6 (payment) of filing. It is not an account-opening rule (B) or a system replacement (C).",
+   "source_ref": "Section B.1 (s 98L); Section J Answer 5",
+   "tags": [
+    "section-98L",
+    "payment-interface",
+    "act-13-2023"
+   ]
+  },
+  {
+   "qid": 4809,
+   "qref": "TT-004809",
+   "id": "customs-asycuda-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the s 1 definition of 'entry' integrate the electronic system?",
+   "options": {
+    "A": "'Entry' includes recording the required information on the customs computer system where direct trader input facilities exist — so capture into ASYCUDA is the legal act of entering goods",
+    "B": "'Entry' still requires a paper Form 21 only; electronic recording has no legal status",
+    "C": "'Entry' means only the physical arrival of goods at the border"
+   },
+   "correct": "A",
+   "explanation": "The s 1 definition (substituted by Act 18/2000) makes 'entry' include recording the information on the customs computer system where DTI exists — so capturing the SAD into ASYCUDA performs the legal act of entry. B and C deny the electronic integration.",
+   "source_ref": "Section B.2; Executive Summary",
+   "tags": [
+    "entry-definition",
+    "section-1",
+    "direct-trader-input"
+   ]
+  },
+  {
+   "qid": 4810,
+   "qref": "TT-004810",
+   "id": "customs-asycuda-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under reg 18 of the General Regulations, 2021, how is entry on importation effected where DTI facilities exist?",
+   "options": {
+    "A": "By completion and submission of a bill of entry in Form No. 21 AND registration on the customs computer system",
+    "B": "By registration on the computer system only — Form 21 is abolished",
+    "C": "By a verbal declaration to the proper officer"
+   },
+   "correct": "A",
+   "explanation": "Regulation 18 couples the paper instrument to the electronic one: Form 21 PLUS registration on the customs computer system where DTI exists — ASYCUDA is the mode of submission, not a substitute for the bill of entry. B and C misstate the requirement.",
+   "source_ref": "Section B.3 (reg 18); Key takeaways",
+   "tags": [
+    "reg-18",
+    "form-21",
+    "DTI-coupling"
+   ]
+  },
+  {
+   "qid": 4811,
+   "qref": "TT-004811",
+   "id": "customs-asycuda-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the simplified-entry threshold under reg 18(2)?",
+   "options": {
+    "A": "Consignments valued at not more than US$1,000 may be entered by evidence of nature, quantity, origin, value, insurance and freight in lieu of the full Form 21 route",
+    "B": "Consignments up to US$25,000 are exempt from any entry",
+    "C": "All travellers' goods regardless of value"
+   },
+   "correct": "A",
+   "explanation": "Regulation 18(2) provides a simplified entry for consignments not exceeding US$1,000. US$25,000 (B) is the VAT registration threshold, unrelated; travellers' goods (C) are handled under the rebate/Form 49 channels.",
+   "source_ref": "Section B.3 (reg 18(2)); Section F.2",
+   "tags": [
+    "reg-18-2",
+    "simplified-entry",
+    "1000-threshold"
+   ]
+  },
+  {
+   "qid": 4812,
+   "qref": "TT-004812",
+   "id": "customs-asycuda-q12",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What form does the bill of entry take inside ASYCUDA World?",
+   "options": {
+    "A": "The Single Administrative Document (SAD) — a structured electronic declaration",
+    "B": "A scanned PDF of the paper invoice",
+    "C": "A spreadsheet emailed to ZIMRA"
+   },
+   "correct": "A",
+   "explanation": "In ASYCUDA the bill of entry is the Single Administrative Document (SAD), a box-structured electronic declaration distinguished by the CPC. It is not a scanned invoice (B) or an emailed spreadsheet (C).",
+   "source_ref": "Section C.3; Executive Summary",
+   "tags": [
+    "SAD",
+    "single-administrative-document",
+    "bill-of-entry"
+   ]
+  },
+  {
+   "qid": 4813,
+   "qref": "TT-004813",
+   "id": "customs-asycuda-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the Customs Procedure Code (CPC) on the SAD determine?",
+   "options": {
+    "A": "What is being done with the goods, and therefore how they are treated fiscally and procedurally (home consumption, warehousing, transit, temporary import, rebate, re-export)",
+    "B": "The tariff classification of the goods",
+    "C": "The exchange rate applied to the FOB value"
+   },
+   "correct": "A",
+   "explanation": "The CPC signals the intended procedure, determining whether duty is collected now, deferred, suspended, secured by bond or relieved. Classification (B) is a separate field; the exchange rate (C) comes from the s 115A customs rate table.",
+   "source_ref": "Section C.4; Key takeaways",
+   "tags": [
+    "CPC",
+    "procedure",
+    "fiscal-treatment"
+   ]
+  },
+  {
+   "qid": 4814,
+   "qref": "TT-004814",
+   "id": "customs-asycuda-q14",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An importer instructs that goods be warehoused, but the agent files the SAD under the home-consumption CPC and pays full duty. What is the consequence?",
+   "options": {
+    "A": "Duty is collected now that should have been suspended under the warehouse bond (s 69); the deferral and the s 75 rate-at-ex-warehouse benefit are lost, and an amendment/refund is needed",
+    "B": "Nothing — the CPC is a clerical field with no fiscal effect",
+    "C": "The goods are automatically re-routed to a bonded warehouse"
+   },
+   "correct": "A",
+   "explanation": "A wrong CPC changes the legal character of the entry: coding warehousing as home consumption collects duty that should have been suspended (s 69), loses the s 75 deferral, and requires an amendment (Forms 45/46) and possibly a refund. The CPC is a legal election, not clerical (B), and the system does not auto-correct it (C).",
+   "source_ref": "Section E.4; Section H Pitfall 1; Section J Answer 4",
+   "tags": [
+    "wrong-CPC",
+    "warehousing",
+    "section-69",
+    "section-75"
+   ]
+  },
+  {
+   "qid": 4815,
+   "qref": "TT-004815",
+   "id": "customs-asycuda-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the four lanes the ASYCUDA Selectivity Engine can assign, and what does each mean?",
+   "options": {
+    "A": "Green (release, no check), Yellow (documentary check), Red (physical examination), Blue (released then post-clearance audit)",
+    "B": "Fast, Standard, Slow, Hold",
+    "C": "Import, Export, Transit, Warehouse"
+   },
+   "correct": "A",
+   "explanation": "The four channels are Green (no intervention), Yellow (documentary check), Red (physical exam), and Blue (release with a post-clearance audit flag). B and C are invented schemes; the lanes are risk-based, not speed- or direction-based.",
+   "source_ref": "Section C.6; Table 2; Key takeaways",
+   "tags": [
+    "selectivity",
+    "four-lanes",
+    "green-yellow-red-blue"
+   ]
+  },
+  {
+   "qid": 4816,
+   "qref": "TT-004816",
+   "id": "customs-asycuda-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who controls which lane a declaration is routed to?",
+   "options": {
+    "A": "The selectivity engine — automatically and intelligence-led; the agent cannot choose Green, only file a clean, low-risk declaration more likely to draw it",
+    "B": "The declaring agent, who selects the lane on the SAD",
+    "C": "The importer, by paying an expedite fee"
+   },
+   "correct": "A",
+   "explanation": "Lane allocation is automatic and intelligence-led, beyond the agent's discretion; honest, complete declarations from compliant traders are more likely to clear Green. The agent cannot select the lane (B), and there is no expedite fee (C).",
+   "source_ref": "Section C.6; Section E.5",
+   "tags": [
+    "lane-allocation",
+    "automatic",
+    "intelligence-led"
+   ]
+  },
+  {
+   "qid": 4817,
+   "qref": "TT-004817",
+   "id": "customs-asycuda-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the Blue lane, and how does it reconcile facilitation with control?",
+   "options": {
+    "A": "Goods are released (often through Green for facilitation) but flagged for post-clearance audit under s 223/223A — low intervention at the border, verification later from the books",
+    "B": "Goods are detained indefinitely pending investigation",
+    "C": "Goods are exempt from all audit"
+   },
+   "correct": "A",
+   "explanation": "The Blue lane releases the goods but flags the declaration for post-clearance audit (s 223A), reconciling border facilitation with later book-based control. It is not indefinite detention (B) or an audit exemption (C).",
+   "source_ref": "Section C.6; Section D Step 9; Key takeaways",
+   "tags": [
+    "blue-lane",
+    "post-clearance-audit",
+    "section-223A"
+   ]
+  },
+  {
+   "qid": 4818,
+   "qref": "TT-004818",
+   "id": "customs-asycuda-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A road import: tariff line 6109.10.00 at 40% + US$3/Kg; FOB US$20,000, freight US$1,200, insurance US$200, net weight 1,000 Kg, no surtax/excise. What is the customs duty?",
+   "options": {
+    "A": "USD 11,560.00",
+    "B": "USD 8,560.00",
+    "C": "USD 8,000.00"
+   },
+   "correct": "A",
+   "explanation": "VDP (CIF) = 20,000+1,200+200 = 21,400. Duty = ad valorem 40%×21,400 = 8,560 PLUS specific US$3/Kg×1,000 = 3,000, total = USD 11,560. B is the ad valorem component only (omitting the specific); C wrongly applies 40% to FOB only.",
+   "source_ref": "Section E.1 (worked example, steps 1–4)",
+   "tags": [
+    "calculation",
+    "compound-rate",
+    "duty",
+    "weight-box"
+   ]
+  },
+  {
+   "qid": 4819,
+   "qref": "TT-004819",
+   "id": "customs-asycuda-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Continuing Example 1 (VDP 21,400, duty 11,560, no surtax/excise), what is the import VAT at 15.5%?",
+   "options": {
+    "A": "USD 5,108.80",
+    "B": "USD 3,317.00",
+    "C": "USD 6,260.40"
+   },
+   "correct": "A",
+   "explanation": "VAT base (s 12(2)) = VDP + duty excluding surtax = 21,400 + 11,560 = 32,960; VAT = 32,960 × 15.5% = USD 5,108.80. B applies 15.5% to VDP only; C wrongly inflates the base.",
+   "source_ref": "Section E.1 (steps 8)",
+   "tags": [
+    "calculation",
+    "import-VAT",
+    "15.5-percent",
+    "VAT-base"
+   ]
+  },
+  {
+   "qid": 4820,
+   "qref": "TT-004820",
+   "id": "customs-asycuda-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Bulawayo import: 25% ad valorem (no surtax/excise); FOB US$8,000, freight US$600, insurance US$100, non-preferential. What is the total payable to ZIMRA (duty + import VAT at 15.5%)?",
+   "options": {
+    "A": "USD 3,860.63",
+    "B": "USD 3,375.63",
+    "C": "USD 2,175.00"
+   },
+   "correct": "A",
+   "explanation": "VDP = 8,000+600+100 = 8,700; duty 25%×8,700 = 2,175; VAT base = 8,700+2,175 = 10,875; VAT 15.5% = 1,685.63; total = 2,175 + 1,685.63 = USD 3,860.63. B applies 25% to FOB; C is duty only.",
+   "source_ref": "Section J Answer 3 (worked computation)",
+   "tags": [
+    "calculation",
+    "ad-valorem",
+    "total-payable"
+   ]
+  },
+  {
+   "qid": 4821,
+   "qref": "TT-004821",
+   "id": "customs-asycuda-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Example 1's consignment with a valid SADC certificate reducing the ad valorem to 0% (specific US$3/Kg still applies). The total payable falls from USD 16,668.80 to USD 6,782.00. What is the preference saving?",
+   "options": {
+    "A": "USD 9,886.80",
+    "B": "USD 8,560.00",
+    "C": "USD 5,108.80"
+   },
+   "correct": "A",
+   "explanation": "Preference saving = 16,668.80 − 6,782.00 = USD 9,886.80. Preference acts only at Step 4 (the rate), never on the Customs Value. B is the ad valorem duty removed; C is the original VAT figure.",
+   "source_ref": "Section E.2 (preference saving)",
+   "tags": [
+    "calculation",
+    "preference",
+    "SADC",
+    "saving"
+   ]
+  },
+  {
+   "qid": 4822,
+   "qref": "TT-004822",
+   "id": "customs-asycuda-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On a SAD with a valid preference claim, at which step does preference operate?",
+   "options": {
+    "A": "Only at Step 4 (the duty rate) — never on the Customs Value, which is unaffected",
+    "B": "On the Customs Value, reducing the CIF figure",
+    "C": "On the import VAT rate, reducing it below 15.5%"
+   },
+   "correct": "A",
+   "explanation": "Preference acts only on the rate (Step 4), reducing or removing duty; the Customs Value is unchanged, and the VAT rate is fixed at 15.5%. B and C misplace where preference bites.",
+   "source_ref": "Section E.2; Section C.5",
+   "tags": [
+    "preference",
+    "rate-only",
+    "customs-value"
+   ]
+  },
+  {
+   "qid": 4823,
+   "qref": "TT-004823",
+   "id": "customs-asycuda-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the VAT-on-importation base under s 12(2) of the VAT Act?",
+   "options": {
+    "A": "Customs Value plus customs duty, but EXCLUDING surtax, at 15.5% (from 1 January 2026)",
+    "B": "Customs Value plus duty plus surtax plus excise (the full DPV)",
+    "C": "The FOB value only"
+   },
+   "correct": "A",
+   "explanation": "Section 12(2) fixes the import-VAT base as Customs Value + duty, excluding surtax, at 15.5%. Where surtax/excise are nil the base equals the DPV, but the rule itself excludes surtax. The full DPV (B) and FOB (C) are wrong bases.",
+   "source_ref": "Section B.4; Section C.5 (step 8); Section J Answer 3",
+   "tags": [
+    "VAT-base",
+    "section-12-2",
+    "exclude-surtax"
+   ]
+  },
+  {
+   "qid": 4824,
+   "qref": "TT-004824",
+   "id": "customs-asycuda-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the central discipline regarding ASYCUDA's automation?",
+   "options": {
+    "A": "ASYCUDA automates computation, not judgement — it computes correctly only on correct inputs; the analyst classifies, values and selects the CPC first",
+    "B": "ASYCUDA performs the classification and valuation analysis for the agent",
+    "C": "ASYCUDA guarantees a Green lane for any declaration"
+   },
+   "correct": "A",
+   "explanation": "ASYCUDA computes the cascade faithfully on whatever inputs it is given — a wrong tariff line, value, origin or CPC yields a wrong assessment. The order of dependence runs from analyst to system, so it does not do the analysis (B) or guarantee Green (C).",
+   "source_ref": "Section A.3; Section C.1; Pitfall 2",
+   "tags": [
+    "automation",
+    "analyst-first",
+    "garbage-in"
+   ]
+  },
+  {
+   "qid": 4825,
+   "qref": "TT-004825",
+   "id": "customs-asycuda-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A SAD on a compound-rate line (40% + US$3/Kg) is filed with the weight box left blank. What is the effect?",
+   "options": {
+    "A": "The entire specific component (US$3/Kg) is lost — a systematic under-collection that post-clearance audit readily detects",
+    "B": "The ad valorem component is doubled to compensate",
+    "C": "ASYCUDA rejects the SAD and auto-fills the weight"
+   },
+   "correct": "A",
+   "explanation": "On a specific/compound line, omitting the weight loses the specific component (here US$3,000), under-collecting duty — a discrepancy PCA detects from the invoice and packing list. It does not double the ad valorem (B), and the system does not invent the weight (C).",
+   "source_ref": "Section E.1; Pitfall 3",
+   "tags": [
+    "weight-box",
+    "compound-rate",
+    "under-collection"
+   ]
+  },
+  {
+   "qid": 4826,
+   "qref": "TT-004826",
+   "id": "customs-asycuda-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On a Red-lane routing, what does the officer do, and what can follow if the examination contradicts the declaration?",
+   "options": {
+    "A": "Physically examine the goods; contradictions trigger re-assessment/amendment (Forms 45/46), false-declaration offences (ss 44, 174), and possible seizure/forfeiture (ss 193, 188)",
+    "B": "Release the goods without any check",
+    "C": "Only flag the declaration for a future audit"
+   },
+   "correct": "A",
+   "explanation": "Red means physical examination; discrepancies trigger re-assessment and amendment, the invalid-entry/false-declaration offences (ss 44, 174), and possible seizure/forfeiture (ss 193, 188). Release without check is Green (B); audit-flagging is Blue (C).",
+   "source_ref": "Section D Step 7; Section J Answer 2",
+   "tags": [
+    "red-lane",
+    "physical-examination",
+    "offences",
+    "seizure"
+   ]
+  },
+  {
+   "qid": 4827,
+   "qref": "TT-004827",
+   "id": "customs-asycuda-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When ASYCUDA is inoperative, what does s 98J authorise?",
+   "options": {
+    "A": "Manual clearance in writing in the prescribed manner, with the entry migrated into the system on restoration (and originals on demand)",
+    "B": "Suspension of all imports until the system returns",
+    "C": "Release of all goods free of duty during downtime"
+   },
+   "correct": "A",
+   "explanation": "Section 98J(1) authorises written manual/contingency clearance during downtime, with regularisation when the system is restored; s 98J(2) lets the Commissioner demand originals. It is neither an import freeze (B) nor a free release (C).",
+   "source_ref": "Section B.1 (s 98J); Section D Step 10; Pitfall 10",
+   "tags": [
+    "section-98J",
+    "downtime",
+    "manual-clearance"
+   ]
+  },
+  {
+   "qid": 4828,
+   "qref": "TT-004828",
+   "id": "customs-asycuda-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How long must the SAD, assessment and supporting documents be retained, and how is the duty satisfied electronically?",
+   "options": {
+    "A": "Six years (s 223); electronic retention satisfies the rule under s 98G if the record stays accessible and original-equivalent",
+    "B": "Two years; paper copies only",
+    "C": "Until release of the goods, then they may be deleted"
+   },
+   "correct": "A",
+   "explanation": "Section 223 requires six-year retention, and s 98G deems electronic retention sufficient if the record remains accessible and accurately represents the original. Two years/paper-only (B) and delete-on-release (C) are wrong.",
+   "source_ref": "Section B.1 (s 98G); Section D Step 9; Key takeaways",
+   "tags": [
+    "records",
+    "six-years",
+    "section-223",
+    "section-98G"
+   ]
+  },
+  {
+   "qid": 4829,
+   "qref": "TT-004829",
+   "id": "customs-asycuda-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On discovering an error in a registered SAD, what does s 44(4) require?",
+   "options": {
+    "A": "The declarant must forthwith report and amend it (Forms 45/46) and pay any shortfall",
+    "B": "The declarant may leave the error until the next audit",
+    "C": "The declarant must cancel the entire bill of entry"
+   },
+   "correct": "A",
+   "explanation": "Section 44(4) requires a known error to be forthwith reported and amended (Forms 45/46), paying any shortfall; sitting on a known error turns an innocent mistake into a culpable one. Waiting (B) or cancelling everything (C) is wrong.",
+   "source_ref": "Section D Step 9; Pitfall 8",
+   "tags": [
+    "amendment",
+    "section-44-4",
+    "forthwith"
+   ]
+  },
+  {
+   "qid": 4830,
+   "qref": "TT-004830",
+   "id": "customs-asycuda-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the AEO programme (s 98C(e), s 216B) deliver to accredited trusted traders?",
+   "options": {
+    "A": "Systematically reduced intervention and expedited, advance clearance",
+    "B": "Exemption from paying any customs duty",
+    "C": "The right to choose their own ASYCUDA lane"
+   },
+   "correct": "A",
+   "explanation": "AEO accreditation formalises reduced intervention and expedited/advance clearance for compliant traders. It does not exempt duty (B) or let traders choose lanes (C — allocation remains the engine's).",
+   "source_ref": "Section C.6; Section F.4; Key takeaways",
+   "tags": [
+    "AEO",
+    "reduced-intervention",
+    "trusted-trader"
+   ]
+  },
+  {
+   "qid": 4831,
+   "qref": "TT-004831",
+   "id": "customs-asycuda-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which international-law obligations does ASYCUDA principally operationalise?",
+   "options": {
+    "A": "The WTO Trade Facilitation Agreement (pre-arrival processing, electronic payment, risk management, post-clearance audit) and the Revised Kyoto Convention",
+    "B": "The Vienna Convention on the Law of Treaties only",
+    "C": "Bilateral investment treaties"
+   },
+   "correct": "A",
+   "explanation": "ASYCUDA gives effect to the WTO TFA (Arts 7.1, 7.2, 7.4, 7.5, 7.7, 10.4) and the Revised Kyoto Convention's IT/risk/simplification standards. The Vienna Convention (B) and BITs (C) are unrelated.",
+   "source_ref": "Section B.5; Key takeaways (big picture)",
+   "tags": [
+    "WTO-TFA",
+    "revised-kyoto",
+    "trade-facilitation"
+   ]
+  },
+  {
+   "qid": 4832,
+   "qref": "TT-004832",
+   "id": "customs-asycuda-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is allowing an unlicensed clerk to use a licensed agent's digital signature dangerous?",
+   "options": {
+    "A": "It breaches s 98F(3) and is an offence under s 98K, while the s 98I(3) presumption fixes the registered user with responsibility for what is filed under it",
+    "B": "It is permitted as long as the clerk is supervised",
+    "C": "It only voids the SAD, with no further consequence"
+   },
+   "correct": "A",
+   "explanation": "Letting an unlicensed employee use the signature breaches s 98F(3) and is an offence under s 98K, and the s 98I(3) presumption still holds the registered user responsible. It is not permitted under supervision (B), and the consequences exceed a void SAD (C).",
+   "source_ref": "Pitfall 6; Section C.2",
+   "tags": [
+    "signature-misuse",
+    "section-98F-3",
+    "section-98K"
+   ]
+  },
+  {
+   "qid": 4833,
+   "qref": "TT-004833",
+   "id": "customs-asycuda-q33",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 98B establish about electronic data as evidence?",
+   "options": {
+    "A": "Admissibility shall not be denied solely because the data is electronic; it is given due evidential weight",
+    "B": "Electronic records are inadmissible unless printed and certified",
+    "C": "Only ZIMRA, not the trader, may rely on electronic records"
+   },
+   "correct": "A",
+   "explanation": "Section 98B removes the 'not an original' objection: electronic data is admissible and given due evidential weight (judged on reliability of generation, storage and identification). So printing/certification is not required (B), and the rule applies to all parties (C).",
+   "source_ref": "Section B.1 (s 98B); Table 1",
+   "tags": [
+    "section-98B",
+    "evidence",
+    "admissibility"
+   ]
+  },
+  {
+   "qid": 4834,
+   "qref": "TT-004834",
+   "id": "customs-asycuda-q34",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An air import: FOB EUR 10,000 at customs rate EUR1 = USD1.08; no separate freight/insurance so air deeming (15% of FOB) applies; 10% duty, no surtax/excise. What is the Customs Value (VDP)?",
+   "options": {
+    "A": "USD 12,420.00",
+    "B": "USD 10,800.00",
+    "C": "USD 11,880.00"
+   },
+   "correct": "A",
+   "explanation": "FOB = 10,000×1.08 = 10,800; air deeming freight+insurance = 15%×10,800 = 1,620; VDP = 10,800 + 1,620 = USD 12,420. B omits the deemed freight/insurance; C mis-applies the percentage.",
+   "source_ref": "Section E.3 (steps 1–2)",
+   "tags": [
+    "calculation",
+    "air-deeming",
+    "currency-conversion",
+    "VDP"
+   ]
+  }
+ ]
+}

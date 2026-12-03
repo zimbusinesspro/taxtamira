@@ -1,0 +1,561 @@
+{
+ "lesson_slug": "tarmschangebank",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Changing Bank Details: The Most Boring Update in TaRMS - Until a Refund Goes to the Wrong Account",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3753,
+   "qref": "TT-003753",
+   "id": "tarmschangebank-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the bank account on a TaRMS record matter so much?",
+   "options": {
+    "A": "it is purely cosmetic administrative trivia",
+    "B": "it is the destination of every refund withdrawal, and the account must have been pre-loaded under Taxpayer Information before Payments -> Withdrawal can pay",
+    "C": "it sets the taxpayer's VAT rate"
+   },
+   "correct": "B",
+   "explanation": "The bank record is the destination of every refund withdrawal: the guide confirms a withdrawal is paid to the taxpayer's accounts and the account 'must have been pre-loaded under Taxpayer Information'. It is not cosmetic (A) and has nothing to do with the VAT rate (C).",
+   "source_ref": "Executive Summary; Section A",
+   "tags": [
+    "bank-record",
+    "withdrawal",
+    "pre-loaded"
+   ]
+  },
+  {
+   "qid": 3754,
+   "qref": "TT-003754",
+   "id": "tarmschangebank-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In which module do bank details live?",
+   "options": {
+    "A": "Taxpayer Information (the Taxpayer Profile page)",
+    "B": "Payments",
+    "C": "Case Management"
+   },
+   "correct": "A",
+   "explanation": "Bank details live in the Taxpayer Information module, viewed on the Taxpayer Profile page (read-only / partly editable), with changes travelling as amendment applications tracked on the Applications page. Payments (B) is where withdrawals are requested; Case Management (C) handles disputes.",
+   "source_ref": "Executive Summary; Section C.1",
+   "tags": [
+    "Taxpayer-Information",
+    "Taxpayer-Profile",
+    "module"
+   ]
+  },
+  {
+   "qid": 3755,
+   "qref": "TT-003755",
+   "id": "tarmschangebank-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does the Income Tax Act or VAT Act contain a section expressly requiring notification of a change of bank account?",
+   "options": {
+    "A": "no - neither Act names bank details; the duty is assembled from general particulars-currency duties and the prescribed forms",
+    "B": "yes - a dedicated 'bank details' section with a 7-day deadline",
+    "C": "yes - but only in the VAT Act"
+   },
+   "correct": "A",
+   "explanation": "Neither Act contains a provision expressly requiring notification of a bank-account change; the obligation is layered - general change-notification duties (ITA s 25B(4); VAT s 25) plus the prescribed forms (ITF 263 Section 3) that demand the bank record. There is no dedicated 7-day section (B) and it is not VAT-only (C).",
+   "source_ref": "Section B (the honest position); Section B.4",
+   "tags": [
+    "no-section",
+    "honest-position",
+    "layered-duty"
+   ]
+  },
+  {
+   "qid": 3756,
+   "qref": "TT-003756",
+   "id": "tarmschangebank-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under ITA s 25B(4), a registrable taxpayer must notify the Commissioner within how many days of changing their address or ceasing to be registrable?",
+   "options": {
+    "A": "14 days",
+    "B": "30 days",
+    "C": "90 days"
+   },
+   "correct": "A",
+   "explanation": "Section 25B(4) requires notification within 14 days of an address change or cessation, in such manner and form as may be prescribed - note the named triggers are address and cessation, not bank details. It is not 30 (B) or 90 days (C).",
+   "source_ref": "Section B.1 (s 25B(4))",
+   "tags": [
+    "s25B(4)",
+    "14-day",
+    "address"
+   ]
+  },
+  {
+   "qid": 3757,
+   "qref": "TT-003757",
+   "id": "tarmschangebank-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under VAT s 25, a registered operator must notify changes (name, address, constitution, nature of trade) within how many days, and in what form?",
+   "options": {
+    "A": "21 days, in the prescribed form (with a proviso excluding company ownership changes)",
+    "B": "14 days, orally",
+    "C": "60 days, by email only"
+   },
+   "correct": "A",
+   "explanation": "Section 25 requires notification within 21 days and in the prescribed form for changes in name, address, constitution or nature of the principal trade (and listed triggers), with a proviso excluding company ownership changes - bank details are not in the list. It is not 14 days orally (B) or 60 days by email (C).",
+   "source_ref": "Section B.1 (s 25)",
+   "tags": [
+    "VAT",
+    "s25",
+    "21-day",
+    "prescribed-form"
+   ]
+  },
+  {
+   "qid": 3758,
+   "qref": "TT-003758",
+   "id": "tarmschangebank-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which prescribed form demands the bank record (bank, branch & code, account type, account number)?",
+   "options": {
+    "A": "Section 3 of the ITF 263",
+    "B": "the VAT 7 return",
+    "C": "the P2 PAYE return"
+   },
+   "correct": "A",
+   "explanation": "Section 3 of the ITF 263 form requires Name of Bank, Branch Name & Code, Type of Account and Account Number, with the dual-currency 'list both' rule. The VAT 7 (B) and P2 (C) are tax returns, not where the bank record is collected.",
+   "source_ref": "Section B.2 (ITF 263 Section 3)",
+   "tags": [
+    "ITF263",
+    "Section-3",
+    "bank-record"
+   ]
+  },
+  {
+   "qid": 3759,
+   "qref": "TT-003759",
+   "id": "tarmschangebank-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In what currency are refunds issued?",
+   "options": {
+    "A": "always in USD",
+    "B": "in the currency of the over-payment - so the record should hold both a USD (FCA) and a ZiG account",
+    "C": "always converted to ZiG"
+   },
+   "correct": "B",
+   "explanation": "Refunds issue in the currency of the over-payment (a USD credit refunds in USD; a ZiG credit in ZiG), so the ITF 263 guide says to 'list both' a USD-capable FCA and a ZiG account. It is not always USD (A) or always ZiG (C).",
+   "source_ref": "Section B.2; Section C.3",
+   "tags": [
+    "currency",
+    "over-payment",
+    "dual-currency"
+   ]
+  },
+  {
+   "qid": 3760,
+   "qref": "TT-003760",
+   "id": "tarmschangebank-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The confirmed security step the guide requires after a bank change is to:",
+   "options": {
+    "A": "confirm the change visible on Taxpayer Information matches what you intended BEFORE requesting a refund withdrawal",
+    "B": "immediately request a withdrawal to test the account",
+    "C": "delete the old account from the bank's records"
+   },
+   "correct": "A",
+   "explanation": "The guide's load-bearing instruction is to confirm the change visible on Taxpayer Information matches what you intended before requesting a refund withdrawal - the system's only confirmation step that the record now says what you think. Testing by withdrawing first (B) risks misdirection; deleting at the bank (C) is not the SSP step.",
+   "source_ref": "Executive Summary; Section C.2; Section F pitfall 3",
+   "tags": [
+    "verification",
+    "security-step",
+    "before-withdrawal"
+   ]
+  },
+  {
+   "qid": 3761,
+   "qref": "TT-003761",
+   "id": "tarmschangebank-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is changing bank details an 'application', not an instant edit?",
+   "options": {
+    "A": "because the Taxpayer Profile page is read-only / partly editable, so substantive changes travel as amendment applications ZIMRA processes (tracked under Applications)",
+    "B": "because every edit needs a court order",
+    "C": "because bank changes are banned in TaRMS"
+   },
+   "correct": "A",
+   "explanation": "The Taxpayer Profile page is only partly editable, so a bank-details change is submitted as an amendment application that ZIMRA processes and that is tracked on the Applications page (incomplete ones park in Drafts). No court order is needed (B), and bank changes are permitted (C).",
+   "source_ref": "Section C.2 (amendment lifecycle)",
+   "tags": [
+    "amendment-application",
+    "partly-editable",
+    "Applications"
+   ]
+  },
+  {
+   "qid": 3762,
+   "qref": "TT-003762",
+   "id": "tarmschangebank-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the proviso to VAT s 44(1), a refundable amount of ZW$3,000 or US$60 or less is:",
+   "options": {
+    "A": "refunded immediately by special process",
+    "B": "NOT refunded for that period but carried forward to the next succeeding tax period",
+    "C": "forfeited to ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "The s 44(1) proviso provides that a refundable amount of ZW$3,000 or US$60 (or the prescribed amount) or less is not refunded for that period but carried forward to the next succeeding tax period (accounted for under s 15(4)). It is not specially refunded (A) or forfeited (C).",
+   "source_ref": "Section B.3 (s 44(1) proviso); Section H Answer 4",
+   "tags": [
+    "VAT",
+    "s44(1)",
+    "small-amount",
+    "carry-forward"
+   ]
+  },
+  {
+   "qid": 3763,
+   "qref": "TT-003763",
+   "id": "tarmschangebank-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A VAT refund claim under s 44(1) must be made within what period?",
+   "options": {
+    "A": "6 years after the end of the tax period",
+    "B": "30 days after the assessment",
+    "C": "12 months after the over-payment"
+   },
+   "correct": "A",
+   "explanation": "Section 44(1) proviso requires the refund claim to be made within 6 years after the end of the tax period; a clean bank record does not unlock a refund that the time bar (or s 44(7) unfiled-return rule) blocks. It is not 30 days (B) or 12 months (C).",
+   "source_ref": "Section B.3 (s 44(1))",
+   "tags": [
+    "VAT",
+    "s44",
+    "6-year",
+    "claim-limit"
+   ]
+  },
+  {
+   "qid": 3764,
+   "qref": "TT-003764",
+   "id": "tarmschangebank-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the bank record get its own security rule, unlike most editable particulars?",
+   "options": {
+    "A": "because it is the only particular whose alteration redirects money - an attacker who changes it can divert every future refund",
+    "B": "because it changes the taxpayer's tax rate",
+    "C": "because the law requires daily verification"
+   },
+   "correct": "A",
+   "explanation": "Of all editable particulars, the bank account is the only one whose alteration redirects money (like supplier-payment fraud), so the guide singles out bank changes for a verification ritual and the Roles lesson's separation of duties matters most here. It does not change the tax rate (B), and there is no daily-verification law (C).",
+   "source_ref": "Section A; Section C.4 (fraud lens)",
+   "tags": [
+    "fraud-surface",
+    "redirect-money",
+    "security"
+   ]
+  },
+  {
+   "qid": 3765,
+   "qref": "TT-003765",
+   "id": "tarmschangebank-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The recommended maker-checker control for bank changes is to:",
+   "options": {
+    "A": "let every assignee edit the profile for convenience",
+    "B": "restrict the profile-amendment permission to few users, and ideally NOT the same users who initiate withdrawals - a maker-checker split across modules",
+    "C": "give one super-user all permissions"
+   },
+   "correct": "B",
+   "explanation": "The amendment permission should sit with few users and, ideally, not the same users who initiate withdrawals - a maker-checker split across the two modules, with quarterly assignee review and same-day removal of leavers. Letting everyone edit (A) or concentrating all power in one super-user (C) defeats the control.",
+   "source_ref": "Section C.4; Section D.3; Section F pitfall 4",
+   "tags": [
+    "maker-checker",
+    "role-separation",
+    "withdrawal"
+   ]
+  },
+  {
+   "qid": 3766,
+   "qref": "TT-003766",
+   "id": "tarmschangebank-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An unexpected SSP notification that a profile (bank-details) amendment was submitted - with no matching internal instruction - should be treated as:",
+   "options": {
+    "A": "routine noise to be ignored",
+    "B": "the highest-signal fraud indicator the module produces - trigger the incident routine (hold withdrawals, reset credentials, review assignees, E-Message ZIMRA)",
+    "C": "automatic confirmation the change was correct"
+   },
+   "correct": "B",
+   "explanation": "An unexplained amendment notification is the single highest-signal fraud indicator this module produces; it triggers the incident routine - freeze pending withdrawals, force password resets for amendment-permission users, review Assignee Management, verify the record, and contact ZIMRA via E-Messaging. It is not noise (A) or a confirmation of correctness (C).",
+   "source_ref": "Section C.4; Section F pitfall 7; Section H Answer 5",
+   "tags": [
+    "notification",
+    "incident",
+    "fraud-indicator"
+   ]
+  },
+  {
+   "qid": 3767,
+   "qref": "TT-003767",
+   "id": "tarmschangebank-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When should the bank record be maintained?",
+   "options": {
+    "A": "at refund time, once a credit appears",
+    "B": "on the banking event (within days of the account changing) - by refund time it is too late to be timely",
+    "C": "only at the annual ITF 263 renewal"
+   },
+   "correct": "B",
+   "explanation": "The discipline is to change the bank record when the banking change happens, not when the refund is needed - the withdrawal machinery reads the pre-loaded record, so an amendment lodged after a refund is approved adds its full processing time to the wait (pitfall 1). Refund-time (A) and renewal-only (C) updates are too late.",
+   "source_ref": "Section A; Section D.1; Section F pitfall 1",
+   "tags": [
+    "timing",
+    "banking-event",
+    "discipline"
+   ]
+  },
+  {
+   "qid": 3768,
+   "qref": "TT-003768",
+   "id": "tarmschangebank-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does a stale bank record affect tax clearance (ITF 263)?",
+   "options": {
+    "A": "it has no effect on clearance",
+    "B": "ZIMRA cross-checks the ITF 263 application against the Taxpayer Information profile, so out-of-date information delays clearance - sequence bank changes away from the renewal window",
+    "C": "it automatically issues the certificate faster"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA cross-checks ITF 263 applications against the Taxpayer Information profile, so a stale or mid-amendment bank record at renewal time invites delay; the guidance is to sequence bank changes away from the October-November renewal window or complete them well before applying. It is not effect-free (A) or an accelerant (C).",
+   "source_ref": "Section A; Section F pitfall 6",
+   "tags": [
+    "ITF263",
+    "cross-check",
+    "clearance-delay"
+   ]
+  },
+  {
+   "qid": 3769,
+   "qref": "TT-003769",
+   "id": "tarmschangebank-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Before submitting a bank-details amendment, an agent managing several clients must first:",
+   "options": {
+    "A": "shift into the correct taxpayer (user -> taxpayer mode), confirming the TIN shown is the entity whose bank changed",
+    "B": "log in as the taxpayer using their password",
+    "C": "change their own personal bank details first"
+   },
+   "correct": "A",
+   "explanation": "The user-vs-taxpayer distinction means the agent must shift into the correct taxpayer so the profile shown is the right one - an agent changes the bank record of the taxpayer they are shifted into, not their own. Logging in with the taxpayer's password (B) breaches credential hygiene; changing personal details (C) is irrelevant.",
+   "source_ref": "Section C.1; Section C.5 step 2",
+   "tags": [
+    "user-vs-taxpayer",
+    "shift",
+    "agent"
+   ]
+  },
+  {
+   "qid": 3770,
+   "qref": "TT-003770",
+   "id": "tarmschangebank-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Rudo moved her FCA to a new bank and closed the old account in March but never updated TaRMS. Her ITF 12C refund of USD 1,400 is approved; her withdrawal points at the pre-loaded (now closed) account. What happens, and what was the lesson?",
+   "options": {
+    "A": "the refund pays automatically to her new account, since banks reroute closed-account payments",
+    "B": "the withdrawal fails and the credit sits in the Single Account until she lodges the bank-details amendment, waits for it to effect, verifies it and re-requests - the bank record is maintained on the banking event, not the refund event",
+    "C": "the refund is forfeited because the account was closed"
+   },
+   "correct": "B",
+   "explanation": "The withdrawal points at the pre-loaded account, which no longer exists, so it fails and the credit sits in the Single Account while Rudo belatedly amends the bank details, waits, verifies and re-requests - weeks of avoidable delay on money already hers. Banks do not reroute closed-account payments (A), and the credit is not forfeited (C). The lesson: maintain the record on the banking event.",
+   "source_ref": "Section D.1 (Rudo scenario)",
+   "tags": [
+    "scenario",
+    "closed-account",
+    "timing",
+    "refund"
+   ]
+  },
+  {
+   "qid": 3771,
+   "qref": "TT-003771",
+   "id": "tarmschangebank-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tendai holds a ZiG account and a USD FCA, but only the ZiG account is loaded in TaRMS. His Single Account shows a USD 2,300 VAT credit and a ZiG credit worth about USD 90. If he applies to withdraw both today:",
+   "options": {
+    "A": "both refund normally to the ZiG account",
+    "B": "the USD 2,300 has no landing strip (no FCA loaded, and refunds issue in the currency of the over-payment) so it stalls until he adds the FCA, verifies it and re-requests; the ZiG credit (about USD 90, above the US$60 floor) is withdrawable to the loaded ZiG account",
+    "C": "both credits are carried forward as small amounts"
+   },
+   "correct": "B",
+   "explanation": "Refunds issue in the currency of the over-payment, so the USD 2,300 credit cannot pay to a missing FCA and stalls until Tendai loads the FCA, verifies it and re-requests; the ZiG credit (about USD 90 equivalent) clears the ZW$3,000/US$60 small-amount floor and is withdrawable to the loaded ZiG account. The USD credit cannot pay to a ZiG account (A), and a ~USD 90 credit is not a small-amount carry-forward (C). He should have loaded both accounts first.",
+   "source_ref": "Section G/H Question and Answer 2",
+   "tags": [
+    "scenario",
+    "dual-currency",
+    "landing-strip",
+    "small-amount"
+   ]
+  },
+  {
+   "qid": 3772,
+   "qref": "TT-003772",
+   "id": "tarmschangebank-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A VAT-registered operator has a refundable credit of US$55 for a tax period, and its bank record is perfectly current. What happens to the amount?",
+   "options": {
+    "A": "it is refunded to the current account, since the record is correct",
+    "B": "it is NOT refunded but carried forward to the next succeeding tax period, because US$55 is below the US$60 (ZW$3,000) floor in the s 44(1) proviso - the bank record's accuracy is irrelevant below the floor",
+    "C": "it is paid in cash at a ZIMRA office"
+   },
+   "correct": "B",
+   "explanation": "Under the s 44(1) proviso, a refundable amount of US$60 (or ZW$3,000) or less is not refunded but carried forward to the next succeeding tax period; US$55 is below the floor, so the law parks the credit regardless of how current the bank record is. A correct record does not unlock a sub-floor refund (A), and it is not paid in cash (C).",
+   "source_ref": "Section G/H Question and Answer 4; Section B.3",
+   "tags": [
+    "scenario",
+    "s44(1)",
+    "small-amount",
+    "carry-forward"
+   ]
+  },
+  {
+   "qid": 3773,
+   "qref": "TT-003773",
+   "id": "tarmschangebank-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Holdings (five TINs) treats bank-detail amendments as a controlled treasury event. Which set of controls matches the lesson's model?",
+   "options": {
+    "A": "let any group accountant change any entity's bank details quickly to avoid delay",
+    "B": "the amendment permission sits with two named group-tax users (neither holding withdrawal-initiation rights); every amendment needs a dual-signed internal instruction first; a second person performs the verification step and files a dated screenshot; assignees are reviewed quarterly; and any unmatched amendment notification triggers the incident routine",
+    "C": "rely solely on ZIMRA to catch any fraudulent change"
+   },
+   "correct": "B",
+   "explanation": "Mukonde's standing controls: the profile-amendment permission sits with two named users who do not hold withdrawal-initiation rights (maker-checker across modules); dual-signed internal instruction before any SSP change; a second person verifies and files a dated screenshot; quarterly assignee review with same-day leaver removal; and unmatched amendment notifications trigger the incident routine. Open editing (A) and relying on ZIMRA (C) abandon the control.",
+   "source_ref": "Section D.3 (Mukonde Holdings)",
+   "tags": [
+    "scenario",
+    "governance",
+    "maker-checker",
+    "controls"
+   ]
+  },
+  {
+   "qid": 3774,
+   "qref": "TT-003774",
+   "id": "tarmschangebank-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which Taxpayer Information page tracks a submitted bank-change amendment from submission to outcome?",
+   "options": {
+    "A": "Applications",
+    "B": "Requests (tax agent assignment)",
+    "C": "Taxpayer Profile only"
+   },
+   "correct": "A",
+   "explanation": "The Applications page lists all amendments and status changes submitted on behalf of the taxpayer and tracks the bank-change application to its outcome. Requests (B) is for tax agent assignment requests; the Taxpayer Profile page (C) is where the change is initiated, not tracked.",
+   "source_ref": "Section C.1; Section C.2",
+   "tags": [
+    "Applications",
+    "tracking",
+    "amendment"
+   ]
+  },
+  {
+   "qid": 3775,
+   "qref": "TT-003775",
+   "id": "tarmschangebank-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which 'Type of Account' option on the ITF 263 supports USD refunds?",
+   "options": {
+    "A": "a foreign currency account (FCA)",
+    "B": "a ZiG savings account only",
+    "C": "a fixed deposit only"
+   },
+   "correct": "A",
+   "explanation": "A foreign currency account (FCA) is one of the confirmed 'Type of Account' options and is what allows a USD over-payment to refund in USD; a dual-currency taxpayer should hold both an FCA and a ZiG account. A ZiG savings account (B) cannot receive a USD refund, and a fixed deposit (C) is not the refund-routing account.",
+   "source_ref": "Section C.3; Section B.2",
+   "tags": [
+    "FCA",
+    "account-type",
+    "USD"
+   ]
+  },
+  {
+   "qid": 3776,
+   "qref": "TT-003776",
+   "id": "tarmschangebank-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is there a statutory penalty aimed specifically at keeping a stale bank account on file?",
+   "options": {
+    "A": "no - there is no penalty provision targeting a stale bank account; the sanction is practical (stalled refunds, delayed clearance, misdirection exposure)",
+    "B": "yes - a flat level-7 fine",
+    "C": "yes - automatic deregistration"
+   },
+   "correct": "A",
+   "explanation": "The lesson states the law honestly: there is no penalty provision aimed specifically at a stale bank account; the sanction is practical - stalled refunds, delayed clearance and exposure to misdirection. There is no flat fine (B) or automatic deregistration (C) for this.",
+   "source_ref": "Section B.4",
+   "tags": [
+    "no-penalty",
+    "practical-sanction",
+    "honest-position"
+   ]
+  },
+  {
+   "qid": 3777,
+   "qref": "TT-003777",
+   "id": "tarmschangebank-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Even with a perfectly current bank record, a VAT refund can still be blocked by which rule?",
+   "options": {
+    "A": "s 44(7) - no refund while any return remains unfiled (a clean bank record does not unlock a refund the filing record blocks)",
+    "B": "a rule requiring the account to be at least 5 years old",
+    "C": "a rule capping all refunds at US$1,000"
+   },
+   "correct": "A",
+   "explanation": "Section 44(7) withholds any refund while any return remains unfiled, and s 44(6) allows set-off against unpaid tax - so a clean bank record does not unlock a refund that the filing record blocks. There is no 5-year-account rule (B) or US$1,000 refund cap (C).",
+   "source_ref": "Section B.3 (s 44(6)-(7))",
+   "tags": [
+    "s44(7)",
+    "unfiled-return",
+    "refund-block"
+   ]
+  },
+  {
+   "qid": 3778,
+   "qref": "TT-003778",
+   "id": "tarmschangebank-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A half-finished bank-details amendment that has not been submitted parks where?",
+   "options": {
+    "A": "in Drafts (Taxpayer Information) - it is not yet submitted and can be resumed",
+    "B": "it is automatically submitted after 24 hours",
+    "C": "it is permanently lost"
+   },
+   "correct": "A",
+   "explanation": "An incomplete amendment application parks in the Drafts page of Taxpayer Information and can be resumed; it is not yet submitted, so it does nothing until completed and lodged. It is not auto-submitted (B) or lost (C).",
+   "source_ref": "Section C.1; Section C.5 step 6",
+   "tags": [
+    "Drafts",
+    "incomplete",
+    "resume"
+   ]
+  }
+ ]
+}

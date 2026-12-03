@@ -1,0 +1,754 @@
+{
+ "lesson_slug": "debttechnology",
+ "module": "Tax Debt Management",
+ "lesson_title": "Technology in Tax Debt Management",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3295,
+   "qref": "TT-003295",
+   "id": "debttechnology-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Part of the Income Tax Act supplies the statutory authority for electronic tax administration (TaRMS/SSP)?",
+   "options": {
+    "A": "Part VIIIA (ss 80B-80L), \"Application of Information Technology to Act\", mirrored by Part XA of the VAT Act",
+    "B": "Part VI (representative taxpayers)",
+    "C": "Part VII (objections and appeals)"
+   },
+   "correct": "A",
+   "explanation": "Part VIIIA of the Income Tax Act (ss 80B-80L, inserted by Finance Act 12/2006) and its mirror Part XA of the VAT Act (ss 68A-68I) authorise computer systems, registered users, digital signatures, electronic evidence and the timing code. B (representative taxpayers) and C (objections) are unrelated Parts.",
+   "source_ref": "Sections A and B.1; Part VIIIA ITA; Part XA VAT",
+   "tags": [
+    "part-VIIIA",
+    "electronic-administration",
+    "ss-80B-80L"
+   ]
+  },
+  {
+   "qid": 3296,
+   "qref": "TT-003296",
+   "id": "debttechnology-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80C (and VAT s 68B), how is electronic data treated as evidence?",
+   "options": {
+    "A": "It is inadmissible unless the original paper exists",
+    "B": "Its admissibility cannot be denied merely because it is electronic or not in original form; it must be given due evidential weight (PIL 17-HH-213)",
+    "C": "It is conclusive and cannot be challenged on weight"
+   },
+   "correct": "B",
+   "explanation": "Section 80C(1) forbids denying admissibility on the sole ground that data is electronic, or (where it is the best evidence reasonably obtainable) because it is not original; s 80C(2) requires it be given due evidential weight, assessed on reliability/integrity/originator (s 80C(3)) — applied via the VAT mirror in PIL 17-HH-213. A denies admissibility; C wrongly bars any challenge to weight.",
+   "source_ref": "Section B.1; s 80C; VAT s 68B; PIL 17-HH-213",
+   "tags": [
+    "electronic-evidence",
+    "section-80C",
+    "admissibility",
+    "PIL"
+   ]
+  },
+  {
+   "qid": 3297,
+   "qref": "TT-003297",
+   "id": "debttechnology-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 80DD (Finance Act 1/2018) do?",
+   "options": {
+    "A": "It abolishes paper returns entirely",
+    "B": "It mandates the Virtual Tax Management System — the legislative name for TaRMS — with operating rules to be prescribed by the Minister under s 90",
+    "C": "It sets the income-tax interest rate"
+   },
+   "correct": "B",
+   "explanation": "Section 80DD mandates the Virtual Tax Management System (the statutory name for TaRMS), directing the Minister to prescribe its operating rules under s 90; the VAT twin (s 68CC) mandates the Virtual Fiscalisation System. A overstates it; C is unrelated (interest rates are fixed by SI).",
+   "source_ref": "Section B.1; s 80DD",
+   "tags": [
+    "section-80DD",
+    "TaRMS",
+    "virtual-tax-management-system"
+   ]
+  },
+  {
+   "qid": 3298,
+   "qref": "TT-003298",
+   "id": "debttechnology-q04",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 80FF, what civil penalty attaches where a taxpayer ignores a notice to become a registered user?",
+   "options": {
+    "A": "A flat US$30 penalty",
+    "B": "US$1,000 (or the lesser level-four maximum) for each day of default, capped at 181 days, waivable where not wilful or negligent",
+    "C": "No penalty — registration is voluntary"
+   },
+   "correct": "B",
+   "explanation": "Section 80FF lets the Commissioner compel a self-assessment taxpayer to register, with a civil penalty of US$1,000 (or the lesser level-four maximum) per day of default, capped at 181 days, waivable where the contravention was not wilful or negligent; continued default thereafter is a criminal offence. A understates it; C is wrong — the Commissioner can compel registration.",
+   "source_ref": "Sections A and B.1; s 80FF",
+   "tags": [
+    "section-80FF",
+    "compulsory-registration",
+    "civil-penalty",
+    "1000-per-day"
+   ]
+  },
+  {
+   "qid": 3299,
+   "qref": "TT-003299",
+   "id": "debttechnology-q05",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A self-assessment taxpayer served with a s 80FF notice stays in default for 200 days. What is the maximum civil penalty, and what happens after the cap?",
+   "options": {
+    "A": "US$200,000; nothing further",
+    "B": "US$181,000 (capped at 181 days); the 19 extra days add no civil penalty, but continued default is a criminal offence (fine up to level 10 / 6 months)",
+    "C": "US$30,000; the rest is waived automatically"
+   },
+   "correct": "B",
+   "explanation": "At US$1,000/day capped at 181 days, the maximum civil penalty is US$181,000; the 19 days beyond the cap add no further civil penalty, but continued default after the 181-day period is a criminal offence under s 80FF(3)(b) (fine up to level 10 or 6 months). A ignores the cap; C invents an automatic waiver and a wrong figure.",
+   "source_ref": "Section H (Answer 3); s 80FF",
+   "tags": [
+    "calculation",
+    "section-80FF",
+    "181-day-cap",
+    "civil-penalty"
+   ]
+  },
+  {
+   "qid": 3300,
+   "qref": "TT-003300",
+   "id": "debttechnology-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the legal character of a s 80FF civil penalty order?",
+   "options": {
+    "A": "An administrative warning with no recovery consequence",
+    "B": "A debt due by the infringer to ZIMRA, recoverable by proceedings in the name of the Authority and paid into ZIMRA's funds",
+    "C": "A criminal fine imposed by a magistrate"
+   },
+   "correct": "B",
+   "explanation": "Section 80FF(4) makes the civil penalty order a debt due by the infringer to ZIMRA, recoverable in a court of competent jurisdiction by proceedings in the Authority's name, paid into ZIMRA's own funds (s 80FF(5)) — a tax-adjacent debt created purely by refusing to digitise. A understates it; C is wrong — it is a civil penalty/debt, not a court-imposed criminal fine (though continued default is separately criminal).",
+   "source_ref": "Section B.1; s 80FF(4)-(5)",
+   "tags": [
+    "section-80FF",
+    "debt-due-to-ZIMRA",
+    "recoverable",
+    "civil-penalty"
+   ]
+  },
+  {
+   "qid": 3301,
+   "qref": "TT-003301",
+   "id": "debttechnology-q07",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 80I, when is an electronic communication from a taxpayer RECEIVED by ZIMRA, and when is it LODGED?",
+   "options": {
+    "A": "Received when the acknowledgment email arrives; lodged when drafted",
+    "B": "Lodged when it enters a system outside the originator's control (s 80I(4)); received when it enters ZIMRA's computer (s 80I(5))",
+    "C": "Received when an officer opens it; lodged when printed"
+   },
+   "correct": "B",
+   "explanation": "Section 80I(4) fixes lodgement at the point the communication enters a computer system outside the originator's control; s 80I(5) fixes receipt at entry into ZIMRA's computer — so the server-entry timestamp answers deadline disputes. A and C wrongly tie timing to the acknowledgment or an officer's action.",
+   "source_ref": "Sections B.1 and H (Answer 5); s 80I(4)-(5)",
+   "tags": [
+    "section-80I",
+    "timing",
+    "receipt",
+    "lodgement"
+   ]
+  },
+  {
+   "qid": 3302,
+   "qref": "TT-003302",
+   "id": "debttechnology-q08",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A VAT 7 is uploaded at 23:58 on the due date; ZIMRA's server logs entry at 23:59; the acknowledgment email arrives at 00:04 the next day. Is the return late?",
+   "options": {
+    "A": "Yes — receipt is fixed by the acknowledgment email at 00:04",
+    "B": "No — receipt occurred at 23:59 when it entered ZIMRA's computer (s 80I(5)); the acknowledgment timing does not move the receipt timestamp (the server log is admissible under s 80C)",
+    "C": "Yes — weekend/after-hours filing is invalid"
+   },
+   "correct": "B",
+   "explanation": "Receipt occurred when the communication entered ZIMRA's computer at 23:59 on the due date (s 80I(5)), so the return is timeous; the acknowledgment at 00:04 is irrelevant to the receipt timestamp (unless the user agreement made communications binding only on acknowledgment, which is not the case here). The server log, admissible under s 80C, proves it. A and C misapply the timing code.",
+   "source_ref": "Section H (Answer 5); s 80I(4)-(5); s 80C",
+   "tags": [
+    "scenario",
+    "timing",
+    "section-80I",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 3303,
+   "qref": "TT-003303",
+   "id": "debttechnology-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80J(3), what is presumed about a digital signature in any proceedings?",
+   "options": {
+    "A": "That it was forged unless ZIMRA proves otherwise",
+    "B": "That, absent contrary proof, the digital signature was used with the consent and authority of the registered user",
+    "C": "That the Commissioner authorised the filing"
+   },
+   "correct": "B",
+   "explanation": "Section 80J(3) presumes, absent contrary proof, that a digital signature was used with the consent and authority of the registered user — which is why credential-sharing is dangerous: whatever is filed under a user's credentials is presumptively the user's authorised act. A reverses the presumption; C misidentifies whose authority is presumed.",
+   "source_ref": "Sections B.1 and F (pitfall 2); s 80J(3)",
+   "tags": [
+    "section-80J",
+    "presumption",
+    "digital-signature",
+    "credentials"
+   ]
+  },
+  {
+   "qid": 3304,
+   "qref": "TT-003304",
+   "id": "debttechnology-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80L, what is the maximum sanction for unauthorised use of another's digital signature or falsifying electronic records?",
+   "options": {
+    "A": "A level 3 fine only",
+    "B": "A fine up to level 12 or imprisonment up to 10 years, or both",
+    "C": "A civil penalty of US$1,000 per day"
+   },
+   "correct": "B",
+   "explanation": "Section 80L sets the maxima for unauthorised use of another's digital signature (s 80L(1)) and for making/falsifying electronic records or dishonestly affixing signatures (s 80L(2)) at a fine up to level 12 or imprisonment up to 10 years, or both. A understates it; C is the s 80FF civil penalty, a different provision.",
+   "source_ref": "Section B.1; s 80L",
+   "tags": [
+    "section-80L",
+    "offences",
+    "level-12",
+    "10-years"
+   ]
+  },
+  {
+   "qid": 3305,
+   "qref": "TT-003305",
+   "id": "debttechnology-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Since 1 January 2022 (Finance Act 7/2021), what does \"tax invoice\" mean, and what is the debt-detection consequence?",
+   "options": {
+    "A": "Any invoice issued by a registered operator, handwritten or printed",
+    "B": "A fiscal tax invoice printed by a fiscalised electronic register or fiscal memory device — so a non-fiscal invoice is not a tax invoice and the buyer's input deduction is at risk",
+    "C": "Only an invoice stamped by a ZIMRA officer"
+   },
+   "correct": "B",
+   "explanation": "The substituted s 2 definition makes a tax invoice mean a fiscal tax invoice printed by a fiscalised electronic register/fiscal memory device; since input tax claims under s 15(2) hinge on holding a tax invoice, a non-fiscal invoice is not a tax invoice and the buyer's deduction is at risk — making fiscal compliance a commercial requirement between traders. A ignores the fiscal requirement; C invents an officer stamp.",
+   "source_ref": "Section B.3; s 2 'tax invoice' (FA 7/2021)",
+   "tags": [
+    "fiscalisation",
+    "tax-invoice",
+    "fiscal-invoice",
+    "input-tax"
+   ]
+  },
+  {
+   "qid": 3306,
+   "qref": "TT-003306",
+   "id": "debttechnology-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 63A, what is the sanction for a registered operator who deliberately tampers with an electronic fiscal device so it fails to record transactions faithfully?",
+   "options": {
+    "A": "A level 3 fine",
+    "B": "A fine up to level 14 or imprisonment up to 5 years, or both",
+    "C": "No penalty — tampering is a civil matter only"
+   },
+   "correct": "B",
+   "explanation": "Section 63A(2)(d) (Finance Act 13/2023) makes deliberate tampering with an electronic fiscal device (so it fails faithfully to record transactions) punishable by a fine up to level 14 or imprisonment up to 5 years, or both — the gravest fiscalisation offence (the same maxima apply to dealing in unapproved devices). A understates it; C is wrong — it is a serious criminal offence.",
+   "source_ref": "Section B.3; s 63A",
+   "tags": [
+    "fiscalisation",
+    "section-63A",
+    "tampering",
+    "5-years"
+   ]
+  },
+  {
+   "qid": 3307,
+   "qref": "TT-003307",
+   "id": "debttechnology-q13",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Tariro Retail buys an approved fiscalised electronic register for USD 1,200. What deduction is available under s 15(3) (renumbered paragraph (j))?",
+   "options": {
+    "A": "USD 1,200 (100% of cost)",
+    "B": "USD 600 (50% of the cost of acquisition)",
+    "C": "USD 180 (15% of cost)"
+   },
+   "correct": "B",
+   "explanation": "Section 15(3), renumbered paragraph (j), allows a deduction of 50% of the cost of acquiring a fiscalised electronic register — the legislature splitting the hardware cost: 50% × 1,200 = USD 600. A claims the full cost; C applies an unrelated 15% figure.",
+   "source_ref": "Sections B.3 and D.2; s 15(3)(j)",
+   "tags": [
+    "calculation",
+    "fiscalisation",
+    "50-percent-deduction",
+    "section-15-3-j"
+   ]
+  },
+  {
+   "qid": 3308,
+   "qref": "TT-003308",
+   "id": "debttechnology-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the Single Account allocate payments, and how do USD and ZiG balances interact?",
+   "options": {
+    "A": "Payments go to the labelled assessment; USD and ZiG net into one balance",
+    "B": "Payments are allocated by ZIMRA's rules (oldest debt first within tax type, then by tax-type priority), not by the taxpayer's intention; USD and ZiG never net against each other",
+    "C": "Payments are split evenly across heads; currencies net daily"
+   },
+   "correct": "B",
+   "explanation": "The Single Account applies payments oldest-debt-first within a tax type then by tax-type priority — not by the taxpayer's label — and the USD and ZiG ledgers never net, so a USD liability cannot be settled from a ZiG credit (s 37AA; VAT s 38(4)-(4a)). A and C misstate both the allocation and no-netting rules.",
+   "source_ref": "Section C.3; Single Account",
+   "tags": [
+    "single-account",
+    "allocation",
+    "oldest-first",
+    "no-netting"
+   ]
+  },
+  {
+   "qid": 3309,
+   "qref": "TT-003309",
+   "id": "debttechnology-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tariro owes June 2025 VAT of USD 6,000 and has a forgotten USD 3,500 PAYE shortfall. It pays USD 6,000 \"for VAT\". What is the result?",
+   "options": {
+    "A": "The VAT is fully settled because the payment was labelled for VAT",
+    "B": "Oldest-first allocation clears the USD 3,500 PAYE first, leaving USD 3,500 of VAT unpaid — triggering the s 39(2)(a)(i) 100% penalty (USD 3,500) plus interest",
+    "C": "ZIMRA refunds USD 3,500 automatically"
+   },
+   "correct": "B",
+   "explanation": "The payment enters the Single Account and is allocated oldest-first: USD 3,500 settles the old PAYE, leaving only USD 2,500 against the VAT, so USD 3,500 of VAT is unpaid at the due date — attracting the s 39(2)(a)(i) 100% penalty (USD 3,500) plus s 39(2)(a)(ii) interest. A ignores the allocation engine (labels do not bind it); C invents an automatic refund.",
+   "source_ref": "Section D.2 (Scenario B); Single Account; VAT s 39(2)(a)",
+   "tags": [
+    "scenario",
+    "misallocation",
+    "VAT-penalty",
+    "oldest-first"
+   ]
+  },
+  {
+   "qid": 3310,
+   "qref": "TT-003310",
+   "id": "debttechnology-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act s 4B, what protects the taxpayer who pays through an approved financial intermediary that then delays remitting?",
+   "options": {
+    "A": "Nothing — the taxpayer must re-pay if the bank is late",
+    "B": "The payment date for the taxpayer is when he pays the intermediary; the intermediary must credit the CRF within 24 hours and bears the delay interest (15% USD / policy+5% local)",
+    "C": "The Commissioner waives all interest in such cases"
+   },
+   "correct": "B",
+   "explanation": "Section 4B protects the taxpayer: payment to the approved intermediary on the due date discharges his obligation, and the intermediary must credit the Consolidated Revenue Fund within 24 hours, bearing interest (15% USD / bank policy rate + 5% local) if it delays without valid reason — the float risk is the bank's. A and C misassign the risk and the relief.",
+   "source_ref": "Sections B.4 and D.4; Finance Act s 4B",
+   "tags": [
+    "payment-rail",
+    "section-4B",
+    "intermediary",
+    "24-hours"
+   ]
+  },
+  {
+   "qid": 3311,
+   "qref": "TT-003311",
+   "id": "debttechnology-q17",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP module is the correct channel for a formal s 62 objection (not E-Messaging)?",
+   "options": {
+    "A": "Case Management",
+    "B": "E-Messaging",
+    "C": "Notifications"
+   },
+   "correct": "A",
+   "explanation": "Formal s 62 objections (and VAT s 32 objections) are created, submitted and tracked in Case Management, in writing with detailed grounds, within 30 days of the notice. E-Messaging is correspondence (allocation queries, follow-ups) and does NOT stop the s 62 clock; Notifications is where ZIMRA pushes notices. A is the objection channel.",
+   "source_ref": "Section C.6; s 62; VAT s 32",
+   "tags": [
+    "case-management",
+    "objection",
+    "section-62",
+    "E-Messaging"
+   ]
+  },
+  {
+   "qid": 3312,
+   "qref": "TT-003312",
+   "id": "debttechnology-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does a detailed grievance sent through E-Messaging not protect a taxpayer's objection rights?",
+   "options": {
+    "A": "Because E-Messaging is offline",
+    "B": "Because E-Messaging is correspondence, not the objection channel; only a Case Management submission satisfies s 62 and stops the 30-day clock",
+    "C": "Because objections must be posted on paper"
+   },
+   "correct": "B",
+   "explanation": "E-Messaging is for correspondence (allocation queries, clarifications); a detailed grievance sent by e-message is not a s 62 objection and does not stop the 30-day clock — formal objections must go through Case Management in writing with detailed grounds. A is false; C is wrong (the electronic Case Management submission is the 'writing').",
+   "source_ref": "Sections C.6 and F (pitfall 5); s 62; E-Messaging",
+   "tags": [
+    "E-Messaging",
+    "objection",
+    "case-management",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 3313,
+   "qref": "TT-003313",
+   "id": "debttechnology-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A consultant's assessment notice lands in Notifications in February but she does not log in until August. When was the notice received, and what is the effect on her objection window?",
+   "options": {
+    "A": "Received in August when she read it; the objection window runs from then",
+    "B": "Received in February when it entered the stipulated electronic place (s 80I(5)); the 30-day objection window ran from then and is long closed by August",
+    "C": "Never received, because she did not configure email forwarding"
+   },
+   "correct": "B",
+   "explanation": "Under s 80I(5) the notice was received when it entered the stipulated electronic place (February); non-reading is not non-receipt, so the 30-day s 62 objection window ran from February and was long closed by August — leaving only a late-objection plea on reasonable grounds. A and C wrongly tie receipt to reading or email forwarding.",
+   "source_ref": "Section D.1; s 80I(5); s 62",
+   "tags": [
+    "scenario",
+    "notifications",
+    "receipt",
+    "section-80I"
+   ]
+  },
+  {
+   "qid": 3314,
+   "qref": "TT-003314",
+   "id": "debttechnology-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80K, what happens to a taxpayer's obligations when the TaRMS system is inoperative?",
+   "options": {
+    "A": "All due dates are automatically suspended",
+    "B": "The written communication channel revives 'in the manner prescribed', and the Commissioner may require original documents — downtime is not an excuse for silence and does not suspend due dates",
+    "C": "Penalties cannot accrue during any outage"
+   },
+   "correct": "B",
+   "explanation": "Section 80K(1) revives written communication when the system is inoperative, and s 80K(2) lets the Commissioner require original documents; downtime is not an excuse for silence and does not suspend due dates (document the outage and file on paper if the deadline cannot wait). A and C wrongly assume the outage suspends obligations or penalties.",
+   "source_ref": "Sections B.1 and F (pitfall 6); s 80K",
+   "tags": [
+    "section-80K",
+    "downtime",
+    "written-channel",
+    "due-dates"
+   ]
+  },
+  {
+   "qid": 3315,
+   "qref": "TT-003315",
+   "id": "debttechnology-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80H, when is the s 37B six-year, English-language record-retention duty satisfied by electronic retention?",
+   "options": {
+    "A": "Never — paper originals must always be kept",
+    "B": "Where the information remains accessible and usable, is kept in (or demonstrably faithful to) its original format, and preserves origin, destination and timestamp details",
+    "C": "Whenever the data is stored on any device, regardless of integrity"
+   },
+   "correct": "B",
+   "explanation": "Section 80H deems statutory record-retention satisfied by electronic retention if the information stays accessible and usable, is kept in (or demonstrably faithful to) its original format, and preserves origin/destination/timestamp — format-neutral but integrity-strict (read with VAT Regs s 23(b)'s 6-year English-language rule). A is too rigid; C ignores the integrity conditions.",
+   "source_ref": "Section B.1; s 80H; s 37B",
+   "tags": [
+    "section-80H",
+    "record-retention",
+    "6-years",
+    "integrity"
+   ]
+  },
+  {
+   "qid": 3316,
+   "qref": "TT-003316",
+   "id": "debttechnology-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Nyasha Foods pays USD 20,000 VAT on the due date through its bank, which credits the CRF 12 days late (11 days beyond the 24-hour window). What is the bank's s 4B interest exposure, and can ZIMRA penalise Nyasha?",
+   "options": {
+    "A": "Bank owes ≈ US$90.41 (20,000 × 15% × 11/365); ZIMRA cannot charge Nyasha s 39 penalty/interest because it paid timeously through the statutory channel",
+    "B": "Nyasha owes the s 39 100% penalty because the credit was late",
+    "C": "Neither owes anything; late remittance has no consequence"
+   },
+   "correct": "A",
+   "explanation": "Nyasha paid timeously to the approved intermediary (s 4B(2)-(3)), so the float risk is the bank's: the bank owes interest at 15% p.a. on the USD amount for the 11 days beyond the 24-hour window = 20,000 × 15% × 11/365 ≈ US$90.41 (s 4B(4)). ZIMRA cannot charge Nyasha s 39 penalty/interest. B wrongly penalises the taxpayer; C ignores the bank's liability.",
+   "source_ref": "Section D.4; Finance Act s 4B",
+   "tags": [
+    "calculation",
+    "section-4B",
+    "intermediary",
+    "float-risk"
+   ]
+  },
+  {
+   "qid": 3317,
+   "qref": "TT-003317",
+   "id": "debttechnology-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What did Hilmax Enterprises (Pvt) Ltd v ZIMRA 22-HH-832 hold about the warrantless s 44(8) premises power?",
+   "options": {
+    "A": "That officers may seize the taxpayer's laptop without a warrant",
+    "B": "That the power authorises taking print-outs or copies of INFORMATION, but not carting away the hardware (the computer) itself",
+    "C": "That no information may be taken without a warrant"
+   },
+   "correct": "B",
+   "explanation": "Hilmax 22-HH-832 held the warrantless s 44(8) power lets officers take print-outs or copies of information, but does not authorise seizing the laptop itself — the power is over information, not hardware (hardware seizure needs the warrant route). A overstates the power; C understates it.",
+   "source_ref": "Sections C.7 and E; s 44(8); Hilmax 22-HH-832",
+   "tags": [
+    "Hilmax",
+    "search-power",
+    "information-not-hardware",
+    "case-law"
+   ]
+  },
+  {
+   "qid": 3318,
+   "qref": "TT-003318",
+   "id": "debttechnology-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80F(4)-(5), on what basis may the Commissioner suspend or cancel a registered user, and with what procedural safeguard?",
+   "options": {
+    "A": "On any ground, with no notice required",
+    "B": "On listed grounds (e.g. breach of the user agreement, false statements, sequestration or liquidation, cessation of business) — but only after notice, reasons and a reasonable opportunity to respond",
+    "C": "Only with a court order"
+   },
+   "correct": "B",
+   "explanation": "Section 80F(4) lists the grounds (breach of the user agreement, false statements, failure to make regular use, contravention, conviction, sequestration/liquidation, cessation of business) and s 80F(5) requires notice, reasons and a reasonable opportunity to respond — a statutory audi alteram partem supporting review of arbitrary lock-outs. A denies the safeguard; C invents a court-order requirement.",
+   "source_ref": "Section B.1; s 80F(4)-(5)",
+   "tags": [
+    "section-80F",
+    "registered-user",
+    "suspension",
+    "audi-alteram-partem"
+   ]
+  },
+  {
+   "qid": 3319,
+   "qref": "TT-003319",
+   "id": "debttechnology-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT Regulations SI 273/2003 s 22A, what duty do registered operators have regarding cash registers?",
+   "options": {
+    "A": "They may use any cash register or none, at their discretion",
+    "B": "All registered operators are required to use cash registers for accounting for VAT, subject to Gazette exemptions",
+    "C": "Cash registers are required only for operators above US$1 million turnover"
+   },
+   "correct": "B",
+   "explanation": "Section 22A of SI 273/2003 requires all registered operators to use cash registers for accounting for VAT, subject to Gazette exemptions; s 23 specifies the functional requirements (English-language storage for 6 years, master audit roll, sales split by tax category, etc.). A and C wrongly make the duty optional or turnover-conditional.",
+   "source_ref": "Section B.3; SI 273/2003 ss 22A, 23",
+   "tags": [
+    "fiscalisation",
+    "cash-registers",
+    "section-22A",
+    "regulations"
+   ]
+  },
+  {
+   "qid": 3320,
+   "qref": "TT-003320",
+   "id": "debttechnology-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How has fiscalisation changed the TIMING of VAT debt detection?",
+   "options": {
+    "A": "It has made detection slower, requiring more audits",
+    "B": "It moves detection from retrospective audit (years later) to near-real-time data — under-declared output tax now surfaces as a discrepancy between fiscal-device data and the VAT 7",
+    "C": "It has no effect on detection timing"
+   },
+   "correct": "B",
+   "explanation": "Fiscalisation moves VAT debt detection upstream from audit (years later) to data (near-real-time): the devices stream sales data to ZIMRA, so under-declared output tax surfaces as a discrepancy between the fiscal-device data and the VAT 7, ripening into an assessment, 100% penalty (s 39(2)) and interest with far shorter lag. A and C contradict the lesson.",
+   "source_ref": "Sections A and B.3; fiscalisation",
+   "tags": [
+    "fiscalisation",
+    "debt-detection",
+    "real-time",
+    "VAT-7"
+   ]
+  },
+  {
+   "qid": 3321,
+   "qref": "TT-003321",
+   "id": "debttechnology-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP module contains the Summary Report and Tax Type Report (the automated statements)?",
+   "options": {
+    "A": "Taxpayer Accounting",
+    "B": "Debt Management",
+    "C": "Refund Management"
+   },
+   "correct": "A",
+   "explanation": "The Taxpayer Accounting module is the statement engine — Assessment Notices, Audit Assessment Notices, the Summary Report (net balance per tax type) and the Tax Type Report (drill-down). Debt Management lists arrears and instalment plans; Refund Management handles refunds. A holds the automated statements.",
+   "source_ref": "Section C.4; SSP Taxpayer Accounting",
+   "tags": [
+    "SSP",
+    "taxpayer-accounting",
+    "summary-report",
+    "statements"
+   ]
+  },
+  {
+   "qid": 3322,
+   "qref": "TT-003322",
+   "id": "debttechnology-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When should an instalment-plan application be lodged in the Debt Management module, and why?",
+   "options": {
+    "A": "Only after the debt is overdue and a garnishee is issued",
+    "B": "Before the due date — ZIMRA is more receptive to restructuring tax not yet overdue, and it strengthens any later interest-free-extension argument and forestalls automated escalation",
+    "C": "At any time, since timing makes no difference"
+   },
+   "correct": "B",
+   "explanation": "The SSP guidance is to lodge the instalment application before the due date: ZIMRA is more receptive to restructuring tax not yet overdue, pre-due-date engagement strengthens any later s 71(2)-proviso interest-free-extension argument, and it forestalls the automated escalations (garnishee selection, clearance denial) that trigger on overdue status. A and C ignore the timing advantage.",
+   "source_ref": "Sections C.5 and F (pitfall 9); s 71(1)",
+   "tags": [
+    "debt-management",
+    "instalment-plan",
+    "before-due-date",
+    "section-71-1"
+   ]
+  },
+  {
+   "qid": 3323,
+   "qref": "TT-003323",
+   "id": "debttechnology-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A wholesaler issues handwritten invoices for eight months \"while the fiscal machine is repaired\", and its bookkeeper edits the device's stored totals to match the manual books. What is the consequence for the wholesaler's business CUSTOMERS?",
+   "options": {
+    "A": "Nothing — handwritten invoices are valid tax invoices",
+    "B": "The handwritten documents are not tax invoices (s 2 definition since 2022), so the customers' input-tax claims fail under the s 15(2) documentation gate",
+    "C": "The customers may still claim input tax if they keep the handwritten invoices for six years"
+   },
+   "correct": "B",
+   "explanation": "Since 1 January 2022 a tax invoice means a fiscal tax invoice; the handwritten documents are not tax invoices, so the customers' input-tax claims fail under the s 15(2) documentation gate — poisoning the wholesaler's commercial relationships. (The bookkeeper's tampering separately engages s 63A(2)(d), level 14 / 5 years.) A and C wrongly treat handwritten invoices as valid for input claims.",
+   "source_ref": "Section H (Answer 4); s 2 'tax invoice'; s 15(2)",
+   "tags": [
+    "scenario",
+    "fiscalisation",
+    "input-tax",
+    "tax-invoice"
+   ]
+  },
+  {
+   "qid": 3324,
+   "qref": "TT-003324",
+   "id": "debttechnology-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 60B (Finance (No. 2) Act 7/2024, w.e.f. 1 January 2025), what credit restriction applies to tax debtors?",
+   "options": {
+    "A": "No credit restriction exists",
+    "B": "Credit above US$20,000 in any 12 months is barred to juristic persons or trustees without a valid ITF 263 — conscripting the credit-information system into tax enforcement",
+    "C": "All bank lending to companies is prohibited"
+   },
+   "correct": "B",
+   "explanation": "Section 60B bars credit above US$20,000 in any 12 months to juristic persons or trustees without a valid ITF 263, conscripting the credit system into tax enforcement (with the lender exposed to a 5% civil penalty for breach). A denies the restriction; C overstates it — only credit above the threshold to non-cleared juristic persons/trustees is barred.",
+   "source_ref": "Section B.5; s 60B",
+   "tags": [
+    "section-60B",
+    "credit-bar",
+    "ITF-263",
+    "20000-threshold"
+   ]
+  },
+  {
+   "qid": 3325,
+   "qref": "TT-003325",
+   "id": "debttechnology-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What two things did NOT change for the debtor when the system moved to TaRMS, per the lesson?",
+   "options": {
+    "A": "The identifier and the statement-of-account speed",
+    "B": "The substantive law of the debt (charge, assessment, due date, interest, penalty, objection, recovery) and the human discretions (instalments, extensions, remissions)",
+    "C": "The objection channel and the notice-service method"
+   },
+   "correct": "B",
+   "explanation": "The lesson stresses two things did not change: the substantive law of the debt (every charge/assessment/due-date/interest/penalty/objection/recovery provision) and the discretions humans at ZIMRA still exercise (instalments, extensions, remissions). The technology compresses timelines and perfects ZIMRA's record but neither enlarges nor shrinks the taxpayer's substantive rights. A and C list things that DID change (identifier, statement speed, objection channel, service method).",
+   "source_ref": "Section C.9; old regime vs new regime",
+   "tags": [
+    "TaRMS",
+    "substantive-law",
+    "discretions",
+    "unchanged"
+   ]
+  },
+  {
+   "qid": 3326,
+   "qref": "TT-003326",
+   "id": "debttechnology-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must a taxpayer revoke a former tax agent's access in Assignee Management the same day the engagement ends?",
+   "options": {
+    "A": "Because the agent's access expires automatically anyway",
+    "B": "Because a former agent with live permissions can still see the ledger (a confidentiality breach) and filings made under their credentials bind the taxpayer via the s 80J(3) presumption",
+    "C": "Because ZIMRA charges a fee for unused agent access"
+   },
+   "correct": "B",
+   "explanation": "A former agent with live permissions can still view the ledger (a confidentiality risk) and, worse, filings made under their credentials bind the taxpayer through the s 80J(3) presumption of authorised use — so termination of the engagement must be accompanied the same day by revocation in Assignee Management, the revocation timestamp itself being the taxpayer's protection. A is false (access does not auto-expire); C invents a fee.",
+   "source_ref": "Section F (pitfall 12); s 80J(3); Assignee Management",
+   "tags": [
+    "assignee-management",
+    "tax-agent",
+    "section-80J",
+    "revocation"
+   ]
+  },
+  {
+   "qid": 3327,
+   "qref": "TT-003327",
+   "id": "debttechnology-q33",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What confidentiality provision continues to bind ZIMRA officers in the centralised digital ledger?",
+   "options": {
+    "A": "Section 5 — preservation of secrecy — subject to the statutory gateways, with criminal sanctions for breach",
+    "B": "Section 80FF compulsory registration",
+    "C": "Section 63A fiscal-device offences"
+   },
+   "correct": "A",
+   "explanation": "Section 5 (preservation of secrecy) continues to bind every officer to confidentiality regarding taxpayer affairs, subject to statutory gateways (the Minister under s 5(3); the Financial Intelligence Unit under s 5(3a)), with criminal sanctions for breach — the technology provisions integrate with rather than dilute it. B (compulsory registration) and C (fiscal-device offences) are unrelated to confidentiality.",
+   "source_ref": "Section C.8; s 5",
+   "tags": [
+    "section-5",
+    "secrecy",
+    "confidentiality",
+    "digital-ledger"
+   ]
+  },
+  {
+   "qid": 3328,
+   "qref": "TT-003328",
+   "id": "debttechnology-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Per the lesson's design logic, what three things does legislating the platform (rather than merely building it) achieve?",
+   "options": {
+    "A": "Lower taxes, faster refunds and fewer audits",
+    "B": "Evidence (ss 80C/68B pre-empt best-evidence objections), attribution (ss 80G-80J bind filings with manuscript force), and compulsion (ss 80FF, the fiscal-invoice definition, the s 60B credit bar make participation unavoidable)",
+    "C": "A paperless office, free software and unlimited storage"
+   },
+   "correct": "B",
+   "explanation": "The three reasons emerging from the text are: evidence (ss 80C/68B pre-empt best-evidence objections to ledger print-outs), attribution (ss 80G-80J make filings/signatures bind the taxpayer with manuscript force, presumptively authorised), and compulsion (s 80FF, the fiscal-invoice definition and the s 60B credit bar make digital participation commercially unavoidable). A and C list unrelated outcomes.",
+   "source_ref": "Section C.10; design logic",
+   "tags": [
+    "design-logic",
+    "evidence",
+    "attribution",
+    "compulsion"
+   ]
+  }
+ ]
+}

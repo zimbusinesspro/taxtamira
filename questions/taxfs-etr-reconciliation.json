@@ -1,0 +1,678 @@
+{
+ "lesson_slug": "taxfs-etr-reconciliation",
+ "module": "Tax in Financial Statements",
+ "lesson_title": "The Effective Tax Rate Reconciliation and Tax Disclosures",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6621,
+   "qref": "TT-006621",
+   "id": "taxfs-etr-reconciliation-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The effective tax rate reconciliation is mandated by which IAS 12 paragraph, and what does it require?",
+   "options": {
+    "A": "Paragraph 47 — measurement of deferred tax at the reversal rate",
+    "B": "Paragraph 81(c) — an explanation of the relationship between tax expense and accounting profit",
+    "C": "Paragraph 15 — recognition of deferred tax liabilities"
+   },
+   "correct": "B",
+   "explanation": "Para 81(c) requires an explanation of the relationship between tax expense (income) and accounting profit, in a numerical (dollar) and/or percentage form. Para 47 is deferred tax measurement and para 15 is DTL recognition — neither mandates the reconciliation.",
+   "source_ref": "Section B; Executive Summary; IAS 12 para 81(c)",
+   "tags": [
+    "para81c",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 6622,
+   "qref": "TT-006622",
+   "id": "taxfs-etr-reconciliation-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 81(c) permits the reconciliation to be presented in:",
+   "options": {
+    "A": "Only a dollar (numerical) form",
+    "B": "Either or both of a dollar reconciliation (to accounting profit x the applicable rate) and a percentage reconciliation (average ETR to the applicable rate)",
+    "C": "Only a percentage form"
+   },
+   "correct": "B",
+   "explanation": "Para 81(c) allows either or both forms: form (i) reconciles in dollars (tax expense vs accounting profit x rate); form (ii) reconciles in percentages (average ETR vs the applicable rate). The two are arithmetically identical, form (ii) being form (i) divided by accounting profit.",
+   "source_ref": "Section C; IAS 12 para 81(c)",
+   "tags": [
+    "forms",
+    "dollar",
+    "percentage"
+   ]
+  },
+  {
+   "qid": 6623,
+   "qref": "TT-006623",
+   "id": "taxfs-etr-reconciliation-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 86, the average effective tax rate is:",
+   "options": {
+    "A": "The statutory rate of 25%",
+    "B": "Tax expense (income) divided by accounting profit",
+    "C": "Current tax divided by taxable income"
+   },
+   "correct": "B",
+   "explanation": "Para 86 defines the average effective tax rate as tax expense divided by accounting profit. It is NOT the 25% statutory rate (the distance between the two is what the reconciliation explains), nor current tax over taxable income.",
+   "source_ref": "Section B; IAS 12 para 86",
+   "tags": [
+    "para86",
+    "averageETR"
+   ]
+  },
+  {
+   "qid": 6624,
+   "qref": "TT-006624",
+   "id": "taxfs-etr-reconciliation-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In a Zimbabwean domestic company's reconciliation, the 'applicable tax rate' is:",
+   "options": {
+    "A": "25%, the company rate under Finance Act section 14(2)(c)",
+    "B": "The average effective tax rate of the prior year",
+    "C": "15.5%, the standard VAT rate"
+   },
+   "correct": "A",
+   "explanation": "The applicable rate is the 25% company rate under Finance Act s 14(2)(c), and its basis must be disclosed (para 85). The prior-year ETR is not the applicable rate, and 15.5% is the VAT rate, irrelevant to income-tax reconciliation.",
+   "source_ref": "Section B; IAS 12 para 85; Finance Act s 14(2)(c)",
+   "tags": [
+    "applicablerate",
+    "25percent"
+   ]
+  },
+  {
+   "qid": 6625,
+   "qref": "TT-006625",
+   "id": "taxfs-etr-reconciliation-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The 'keystone principle' of the reconciliation is that, when deferred tax is fully provided:",
+   "options": {
+    "A": "All differences, permanent and temporary, appear as reconciling lines",
+    "B": "Temporary differences drop out, leaving only permanent differences, rate changes, prior-year adjustments and movements in unrecognised deferred tax",
+    "C": "Only temporary differences appear, because permanent items are ignored"
+   },
+   "correct": "B",
+   "explanation": "When deferred tax is fully provided, the current-tax effect of a timing difference is offset by the deferred-tax effect, so total tax expense is unchanged and the timing item disappears. Only permanent items, rate changes, prior-year adjustments and unrecognised-DTA movements remain.",
+   "source_ref": "Section A; Section C; IAS 12 para 84",
+   "tags": [
+    "keystone",
+    "temporary",
+    "permanent"
+   ]
+  },
+  {
+   "qid": 6626,
+   "qref": "TT-006626",
+   "id": "taxfs-etr-reconciliation-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 84 names which drivers of the gap between tax expense and accounting profit?",
+   "options": {
+    "A": "Discounting, fair value gains and revaluations",
+    "B": "Revenue exempt from tax, non-deductible expenses, the effect of tax losses, and the effect of foreign tax rates",
+    "C": "Depreciation, provisions and prepayments"
+   },
+   "correct": "B",
+   "explanation": "Para 84 lists exempt revenue, non-deductible expenses, the effect of tax losses, and the effect of foreign tax rates — all permanent or rate/loss effects. Depreciation and provisions are temporary (neutralised by deferred tax), so they are absent.",
+   "source_ref": "Section B; IAS 12 para 84",
+   "tags": [
+    "para84",
+    "drivers"
+   ]
+  },
+  {
+   "qid": 6627,
+   "qref": "TT-006627",
+   "id": "taxfs-etr-reconciliation-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the DOLLAR reconciliation, each reconciling line for a non-deductible expense is shown as:",
+   "options": {
+    "A": "The gross expense amount",
+    "B": "The expense amount multiplied by the tax rate (its tax effect)",
+    "C": "The expense divided by the tax rate"
+   },
+   "correct": "B",
+   "explanation": "Each dollar-reconciliation line is the expense (or income) times the rate — its tax effect — not the gross amount (Pitfall 2). The gross amount belongs in the current-tax computation (the bridge); the tax effect belongs in the reconciliation, or it will not prove.",
+   "source_ref": "Section C; Section F Pitfall 2",
+   "tags": [
+    "dollarform",
+    "taxeffect"
+   ]
+  },
+  {
+   "qid": 6628,
+   "qref": "TT-006628",
+   "id": "taxfs-etr-reconciliation-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Other things equal, non-deductible expenses and exempt income move the effective tax rate:",
+   "options": {
+    "A": "Both push the ETR above 25%",
+    "B": "Non-deductible expenses push the ETR above 25%; exempt income pushes it below 25%",
+    "C": "Both push the ETR below 25%"
+   },
+   "correct": "B",
+   "explanation": "Non-deductible expenses add tax with no accounting-profit offset, raising the ETR above 25%; exempt income removes tax with no profit offset, lowering it below 25%. They move the ETR in opposite directions.",
+   "source_ref": "Section A; Section D Examples 2-3",
+   "tags": [
+    "ETRdirection",
+    "nondeductible",
+    "exempt"
+   ]
+  },
+  {
+   "qid": 6629,
+   "qref": "TT-006629",
+   "id": "taxfs-etr-reconciliation-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How are the income tax expense itself and the AIDS levy treated in a Zimbabwean reconciliation?",
+   "options": {
+    "A": "Both are deductible and reduce the ETR",
+    "B": "Income tax is non-deductible under s 16(1)(d) and absorbed in the standard-rate baseline; the AIDS levy is shown as its own reconciling line",
+    "C": "Both are folded into the 25% baseline rate"
+   },
+   "correct": "B",
+   "explanation": "Income tax is non-deductible (s 16(1)(d)) and is reflected within the 'tax at the standard rate' baseline; the AIDS levy, charged on the income tax rather than on a separate base, is shown as its OWN reconciling line so the baseline rate stays a clean 25% (Pitfall 4).",
+   "source_ref": "Section B; Section F Pitfall 4; ITA s 16(1)(d)",
+   "tags": [
+    "AIDSlevy",
+    "s16(1)(d)",
+    "ownline"
+   ]
+  },
+  {
+   "qid": 6630,
+   "qref": "TT-006630",
+   "id": "taxfs-etr-reconciliation-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraphs 79 and 80 require that:",
+   "options": {
+    "A": "Only the net tax figure be shown, with no breakdown",
+    "B": "The major components of tax expense be disclosed separately (current tax, prior-period adjustments, origination/reversal, rate changes, loss benefits, DTA write-downs)",
+    "C": "Tax be disclosed only in the directors' report"
+   },
+   "correct": "B",
+   "explanation": "Para 79 requires the major components of tax expense to be disclosed separately, and para 80 enumerates them — current tax (a), prior-period adjustments (b), origination/reversal (c), rate changes (d), loss benefits (e/f), DTA write-downs (g). A single net figure is insufficient.",
+   "source_ref": "Section B; IAS 12 paras 79-80",
+   "tags": [
+    "para79",
+    "para80",
+    "components"
+   ]
+  },
+  {
+   "qid": 6631,
+   "qref": "TT-006631",
+   "id": "taxfs-etr-reconciliation-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The difference between last year's estimated tax charge and the figure finally assessed by ZIMRA is disclosed under IAS 12 paragraph 80(b) as:",
+   "options": {
+    "A": "The deferred tax origination line",
+    "B": "The prior-year adjustment (under- or over-provision) recognised in the current period",
+    "C": "An effect of foreign tax rates"
+   },
+   "correct": "B",
+   "explanation": "Para 80(b) covers adjustments recognised in the period for current tax of prior periods — the under/over-provision: prior-year tax appearing in the current year's expense. It is neither a deferred origination line nor a foreign-rate effect.",
+   "source_ref": "Section B; Section C; IAS 12 para 80(b)",
+   "tags": [
+    "para80b",
+    "priorYear",
+    "underprovision"
+   ]
+  },
+  {
+   "qid": 6632,
+   "qref": "TT-006632",
+   "id": "taxfs-etr-reconciliation-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the company rate rises (say 25% to 30%) for future years, the reconciling 'effect of change in tax rate' line is:",
+   "options": {
+    "A": "A current tax effect, because the whole year is re-taxed at 30%",
+    "B": "A deferred tax effect, because deferred tax measures future reversals and is re-struck at the new rate",
+    "C": "Ignored until the new rate is actually in force"
+   },
+   "correct": "B",
+   "explanation": "Current tax for the current year stays at 25% (the new rate is not yet in force); it is DEFERRED tax — which measures future reversals — that is re-measured at the new rate, producing the para 80(d)/81(d) effect. Re-grinding current tax at 30% is the Pitfall 3 error.",
+   "source_ref": "Section D Example 5; Section F Pitfall 3; IAS 12 paras 80(d), 81(d)",
+   "tags": [
+    "ratechange",
+    "deferred",
+    "para81d"
+   ]
+  },
+  {
+   "qid": 6633,
+   "qref": "TT-006633",
+   "id": "taxfs-etr-reconciliation-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 81(e) requires disclosure of:",
+   "options": {
+    "A": "The amount (and expiry date, if any) of deductible temporary differences, unused tax losses and credits for which NO deferred tax asset is recognised",
+    "B": "The names of the directors who approved the tax charge",
+    "C": "The cash actually paid to ZIMRA in the period"
+   },
+   "correct": "A",
+   "explanation": "Para 81(e) requires disclosure of unrecognised deductible differences, unused losses and credits, with any expiry date — in Zimbabwe, the six-year loss limit. It is not about directors or cash paid.",
+   "source_ref": "Section B; IAS 12 para 81(e)",
+   "tags": [
+    "para81e",
+    "unrecognised",
+    "expiry"
+   ]
+  },
+  {
+   "qid": 6634,
+   "qref": "TT-006634",
+   "id": "taxfs-etr-reconciliation-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 88 requires disclosure of tax-related contingent liabilities and assets, which in Zimbabwe typically means:",
+   "options": {
+    "A": "The deferred tax balance by type of difference",
+    "B": "Open ZIMRA objections, appeals before the Special Court / Fiscal Appeals Court, and additional assessments under audit",
+    "C": "The applicable tax rate"
+   },
+   "correct": "B",
+   "explanation": "Para 88 (read with IAS 37) requires tax-related contingencies — in a Zimbabwean context, live ZIMRA disputes, objections, appeals and additional assessments. The deferred tax breakdown is para 81(g) and the rate is para 85.",
+   "source_ref": "Section B; IAS 12 para 88",
+   "tags": [
+    "para88",
+    "contingencies",
+    "ZIMRA"
+   ]
+  },
+  {
+   "qid": 6635,
+   "qref": "TT-006635",
+   "id": "taxfs-etr-reconciliation-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a Zimbabwean parent with a foreign subsidiary, IAS 12 paragraph 85 permits the entity to:",
+   "options": {
+    "A": "Use only the foreign jurisdiction's rate",
+    "B": "Reconcile to the home (Zimbabwean 25%) rate with an 'effect of foreign tax rates' line, OR aggregate separate reconciliations at each domestic rate",
+    "C": "Omit the reconciliation entirely for groups"
+   },
+   "correct": "B",
+   "explanation": "Para 85 lets the entity reconcile to its home (25%) rate — in which case the foreign-rate difference appears as a line — or aggregate separate reconciliations at each jurisdiction's domestic rate, in which case the rate-difference line vanishes. Groups are not exempt from the reconciliation.",
+   "source_ref": "Section B; Section D Example 6; IAS 12 para 85",
+   "tags": [
+    "para85",
+    "foreignrates",
+    "group"
+   ]
+  },
+  {
+   "qid": 6636,
+   "qref": "TT-006636",
+   "id": "taxfs-etr-reconciliation-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A reliable test that a dollar reconciliation is complete is that:",
+   "options": {
+    "A": "It contains at least five lines",
+    "B": "Its bottom line equals the total tax expense reported in profit or loss (it 'proves')",
+    "C": "Its standard-rate line equals the current tax"
+   },
+   "correct": "B",
+   "explanation": "The reconciliation must prove — its bottom line must equal the reported total tax expense (and the percentage form must equal tax expense / accounting profit). Failure to prove signals a missing permanent item, an unbooked deferred movement, or an arithmetic error (Pitfall 6).",
+   "source_ref": "Section F Pitfall 6; IAS 12 para 86",
+   "tags": [
+    "proves",
+    "completeness"
+   ]
+  },
+  {
+   "qid": 6637,
+   "qref": "TT-006637",
+   "id": "taxfs-etr-reconciliation-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Highfield (PBT USD 480,000) has non-deductible expenses of USD 50,000, no exempt income, deferred tax fully provided. The effective tax rate is:",
+   "options": {
+    "A": "25.00%",
+    "B": "27.60%",
+    "C": "22.40%"
+   },
+   "correct": "B",
+   "explanation": "Tax at 25% = 120,000; plus non-deductible expenses 50,000 x 25% = 12,500; total tax expense = 132,500. ETR = 132,500 / 480,000 = 27.60%. It exceeds 25% by 2.6 points because of the permanently non-deductible spend; 22.40% wrongly subtracts the effect.",
+   "source_ref": "Section D Example 2",
+   "tags": [
+    "calculation",
+    "ETR",
+    "nondeductible",
+    "Highfield"
+   ]
+  },
+  {
+   "qid": 6638,
+   "qref": "TT-006638",
+   "id": "taxfs-etr-reconciliation-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kwekwe Holdings (PBT USD 1,000,000) has exempt dividends of USD 120,000 and uses a USD 200,000 assessed loss on which NO deferred tax asset had been recognised. The effective tax rate is:",
+   "options": {
+    "A": "25.00%",
+    "B": "17.00%",
+    "C": "33.00%"
+   },
+   "correct": "B",
+   "explanation": "Tax at 25% = 250,000; less exempt dividends 120,000 x 25% = (30,000); less benefit of previously unrecognised loss 200,000 x 25% = (50,000); total tax expense = 170,000. ETR = 170,000 / 1,000,000 = 17.00%. Both permanent/loss items reduce the rate below 25%.",
+   "source_ref": "Section D Example 3; IAS 12 paras 80(e), 84",
+   "tags": [
+    "calculation",
+    "ETR",
+    "exempt",
+    "lossbenefit",
+    "Kwekwe"
+   ]
+  },
+  {
+   "qid": 6639,
+   "qref": "TT-006639",
+   "id": "taxfs-etr-reconciliation-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Gokwe Cotton (PBT USD 900,000) has non-deductible fines of USD 30,000 and exempt local dividends of USD 60,000, with deferred tax fully provided. The total tax expense is:",
+   "options": {
+    "A": "USD 225,000",
+    "B": "USD 217,500",
+    "C": "USD 210,000"
+   },
+   "correct": "B",
+   "explanation": "Taxable income = 900,000 + 30,000 - 60,000 = 870,000; current tax = 870,000 x 25% = USD 217,500 (= total tax, deferred on permanent items being nil). USD 225,000 is the standard-rate baseline before permanent items; USD 210,000 mishandles the netting.",
+   "source_ref": "Section G/H Answer 1",
+   "tags": [
+    "calculation",
+    "Gokwe",
+    "totaltax"
+   ]
+  },
+  {
+   "qid": 6640,
+   "qref": "TT-006640",
+   "id": "taxfs-etr-reconciliation-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On the Gokwe facts (PBT USD 900,000, total tax expense USD 217,500), the effective tax rate is:",
+   "options": {
+    "A": "24.17%",
+    "B": "25.00%",
+    "C": "25.83%"
+   },
+   "correct": "A",
+   "explanation": "ETR = 217,500 / 900,000 = 24.17%. It is below 25% because exempt income (60,000) exceeds the non-deductible expense (30,000), so the net permanent effect is a deduction. 25.83% wrongly adds rather than nets the items.",
+   "source_ref": "Section G/H Answer 1; IAS 12 para 86",
+   "tags": [
+    "calculation",
+    "Gokwe",
+    "ETR"
+   ]
+  },
+  {
+   "qid": 6641,
+   "qref": "TT-006641",
+   "id": "taxfs-etr-reconciliation-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mbare Steel (PBT USD 800,000) carries an opening DTL of USD 100,000 (USD 400,000 taxable difference at 25%). The rate rises to 30% for 2026, enacted before the 31 Dec 2025 year-end, and the difference reverses from 2026. The total 2025 tax expense is:",
+   "options": {
+    "A": "USD 200,000",
+    "B": "USD 220,000",
+    "C": "USD 240,000"
+   },
+   "correct": "B",
+   "explanation": "The DTL is re-measured at 30%: 400,000 x 30% = 120,000, an increase of USD 20,000 deferred tax charge (para 80(d)). Tax at standard 25% = 200,000; plus 20,000 rate-change effect = total USD 220,000. Current tax stays at 25% — only deferred tax is re-struck.",
+   "source_ref": "Section D Example 5; IAS 12 paras 80(d), 81(d)",
+   "tags": [
+    "calculation",
+    "ratechange",
+    "Mbare"
+   ]
+  },
+  {
+   "qid": 6642,
+   "qref": "TT-006642",
+   "id": "taxfs-etr-reconciliation-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Selous Resources (group PBT USD 3,000,000) has USD 100,000 non-deductible expenses in Zimbabwe (25%) and USD 1,500,000 of foreign profit taxed at 20%, reconciled to the home rate. The 'effect of foreign tax rates' line and the group ETR are:",
+   "options": {
+    "A": "+USD 75,000 and 26.67%",
+    "B": "(USD 75,000) and 23.33%",
+    "C": "(USD 75,000) and 25.00%"
+   },
+   "correct": "B",
+   "explanation": "Foreign effect = 1,500,000 x (20% - 25%) = (USD 75,000). Tax at 25% = 750,000; + non-deductible 25,000; - 75,000 = total 700,000. ETR = 700,000 / 3,000,000 = 23.33%, pulled below 25% by the lower-taxed foreign profit. The line is negative (lower foreign rate), not positive.",
+   "source_ref": "Section D Example 6; IAS 12 para 85",
+   "tags": [
+    "scenario",
+    "group",
+    "foreignrate",
+    "Selous"
+   ]
+  },
+  {
+   "qid": 6643,
+   "qref": "TT-006643",
+   "id": "taxfs-etr-reconciliation-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Marondera Foods (PBT USD 420,000, including USD 20,000 exempt dividends) uses a USD 160,000 assessed loss on which no DTA was recognised. The effective tax rate is:",
+   "options": {
+    "A": "25.00%",
+    "B": "14.29%",
+    "C": "5.95%"
+   },
+   "correct": "B",
+   "explanation": "Taxable income = 400,000 - 160,000 = 240,000; current tax = 60,000 = total tax (no deferred charge, the loss was unrecognised). ETR = 60,000 / 420,000 = 14.29%. The loss benefit (-9.52%) and exempt dividends (-1.19%) cut the rate from 25%; 5.95% double-counts.",
+   "source_ref": "Section G/H Answer 3; IAS 12 paras 84, 86",
+   "tags": [
+    "calculation",
+    "Marondera",
+    "ETR",
+    "lossbenefit"
+   ]
+  },
+  {
+   "qid": 6644,
+   "qref": "TT-006644",
+   "id": "taxfs-etr-reconciliation-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A tax-expense note shows: current tax — current year USD 150,000; current tax — prior-year over-provision USD (10,000); deferred tax — origination/reversal USD 18,000; deferred tax — rate change USD 6,000. The total tax expense is:",
+   "options": {
+    "A": "USD 184,000",
+    "B": "USD 164,000",
+    "C": "USD 144,000"
+   },
+   "correct": "B",
+   "explanation": "Total = 150,000 - 10,000 + 18,000 + 6,000 = USD 164,000. The over-provision is a credit (subtracted); the two deferred items are added. USD 184,000 wrongly adds the over-provision; USD 144,000 mishandles the deferred items.",
+   "source_ref": "Section G/H Answer 4; IAS 12 para 80",
+   "tags": [
+    "calculation",
+    "note",
+    "components"
+   ]
+  },
+  {
+   "qid": 6645,
+   "qref": "TT-006645",
+   "id": "taxfs-etr-reconciliation-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "The rate rises from 25% to 28% for 2027, enacted before a 31 Dec 2026 year-end. A company has an opening deferred tax ASSET of USD 50,000 (USD 200,000 deductible difference at 25%) reversing in 2027. The rate-change effect is:",
+   "options": {
+    "A": "An increase in the DTA of USD 6,000, a credit that DECREASES 2026 tax expense",
+    "B": "A decrease in the DTA of USD 6,000, a charge that increases 2026 tax expense",
+    "C": "No effect, because current tax stays at 25%"
+   },
+   "correct": "A",
+   "explanation": "The DTA is re-measured at 28%: 200,000 x 28% = 56,000, up USD 6,000 from 50,000. An increased asset is a credit to deferred tax expense, decreasing 2026 total tax expense by USD 6,000 (a negative, ETR-reducing line). Contrast a re-measured liability, which would increase expense. There IS a deferred effect even though current tax is unchanged.",
+   "source_ref": "Section G/H Answer 5; IAS 12 paras 80(d), 81(d)",
+   "tags": [
+    "scenario",
+    "ratechange",
+    "DTA",
+    "credit"
+   ]
+  },
+  {
+   "qid": 6646,
+   "qref": "TT-006646",
+   "id": "taxfs-etr-reconciliation-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Using a previously unrecognised assessed loss lowers the ETR, but using a loss on which a DTA WAS previously recognised does NOT appear in the reconciliation, because:",
+   "options": {
+    "A": "Recognised losses are exempt from disclosure",
+    "B": "The current tax saving is offset by an equal deferred tax charge (the DTA reverses), so total tax expense is unchanged",
+    "C": "Recognised losses increase the ETR instead"
+   },
+   "correct": "B",
+   "explanation": "Where a DTA was recognised, using the loss reverses that asset — a deferred tax charge that exactly offsets the current tax saving, leaving total tax expense (and the reconciliation) unchanged. Only the use of a PREVIOUSLY UNRECOGNISED loss shows as an ETR-reducing line.",
+   "source_ref": "Section D Example 3; Table 1",
+   "tags": [
+    "lossbenefit",
+    "recognised",
+    "offset"
+   ]
+  },
+  {
+   "qid": 6647,
+   "qref": "TT-006647",
+   "id": "taxfs-etr-reconciliation-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A timing difference (e.g. depreciation vs capital allowances) appearing as a line in the reconciliation is a red flag because it usually means:",
+   "options": {
+    "A": "The company is highly profitable",
+    "B": "Deferred tax has not been provided on it (an error to investigate) — unless it is genuinely exempt under an initial-recognition exemption",
+    "C": "The applicable rate is wrong"
+   },
+   "correct": "B",
+   "explanation": "When deferred tax is fully provided, timing items drop out; their appearance means deferred tax was omitted (investigate) or, legitimately, the item falls under an initial-recognition exemption and is permanent in the accounts. It is not a profitability or rate signal.",
+   "source_ref": "Section A; Section C; Section F Pitfall 1",
+   "tags": [
+    "redflag",
+    "timing",
+    "IRE"
+   ]
+  },
+  {
+   "qid": 6648,
+   "qref": "TT-006648",
+   "id": "taxfs-etr-reconciliation-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the depreciation-versus-capital-allowances difference NOT appear in a reconciliation built on total tax expense?",
+   "options": {
+    "A": "Because capital allowances are exempt income",
+    "B": "Because the current tax saving from the excess allowance is exactly offset by a deferred tax charge on the resulting taxable temporary difference",
+    "C": "Because IAS 12 forbids disclosing capital allowances"
+   },
+   "correct": "B",
+   "explanation": "The excess allowance lowers current tax, but IAS 12 requires an equal deferred tax charge on the taxable temporary difference; the two cancel in TOTAL tax expense, so the item is invisible in the reconciliation. It is not exempt income, and disclosure is not forbidden.",
+   "source_ref": "Section C; Section H Answer 2",
+   "tags": [
+    "keystone",
+    "depreciation",
+    "offset"
+   ]
+  },
+  {
+   "qid": 6649,
+   "qref": "TT-006649",
+   "id": "taxfs-etr-reconciliation-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In NOC (Pvt) Ltd v ZIMRA 19-HH-765, the classification principle relevant to the 'non-deductible expenses' line is that:",
+   "options": {
+    "A": "Every expense over USD 10,000 is non-deductible",
+    "B": "It is improper to split a single payment incurred for a unitary purpose into deductible and non-deductible segments",
+    "C": "All management fees are 50% deductible"
+   },
+   "correct": "B",
+   "explanation": "NOC held it improper to arbitrarily split a unitary payment into deductible and non-deductible parts. So a reconciliation carrying, e.g., a '50% of management fees disallowed' line invites scrutiny unless the apportionment is genuinely supportable. There is no size threshold or fixed 50% rule.",
+   "source_ref": "Section E; NOC (Pvt) Ltd v ZIMRA 19-HH-765",
+   "tags": [
+    "caselaw",
+    "NOC",
+    "classification"
+   ]
+  },
+  {
+   "qid": 6650,
+   "qref": "TT-006650",
+   "id": "taxfs-etr-reconciliation-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must the prior-year under/over-provision be shown as a SEPARATE reconciling line rather than buried in current-year current tax?",
+   "options": {
+    "A": "Because it is a deferred tax item",
+    "B": "Because it is prior-year tax appearing in the current year's expense and has no relationship to current-year accounting profit",
+    "C": "Because ZIMRA requires it to be hidden"
+   },
+   "correct": "B",
+   "explanation": "The para 80(b) adjustment is prior-year tax recognised in the current year; it bears no relation to current-year accounting profit, so burying it distorts the reconciliation and it will not prove (Pitfall 5). It is a current-tax, prior-period item, not deferred.",
+   "source_ref": "Section F Pitfall 5; IAS 12 para 80(b)",
+   "tags": [
+    "priorYear",
+    "separateline"
+   ]
+  },
+  {
+   "qid": 6651,
+   "qref": "TT-006651",
+   "id": "taxfs-etr-reconciliation-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An effective tax rate persistently ABOVE 25%, versus one BELOW 25%, typically signals:",
+   "options": {
+    "A": "Above: structural non-deductibility / aggressive add-backs; Below: exempt income, one-off loss recognitions, or a lower-taxed profit mix",
+    "B": "Above: exempt income; Below: non-deductible expenses",
+    "C": "Both signal arithmetic errors only"
+   },
+   "correct": "A",
+   "explanation": "A high ETR points to permanently non-deductible spend (or over-aggressive add-backs); a low ETR points to exempt income, one-off loss recognitions, or lower foreign rates — the 'is the relationship unusual and sustainable?' question para 84 exists to answer. Option B reverses the signals.",
+   "source_ref": "Section A; Section I; IAS 12 para 84",
+   "tags": [
+    "ETRsignal",
+    "analysis"
+   ]
+  },
+  {
+   "qid": 6652,
+   "qref": "TT-006652",
+   "id": "taxfs-etr-reconciliation-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "To a ZIMRA auditor, each reconciling line must be:",
+   "options": {
+    "A": "Rounded to the nearest thousand",
+    "B": "Vouchable to a supporting schedule, exempting provision, or assessment (e.g. a section-16 schedule behind 'non-deductible expenses')",
+    "C": "Expressed only as a percentage"
+   },
+   "correct": "B",
+   "explanation": "Each line must trace to evidence — a section-16 schedule, the exempting provision, or the assessment behind a prior-year adjustment. An unvouched figure is the fastest route to a ZIMRA query (Pitfall 7). Rounding and percentage form are not the point.",
+   "source_ref": "Section A; Section F Pitfall 7",
+   "tags": [
+    "vouchable",
+    "audit",
+    "ZIMRA"
+   ]
+  }
+ ]
+}

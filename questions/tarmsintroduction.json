@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsintroduction",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Introduction to TaRMS and the ZIMRA Self-Service Portal",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3899,
+   "qref": "TT-003899",
+   "id": "tarmsintroduction-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the difference between TaRMS and the SSP?",
+   "options": {
+    "A": "TaRMS is ZIMRA's internal back-end revenue administration system; the SSP is its public-facing front-end at mytaxselfservice.zimra.co.zw",
+    "B": "TaRMS is the taxpayer's app and the SSP is ZIMRA's internal database",
+    "C": "They are two names for the same login page"
+   },
+   "correct": "A",
+   "explanation": "TaRMS (Tax and Revenue Management System) is ZIMRA's internal back-end where officers process registrations, refunds and assessments; the SSP (Self-Service Portal) is the public front-end taxpayers log into. B reverses them; C wrongly treats them as identical — you log into the SSP, and TaRMS responds.",
+   "source_ref": "Executive Summary; Section A (they are not synonyms)",
+   "tags": [
+    "TaRMS",
+    "SSP",
+    "front-end vs back-end"
+   ]
+  },
+  {
+   "qid": 3900,
+   "qref": "TT-003900",
+   "id": "tarmsintroduction-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the universal taxpayer identifier under TaRMS, and what did it replace?",
+   "options": {
+    "A": "The Business Partner Number (BPN), replacing the TIN",
+    "B": "The Taxpayer Identification Number (TIN), replacing the legacy Business Partner Number (BPN)",
+    "C": "The National Registration ID, replacing the VAT number"
+   },
+   "correct": "B",
+   "explanation": "The TIN is now the universal identifier on every return, certificate and payment, replacing the legacy Business Partner Number (BPN) used on the old e-services platform. A reverses the order; C confuses personal/VAT identifiers with the TIN.",
+   "source_ref": "Executive Summary; Sections B.7, C.3",
+   "tags": [
+    "TIN",
+    "BPN",
+    "identifier"
+   ]
+  },
+  {
+   "qid": 3901,
+   "qref": "TT-003901",
+   "id": "tarmsintroduction-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How many modules does the SSP organise its functionality into on the welcome dashboard?",
+   "options": {
+    "A": "8 modules",
+    "B": "16 modules",
+    "C": "24 modules"
+   },
+   "correct": "B",
+   "explanation": "The portal presents its functionality as 16 modules visible from the welcome page after login, from Getting Started (1) through Notifications (16). A and C state the wrong count.",
+   "source_ref": "Executive Summary; Section C.2 (the 16 modules)",
+   "tags": [
+    "16 modules",
+    "dashboard",
+    "navigation"
+   ]
+  },
+  {
+   "qid": 3902,
+   "qref": "TT-003902",
+   "id": "tarmsintroduction-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which body administers the domestic tax Acts, and under which Act is it established?",
+   "options": {
+    "A": "The Ministry of Finance, under the Finance Act [Chapter 23:04]",
+    "B": "The Zimbabwe Revenue Authority (ZIMRA), under the Revenue Authority Act [Chapter 23:11], through a Commissioner-General",
+    "C": "The Reserve Bank of Zimbabwe, under the RBZ Act [Chapter 22:15]"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA is established by the Revenue Authority Act [Chapter 23:11] under a Commissioner-General and administers the Income Tax, VAT, CGT and Finance Acts. A and C name the wrong body and Act.",
+   "source_ref": "Executive Summary; Section B.1; Revenue Authority Act [Chapter 23:11]",
+   "tags": [
+    "ZIMRA",
+    "Revenue Authority Act",
+    "Commissioner-General"
+   ]
+  },
+  {
+   "qid": 3903,
+   "qref": "TT-003903",
+   "id": "tarmsintroduction-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The SSP separates the 'user' from the 'taxpayer'. Which statement is correct?",
+   "options": {
+    "A": "One SSP user = one taxpayer, always a strict one-to-one relationship",
+    "B": "An SSP user is a human with a login; a taxpayer is the legal person identified by a TIN — and one user can represent many taxpayers by 'shifting' to each",
+    "C": "A taxpayer logs in directly; there is no separate user concept"
+   },
+   "correct": "B",
+   "explanation": "An SSP user is the human being holding a login; a taxpayer is the legal person (individual, company, trust, partnership) identified by a TIN. A user can represent many taxpayers and shifts to the one they wish to manage — which is how tax agents and group accountants operate. A and C deny this many-to-many model.",
+   "source_ref": "Executive Summary; Section C.1; H(1)",
+   "tags": [
+    "user vs taxpayer",
+    "shift",
+    "many-to-many"
+   ]
+  },
+  {
+   "qid": 3904,
+   "qref": "TT-003904",
+   "id": "tarmsintroduction-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the two operating modes of the SSP after login?",
+   "options": {
+    "A": "Admin mode and guest mode",
+    "B": "User mode (no taxpayer selected — limited modules, notifications to you personally) and Taxpayer mode (a specific taxpayer selected — full module set)",
+    "C": "Online mode and offline mode"
+   },
+   "correct": "B",
+   "explanation": "In User mode no taxpayer is selected, a limited module set is available, and notifications address you personally; in Taxpayer mode a specific taxpayer is selected and the full module set (subject to role) applies. A and C invent modes the portal does not use.",
+   "source_ref": "Section C.1; F(3)",
+   "tags": [
+    "user mode",
+    "taxpayer mode",
+    "shift"
+   ]
+  },
+  {
+   "qid": 3905,
+   "qref": "TT-003905",
+   "id": "tarmsintroduction-q07",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What are the two structural concepts of the Single Account that explain most reconciliation problems?",
+   "options": {
+    "A": "Payments are allocated (not directed) — typically oldest debt first within a tax type, then by tax-type priority; and currencies do not net (USD and ZiG never offset)",
+    "B": "Payments post directly to the chosen return, and all currencies net into one balance",
+    "C": "Each tax head has its own separate ledger, and payments are always manual"
+   },
+   "correct": "A",
+   "explanation": "The Single Account is one unified ledger across all heads in both currencies: payments enter it and are allocated by ZIMRA's rules (oldest debt first within a tax type, then tax-type priority), not posted to the return you intended; and USD and ZiG balances never net. B and C describe the legacy per-head, directed-payment model TaRMS replaced.",
+   "source_ref": "Executive Summary; Sections C.4, F(4)-(5)",
+   "tags": [
+    "Single Account",
+    "allocation",
+    "currency segregation"
+   ]
+  },
+  {
+   "qid": 3906,
+   "qref": "TT-003906",
+   "id": "tarmsintroduction-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision commands a registrable taxpayer to register within 30 days, and which prices default?",
+   "options": {
+    "A": "Section 37 commands; section 80 prices default",
+    "B": "Section 25B commands registration within 30 days; section 25C imposes US$30 plus US$30 per day up to 90 days (plus a closure notice from 1 Jan 2025)",
+    "C": "Section 62 commands; section 69 prices default"
+   },
+   "correct": "B",
+   "explanation": "s 25B gives a registrable taxpayer 30 days to register; s 25C imposes the civil penalty of US$30 + US$30/day up to 90 days (substituted by FA(No.2) 7/2024 w.e.f. 1 Jan 2025, adding closure-notice machinery). s 37 (A) is returns; s 80 is the 30% clearance withholding; ss 62/69 (C) are objections and pay-now-argue-later.",
+   "source_ref": "Executive Summary; Section B.2; ITA ss 25B, 25C",
+   "tags": [
+    "s 25B",
+    "s 25C",
+    "registration penalty"
+   ]
+  },
+  {
+   "qid": 3907,
+   "qref": "TT-003907",
+   "id": "tarmsintroduction-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37A, when is the self-assessment return due, and what is its special status?",
+   "options": {
+    "A": "Within 30 days of year-end; it is only a draft until ZIMRA assesses",
+    "B": "Four months after the year-end; the return itself constitutes the assessment (s 37A(10)-(11)), though the Commissioner may still raise an assessment",
+    "C": "Within six years of year-end; it has no assessment effect"
+   },
+   "correct": "B",
+   "explanation": "s 37A requires the self-assessment return (the ITF 12C) four months after year-end, and the return itself constitutes the assessment under s 37A(10)-(11), though the Commissioner may still raise an assessment under s 37A(12). A and C state the wrong period and status.",
+   "source_ref": "Section B.3; H(4); ITA s 37A",
+   "tags": [
+    "s 37A",
+    "self-assessment",
+    "four months"
+   ]
+  },
+  {
+   "qid": 3908,
+   "qref": "TT-003908",
+   "id": "tarmsintroduction-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 37B, for how long must records be kept and in what language?",
+   "options": {
+    "A": "Six years, in English",
+    "B": "Three years, in any language",
+    "C": "Ten years, in English"
+   },
+   "correct": "A",
+   "explanation": "s 37B requires records to be kept for six years, in English; default attracts a penalty of the greater of a level 7 fine or 10% of taxable income. B and C state the wrong period.",
+   "source_ref": "Section B.3; ITA s 37B",
+   "tags": [
+    "s 37B",
+    "six years",
+    "records"
+   ]
+  },
+  {
+   "qid": 3909,
+   "qref": "TT-003909",
+   "id": "tarmsintroduction-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 80, what happens when a contractor cannot produce a valid ITF 263 tax clearance?",
+   "options": {
+    "A": "The contractor is barred from trading",
+    "B": "The paying officer must withhold 30% of the payment as an advance withholding — the strongest commercial reason to keep the SSP profile compliant",
+    "C": "ZIMRA refunds 30% of the payment to the contractor"
+   },
+   "correct": "B",
+   "explanation": "s 80 forces a paying officer to withhold 30% of payments to a payee who cannot produce a valid ITF 263 (recoverable later as an advance credit), and s 80A ties clearance to licensing — the commercial lever behind the Taxpayer Certificates module. A and C misstate the consequence.",
+   "source_ref": "Executive Summary; Sections B.5, D.4; ITA s 80/80A",
+   "tags": [
+    "s 80",
+    "ITF 263",
+    "30% withholding"
+   ]
+  },
+  {
+   "qid": 3910,
+   "qref": "TT-003910",
+   "id": "tarmsintroduction-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which SSP module is the correct channel for lodging a formal section 62 objection?",
+   "options": {
+    "A": "E-Messaging",
+    "B": "Case Management (→ Documents)",
+    "C": "Notifications"
+   },
+   "correct": "B",
+   "explanation": "A formal s 62 objection is lodged in Case Management → Documents within 30 days; E-Messaging (A) is for routine two-way correspondence and is not a valid objection channel; Notifications (C) is one-way from TaRMS to you. Using the wrong channel risks missing the 30-day window.",
+   "source_ref": "Sections B.6, C.5, F(7), H(5); ITA s 62",
+   "tags": [
+    "Case Management",
+    "objection",
+    "s 62"
+   ]
+  },
+  {
+   "qid": 3911,
+   "qref": "TT-003911",
+   "id": "tarmsintroduction-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the three communication modules differ?",
+   "options": {
+    "A": "All three are interchangeable two-way channels",
+    "B": "Notifications is one-way (TaRMS to you); E-Messaging is two-way for routine matters; Case Management is the formal channel (objections, cases)",
+    "C": "Notifications is for objections; E-Messaging is one-way; Case Management is for payments"
+   },
+   "correct": "B",
+   "explanation": "Notifications is one-way (assessment notices, approvals, certificate availability); E-Messaging is informal two-way correspondence (allocation queries, follow-ups); Case Management is the formal channel for ZIMRA cases and taxpayer objections. A wrongly equates them; C mislabels each.",
+   "source_ref": "Section C.5; F(6)-(7)",
+   "tags": [
+    "Notifications",
+    "E-Messaging",
+    "Case Management"
+   ]
+  },
+  {
+   "qid": 3912,
+   "qref": "TT-003912",
+   "id": "tarmsintroduction-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 72, what are the QPD instalment percentages and dates for provisional tax?",
+   "options": {
+    "A": "10% / 25% / 30% / 35% on 25 March, 25 June, 25 September and 20 December",
+    "B": "25% / 25% / 25% / 25% on the last day of each quarter",
+    "C": "35% / 30% / 25% / 10% on 31 March, 30 June, 30 September and 31 December"
+   },
+   "correct": "A",
+   "explanation": "s 72 sets QPD instalments at 10% / 25% / 30% / 35% due on 25 March, 25 June, 25 September and 20 December, filed on the ITF 12B. B uses equal quarters and wrong dates; C reverses the percentages and uses wrong dates.",
+   "source_ref": "Sections B.4, D.2; ITA s 72",
+   "tags": [
+    "s 72",
+    "QPD",
+    "instalments"
+   ]
+  },
+  {
+   "qid": 3913,
+   "qref": "TT-003913",
+   "id": "tarmsintroduction-q15",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the two distinct registrations a beginner must perform, in order?",
+   "options": {
+    "A": "VAT registration first, then PAYE registration",
+    "B": "SSP user registration (create your login) first, then taxpayer registration (obtain a TIN)",
+    "C": "Taxpayer registration first, then SSP user registration"
+   },
+   "correct": "B",
+   "explanation": "Step 1 is SSP user registration (Sign Up to create a login — no TIN); Step 2 is taxpayer registration via the Taxpayer Registration module, which ends in ZIMRA issuing a TIN. A lists tax heads, not the two registrations; C reverses the order.",
+   "source_ref": "Section C.3; F(1)",
+   "tags": [
+    "two registrations",
+    "Sign Up",
+    "TIN"
+   ]
+  },
+  {
+   "qid": 3914,
+   "qref": "TT-003914",
+   "id": "tarmsintroduction-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which SSP module is used to grant other users access to a taxpayer's affairs through roles?",
+   "options": {
+    "A": "Assignee Management",
+    "B": "Taxpayer Certificates",
+    "C": "Debt Management"
+   },
+   "correct": "A",
+   "explanation": "Assignee Management (module 4) grants other users role-based access to a taxpayer's affairs (Roles, Assignees, Tax Agent Assignment) — the correct alternative to sharing one login. Taxpayer Certificates (B) issues the ITF 263; Debt Management (C) handles overdue debts and instalment plans.",
+   "source_ref": "Sections C.2 (module table), D.3, F(2)",
+   "tags": [
+    "Assignee Management",
+    "roles",
+    "access control"
+   ]
+  },
+  {
+   "qid": 3915,
+   "qref": "TT-003915",
+   "id": "tarmsintroduction-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai starts trading on 1 February and registers only on 30 June — 89 days beyond the 30-day s 25B window (within the 90-day cap). What is his total s 25C registration penalty?",
+   "options": {
+    "A": "US$2,700 (US$30 fixed + US$30 × 89 days)",
+    "B": "US$2,670 (US$30 × 89 days only)",
+    "C": "US$30 (fixed penalty only)"
+   },
+   "correct": "A",
+   "explanation": "s 25C is a US$30 fixed penalty plus US$30 per day of default: 30 + (30 × 89) = 30 + 2,670 = US$2,700. B omits the fixed component; C omits the daily meter.",
+   "source_ref": "Section D.4 (worked illustration); ITA s 25C",
+   "tags": [
+    "calculation",
+    "s 25C",
+    "registration penalty"
+   ]
+  },
+  {
+   "qid": 3916,
+   "qref": "TT-003916",
+   "id": "tarmsintroduction-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "During his unregistered period Tendai is paid US$4,000 for a contract by a corporate customer, but holds no ITF 263. How much must the customer withhold under section 80?",
+   "options": {
+    "A": "US$400 (10%)",
+    "B": "US$1,200 (30%)",
+    "C": "US$600 (15%)"
+   },
+   "correct": "B",
+   "explanation": "s 80 forces a 30% withholding on payments to a payee without a valid ITF 263: 30% × US$4,000 = US$1,200 (recoverable later as an advance credit but a brutal cash-flow hit). A and C apply the wrong rate.",
+   "source_ref": "Section D.4 (worked illustration); ITA s 80",
+   "tags": [
+    "calculation",
+    "s 80",
+    "30% withholding"
+   ]
+  },
+  {
+   "qid": 3917,
+   "qref": "TT-003917",
+   "id": "tarmsintroduction-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mbare Hardware pays US$8,000 into the SSP intending to settle its VAT 7, but the Balance screen still shows VAT outstanding. What are the two most likely systemic reasons?",
+   "options": {
+    "A": "ZIMRA lost the payment, or the bank reversed it",
+    "B": "Single Account allocation absorbed the payment into an older debt (oldest-first), or currency segregation meant a ZiG payment cannot settle a USD VAT liability",
+    "C": "The VAT rate changed mid-month, or the return was filed twice"
+   },
+   "correct": "B",
+   "explanation": "Payments enter the Single Account and are allocated oldest-debt-first within a tax type, so the US$8,000 may have been absorbed by an older arrear; and USD and ZiG never net, so a wrong-currency payment cannot settle the VAT. Diagnose via Single Account Transactions / Tax Type Report and the Balance screen. A and C are not the systemic Single-Account causes the lesson identifies.",
+   "source_ref": "Sections C.4, F(4)-(5), H(3)",
+   "tags": [
+    "scenario",
+    "Single Account",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3918,
+   "qref": "TT-003918",
+   "id": "tarmsintroduction-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An assessment notice appears in Taxpayer Notifications on 3 June; the finance manager replies that week via E-Messaging stating disagreement and does nothing else. On 20 July ZIMRA demands payment. What is the position?",
+   "options": {
+    "A": "The E-Message is a valid objection, so the company is protected",
+    "B": "An E-Message is not a s 62 objection; the 30-day window (from 3 June) has lapsed, leaving only a discretionary late-objection plea, and under s 69 the tax was payable meanwhile and is now overdue",
+    "C": "No objection was needed because notifications are not binding"
+   },
+   "correct": "B",
+   "explanation": "A s 62 objection must be lodged in Case Management → Documents within 30 days of the s 51 notice; an E-Message expressing disagreement is not an objection. The window from 3 June closed in early July, so only a discretionary condonation remains, and pay-now-argue-later (s 69) means the tax was payable throughout and is now an overdue debt. A and C misstate the law.",
+   "source_ref": "Sections B.6, F(7), H(5); ITA ss 51, 62, 69",
+   "tags": [
+    "scenario",
+    "objection",
+    "s 62/s 69"
+   ]
+  },
+  {
+   "qid": 3919,
+   "qref": "TT-003919",
+   "id": "tarmsintroduction-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of section 25D on liability versus registration?",
+   "options": {
+    "A": "Liability to tax is independent of registration — not registering does not make income untaxable; it simply adds penalties",
+    "B": "Income is only taxable once a taxpayer is registered",
+    "C": "Registration retrospectively cancels liability for unregistered periods"
+   },
+   "correct": "A",
+   "explanation": "s 25D makes liability to tax independent of registration: trading income during unregistered months remains fully taxable, and non-registration merely adds s 25C penalties on top. B and C wrongly tie liability to registration.",
+   "source_ref": "Sections B.2, D.4, H(2); ITA s 25D",
+   "tags": [
+    "s 25D",
+    "liability vs registration",
+    "savings"
+   ]
+  },
+  {
+   "qid": 3920,
+   "qref": "TT-003920",
+   "id": "tarmsintroduction-q22",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is the SSP built around per-user logins and role-based permissions rather than shared passwords?",
+   "options": {
+    "A": "To slow down filing so deadlines are missed less often",
+    "B": "Because the section 5 secrecy obligation binds everyone handling taxpayer information, and per-user access preserves the audit trail",
+    "C": "Because ZIMRA charges per shared login"
+   },
+   "correct": "B",
+   "explanation": "The s 5 secrecy obligation binds everyone handling taxpayer information, which is why the SSP uses per-user logins, role-based permissions and formal Assignee Management instead of shared passwords — preserving the audit trail. A and C invent reasons.",
+   "source_ref": "Sections B.1, F(2); ITA s 5",
+   "tags": [
+    "s 5 secrecy",
+    "per-user login",
+    "audit trail"
+   ]
+  },
+  {
+   "qid": 3921,
+   "qref": "TT-003921",
+   "id": "tarmsintroduction-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which SSP module is used to match fiscalised invoices for VAT input-tax claims?",
+   "options": {
+    "A": "Invoice Management",
+    "B": "Refund Management",
+    "C": "Audit Management"
+   },
+   "correct": "A",
+   "explanation": "Invoice Management (module 11) matches fiscalised invoices on ZIMRA's file against the purchase ledger for VAT input-tax claims. Refund Management (B) handles refund applications; Audit Management (C) handles taxpayer-initiated audit documents like voluntary disclosures.",
+   "source_ref": "Section C.2 (module table); D.2",
+   "tags": [
+    "Invoice Management",
+    "VAT input tax",
+    "fiscalisation"
+   ]
+  },
+  {
+   "qid": 3922,
+   "qref": "TT-003922",
+   "id": "tarmsintroduction-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the standard life-cycle status of a submitted return after submission but before ZIMRA-side processing completes?",
+   "options": {
+    "A": "Rejected — it must be resubmitted",
+    "B": "Waiting for Approval — during which the return can still be amended",
+    "C": "Archived — it is locked permanently"
+   },
+   "correct": "B",
+   "explanation": "After a form is completed and submitted it sits in a 'Waiting for Approval' state (during which a return can still be amended) before ZIMRA-side processing completes; drafts are module-specific. A and C misstate the life-cycle.",
+   "source_ref": "Section C.6 (status flow)",
+   "tags": [
+    "status flow",
+    "waiting for approval",
+    "draft"
+   ]
+  },
+  {
+   "qid": 3923,
+   "qref": "TT-003923",
+   "id": "tarmsintroduction-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where do migrated returns from periods predating the SSP appear?",
+   "options": {
+    "A": "Tax Return Management → Old Period Documents",
+    "B": "Refund Management → Drafts",
+    "C": "Notifications → User Notifications"
+   },
+   "correct": "A",
+   "explanation": "Returns from periods predating the SSP that ZIMRA has migrated appear under Tax Return Management → Old Period Documents (the subject of a later lesson). B and C are unrelated modules.",
+   "source_ref": "Sections B.7, C.2 (module table)",
+   "tags": [
+    "Old Period Documents",
+    "Tax Return Management",
+    "migration"
+   ]
+  },
+  {
+   "qid": 3924,
+   "qref": "TT-003924",
+   "id": "tarmsintroduction-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By the lesson's compliance rhythm, when are the P2 (PAYE) return and the VAT 7 return due?",
+   "options": {
+    "A": "P2 by the 10th of the following month; VAT 7 by the 25th",
+    "B": "Both by the 15th of the following month",
+    "C": "P2 by the 25th; VAT 7 by the 10th"
+   },
+   "correct": "A",
+   "explanation": "The lesson's fixed rhythm: P2 and withholding returns by the 10th of the following month; the VAT 7 by the 25th. (Note this lesson states the 25th for VAT; B and C state the deadlines wrongly.)",
+   "source_ref": "Sections A, D.2, I (compliance rhythm)",
+   "tags": [
+    "deadlines",
+    "P2",
+    "VAT 7"
+   ]
+  },
+  {
+   "qid": 3925,
+   "qref": "TT-003925",
+   "id": "tarmsintroduction-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A finance team shares a single SSP login for convenience. Why does the lesson treat this as a pitfall?",
+   "options": {
+    "A": "It is best practice and saves time",
+    "B": "It breaks the portal's security model, defeats the audit trail, and becomes a crisis when the password-holder resigns — access should instead be granted per user via Assignee Management",
+    "C": "It is only a problem for companies with over 50 staff"
+   },
+   "correct": "B",
+   "explanation": "Sharing one login breaks the security model, defeats the audit trail, and becomes a crisis when the password-holder leaves; the correct approach is one user account each, with access granted/revoked through Assignee Management and reviewed quarterly. A endorses the pitfall; C invents a size threshold.",
+   "source_ref": "Section F(2); D.3",
+   "tags": [
+    "scenario",
+    "shared login",
+    "Assignee Management"
+   ]
+  },
+  {
+   "qid": 3926,
+   "qref": "TT-003926",
+   "id": "tarmsintroduction-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the lesson say there is essentially no case law on TaRMS or the SSP itself?",
+   "options": {
+    "A": "Because the courts have banned portal disputes",
+    "B": "Because the system is recent and disputes about how a portal screen works do not reach the courts — the authorities attach to the underlying machinery (assessments, objections, information powers)",
+    "C": "Because TaRMS is not legally binding"
+   },
+   "correct": "B",
+   "explanation": "The lesson states honestly that there is no body of case law on the portal itself — it is recent and screen-mechanics disputes do not reach the courts; the governing authorities (e.g. Nestlé, Barclays, Hilmax, PPC) attach to the underlying machinery the portal implements. A and C are incorrect.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "underlying machinery"
+   ]
+  },
+  {
+   "qid": 3927,
+   "qref": "TT-003927",
+   "id": "tarmsintroduction-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statutory provision is the root of the SSP's dual-currency design (separate USD and ZiG returns)?",
+   "options": {
+    "A": "Section 37AA (separate returns for foreign-currency and local-currency income)",
+    "B": "Section 4B of the Finance Act",
+    "C": "Section 51"
+   },
+   "correct": "A",
+   "explanation": "s 37AA requires separate returns for foreign-currency and local-currency income — the statutory root of the SSP's dual-currency design and the Single Account's currency segregation. s 4B (B) governs remittance of withheld amounts; s 51 (C) is the assessment notice.",
+   "source_ref": "Sections B.3, C.4; ITA s 37AA",
+   "tags": [
+    "s 37AA",
+    "dual currency",
+    "design"
+   ]
+  },
+  {
+   "qid": 3928,
+   "qref": "TT-003928",
+   "id": "tarmsintroduction-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress that 'leaving drafts unsubmitted' is a pitfall?",
+   "options": {
+    "A": "Because drafts are automatically submitted at the deadline",
+    "B": "Because a return saved as a draft has NOT been filed — deadlines are met by submission, not preparation, so the module's Drafts page must be checked before every deadline",
+    "C": "Because drafts cannot be edited once saved"
+   },
+   "correct": "B",
+   "explanation": "A return saved as a draft has not been filed: filing deadlines are met by submission, not preparation, and each module has its own Drafts page to check before deadlines. A is false (drafts are not auto-submitted); C is wrong (drafts can be edited).",
+   "source_ref": "Sections C.6, F(9)",
+   "tags": [
+    "drafts",
+    "submission",
+    "deadlines"
+   ]
+  }
+ ]
+}

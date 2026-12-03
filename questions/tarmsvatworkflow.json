@@ -1,0 +1,683 @@
+{
+ "lesson_slug": "tarmsvatworkflow",
+ "module": "TaRMS Essentials",
+ "lesson_title": "The End-to-End VAT Workflow in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4705,
+   "qref": "TT-004705",
+   "id": "tarmsvatworkflow-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the CURRENT statutory deadline for the VAT 7 and its payment under s 28(1)?",
+   "options": {
+    "A": "Within the period ending on the 15th day of the first month after the end of the tax period",
+    "B": "The 25th day of the first month after the tax period",
+    "C": "The last day of the tax period itself"
+   },
+   "correct": "A",
+   "explanation": "Section 28(1) now requires the return and payment by the 15th of the first month after the period (e.g. January is due 15 February). The 25th (B) is the outdated figure superseded by FA(No.2) 7/2024 from 1 Jan 2025; the period-end (C) is wrong.",
+   "source_ref": "Executive Summary; Section B.4; Pitfall (25th)",
+   "tags": [
+    "deadline",
+    "15th",
+    "section-28-1"
+   ]
+  },
+  {
+   "qid": 4706,
+   "qref": "TT-004706",
+   "id": "tarmsvatworkflow-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which instrument shortened the VAT 7 deadline from the 25th to the 15th, and from when?",
+   "options": {
+    "A": "Section 33 of the Finance (No. 2) Act 7 of 2024, with effect from 1 January 2025",
+    "B": "Finance Act 13 of 2023, with effect from 1 January 2024",
+    "C": "SI 273 of 2003"
+   },
+   "correct": "A",
+   "explanation": "Section 33 of FA(No.2) 7/2024 shortened the deadline to the 15th w.e.f. 1 January 2025. FA 13/2023 set the US$25,000 registration threshold; SI 273/2003 is the General Regulations.",
+   "source_ref": "Section B.4; References; Section H Answer 3",
+   "tags": [
+    "FA-No2-7-2024",
+    "section-33",
+    "old-vs-new"
+   ]
+  },
+  {
+   "qid": 4707,
+   "qref": "TT-004707",
+   "id": "tarmsvatworkflow-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does ZIMRA's own VAT 7 guide appear to state a different (25th) deadline?",
+   "options": {
+    "A": "The guide and Compliance Calendar predate the 2025 amendment; where guide and legislation conflict, the legislation (15th) prevails",
+    "B": "The guide is correct and the 15th rule was repealed",
+    "C": "The 25th applies to USD streams and the 15th to ZiG streams"
+   },
+   "correct": "A",
+   "explanation": "The printed guide and calendar predate the s 28 amendment, so they still print the 25th; legislation prevails, making the 15th the governing date. The 15th rule is current law (B is wrong), and the deadline does not vary by currency (C).",
+   "source_ref": "Section B.4; Section H Answer 3; Pitfall",
+   "tags": [
+    "guide-vs-legislation",
+    "deadline",
+    "outdated"
+   ]
+  },
+  {
+   "qid": 4708,
+   "qref": "TT-004708",
+   "id": "tarmsvatworkflow-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard VAT rate and the tax fraction used to extract VAT from a VAT-inclusive figure?",
+   "options": {
+    "A": "15%, and the tax fraction 15/115",
+    "B": "14.5%, and the fraction 14.5/114.5",
+    "C": "15%, and the fraction 15/100"
+   },
+   "correct": "A",
+   "explanation": "The standard rate is 15% (Finance Act Schedule), so the tax fraction extracting VAT from a VAT-inclusive amount is 15/115. B uses a wrong rate; C wrongly uses 15/100 (that would apply to a VAT-exclusive value, not extraction).",
+   "source_ref": "Section B.1; Key takeaways",
+   "tags": [
+    "rate",
+    "15-percent",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 4709,
+   "qref": "TT-004709",
+   "id": "tarmsvatworkflow-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the core arithmetic of the VAT period (s 15)?",
+   "options": {
+    "A": "Net VAT = output tax − permissible input tax − VAT withheld at source (s 50A credit)",
+    "B": "Net VAT = output tax + input tax + VAT withheld",
+    "C": "Net VAT = total sales × 15%"
+   },
+   "correct": "A",
+   "explanation": "Section 15: tax payable = output tax less permissible input deductions, then less VAT withheld at source (the s 50A credit). Inputs and withholding reduce the liability, not add to it (B), and net VAT is not gross sales × 15% (C).",
+   "source_ref": "Section B.7; Stage 5; Key takeaways",
+   "tags": [
+    "section-15",
+    "net-vat",
+    "arithmetic"
+   ]
+  },
+  {
+   "qid": 4710,
+   "qref": "TT-004710",
+   "id": "tarmsvatworkflow-q06",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "One currency stream: standard-rated output USD 60,000 (excl. VAT), input tax USD 5,500 (fiscal-invoice backed), VAT withheld at source USD 900. What is the net VAT payable?",
+   "options": {
+    "A": "USD 2,600",
+    "B": "USD 3,500",
+    "C": "USD 9,000"
+   },
+   "correct": "A",
+   "explanation": "Output = 60,000 × 15% = 9,000; less input 5,500; less VAT withheld 900 = USD 2,600 payable. USD 3,500 (B) forgets the s 50A withholding credit; USD 9,000 (C) is gross output before deductions.",
+   "source_ref": "Section H Answer 5 (worked computation)",
+   "tags": [
+    "calculation",
+    "net-vat",
+    "section-50A-credit"
+   ]
+  },
+  {
+   "qid": 4711,
+   "qref": "TT-004711",
+   "id": "tarmsvatworkflow-q07",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme's January USD stream: output tax USD 30,000, input tax USD 27,000, VAT withheld by a State customer USD 1,800. What is the net USD VAT payable?",
+   "options": {
+    "A": "USD 1,200",
+    "B": "USD 3,000",
+    "C": "USD 4,800"
+   },
+   "correct": "A",
+   "explanation": "30,000 − 27,000 − 1,800 = USD 1,200 payable (by 15 February). USD 3,000 (B) ignores the withholding credit; USD 4,800 (C) adds rather than subtracts the withholding.",
+   "source_ref": "Section D (Acme USD stream, Part IV)",
+   "tags": [
+    "calculation",
+    "acme",
+    "withholding-credit"
+   ]
+  },
+  {
+   "qid": 4712,
+   "qref": "TT-004712",
+   "id": "tarmsvatworkflow-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the s 38 currency-pairing rule for paying VAT?",
+   "options": {
+    "A": "USD-stream VAT is paid in USD and ZiG-stream VAT in ZiG; the two are settled separately and never netted",
+    "B": "All VAT is converted to USD and paid as one figure",
+    "C": "The taxpayer may net the two streams and pay the difference in either currency"
+   },
+   "correct": "A",
+   "explanation": "Section 38 requires VAT to follow the currency of the underlying supply — USD in USD, ZiG in ZiG, settled separately and never netted (backed by the s 38A penalty). Converting to one figure (B) or netting (C) breaches the rule.",
+   "source_ref": "Section B.8; Stage 6/8; Key takeaways",
+   "tags": [
+    "currency-pairing",
+    "section-38",
+    "never-net"
+   ]
+  },
+  {
+   "qid": 4713,
+   "qref": "TT-004713",
+   "id": "tarmsvatworkflow-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "For April, Sable Foods has a USD net VAT payable of USD 4,000 and a ZiG net VAT refundable of ZiG 90,000. It wants to net them and pay the difference. Is this allowed?",
+   "options": {
+    "A": "No — pay USD 4,000 in USD and separately claim/carry-forward the ZiG 90,000 refund in ZiG; netting breaches s 38(4a) and risks the s 38A penalty",
+    "B": "Yes — the streams may be netted and the balance paid in USD",
+    "C": "Yes — provided the ZiG refund is converted to USD first"
+   },
+   "correct": "A",
+   "explanation": "VAT follows the currency of the supply (s 38(4)/(4a), confirmed in Delta, Inamo, Prosperous Days, T (Pvt) Ltd); the streams are settled separately. Sable must pay USD 4,000 in USD and handle the ZiG refund in ZiG. Netting (B) or converting (C) breaches s 38.",
+   "source_ref": "Section H Answer 2; Stage 6/8",
+   "tags": [
+    "currency-pairing",
+    "no-netting",
+    "section-38A"
+   ]
+  },
+  {
+   "qid": 4714,
+   "qref": "TT-004714",
+   "id": "tarmsvatworkflow-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What penalty backs the currency-pairing rule when VAT is paid in the wrong currency?",
+   "options": {
+    "A": "The s 38A civil penalty for breaching s 38(4a)",
+    "B": "The s 66 additional tax of up to twice the under-declaration",
+    "C": "No penalty — only a warning is issued"
+   },
+   "correct": "A",
+   "explanation": "Section 38A imposes a civil penalty for paying in the wrong currency (breach of s 38(4a)). Section 66 additional tax addresses under-declaration, a different default; there is a real penalty, not just a warning (C).",
+   "source_ref": "Section B.8; Stage 8; Pitfall",
+   "tags": [
+    "section-38A",
+    "wrong-currency",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 4715,
+   "qref": "TT-004715",
+   "id": "tarmsvatworkflow-q11",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Magomo Hardware (monthly filer) has a quiet March with no sales and no purchases. Must it still file a VAT 7?",
+   "options": {
+    "A": "Yes — s 28 requires a return whether or not any tax is payable (the nil return is mandatory; Packers International 16-SC-028)",
+    "B": "No — with nothing to declare, the return may be skipped",
+    "C": "No — nil periods are filed only once a year"
+   },
+   "correct": "A",
+   "explanation": "Section 28 requires a return for every period regardless of tax payable, confirmed by Packers International (16-SC-028); the nil return is mandatory and skipping it attracts s 39 penalty/interest and can break clearance. B and C are wrong.",
+   "source_ref": "Section B.4; Section E; Section H Answer 1; Pitfall",
+   "tags": [
+    "nil-return",
+    "section-28",
+    "packers-international"
+   ]
+  },
+  {
+   "qid": 4716,
+   "qref": "TT-004716",
+   "id": "tarmsvatworkflow-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 16 require before input tax may be deducted?",
+   "options": {
+    "A": "A valid fiscal tax invoice (or bill of entry for imports under s 12), and the purchase must serve taxable supplies",
+    "B": "Only an internal expense voucher approved by a director",
+    "C": "Nothing — any business cost generates an input claim"
+   },
+   "correct": "A",
+   "explanation": "Section 16 allows input tax only where supported by a valid fiscal tax invoice (or bill of entry, s 12) and only to the extent the purchase makes taxable supplies. An internal voucher (B) or unsupported claim (C) is disallowed on audit.",
+   "source_ref": "Section B.6; Stage 4; Pitfall",
+   "tags": [
+    "input-tax",
+    "section-16",
+    "fiscal-invoice"
+   ]
+  },
+  {
+   "qid": 4717,
+   "qref": "TT-004717",
+   "id": "tarmsvatworkflow-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the key difference between zero-rated (s 10) and exempt (s 11) supplies for input recovery?",
+   "options": {
+    "A": "Zero-rated supplies allow full input recovery; exempt supplies do not",
+    "B": "Both allow full input recovery",
+    "C": "Both deny input recovery"
+   },
+   "correct": "A",
+   "explanation": "Zero-rated supplies (s 10) are taxable at 0% and keep input recovery; exempt supplies (s 11) carry no VAT and lose input recovery — the conceptual opposite. B and C blur the distinction.",
+   "source_ref": "Section B.5; Section C Stage 3; Table 2; Pitfall",
+   "tags": [
+    "zero-rated",
+    "exempt",
+    "input-recovery"
+   ]
+  },
+  {
+   "qid": 4718,
+   "qref": "TT-004718",
+   "id": "tarmsvatworkflow-q14",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tendai's Designs pays a USD 2,000 foreign software subscription used wholly to make standard-rated taxable supplies. Does VAT on imported services arise (Line 13)?",
+   "options": {
+    "A": "No — s 13(5)(a) makes imported-services VAT not payable where the service is used wholly to make taxable supplies, so Line 13 is nil",
+    "B": "Yes — 15% is always payable on any imported service",
+    "C": "Yes — but only at 10% for software"
+   },
+   "correct": "A",
+   "explanation": "Section 13(5)(a) carves out imported-services VAT where the service feeds wholly taxable supplies, so Line 13 is nil here. VAT on Line 13 bites mainly where the service feeds non-taxable supplies; there is no special 10% software rate (C).",
+   "source_ref": "Section B.5; Stage 3 (Line 13); Section H Answer 4; Table 2",
+   "tags": [
+    "imported-services",
+    "section-13-5-a",
+    "line-13"
+   ]
+  },
+  {
+   "qid": 4719,
+   "qref": "TT-004719",
+   "id": "tarmsvatworkflow-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is Line 13 (imported services) called “the single most-missed line on the VAT 7”?",
+   "options": {
+    "A": "Foreign SaaS and consulting payments are routinely omitted, yet imported services feeding non-taxable supplies attract 15%",
+    "B": "Because it is hidden in Part V of the form",
+    "C": "Because it only applies to exports"
+   },
+   "correct": "A",
+   "explanation": "Foreign software subscriptions and consulting are commonly omitted, but imported services that feed non-taxable supplies carry VAT at 15% — so every foreign-supplier payment should be screened against Line 13. It is in Part II, not Part V (B), and concerns imports, not exports (C).",
+   "source_ref": "Section C Stage 3; Pitfall (imported services)",
+   "tags": [
+    "imported-services",
+    "most-missed-line",
+    "saas"
+   ]
+  },
+  {
+   "qid": 4720,
+   "qref": "TT-004720",
+   "id": "tarmsvatworkflow-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When inputs serve both taxable and non-taxable supplies, what does s 16(3) require?",
+   "options": {
+    "A": "Apportionment of the input tax (default: turnover-based)",
+    "B": "A full input claim on all such costs",
+    "C": "No input claim at all on mixed costs"
+   },
+   "correct": "A",
+   "explanation": "Section 16(3) requires apportionment (default turnover basis) where inputs serve both taxable and non-taxable supplies. Claiming full input tax (B) overstates the deduction (a prime audit flag); denying all (C) understates it.",
+   "source_ref": "Section B.6; Section D (Acme apportionment note); Pitfall",
+   "tags": [
+    "apportionment",
+    "section-16-3",
+    "mixed-inputs"
+   ]
+  },
+  {
+   "qid": 4721,
+   "qref": "TT-004721",
+   "id": "tarmsvatworkflow-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which costs does s 16(2) deny input tax on?",
+   "options": {
+    "A": "Entertainment, passenger motor vehicles and club subscriptions",
+    "B": "Raw materials and trading stock",
+    "C": "Imported capital goods used for taxable supplies"
+   },
+   "correct": "A",
+   "explanation": "Section 16(2) denies input tax on entertainment, passenger motor vehicles and club subscriptions. Raw materials/stock (B) and capital goods for taxable use (C) are claimable (subject to apportionment).",
+   "source_ref": "Section B.6",
+   "tags": [
+    "section-16-2",
+    "denied-inputs",
+    "entertainment"
+   ]
+  },
+  {
+   "qid": 4722,
+   "qref": "TT-004722",
+   "id": "tarmsvatworkflow-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 50A create, and how does the supplier treat amounts withheld?",
+   "options": {
+    "A": "Appointed VAT withholding agents withhold part of the VAT and remit it; the supplier claims that withheld VAT as a credit on the VAT 7 (Part IV)",
+    "B": "A second layer of output tax the supplier must pay again",
+    "C": "An exemption from filing the VAT 7"
+   },
+   "correct": "A",
+   "explanation": "Section 50A lets the Commissioner appoint withholding agents (often State entities) who withhold and remit part of the VAT; the supplier credits that withheld VAT on Part IV (Line 33). It is a credit, not a double charge (B), and does not excuse filing (C).",
+   "source_ref": "Section B.7; Stage 5; Section H Answer 5",
+   "tags": [
+    "section-50A",
+    "withholding-credit",
+    "part-IV"
+   ]
+  },
+  {
+   "qid": 4723,
+   "qref": "TT-004723",
+   "id": "tarmsvatworkflow-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does VAT refund interest (s 45) differ from income-tax refund interest (ITA s 48)?",
+   "options": {
+    "A": "VAT refund interest is discretionary (\"the Minister may direct\"); ITA refund interest is mandatory within 60 days",
+    "B": "Both are mandatory within 60 days",
+    "C": "VAT interest is mandatory; ITA interest is discretionary"
+   },
+   "correct": "A",
+   "explanation": "VAT s 45 interest on a delayed refund is discretionary, with no automatic clock; ITA s 48 mandates 60-day refund interest. So one should not assume automatic interest on a delayed VAT refund. B and C invert the position.",
+   "source_ref": "Section B.10; Stage 10; Table 3; Pitfall",
+   "tags": [
+    "refund-interest",
+    "section-45",
+    "discretionary",
+    "ITA-s48"
+   ]
+  },
+  {
+   "qid": 4724,
+   "qref": "TT-004724",
+   "id": "tarmsvatworkflow-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "If an operator fails to file or under-declares, what enforcement does ZIMRA apply, and what is the remedy?",
+   "options": {
+    "A": "An assessment under s 31 (with estimation under s 31(4)), additional tax up to twice the under-declaration under s 66, plus s 39 penalty/interest — contested by objection under s 32 within 30 days",
+    "B": "Immediate criminal prosecution with no right of objection",
+    "C": "Automatic cancellation of VAT registration"
+   },
+   "correct": "A",
+   "explanation": "ZIMRA raises a s 31 assessment (estimating under s 31(4)), may add s 66 additional tax up to twice the under-declaration plus s 39 penalty/interest; the remedy is an objection under s 32 within 30 days. It is not automatic prosecution (B) or deregistration (C).",
+   "source_ref": "Section B.9; Stage 11; Key takeaways",
+   "tags": [
+    "assessment",
+    "section-31",
+    "section-66",
+    "objection-30-days"
+   ]
+  },
+  {
+   "qid": 4725,
+   "qref": "TT-004725",
+   "id": "tarmsvatworkflow-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For how long must records supporting every VAT 7 line be kept (s 57)?",
+   "options": {
+    "A": "Six years",
+    "B": "Two years",
+    "C": "Until the next VAT 7 is filed"
+   },
+   "correct": "A",
+   "explanation": "Section 57 requires every record behind every line of every VAT 7 to be kept for six years — the foundation under the whole cycle. Two years (B) and until-next-return (C) are far too short.",
+   "source_ref": "Section B.11; Stage 1; Key takeaways",
+   "tags": [
+    "records",
+    "section-57",
+    "six-years"
+   ]
+  },
+  {
+   "qid": 4726,
+   "qref": "TT-004726",
+   "id": "tarmsvatworkflow-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the cross-head consequence of a defaulted or unpaid VAT period?",
+   "options": {
+    "A": "It breaks automatic tax clearance (the ITF 263 engine under ITA s 80A), risking 30% withholding by paying customers",
+    "B": "It cancels the operator's income tax registration",
+    "C": "It has no effect outside the VAT head"
+   },
+   "correct": "A",
+   "explanation": "A defaulted VAT 7 blocks automatic clearance (ITF 263 / ITA s 80A), which can trigger 30% withholding by Government and registered customers — VAT's monthly rhythm is the heartbeat of clearance status. It does not cancel income-tax registration (B) and is not contained (C).",
+   "source_ref": "Section A; Stage 9; Key takeaways",
+   "tags": [
+    "ITF-263",
+    "section-80A",
+    "clearance",
+    "cross-head"
+   ]
+  },
+  {
+   "qid": 4727,
+   "qref": "TT-004727",
+   "id": "tarmsvatworkflow-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the VAT 7, what is the relationship between Part II and the operator's typing duty in Part I?",
+   "options": {
+    "A": "Most of Part I is pre-populated from the taxpayer record — the operator verifies rather than types; note TIN ≠ VAT number",
+    "B": "The operator must retype all Part I identity fields each period",
+    "C": "Part I is auto-completed from Part II output figures"
+   },
+   "correct": "A",
+   "explanation": "Part I (Particulars) is largely pre-populated; the operator verifies it (and must not confuse TIN with the VAT number). It is not retyped each period (B) and is not derived from Part II figures (C).",
+   "source_ref": "Section C Stage 2; Pitfall (TIN/VAT confusion)",
+   "tags": [
+    "part-I",
+    "pre-populated",
+    "TIN-vs-VAT-number"
+   ]
+  },
+  {
+   "qid": 4728,
+   "qref": "TT-004728",
+   "id": "tarmsvatworkflow-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens to a VAT 7 once ZIMRA processes it past “Waiting for Approval”?",
+   "options": {
+    "A": "It hardens into a deemed self-assessment; corrections then run through the amendment/objection lanes — so filing early keeps the free-amendment window open",
+    "B": "It can be freely edited at any time thereafter",
+    "C": "It is permanently locked with no correction mechanism at all"
+   },
+   "correct": "A",
+   "explanation": "Once processed, the return hardens into a deemed self-assessment and corrections need the amendment/objection lanes; filing early preserves the brief free-amendment window. It is not freely editable later (B), and corrections do exist via amendment/objection (C).",
+   "source_ref": "Section C Stage 7; Pitfall",
+   "tags": [
+    "hardening",
+    "deemed-assessment",
+    "file-early"
+   ]
+  },
+  {
+   "qid": 4729,
+   "qref": "TT-004729",
+   "id": "tarmsvatworkflow-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does the portal require the operator to create VAT 7 returns each period?",
+   "options": {
+    "A": "No — once registered, the portal auto-generates a pending VAT 7 slot per tax period; the operator claims the pending return",
+    "B": "Yes — the operator builds a new return template from scratch each period",
+    "C": "Returns appear only after the operator requests one by email"
+   },
+   "correct": "A",
+   "explanation": "After registration the portal automatically generates a pending VAT 7 for each tax period; the operator opens and completes the pending return rather than creating it. B and C misdescribe the mechanism.",
+   "source_ref": "Section C Stage 0/2",
+   "tags": [
+    "pending-returns",
+    "auto-generated",
+    "tax-return-management"
+   ]
+  },
+  {
+   "qid": 4730,
+   "qref": "TT-004730",
+   "id": "tarmsvatworkflow-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme's January ZiG stream: output tax ZiG 810,000, input tax ZiG 510,000, VAT withheld ZiG 48,000. What is the net ZiG VAT payable?",
+   "options": {
+    "A": "ZiG 252,000",
+    "B": "ZiG 300,000",
+    "C": "ZiG 1,368,000"
+   },
+   "correct": "A",
+   "explanation": "810,000 − 510,000 − 48,000 = ZiG 252,000 payable in ZiG, separately from the USD stream. ZiG 300,000 (B) omits the withholding credit; ZiG 1,368,000 (C) adds the figures.",
+   "source_ref": "Section D (Acme ZiG stream)",
+   "tags": [
+    "calculation",
+    "acme",
+    "zig-stream"
+   ]
+  },
+  {
+   "qid": 4731,
+   "qref": "TT-004731",
+   "id": "tarmsvatworkflow-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Deemed-supply adjustments that increase output tax (change of use, bad debts recovered, net debit/credit notes) are computed how?",
+   "options": {
+    "A": "On a VAT-inclusive value using the tax fraction 15/115",
+    "B": "On a VAT-exclusive value at 15%",
+    "C": "At the special 10% export rate"
+   },
+   "correct": "A",
+   "explanation": "Output-tax adjustments (Lines 15–19: change of use s 17, bad debts recovered s 22(2), net debit/credit notes s 21, motoring benefit) take a VAT-inclusive value and apply 15/115. They are not computed on a VAT-exclusive base (B) or at an export rate (C).",
+   "source_ref": "Section C Stage 3 (Lines 15–19)",
+   "tags": [
+    "adjustments",
+    "tax-fraction",
+    "change-of-use"
+   ]
+  },
+  {
+   "qid": 4732,
+   "qref": "TT-004732",
+   "id": "tarmsvatworkflow-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What two mandatory attachments are uploaded with Part III (input tax)?",
+   "options": {
+    "A": "An input-tax schedule per currency stream (one USD, one ZiG) and a VAT-withholding schedule",
+    "B": "Audited financial statements and a board resolution",
+    "C": "A tax clearance certificate and a bank statement"
+   },
+   "correct": "A",
+   "explanation": "Part III requires an input-tax schedule per currency stream plus a VAT-withholding schedule. Financial statements/resolutions (B) and clearance/bank statements (C) are not the prescribed VAT 7 attachments.",
+   "source_ref": "Section C Stage 4",
+   "tags": [
+    "attachments",
+    "input-schedule",
+    "withholding-schedule"
+   ]
+  },
+  {
+   "qid": 4733,
+   "qref": "TT-004733",
+   "id": "tarmsvatworkflow-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a group of companies, how are VAT returns filed?",
+   "options": {
+    "A": "Each registered entity files its own VAT 7 — there is no group VAT return",
+    "B": "One consolidated group VAT 7 is filed for all entities",
+    "C": "Only the parent files; subsidiaries are exempt"
+   },
+   "correct": "A",
+   "explanation": "Each registered entity files its own VAT 7; there is no group VAT return. A consolidated group return (B) and a parent-only filing (C) are not available.",
+   "source_ref": "Section D (large corporates)",
+   "tags": [
+    "group",
+    "no-group-return",
+    "per-entity"
+   ]
+  },
+  {
+   "qid": 4734,
+   "qref": "TT-004734",
+   "id": "tarmsvatworkflow-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress that VAT failures live “in the joints” between screens?",
+   "options": {
+    "A": "Because a perfectly filed return can still fail at a different step — e.g. paying the USD stream in ZiG (s 38) or lacking the fiscal invoices behind a clean input figure (s 16/s 57)",
+    "B": "Because each screen is independent and never affects another",
+    "C": "Because the VAT 7 form itself catches every error before submission"
+   },
+   "correct": "A",
+   "explanation": "The failures sit between screens: a flawless VAT 7 still fails if paid in the wrong currency (s 38) or if the input claim cannot be evidenced on audit (s 16/s 57). The screens are interdependent (B is wrong), and the form does not catch cross-step errors (C).",
+   "source_ref": "Section A; Key takeaways",
+   "tags": [
+    "joints",
+    "cross-step-failures",
+    "end-to-end"
+   ]
+  },
+  {
+   "qid": 4735,
+   "qref": "TT-004735",
+   "id": "tarmsvatworkflow-q31",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A sole trader claims input tax on a cost used partly for business and partly privately, without apportionment. What is the problem?",
+   "options": {
+    "A": "It overstates the deduction — mixed business/private costs must be apportioned (s 16(2)/(3)), a common sole-trader failure",
+    "B": "Nothing — private use is always fully claimable",
+    "C": "The whole claim is automatically allowed because the trader is registered"
+   },
+   "correct": "A",
+   "explanation": "Claiming full input tax on mixed business/private costs overstates the deduction; apportionment is required (s 16(2)/(3)). Private use is not fully claimable (B), and registration does not validate an unapportioned claim (C).",
+   "source_ref": "Section D (individuals); Pitfall (apportionment)",
+   "tags": [
+    "sole-trader",
+    "apportionment",
+    "private-use"
+   ]
+  },
+  {
+   "qid": 4736,
+   "qref": "TT-004736",
+   "id": "tarmsvatworkflow-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case confirms the content requirements of a VAT assessment notice, including that it must state the tax period?",
+   "options": {
+    "A": "Contitouch (Pvt) Ltd v ZIMRA (25-HH-057)",
+    "B": "Packers International (Pvt) Ltd v ZIMRA (16-SC-028)",
+    "C": "PIL (Pvt) Ltd v ZIMRA (17-HH-213)"
+   },
+   "correct": "A",
+   "explanation": "Contitouch (25-HH-057) addresses assessment-notice content, including identifying the tax period (s 31(5)). Packers International concerns the mandatory nil return; PIL concerns records/audit powers.",
+   "source_ref": "Section E; Stage 11",
+   "tags": [
+    "case-law",
+    "contitouch",
+    "assessment-notice"
+   ]
+  }
+ ]
+}

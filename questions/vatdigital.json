@@ -1,0 +1,671 @@
+{
+ "lesson_slug": "vatdigital",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "VAT & the Digital Economy",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 1261,
+   "qref": "TT-001261",
+   "id": "vatdigital-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision deems foreign broadcasting and electronic-commerce services supplied to Zimbabwe to be supplies made in Zimbabwe, with the SUPPLIER liable to account?",
+   "options": {
+    "A": "Section 13",
+    "B": "Section 13A",
+    "C": "Section 12"
+   },
+   "correct": "B",
+   "explanation": "Section 13A (inserted by the Finance (No. 3) Act 13 of 2019) deems, 'despite section thirteen', foreign radio/TV services to a Zimbabwean address and electronic services by a non-resident e-commerce operator to a resident to be supplies made in Zimbabwe, with the supplier (or its Zimbabwean representative) liable. Section 13 (A) is the recipient-side reverse charge; section 12 (C) taxes imported goods.",
+   "source_ref": "Sections Executive Summary, B.2; VAT Act s 13A",
+   "tags": [
+    "section13A",
+    "supplier-side"
+   ]
+  },
+  {
+   "qid": 1262,
+   "qref": "TT-001262",
+   "id": "vatdigital-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the ordinary section 13 reverse charge, who declares and pays the VAT on imported services?",
+   "options": {
+    "A": "The foreign supplier",
+    "B": "The recipient",
+    "C": "The customs authority"
+   },
+   "correct": "B",
+   "explanation": "Section 13 makes the recipient of imported services declare and pay the tax (the reverse charge) - it works for businesses but fails for consumers who never self-declare. The foreign supplier accounts only under s 13A (A), and customs (C) handles goods, not services.",
+   "source_ref": "Sections A, B.1; VAT Act s 13",
+   "tags": [
+    "section13",
+    "reverse-charge",
+    "recipient"
+   ]
+  },
+  {
+   "qid": 1263,
+   "qref": "TT-001263",
+   "id": "vatdigital-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which two supply classes are caught by section 13A(1)?",
+   "options": {
+    "A": "Radio and television services from outside Zimbabwe to a Zimbabwean address; and electronic services by a non-resident e-commerce operator to a Zimbabwean resident",
+    "B": "Physical goods couriered into Zimbabwe; and exports of services",
+    "C": "Domestic online sales; and local broadcasting"
+   },
+   "correct": "A",
+   "explanation": "Section 13A(1) catches (i) radio and television services supplied from outside Zimbabwe to an address in Zimbabwe, and (ii) electronic services supplied by an electronic commerce operator domiciled outside Zimbabwe to a person resident in Zimbabwe. Physical goods (B) are s 12 imports; domestic supplies (C) are ordinary hook (a) supplies, not s 13A.",
+   "source_ref": "Sections B.2, H Answer 1; VAT Act s 13A(1)",
+   "tags": [
+    "section13A",
+    "supply-classes"
+   ]
+  },
+  {
+   "qid": 1264,
+   "qref": "TT-001264",
+   "id": "vatdigital-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard VAT rate a section 13A-registered foreign platform charges on its Zimbabwean supplies from 1 January 2026?",
+   "options": {
+    "A": "5%",
+    "B": "15.5%",
+    "C": "0%"
+   },
+   "correct": "B",
+   "explanation": "A registered s 13A operator charges the standard rate of 15.5% (Finance Act, 2025) on its deemed-local Zimbabwean supplies. 5% (A) is the income-tax rate under ITA s 12A on digital revenue, not VAT; 0% (C) is zero-rating, which does not apply to these supplies.",
+   "source_ref": "Sections Executive Summary, B.2; Finance Act 2025",
+   "tags": [
+    "rate",
+    "section13A"
+   ]
+  },
+  {
+   "qid": 1265,
+   "qref": "TT-001265",
+   "id": "vatdigital-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What conceptual principle underlies section 13A - that consumption taxes should accrue where consumption occurs?",
+   "options": {
+    "A": "The origin principle",
+    "B": "The destination principle (enacted via the OECD vendor-collection model)",
+    "C": "The ability-to-pay principle"
+   },
+   "correct": "B",
+   "explanation": "Section 13A enacts the destination principle: tax where consumption occurs (Zimbabwe), and because the consumer cannot self-assess, enlist the foreign vendor to collect - the OECD vendor-collection model used worldwide. The origin principle (A) taxes where the supplier sits, and ability-to-pay (C) is a different design idea.",
+   "source_ref": "Sections Executive Summary, A; VAT Act s 13A",
+   "tags": [
+    "destination-principle",
+    "vendor-collection"
+   ]
+  },
+  {
+   "qid": 1266,
+   "qref": "TT-001266",
+   "id": "vatdigital-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under ITA section 12A, non-resident broadcaster/e-commerce operators are charged income tax at what special rate, and above what revenue threshold?",
+   "options": {
+    "A": "5%, where Zimbabwean digital revenue exceeds US$500,000 per annum",
+    "B": "15.5%, with no threshold",
+    "C": "25%, above US$25,000"
+   },
+   "correct": "A",
+   "explanation": "ITA s 12A charges qualifying non-resident operators with deemed-source Zimbabwean digital revenue above US$500,000 per annum at the special 5% rate - a tax on income, parallel to (not in place of) the s 13A VAT obligation. 15.5% (B) is the VAT rate; 25% / US$25,000 (C) confuses the income-tax rate and the VAT registration threshold.",
+   "source_ref": "Sections Executive Summary, B.4; ITA s 12A",
+   "tags": [
+    "income-tax",
+    "section12A",
+    "5-percent"
+   ]
+  },
+  {
+   "qid": 1267,
+   "qref": "TT-001267",
+   "id": "vatdigital-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "From 1 January 2026, how must input tax be supported on the return in the FDMS environment?",
+   "options": {
+    "A": "By manual input-tax schedules attached to the VAT 7",
+    "B": "Only by fiscal tax invoices showing 'Valid' on the FDMS Validation Portal, with correct buyer details, auto-populated into the TaRMS Invoice Management Module",
+    "C": "By the buyer's bank statement alone"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2026 manual input schedules are abolished (save Commissioner approval); input claims stand only on fiscal tax invoices showing 'Valid' on the FDMS Validation Portal, with correct buyer details transmitted at issue, auto-populated into the TaRMS Invoice Management Module (PN 11 and 23 of 2026). Manual schedules (A) and a bank statement (C) do not support a claim.",
+   "source_ref": "Sections Executive Summary, B.7; Public Notices 11 & 23 of 2026",
+   "tags": [
+    "fdms",
+    "input-tax",
+    "validation"
+   ]
+  },
+  {
+   "qid": 1268,
+   "qref": "TT-001268",
+   "id": "vatdigital-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 13A(2), who bears the obligation to charge and account for the tax?",
+   "options": {
+    "A": "The Zimbabwean consumer",
+    "B": "The supplier, or his or her duly appointed representative in Zimbabwe",
+    "C": "The customer's bank"
+   },
+   "correct": "B",
+   "explanation": "Section 13A(2) places the obligation to charge and account on the supplier or his/her duly appointed representative in Zimbabwe - the representative is the enforcement anchor against a supplier with no local assets. The consumer pays VAT in the price but accounts for nothing (A), and the bank (C) is not the accounting party.",
+   "source_ref": "Sections B.2, C.2; VAT Act s 13A(2)",
+   "tags": [
+    "section13A-2",
+    "representative"
+   ]
+  },
+  {
+   "qid": 1269,
+   "qref": "TT-001269",
+   "id": "vatdigital-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does 'despite section thirteen' in section 13A resolve the overlap with the reverse charge?",
+   "options": {
+    "A": "It abolishes section 13 entirely",
+    "B": "Where section 13A applies, the reverse charge yields - the recipient does not self-assess; the supplier charges",
+    "C": "It makes both the supplier and the recipient liable for the same tax"
+   },
+   "correct": "B",
+   "explanation": "'Despite section thirteen' gives s 13A priority: where it applies, the s 13 reverse charge yields and the supplier (not the recipient) charges and accounts. Section 13 still operates as the default elsewhere (so it is not abolished, A), and the supply is taxed once, not by both parties (C - the s 13(5)(a) exclusion prevents double tax).",
+   "source_ref": "Sections B.2, C.1, H Answer 5; VAT Act s 13A",
+   "tags": [
+    "despite-section-13",
+    "priority"
+   ]
+  },
+  {
+   "qid": 1270,
+   "qref": "TT-001270",
+   "id": "vatdigital-q10",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A foreign SaaS platform (registered under s 13A) charges a Zimbabwean business customer 15.5% VAT. The business pays the invoice. Should the business ALSO self-assess under section 13?",
+   "options": {
+    "A": "Yes, to be safe - pay twice",
+    "B": "No - section 13(5)(a) excludes from the reverse charge a supply already charged under s 6(1)(a); the customer pays VAT once and (if making taxable supplies) recovers it as input tax",
+    "C": "Yes, because all foreign services attract the reverse charge"
+   },
+   "correct": "B",
+   "explanation": "Because the 13A platform charged Zimbabwean VAT under s 6(1)(a), the supply is excluded from the reverse charge by s 13(5)(a); paying twice is error, not prudence. The customer pays VAT once in the price and recovers it as input tax (taxable use) on the FDMS-validated invoice. So A and C wrongly double-tax.",
+   "source_ref": "Sections C.3, F, H Answer 5; VAT Act ss 13(5)(a), 13A",
+   "tags": [
+    "double-tax-safeguard",
+    "section13-5a"
+   ]
+  },
+  {
+   "qid": 1271,
+   "qref": "TT-001271",
+   "id": "vatdigital-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An online order for physical laptops couriered into Zimbabwe is taxed under which regime - not section 13A?",
+   "options": {
+    "A": "Section 6(1)(b) / section 12 import of goods, taxed at the border",
+    "B": "Section 13A, because it was bought on a platform",
+    "C": "It is VAT-free as a digital supply"
+   },
+   "correct": "A",
+   "explanation": "Section 13A covers services delivered electronically; physical goods ordered online but delivered physically are imports of goods under s 6(1)(b)/s 12, taxed at the border on customs value plus duty. Buying on a platform does not convert goods into a digital service (B), and they are not VAT-free (C).",
+   "source_ref": "Sections B.2, B.3, F; VAT Act ss 12, 13A",
+   "tags": [
+    "goods-vs-services",
+    "imports"
+   ]
+  },
+  {
+   "qid": 1272,
+   "qref": "TT-001272",
+   "id": "vatdigital-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a monthly digital SUBSCRIPTION timed for VAT, and why does this matter across the 1 January 2026 rate change?",
+   "options": {
+    "A": "As a single supply timed at the contract anniversary",
+    "B": "As a successive supply under s 8(3)(a) - each billing cycle is timed when payment falls due or is received - so December 2025 cycles bear 15% and January 2026 cycles bear 15.5%",
+    "C": "It is never taxed because it recurs"
+   },
+   "correct": "B",
+   "explanation": "A subscription is a successive supply under s 8(3)(a): each billing cycle is its own supply timed when payment falls due or is received. So a December 2025 cycle bears 15% and the January 2026 cycle bears 15.5% - the platform switches rate on the cycle falling on/after 1 January 2026, not on the contract anniversary (A). Recurrence does not make it untaxed (C).",
+   "source_ref": "Sections B.6, C.7; VAT Act s 8(3)(a)",
+   "tags": [
+    "successive-supply",
+    "rate-change",
+    "timing"
+   ]
+  },
+  {
+   "qid": 1273,
+   "qref": "TT-001273",
+   "id": "vatdigital-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Doctrinally, what does section 13A's deeming of the supply as 'made in Zimbabwe' achieve?",
+   "options": {
+    "A": "It creates a brand-new digital tax separate from VAT",
+    "B": "It relocates an existing charge: the supply moves from hook (c) (imported services, recipient-liable) into hook (a) (a domestic supply by the operator), so the ordinary machinery applies",
+    "C": "It exempts the supply from VAT"
+   },
+   "correct": "B",
+   "explanation": "Section 13A does not create a new tax; it relocates one - converting what would be hook (c) (recipient-liable imported services) into hook (a) subject-matter (a domestic supply by the operator), so registration, time of supply, value, documentation and returns all run through the ordinary system. It is neither a new tax (A) nor an exemption (C).",
+   "source_ref": "Sections C.1; VAT Act s 13A",
+   "tags": [
+    "deeming",
+    "hook-a",
+    "doctrine"
+   ]
+  },
+  {
+   "qid": 1274,
+   "qref": "TT-001274",
+   "id": "vatdigital-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "To which supplies does the US$25,000 registration threshold apply for a foreign section 13A platform?",
+   "options": {
+    "A": "Its global turnover",
+    "B": "Its deemed-local supplies to Zimbabwean customers (not global turnover)",
+    "C": "Only its supplies to Zimbabwean Government entities"
+   },
+   "correct": "B",
+   "explanation": "The ordinary US$25,000 threshold applies to the platform's deemed-local supplies to Zimbabwean customers, not its global turnover - and any platform with a meaningful Zimbabwean subscriber base clears it easily. It is measured on Zimbabwean (not global, A) supplies, and is not limited to Government customers (C).",
+   "source_ref": "Sections C.5; VAT Act s 23",
+   "tags": [
+    "registration-threshold",
+    "section23"
+   ]
+  },
+  {
+   "qid": 1275,
+   "qref": "TT-001275",
+   "id": "vatdigital-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the non-resident registration preconditions a foreign section 13A platform must satisfy under section 23(2) proviso (b)?",
+   "options": {
+    "A": "Only an email address",
+    "B": "Registration through a representative registered operator with a Zimbabwean bank account",
+    "C": "A POTRAZ broadcasting licence"
+   },
+   "correct": "B",
+   "explanation": "The non-resident must register through a representative registered operator and maintain a Zimbabwean bank account (s 23(2) proviso (b)), pairing with the s 13A(2) representative - the enforcement anchor inside the jurisdiction. An email (A) is insufficient, and a sector licence (C) is a separate regulatory matter, not a VAT precondition.",
+   "source_ref": "Sections B.2, C.2, C.5; VAT Act s 23(2)",
+   "tags": [
+    "non-resident",
+    "representative",
+    "bank-account"
+   ]
+  },
+  {
+   "qid": 1276,
+   "qref": "TT-001276",
+   "id": "vatdigital-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson identifies three distinct exactions that can touch one foreign platform. Which set is correct?",
+   "options": {
+    "A": "VAT under s 13A; income tax under ITA s 12A (5% above US$500,000); and Digital Services Tax (DST) under FA 7/2025 / SI 81/2025",
+    "B": "VAT, customs duty and excise duty",
+    "C": "Only VAT, charged three times"
+   },
+   "correct": "A",
+   "explanation": "A single platform may simultaneously charge 15.5% VAT (s 13A), pay 5% income tax on Zimbabwean digital revenue above US$500,000 (ITA s 12A), and have amounts withheld under the DST regime (FA 7/2025; SI 81/2025) - three different exactions with their own base, person and return. Customs/excise (B) apply to goods, and it is not one tax charged thrice (C).",
+   "source_ref": "Sections Executive Summary, B.4, F; VAT Act s 13A; ITA s 12A",
+   "tags": [
+    "three-regimes",
+    "dst",
+    "income-tax"
+   ]
+  },
+  {
+   "qid": 1277,
+   "qref": "TT-001277",
+   "id": "vatdigital-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A buyer holds a genuine paper fiscal invoice that shows 'Invalid' on the FDMS Validation Portal (or carries the wrong buyer TIN). Can the buyer claim the input tax?",
+   "options": {
+    "A": "Yes - the physical document is sufficient",
+    "B": "No - from 1 January 2026 an invalid or wrongly-addressed invoice supports no claim regardless of the paper in hand; the buyer must obtain a corrected/retransmitted (validated) invoice",
+    "C": "Yes, but only for half the amount"
+   },
+   "correct": "B",
+   "explanation": "Per PN 23 of 2026, from 1 January 2026 an invoice showing 'Invalid', or issued with the wrong TIN/name, or never transmitted, supports no claim 'regardless of the physical invoice in your hand'; the buyer must demand reissuance/retransmission so it validates. The paper alone is insufficient (A), and there is no half-claim rule (C).",
+   "source_ref": "Sections B.7, H Answer 4, F; Public Notice 23 of 2026",
+   "tags": [
+    "fdms-validation",
+    "input-tax",
+    "buyer-details"
+   ]
+  },
+  {
+   "qid": 1278,
+   "qref": "TT-001278",
+   "id": "vatdigital-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 13A applies to suppliers domiciled outside Zimbabwe. How is a purely Zimbabwean online business (e.g. a local e-tailer) treated?",
+   "options": {
+    "A": "Under section 13A, as a digital supplier",
+    "B": "As an ordinary hook (a) operator with ordinary fiscalised obligations - section 13A is irrelevant to local platforms",
+    "C": "It is exempt because it operates online"
+   },
+   "correct": "B",
+   "explanation": "Section 13A targets suppliers domiciled outside Zimbabwe; a Zimbabwean online business is an ordinary hook (a) registered operator with the ordinary fiscalised obligations (virtual fiscal device, real-time FDMS, correct TINs, 15.5% pricing, category returns). It is not a s 13A supplier (A) and operating online does not exempt it (C).",
+   "source_ref": "Sections D.2, F; VAT Act ss 6(1)(a), 13A",
+   "tags": [
+    "local-platform",
+    "fiscalisation",
+    "hook-a"
+   ]
+  },
+  {
+   "qid": 1279,
+   "qref": "TT-001279",
+   "id": "vatdigital-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How should a foreign platform identify whether a customer is Zimbabwean for section 13A purposes, as a matter of international best practice?",
+   "options": {
+    "A": "A single proxy such as IP address alone is sufficient",
+    "B": "Use objective proxies (billing address, payment-instrument country, SIM/mobile code, IP/geolocation), ideally two non-contradictory proxies, before treating a customer as Zimbabwean",
+    "C": "Ask the customer to file a Zimbabwean tax return"
+   },
+   "correct": "B",
+   "explanation": "Absent a domestic prescription, international best practice relies on objective proxies (billing address, card/bank/mobile-money country, SIM/mobile code, IP/geolocation), with best practice requiring two non-contradictory proxies before treating a customer as Zimbabwean - a single weak proxy like IP alone (A) can misclassify. Customers do not file returns for the platform (C).",
+   "source_ref": "Sections B.5, Table 2; international best practice",
+   "tags": [
+    "customer-location",
+    "proxies",
+    "best-practice"
+   ]
+  },
+  {
+   "qid": 1280,
+   "qref": "TT-001280",
+   "id": "vatdigital-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A foreign booking marketplace charges a registered Zimbabwean tour SME a 15% commission and bills the traveller. How should the two supplies be treated?",
+   "options": {
+    "A": "As a single foreign supply of the gross booking value",
+    "B": "Separate the SME's tour (a domestic supply the SME accounts for) from the marketplace's commission service (an electronic service from outside Zimbabwe - charged 15.5% if the marketplace is 13A-registered, claimable by the SME as input tax, else run the s 13 reverse-charge test)",
+    "C": "Ignore the commission entirely"
+   },
+   "correct": "B",
+   "explanation": "Two supplies must be separated: the SME's tour to the traveller (a domestic supply it accounts for) and the marketplace's commission/facilitation service to the SME (an electronic service - charged 15.5% if the marketplace is 13A-registered, recoverable as input tax against the SME's taxable tour income, else the SME runs the s 13 test). Treating the gross booking as one foreign supply (A) or ignoring the commission (C) misstates both legs.",
+   "source_ref": "Sections C.6, D.2; VAT Act ss 13, 13A, 9",
+   "tags": [
+    "marketplace",
+    "facilitation-fee",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 1281,
+   "qref": "TT-001281",
+   "id": "vatdigital-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo subscribes to a foreign streaming platform at USD 11.55/month (inclusive), billed to her Harare address. How much VAT does the PLATFORM account for on each payment under s 13A (fraction 15.5/115.5)?",
+   "options": {
+    "A": "USD 1.55",
+    "B": "USD 1.79",
+    "C": "USD 0, because Rudo is a consumer"
+   },
+   "correct": "A",
+   "explanation": "The price is VAT-inclusive, so output tax = 11.55 x 15.5/115.5 = USD 1.55, accounted for by the platform (Rudo files nothing). Option B applies 15.5% on top of the inclusive price (over-collecting); option C ignores that s 13A makes the supplier liable precisely because the consumer will not self-assess.",
+   "source_ref": "Section D.1; VAT Act s 13A",
+   "tags": [
+    "calculation",
+    "streaming",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 1282,
+   "qref": "TT-001282",
+   "id": "vatdigital-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Privilege pays USD 9.24/month (inclusive) for cloud storage billed on the 5th. What VAT is in the cycle billed 5 December 2025 versus the cycle billed 5 January 2026?",
+   "options": {
+    "A": "December: USD 1.205 (15/115); January: USD 1.240 (15.5/115.5)",
+    "B": "Both USD 1.240 (15.5/115.5)",
+    "C": "Both USD 1.205 (15/115)"
+   },
+   "correct": "A",
+   "explanation": "Each cycle is a successive supply (s 8(3)(a)) timed when billed. December 2025: 9.24 x 15/115 = USD 1.205. January 2026: 9.24 x 15.5/115.5 = USD 1.240. The platform switches the rate on the cycle falling on/after 1 January 2026, so the cycles differ - options B and C wrongly apply one rate to both.",
+   "source_ref": "Section D.1; VAT Act s 8(3)(a)",
+   "tags": [
+    "calculation",
+    "rate-change",
+    "successive-supply"
+   ]
+  },
+  {
+   "qid": 1283,
+   "qref": "TT-001283",
+   "id": "vatdigital-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A foreign gaming platform has 20,000 Zimbabwean users paying USD 5.78/month (inclusive). What is its approximate monthly Zimbabwean output tax (15.5/115.5)?",
+   "options": {
+    "A": "About USD 15,514",
+    "B": "About USD 17,918",
+    "C": "About USD 2,890"
+   },
+   "correct": "A",
+   "explanation": "Per subscription: 5.78 x 15.5/115.5 = USD 0.7757. Monthly output = 20,000 x 0.7757 = approximately USD 15,514 (on revenue of USD 115,600). Option B applies 15.5% on top of the inclusive price; option C wrongly uses a different basis. The fraction extracts the embedded VAT.",
+   "source_ref": "Section H Answer 3; VAT Act s 13A",
+   "tags": [
+    "calculation",
+    "platform-output",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 1284,
+   "qref": "TT-001284",
+   "id": "vatdigital-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mosi Medical Aid Society (exempt) buys: (i) a USD 3,465 (inclusive) annual subscription from a 13A-registered cloud platform; and (ii) USD 9,000 of actuarial consulting from a small UNregistered foreign firm (used for exempt operations). What are the VAT outcomes?",
+   "options": {
+    "A": "(i) the platform charges VAT of USD 465 (3,465 x 15.5/115.5), irrecoverable to the society; (ii) the society self-assesses s 13 reverse charge of USD 1,395 (9,000 x 15.5%)",
+    "B": "(i) the society self-assesses on the subscription; (ii) the consulting is VAT-free",
+    "C": "Both are VAT-free because the society is exempt"
+   },
+   "correct": "A",
+   "explanation": "(i) The 13A-registered platform charges VAT in the price: 3,465 x 15.5/115.5 = USD 465, irrecoverable to the exempt society (and no reverse charge - s 13(5)(a)); (ii) the unregistered foreign firm's service triggers the s 13 reverse charge: 9,000 x 15.5% = USD 1,395, self-assessed by the society. Same burden, opposite channels - so B (self-assessing the 13A supply) and C (both VAT-free) are wrong.",
+   "source_ref": "Section D.2; VAT Act ss 13, 13A, 13(5)(a)",
+   "tags": [
+    "calculation",
+    "exempt-business",
+    "reverse-charge"
+   ]
+  },
+  {
+   "qid": 1285,
+   "qref": "TT-001285",
+   "id": "vatdigital-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A medical aid society (exempt) imports laptops from a foreign website, couriered to Harare: customs value USD 5,000, duty USD 1,500. What import VAT applies at 15.5%, and under which regime?",
+   "options": {
+    "A": "USD 1,007.50 under section 12 (import of goods), on customs value plus duty",
+    "B": "USD 775 under section 13A as a digital supply",
+    "C": "Nil, because the importer is an exempt business"
+   },
+   "correct": "A",
+   "explanation": "Physical goods are imports under s 6(1)(b)/s 12, taxed at the border on customs value plus duty: (5,000 + 1,500) x 15.5% = USD 1,007.50. Section 13A (B) covers electronically delivered services, not goods, and import VAT is payable regardless of the importer's exempt status (C) - it is simply irrecoverable to an exempt business.",
+   "source_ref": "Section H Answer 2; VAT Act ss 12, 13A",
+   "tags": [
+    "calculation",
+    "import-goods",
+    "section12"
+   ]
+  },
+  {
+   "qid": 1286,
+   "qref": "TT-001286",
+   "id": "vatdigital-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A foreign SaaS company crossed the US$25,000 Zimbabwean-supplies threshold in February 2024 but only seeks to register in June 2026. What is ZIMRA's likely approach and the consequence?",
+   "options": {
+    "A": "ZIMRA registers it from June 2026 only, with no back exposure",
+    "B": "Under the Afritrade backdating principle, ZIMRA may register it retrospectively from February 2024 and assess output tax (plus interest and penalties) on intervening deemed-local supplies - VAT it never charged subscribers and cannot now recover, borne from its own margin",
+    "C": "It owes nothing because foreign suppliers cannot be backdated"
+   },
+   "correct": "B",
+   "explanation": "Per the Afritrade backdating principle, ZIMRA can register the company with retrospective effect from when the threshold was crossed (February 2024) and assess output tax on all deemed-local supplies since, plus interest and penalties; the company never charged that VAT and cannot recover it from past subscribers, so it comes out of margin. Hence 'register on entry, not on audit' - A and C understate the exposure.",
+   "source_ref": "Sections C.5, H Answer 7; Afritrade 21-SC-003",
+   "tags": [
+    "backdating",
+    "afritrade",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 1287,
+   "qref": "TT-001287",
+   "id": "vatdigital-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A foreign platform bills a Zimbabwean consumer a single inclusive USD 23.10/month for 'premium content + 5 GB mobile data'. Both elements are deemed-local supplies. What is the total output tax (15.5/115.5)?",
+   "options": {
+    "A": "USD 3.10",
+    "B": "USD 3.58",
+    "C": "USD 0, because it is a bundle"
+   },
+   "correct": "A",
+   "explanation": "Both the content (an electronic service) and the data (a telecommunications service) are deemed-local supplies the platform must charge, so the whole inclusive USD 23.10 bears VAT: 23.10 x 15.5/115.5 = USD 3.10 (equivalently 18.48 x 15.5/115.5 = 2.48 on content + 4.62 x 15.5/115.5 = 0.62 on data). Option B applies 15.5% on top; bundling does not remove VAT (C), though the split is still recorded for apportionment.",
+   "source_ref": "Section H Answer 6; VAT Act ss 9, 13A",
+   "tags": [
+    "calculation",
+    "bundled-supply",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1288,
+   "qref": "TT-001288",
+   "id": "vatdigital-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "StreamCo (Irish) enters Zimbabwe with 80,000 subscribers at USD 8/month (inclusive). What is the fixed compliance shape for its VAT obligation?",
+   "options": {
+    "A": "Appoint a Zimbabwean representative; open a local bank account; register under s 23; deploy an approved virtual fiscal device interfaced to FDMS; charge 15.5% (USD 1.07 per USD 8 subscription); file by category on TaRMS",
+    "B": "Simply remit a lump sum annually with no registration",
+    "C": "Do nothing, since it has no physical presence"
+   },
+   "correct": "A",
+   "explanation": "A 13A platform's market entry has a fixed shape: appoint the representative (s 13A(2); s 23(2) proviso (b); s 47(1)(f)), open the local bank account, register (threshold far exceeded), deploy an approved virtual fiscal device to FDMS, charge 15.5% (8 x 15.5/115.5 = USD 1.07 per subscription), and file by category on TaRMS. A lump sum without registration (B) or doing nothing (C) is non-compliant.",
+   "source_ref": "Section D.3; VAT Act ss 13A, 23, 47",
+   "tags": [
+    "market-entry",
+    "compliance-shape",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 1289,
+   "qref": "TT-001289",
+   "id": "vatdigital-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does charging 15.5% ON TOP of a quoted consumer digital price over-collect VAT?",
+   "options": {
+    "A": "Because consumer digital prices are quoted VAT-inclusive, so the VAT inside is extracted at 15.5/115.5, not added at 15.5% on top",
+    "B": "Because digital services are zero-rated",
+    "C": "Because the rate is actually 13.42%"
+   },
+   "correct": "A",
+   "explanation": "Consumer digital prices are quoted VAT-inclusive; the output tax inside each payment is extracted with the fraction 15.5/115.5 (about 0.13420), so adding 15.5% on top of an already-inclusive price over-collects by roughly 2.3% of the headline price. Digital services are not zero-rated (B), and the rate is 15.5% - 15.5/115.5 is the extraction fraction, not the rate (C).",
+   "source_ref": "Sections C.7, F; VAT Act s 9",
+   "tags": [
+    "inclusive-pricing",
+    "tax-fraction",
+    "over-collection"
+   ]
+  },
+  {
+   "qid": 1290,
+   "qref": "TT-001290",
+   "id": "vatdigital-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How are DST (Digital Services Tax) returns currently filed under the FA 7/2025 / SI 81/2025 regime, per Public Notice 23 of 2026?",
+   "options": {
+    "A": "Online through TaRMS like the VAT 7",
+    "B": "As manual returns on the prescribed form lodged at the nearest ZIMRA office, with payment through the Single Account System (the TaRMS form is not yet configured)",
+    "C": "By email to the Commissioner"
+   },
+   "correct": "B",
+   "explanation": "Per PN 23 of 2026, appointed DST withholding agents file manual returns on the prescribed downloadable form lodged physically at the nearest ZIMRA office, with payment through the Single Account System, because the TaRMS form is not yet configured - an agent who 'filed online' filed nothing. So online TaRMS filing (A) and email (C) are wrong.",
+   "source_ref": "Sections B.4, F; Public Notice 23 of 2026; FA 7/2025; SI 81/2025",
+   "tags": [
+    "dst",
+    "manual-return",
+    "compliance"
+   ]
+  },
+  {
+   "qid": 1291,
+   "qref": "TT-001291",
+   "id": "vatdigital-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the section 13 reverse charge ineffective for consumer (B2C) digital supplies, making section 13A necessary?",
+   "options": {
+    "A": "Because consumers are exempt from VAT",
+    "B": "Because individual consumers (households, students) will never file a section 13 declaration and ZIMRA cannot audit millions of them, so the tax goes uncollected",
+    "C": "Because section 13 only applies to goods"
+   },
+   "correct": "B",
+   "explanation": "The reverse charge depends on the recipient self-assessing, which works for businesses but fails for consumers who will never file a s 13 declaration and whom ZIMRA cannot feasibly audit - leaving foreign platforms with a price advantage. Section 13A fixes this by taxing the supplier. Consumers are not VAT-exempt (A), and s 13 covers services, not only goods (C).",
+   "source_ref": "Sections A, B.1; VAT Act ss 13, 13A",
+   "tags": [
+    "enforcement-gap",
+    "b2c",
+    "reverse-charge"
+   ]
+  },
+  {
+   "qid": 1292,
+   "qref": "TT-001292",
+   "id": "vatdigital-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the 'electronic commerce operator' definition (inserted by the Finance Act 8 of 2022) that gates section 13A(1)(ii)?",
+   "options": {
+    "A": "Any Zimbabwean online retailer",
+    "B": "An operator selling, providing or delivering services from outside Zimbabwe by telecommunications network or electronic means (via computers, mobile phones or other devices) to customers or users in Zimbabwe",
+    "C": "A licensed local internet service provider"
+   },
+   "correct": "B",
+   "explanation": "The s 2 definition (FA 8/2022) captures an operator selling, providing or delivering services from outside Zimbabwe by a telecommunications network or electronic means (mediated by computers, mobile phones or other devices) to customers or users in Zimbabwe - streaming, SaaS, app stores, online gaming, cloud and marketplace fees all fit. It is a foreign-domiciled operator, not a local retailer (A) or local ISP (C).",
+   "source_ref": "Sections Executive Summary, B.2; VAT Act s 2",
+   "tags": [
+    "electronic-commerce-operator",
+    "definition",
+    "section2"
+   ]
+  }
+ ]
+}

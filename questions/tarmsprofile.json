@@ -1,0 +1,699 @@
+{
+ "lesson_slug": "tarmsprofile",
+ "module": "TaRMS Essentials",
+ "lesson_title": "The Taxpayer Profile in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4231,
+   "qref": "TT-004231",
+   "id": "tarmsprofile-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which identifier anchors the taxpayer's record in TaRMS, and what did it succeed?",
+   "options": {
+    "A": "The TIN (Taxpayer Identification Number), successor to the legacy Business Partner Number",
+    "B": "The VAT registration number, successor to the TIN",
+    "C": "The SSP username, successor to the Business Partner Number"
+   },
+   "correct": "A",
+   "explanation": "Every taxpayer exists in TaRMS as a profile identified by the TIN, the successor to the legacy Business Partner Number. B inverts the relationship (the VAT number is an additional head-specific identifier, not the anchor); C confuses the login credential with the taxpayer identifier.",
+   "source_ref": "Executive Summary; Section A; TIN",
+   "tags": [
+    "tin",
+    "business-partner-number",
+    "identifier"
+   ]
+  },
+  {
+   "qid": 4232,
+   "qref": "TT-004232",
+   "id": "tarmsprofile-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the four pages of the Taxpayer Information module?",
+   "options": {
+    "A": "Taxpayer Profile, Applications, Requests, Drafts",
+    "B": "Profile, Returns, Payments, Refunds",
+    "C": "Dashboard, Notifications, E-Messaging, Settings"
+   },
+   "correct": "A",
+   "explanation": "The module has four pages: Taxpayer Profile (view + launch applications), Applications (track amendments/status changes; also employee registrations), Requests (tax agent assignment requests), and Drafts (unsubmitted work). B and C list other SSP modules, not the four pages of Taxpayer Information.",
+   "source_ref": "Executive Summary; Section C.2",
+   "tags": [
+    "module",
+    "four-pages",
+    "taxpayer-information"
+   ]
+  },
+  {
+   "qid": 4233,
+   "qref": "TT-004233",
+   "id": "tarmsprofile-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do taxpayer-side profile changes differ from changes to the SSP User Profile?",
+   "options": {
+    "A": "They are instant self-service edits, exactly like the user profile",
+    "B": "They are applications submitted to ZIMRA for processing, not self-service edits",
+    "C": "They cannot be changed at all once registered"
+   },
+   "correct": "B",
+   "explanation": "The defining mechanic is that taxpayer-side changes are applications, not edits: the registered record is the Commissioner's working picture, so changes route through an application-and-approval flow tracked on the Applications page. A describes the SSP User Profile (self-service edit), the structural opposite; C is wrong because the record is maintained precisely through applications.",
+   "source_ref": "Executive Summary; Sections A, C.3",
+   "tags": [
+    "applications-not-edits",
+    "user-profile-contrast",
+    "approval-flow"
+   ]
+  },
+  {
+   "qid": 4234,
+   "qref": "TT-004234",
+   "id": "tarmsprofile-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within how many days must a registrable taxpayer notify ZIMRA of a change of address under the Income Tax Act?",
+   "options": {
+    "A": "30 days, under s 25B(2)",
+    "B": "14 days, under s 25B(4)",
+    "C": "21 days, under s 25B(4)"
+   },
+   "correct": "B",
+   "explanation": "Section 25B(4) requires notice within 14 days of changing address or ceasing to be a registrable taxpayer. A (30 days) is the s 25B(2)–(3) registration window, not the change-notification rule; C states the wrong period for the right section (21 days is the VAT Act s 25 clock).",
+   "source_ref": "Sections B, I; ITA s 25B(4)",
+   "tags": [
+    "s25B(4)",
+    "14-days",
+    "address-change"
+   ]
+  },
+  {
+   "qid": 4235,
+   "qref": "TT-004235",
+   "id": "tarmsprofile-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT Act section 25, within what period and form must a registered operator notify a change of name, address, constitution or nature of principal trade?",
+   "options": {
+    "A": "Within 21 days, in the prescribed form",
+    "B": "Within 14 days, by any written means",
+    "C": "Within 90 days, only at the next VAT return"
+   },
+   "correct": "A",
+   "explanation": "Section 25 requires notice within 21 days, in the prescribed form, of changes in name, address, constitution or nature of the principal trade (with a proviso excluding company-ownership changes). B states the ITA address clock (14 days) and the wrong form; C invents a period and channel.",
+   "source_ref": "Sections B, I; VAT Act s 25",
+   "tags": [
+    "vat-s25",
+    "21-days",
+    "prescribed-form",
+    "change-of-status"
+   ]
+  },
+  {
+   "qid": 4236,
+   "qref": "TT-004236",
+   "id": "tarmsprofile-q06",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A VAT-registered company changes its premises. Both the ITA and VAT clocks run. Which deadline should it diarise?",
+   "options": {
+    "A": "The 21-day VAT clock, because VAT duties override income-tax duties",
+    "B": "The shorter 14-day ITA s 25B(4) clock, since both duties are discharged by one amendment application",
+    "C": "Neither — an address change is not notifiable"
+   },
+   "correct": "B",
+   "explanation": "An address change triggers ITA s 25B(4) (14 days) and VAT Act s 25(a)–(b) (21 days) concurrently; one address amendment application discharges both, so the prudent diary date is the shorter 14-day clock. A picks the longer clock; C denies a clearly notifiable change.",
+   "source_ref": "Sections B, D.2, H Q1; ITA s 25B(4); VAT Act s 25",
+   "tags": [
+    "concurrent-clocks",
+    "14-days",
+    "diarise-shorter",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 4237,
+   "qref": "TT-004237",
+   "id": "tarmsprofile-q07",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Nyasha fails to notify an address change. ZIMRA serves a s 25C civil penalty order on 30 June; she pays in full 12 days later, on 12 July. What is her total s 25C exposure?",
+   "options": {
+    "A": "US$390",
+    "B": "US$360",
+    "C": "US$30"
+   },
+   "correct": "A",
+   "explanation": "s 25C = fixed US$30 on service + US$30 per day. Here: 30 + (30 × 12) = 30 + 360 = US$390. B (360) omits the fixed US$30 on service; C (30) counts only the fixed penalty and ignores the 12 days of cumulative penalty.",
+   "source_ref": "Section D.1; ITA s 25C",
+   "tags": [
+    "calculation",
+    "s25C",
+    "civil-penalty",
+    "fixed-plus-daily"
+   ]
+  },
+  {
+   "qid": 4238,
+   "qref": "TT-004238",
+   "id": "tarmsprofile-q08",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A s 25C order is served on 10 May; the taxpayer pays in full on 4 June (24 cumulative days, 11 May–3 June inclusive). What is the total s 25C liability?",
+   "options": {
+    "A": "US$750",
+    "B": "US$720",
+    "C": "US$2,730"
+   },
+   "correct": "A",
+   "explanation": "Fixed US$30 + US$30 × 24 days = 30 + 720 = US$750. B (720) omits the fixed US$30; C (2,730) wrongly applies the full 90-day cap (30 + 30 × 90) even though payment stopped accrual at 24 days, well inside the cap.",
+   "source_ref": "Section H Q2; ITA s 25C",
+   "tags": [
+    "calculation",
+    "s25C",
+    "daily-penalty",
+    "90-day-cap"
+   ]
+  },
+  {
+   "qid": 4239,
+   "qref": "TT-004239",
+   "id": "tarmsprofile-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the structure of the section 25C civil penalty?",
+   "options": {
+    "A": "A flat US$500 regardless of delay",
+    "B": "A fixed US$30 on service plus US$30 per day for up to 90 days while unpaid",
+    "C": "10% of taxable income per month"
+   },
+   "correct": "B",
+   "explanation": "Section 25C combines a fixed US$30 (or ZWL equivalent) on service and a cumulative US$30 per day for up to 90 days that the amount remains unpaid. A invents a flat figure; C is the records-penalty style under a different Act, not s 25C.",
+   "source_ref": "Sections B, I; ITA s 25C",
+   "tags": [
+    "s25C",
+    "penalty-structure",
+    "30-plus-30"
+   ]
+  },
+  {
+   "qid": 4240,
+   "qref": "TT-004240",
+   "id": "tarmsprofile-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When is the section 25C(3) closure notice engaged, and where did it come from?",
+   "options": {
+    "A": "Immediately on any late notification, under the original Part IIIA",
+    "B": "Where the penalty is unpaid 30 days after service, or paid but non-compliance persists — inserted by the Finance (No. 2) Act 7/2024 with effect from 1 January 2025",
+    "C": "Only where the taxpayer is a non-resident"
+   },
+   "correct": "B",
+   "explanation": "Section 25C(3), inserted by s 13 of the Finance (No. 2) Act 7/2024 (w.e.f. 1 January 2025), requires the Commissioner-General to serve a closure notice where the penalty is unpaid within 30 days of service, or paid but non-compliance persists. A misstates the trigger and origin; C wrongly limits it to non-residents.",
+   "source_ref": "Sections B, I; ITA s 25C(3); Finance (No. 2) Act 7/2024",
+   "tags": [
+    "closure-notice",
+    "s25C(3)",
+    "finance-act-2024",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 4241,
+   "qref": "TT-004241",
+   "id": "tarmsprofile-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the consequence of defying a section 25C closure notice?",
+   "options": {
+    "A": "A further US$30 fixed penalty only",
+    "B": "An offence punishable by a fine up to level fourteen or imprisonment up to twelve months, or both (s 25C(4))",
+    "C": "Automatic deregistration with no further consequence"
+   },
+   "correct": "B",
+   "explanation": "Section 25C(4) makes defiance of a closure notice an offence punishable by a fine not exceeding level fourteen or imprisonment not exceeding twelve months, or both. A understates it to a civil penalty; C wrongly treats it as mere deregistration.",
+   "source_ref": "Sections B, I; ITA s 25C(4)",
+   "tags": [
+    "closure-notice",
+    "s25C(4)",
+    "offence",
+    "level-fourteen"
+   ]
+  },
+  {
+   "qid": 4242,
+   "qref": "TT-004242",
+   "id": "tarmsprofile-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The section 25C penalty engine applies to breaches of which provisions — and what does this reveal about its scope?",
+   "options": {
+    "A": "Only s 25B(2)–(3), so it covers failure to register but not maintenance",
+    "B": "s 25B(2), (3), (4), (6) or (7) — so the 14-day change-notification and the resident-representative duties carry the same penalty as failing to register",
+    "C": "Only s 25B(4), so it covers maintenance but not registration"
+   },
+   "correct": "B",
+   "explanation": "Section 25C bites on failure to comply timeously with s 25B(2), (3), (4), (6) or (7), meaning the 14-day change-notification and the non-resident resident-representative duties attract exactly the same penalty as failing to register at all. A and C each capture only half the scope.",
+   "source_ref": "Section B; ITA s 25C",
+   "tags": [
+    "s25C",
+    "scope",
+    "maintenance-and-registration",
+    "s25B"
+   ]
+  },
+  {
+   "qid": 4243,
+   "qref": "TT-004243",
+   "id": "tarmsprofile-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company's sole shareholder sells all the shares to a new investor, with no change of name, address or trade. Is this notifiable under VAT Act s 25 or ITA s 25B(4)?",
+   "options": {
+    "A": "Neither — the s 25 proviso excludes changes in company ownership, and a bare share transfer alters no s 25B(4) particular",
+    "B": "Both, within 14 and 21 days respectively",
+    "C": "VAT s 25 only, within 21 days"
+   },
+   "correct": "A",
+   "explanation": "The proviso to VAT Act s 25 expressly excludes notification of changes in the ownership of a company, and a bare share transfer changes none of the s 25B(4) particulars (address/cessation). Any consequent name/address/trade change would be notifiable, but the share sale alone is not. B and C wrongly treat ownership change itself as a reportable event.",
+   "source_ref": "Sections D.2, H Q3(a); VAT Act s 25 proviso",
+   "tags": [
+    "scenario",
+    "ownership-change",
+    "s25-proviso",
+    "not-notifiable"
+   ]
+  },
+  {
+   "qid": 4244,
+   "qref": "TT-004244",
+   "id": "tarmsprofile-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company's principal trade shifts from retail to manufacturing (address unchanged). Under which provision, if any, is this notifiable?",
+   "options": {
+    "A": "ITA s 25B(4) only",
+    "B": "VAT Act s 25(a) — a change in the nature of the principal trade, within 21 days",
+    "C": "Neither — only address and cessation are ever notifiable"
+   },
+   "correct": "B",
+   "explanation": "A change in the nature of the principal trade is a VAT Act s 25(a) event, notifiable within 21 days in the prescribed form. ITA s 25B(4) speaks only to address change and cessation, so A is wrong; C ignores the broader VAT catalogue.",
+   "source_ref": "Sections B, H Q3(c); VAT Act s 25(a)",
+   "tags": [
+    "scenario",
+    "principal-trade",
+    "s25(a)",
+    "21-days"
+   ]
+  },
+  {
+   "qid": 4245,
+   "qref": "TT-004245",
+   "id": "tarmsprofile-q15",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The finance manager changes her own mobile number. Which record does this affect?",
+   "options": {
+    "A": "The Taxpayer Profile — it is a notifiable taxpayer particular",
+    "B": "The SSP User Profile — it touches no taxpayer particular and is a self-service edit",
+    "C": "Both the Taxpayer Profile and the VAT register"
+   },
+   "correct": "B",
+   "explanation": "A user's own mobile number lives on the SSP User Profile (a self-service edit) and is not a taxpayer particular, so no s 25/s 25B(4) duty arises. A and C wrongly treat a personal login detail as a registered taxpayer particular.",
+   "source_ref": "Section H Q3(d); SSP User Profile vs Taxpayer Profile",
+   "tags": [
+    "user-profile",
+    "not-taxpayer-particular",
+    "contrast"
+   ]
+  },
+  {
+   "qid": 4246,
+   "qref": "TT-004246",
+   "id": "tarmsprofile-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A registered operator ceases all of its trades. What does VAT Act s 24(3)–(4) require?",
+   "options": {
+    "A": "Notice within 21 days of cessation, stating the cessation date and whether trade is intended within 12 months",
+    "B": "No notice — deregistration is automatic on cessation",
+    "C": "Notice within 14 days, with no content requirements"
+   },
+   "correct": "A",
+   "explanation": "Section 24(3) requires notice within 21 days of ceasing all trades; s 24(4) sets the content (cessation date; whether trade is intended within 12 months), and the Commissioner will not cancel if resumption within 12 months is reasonably expected. B denies the duty; C states the wrong period and omits the content requirements.",
+   "source_ref": "Sections B, C.5; VAT Act s 24(3)–(4)",
+   "tags": [
+    "cessation",
+    "s24(3)",
+    "21-days",
+    "12-month-proviso"
+   ]
+  },
+  {
+   "qid": 4247,
+   "qref": "TT-004247",
+   "id": "tarmsprofile-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A non-resident becomes a registrable taxpayer but ignores demands for its resident representative's particulars. What can the Commissioner-General do under s 25B(8)?",
+   "options": {
+    "A": "Nothing until the next QPD date",
+    "B": "Appoint a representative for the taxpayer and/or request the Chief Immigration Officer to cancel work permits of the taxpayer or its directors or employees",
+    "C": "Only impose the US$30 fixed penalty"
+   },
+   "correct": "B",
+   "explanation": "Where the representative's particulars are not furnished on demand, s 25B(8) empowers the Commissioner-General to appoint a representative and/or to request the Chief Immigration Officer to cancel work permits held by the taxpayer or its directors/employees — immigration consequences riding on a registration-maintenance default. A understates the powers; C captures only the civil penalty, not the s 25B(8) teeth.",
+   "source_ref": "Sections B, D.3; ITA s 25B(6)–(8)",
+   "tags": [
+    "non-resident",
+    "resident-representative",
+    "s25B(8)",
+    "work-permits"
+   ]
+  },
+  {
+   "qid": 4248,
+   "qref": "TT-004248",
+   "id": "tarmsprofile-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What principle do ITA s 25D and VAT Act s 26 codify about registration status?",
+   "options": {
+    "A": "Registration creates liability; deregistration extinguishes it",
+    "B": "Obligations and liabilities are unaffected by failure to register or by ceasing to be registered — the record reflects reality, it does not create or extinguish liability",
+    "C": "Only registered taxpayers can ever be assessed"
+   },
+   "correct": "B",
+   "explanation": "ITA s 25D and VAT Act s 26 preserve accrued obligations across registration changes: the profile records reality, it does not create or extinguish liability (deactivation is bookkeeping, not absolution). A and C wrongly tie liability to the existence of the registration record.",
+   "source_ref": "Sections B, C.5, E; ITA s 25D; VAT Act s 26",
+   "tags": [
+    "s25D",
+    "s26",
+    "liability-independent-of-record"
+   ]
+  },
+  {
+   "qid": 4249,
+   "qref": "TT-004249",
+   "id": "tarmsprofile-q19",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the section 25E \"deemed corporate income taxpayer\" regime do to persons carrying on Thirty-Eighth-Schedule trades who are unregistered on a s 72 QPD date?",
+   "options": {
+    "A": "It exempts them until they choose to register",
+    "B": "It deems them liable for the scheduled provisional-tax amounts, served as final and conclusive estimates, with no offset, credit or refund entitlement",
+    "C": "It gives them a refundable credit against future tax"
+   },
+   "correct": "B",
+   "explanation": "Section 25E (inserted by Finance (No. 2) Act 7/2024, w.e.f. 1 January 2025) deems unregistered Thirty-Eighth-Schedule traders liable for the scheduled provisional-tax amounts on a s 72 QPD date, served as final and conclusive estimates, with no offset, credit or refund — the strongest incentive to keep the registration record right. A and C invert the regime, which is punitive, not relieving.",
+   "source_ref": "Section B; ITA s 25E; s 72",
+   "tags": [
+    "s25E",
+    "deemed-taxpayer",
+    "no-offset",
+    "qpd"
+   ]
+  },
+  {
+   "qid": 4250,
+   "qref": "TT-004250",
+   "id": "tarmsprofile-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are the profile's bank details treated as the fraud-sensitive cluster?",
+   "options": {
+    "A": "Because they are public information",
+    "B": "Because that account receives refund withdrawals, so a slipped-through bank-detail change plus a withdrawal converts portal access into cash",
+    "C": "Because banks charge a fee to change them"
+   },
+   "correct": "B",
+   "explanation": "The nominated bank account is where refund withdrawals land; an attacker who pushes through a bank-detail amendment then triggers a withdrawal turns access into cash. The control is to confirm the change on the profile matches what was intended before requesting any withdrawal. A and C miss the refund-destination risk entirely.",
+   "source_ref": "Sections C.4, I; bank details",
+   "tags": [
+    "bank-details",
+    "fraud",
+    "refund-withdrawal",
+    "verify-before-withdrawal"
+   ]
+  },
+  {
+   "qid": 4251,
+   "qref": "TT-004251",
+   "id": "tarmsprofile-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Just before submitting a refund withdrawal, an accountant notices the profile shows a bank account she does not recognise. What should she do first?",
+   "options": {
+    "A": "Submit the withdrawal quickly before anything changes",
+    "B": "Stop — do not submit the withdrawal, because the unrecognised account is exactly where the money would go",
+    "C": "Delete the taxpayer profile and re-register"
+   },
+   "correct": "B",
+   "explanation": "The first step is to stop and not submit: the unrecognised account is the very destination of the funds. She should then verify internally, treat an unexplained change as an incident (review Assignee Management, rotate credentials), correct the record by amendment, and only proceed once the profile shows the verified account. A would pay the fraudster; C is destructive and unnecessary.",
+   "source_ref": "Section H Q5; C.4 bank-detail doctrine",
+   "tags": [
+    "scenario",
+    "bank-fraud",
+    "stop",
+    "incident-response"
+   ]
+  },
+  {
+   "qid": 4252,
+   "qref": "TT-004252",
+   "id": "tarmsprofile-q22",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A taxpayer completes an address amendment but saves it to Drafts without submitting. What is the effect on the statutory notification clocks?",
+   "options": {
+    "A": "The clocks stop, because the work is saved",
+    "B": "The clocks keep running — a draft discharges nothing; only a submitted application notifies ZIMRA",
+    "C": "The clocks reset to zero"
+   },
+   "correct": "B",
+   "explanation": "A draft notifies nobody; the s 25B(4) 14-day and VAT s 25 21-day clocks stop only on submission through the prescribed channel. A and C wrongly treat a private, unsubmitted draft as a discharge of the statutory duty.",
+   "source_ref": "Sections C.2, C.3, F; Drafts",
+   "tags": [
+    "drafts",
+    "discharge-nothing",
+    "clock-running"
+   ]
+  },
+  {
+   "qid": 4253,
+   "qref": "TT-004253",
+   "id": "tarmsprofile-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the revenue heads on the profile affect Tax Return Management?",
+   "options": {
+    "A": "They have no effect on expected returns",
+    "B": "They determine which returns appear as expected filings — a wrong head means phantom obligations accruing penalties; a missing head means a return the system will not accept",
+    "C": "They only affect the colour of the dashboard"
+   },
+   "correct": "B",
+   "explanation": "The registered revenue heads drive the Pending Tax Returns the system expects: a wrong head generates phantom obligations (and penalties); a missing head means a return the system will not accept. A denies the link; C trivialises it.",
+   "source_ref": "Sections A, C.6; revenue heads / Tax Return Management",
+   "tags": [
+    "revenue-heads",
+    "expected-returns",
+    "phantom-obligations"
+   ]
+  },
+  {
+   "qid": 4254,
+   "qref": "TT-004254",
+   "id": "tarmsprofile-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the downstream cost of a stale profile when an ITF 263 tax-clearance application is processed?",
+   "options": {
+    "A": "Nothing — the ITF 263 engine ignores the profile",
+    "B": "The compliance cross-check stalls, delaying clearance, which lets customers withhold 30% under section 80",
+    "C": "The clearance is issued faster to compensate"
+   },
+   "correct": "B",
+   "explanation": "The ITF 263 engine runs its real-time compliance check across all registered heads and cross-checks the application against the profile; stale information delays the certificate, and a clearance gap exposes the taxpayer to s 80's 30% withholding by customers. A and C contradict how the cross-check works.",
+   "source_ref": "Sections B, C.6, D.2; ITF 263; ITA s 80",
+   "tags": [
+    "itf-263",
+    "stale-profile",
+    "clearance-delay",
+    "s80-withholding"
+   ]
+  },
+  {
+   "qid": 4255,
+   "qref": "TT-004255",
+   "id": "tarmsprofile-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which three status-change applications does the local guide name as launchable from the Taxpayer Profile page?",
+   "options": {
+    "A": "Deactivation, reactivation and inactivation",
+    "B": "Suspension, termination and renewal",
+    "C": "Approval, rejection and appeal"
+   },
+   "correct": "A",
+   "explanation": "The status-change family named in the guide is deactivation, reactivation and inactivation, controlling whether the record is live. B and C are not the status-change applications described for this page.",
+   "source_ref": "Sections C.2, C.5; status changes",
+   "tags": [
+    "status-change",
+    "deactivation",
+    "reactivation",
+    "inactivation"
+   ]
+  },
+  {
+   "qid": 4256,
+   "qref": "TT-004256",
+   "id": "tarmsprofile-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress keeping service particulars current with respect to a s 51 assessment notice?",
+   "options": {
+    "A": "Because the 30-day objection clock runs from the notice, whether or not it was read at a stale address",
+    "B": "Because notices are only valid if the taxpayer confirms receipt",
+    "C": "Because a stale address voids any assessment"
+   },
+   "correct": "A",
+   "explanation": "A s 51 assessment notice starts the 30-day objection clock, which runs from the notice regardless of whether it was actually read — a taxpayer who organised its own unreachability finds no sympathy. B and C wrongly suppose that non-receipt or staleness stops or voids the assessment.",
+   "source_ref": "Sections A, B, C.6, E; ITA s 51; objection clock",
+   "tags": [
+    "s51",
+    "objection-clock",
+    "30-days",
+    "service-particulars"
+   ]
+  },
+  {
+   "qid": 4257,
+   "qref": "TT-004257",
+   "id": "tarmsprofile-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Besides tracking amendments, what additional function does the Applications page serve?",
+   "options": {
+    "A": "Submitting individual registration forms on behalf of employees",
+    "B": "Paying the Single Account balance",
+    "C": "Generating the ITF 263 certificate directly"
+   },
+   "correct": "A",
+   "explanation": "The local guide notes the Applications page is also used to submit individual registration forms on behalf of employees — the bridge into Employee Management. B and C are functions of other modules, not the Applications page.",
+   "source_ref": "Section C.2; Applications page",
+   "tags": [
+    "applications-page",
+    "employee-registration",
+    "module"
+   ]
+  },
+  {
+   "qid": 4258,
+   "qref": "TT-004258",
+   "id": "tarmsprofile-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the Requests page of the Taxpayer Information module list?",
+   "options": {
+    "A": "Tax agent assignment requests submitted in the user's name",
+    "B": "Outstanding VAT refunds",
+    "C": "Pending password resets"
+   },
+   "correct": "A",
+   "explanation": "The Requests page lists tax agent assignment requests submitted in the user's name — the taxpayer-side trace of the agent-appointment machinery, a reminder that who acts for the taxpayer is part of the taxpayer's record. B and C belong to other modules.",
+   "source_ref": "Section C.2; Requests page",
+   "tags": [
+    "requests-page",
+    "tax-agent-assignment",
+    "module"
+   ]
+  },
+  {
+   "qid": 4259,
+   "qref": "TT-004259",
+   "id": "tarmsprofile-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which instrument inserted Part IIIA of the Income Tax Act, and what does s 25A within it define?",
+   "options": {
+    "A": "The Finance (No. 2) Act 10 of 2022; s 25A defines a \"registrable taxpayer\"",
+    "B": "The Finance (No. 2) Act 7 of 2024; s 25A defines the VAT threshold",
+    "C": "The VAT Act [Chapter 23:12]; s 25A defines a registered operator"
+   },
+   "correct": "A",
+   "explanation": "Part IIIA (ss 25A–25E) was inserted by the Finance (No. 2) Act 10 of 2022; s 25A defines a registrable taxpayer (a person carrying on a trade, or who has registered a juristic person, excluding presumptive and Thirteenth-Schedule employers except as a s 25B notice specifies). B and C misattribute the instrument and the definition.",
+   "source_ref": "Section B; ITA Part IIIA; s 25A",
+   "tags": [
+    "part-iiia",
+    "finance-act-10-2022",
+    "s25A",
+    "registrable-taxpayer"
+   ]
+  },
+  {
+   "qid": 4260,
+   "qref": "TT-004260",
+   "id": "tarmsprofile-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mufaro Foods relocates its kitchen, changes its trading name, and switches banks in one quarter. Which change should it action first, and why?",
+   "options": {
+    "A": "The bank change first, because money is involved",
+    "B": "The address amendment first, because it carries the shortest clock (14 days under ITA s 25B(4))",
+    "C": "The trading-name change first, because names are most visible"
+   },
+   "correct": "B",
+   "explanation": "The address change carries the shortest statutory clock (14 days, ITA s 25B(4), alongside VAT s 25's 21 days), so it should be submitted first; the bank change has no statutory clock but must be verified on the profile before any refund withdrawal, and the name change is a 21-day VAT s 25(b) event. A and C ignore the relative statutory deadlines.",
+   "source_ref": "Section D.2 (Mufaro Foods); ITA s 25B(4); VAT Act s 25",
+   "tags": [
+    "scenario",
+    "sequencing",
+    "shortest-clock",
+    "14-days"
+   ]
+  },
+  {
+   "qid": 4261,
+   "qref": "TT-004261",
+   "id": "tarmsprofile-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which change is expressly carved out of the VAT Act s 25 notification duty?",
+   "options": {
+    "A": "A change in the ownership of the company",
+    "B": "A change of the registered address",
+    "C": "A change in the nature of the principal trade"
+   },
+   "correct": "A",
+   "explanation": "The proviso to s 25 excludes notification of changes in the ownership of any company — a bare share transfer is not a s 25 event (though any consequent name/address/trade change is). B and C are squarely within s 25(a)–(b), not carved out.",
+   "source_ref": "Sections B, D.2; VAT Act s 25 proviso",
+   "tags": [
+    "s25-proviso",
+    "ownership-change",
+    "carve-out"
+   ]
+  },
+  {
+   "qid": 4262,
+   "qref": "TT-004262",
+   "id": "tarmsprofile-q32",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on the Taxpayer Information module itself?",
+   "options": {
+    "A": "There is none — the screens are too new and administrative to have generated litigation; surrounding principles are anchored in cases on notices and clearance",
+    "B": "There is extensive litigation specifically on the module's screens",
+    "C": "The module has been declared unconstitutional"
+   },
+   "correct": "A",
+   "explanation": "The lesson states plainly that there is no reported Zimbabwean case on the module itself; the surrounding principles (notice-driven time limits, clearance bindingness) rest on cases such as Nestlé, Barclays, Sabeta and Sibanda v Masanga. B and C are contradicted by the lesson's honest statement.",
+   "source_ref": "Section E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-module",
+    "honest-grounding"
+   ]
+  }
+ ]
+}

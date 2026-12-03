@@ -1,0 +1,697 @@
+{
+ "lesson_slug": "tarmssingleaccount",
+ "module": "TaRMS Essentials",
+ "lesson_title": "The Single Account: One Ledger, Two Currencies, and the Allocation Rules That Spend Your Money",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4423,
+   "qref": "TT-004423",
+   "id": "tarmssingleaccount-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the Single Account under TaRMS?",
+   "options": {
+    "A": "One unified ledger across all revenue heads, in both USD and ZiG, recording every assessment and every payment",
+    "B": "A separate account for each tax head (VAT, PAYE, income tax)",
+    "C": "A bank account held by the taxpayer at ZIMRA"
+   },
+   "correct": "A",
+   "explanation": "Every taxpayer has a single unified ledger across all heads, in USD and ZiG, recording every assessment and payment — there is no longer a separate VAT, PAYE or income-tax account. B describes the legacy world TaRMS abolished; C confuses the ledger with a bank account.",
+   "source_ref": "Executive Summary; Section A; SSP guide §11.1",
+   "tags": [
+    "single-account",
+    "unified-ledger",
+    "all-heads"
+   ]
+  },
+  {
+   "qid": 4424,
+   "qref": "TT-004424",
+   "id": "tarmssingleaccount-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How are payments applied in the Single Account?",
+   "options": {
+    "A": "They are pooled and allocated by rule — oldest debt first within tax type, then by tax-type priority — not posted to a chosen assessment",
+    "B": "They are posted directly to whichever assessment the bank narration names",
+    "C": "They are split evenly across all heads"
+   },
+   "correct": "A",
+   "explanation": "Payments are not posted to a specific assessment; they enter the Single Account and are allocated by rule — oldest debt first within tax type, then by tax-type priority. B trusts the covering narration (which directs nothing); C invents an even split.",
+   "source_ref": "Executive Summary; Sections B.2, C.2; SSP guide",
+   "tags": [
+    "allocation",
+    "oldest-first",
+    "not-directed"
+   ]
+  },
+  {
+   "qid": 4425,
+   "qref": "TT-004425",
+   "id": "tarmssingleaccount-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the currency-segregation rule of the Single Account?",
+   "options": {
+    "A": "USD and ZiG never net; pay in the currency of the underlying liability",
+    "B": "USD and ZiG balances net against each other automatically",
+    "C": "Everything is converted to ZiG at month-end"
+   },
+   "correct": "A",
+   "explanation": "The account is really two parallel ledgers (USD and ZiG) that never net; a USD-stream tax cannot be paid from a ZiG balance — pay in the currency of the liability. B and C breach the sealed-compartment design.",
+   "source_ref": "Executive Summary; Sections B.3, C.3; s 37AA; VAT s 38(4)",
+   "tags": [
+    "currency-segregation",
+    "never-net",
+    "two-ledgers"
+   ]
+  },
+  {
+   "qid": 4426,
+   "qref": "TT-004426",
+   "id": "tarmssingleaccount-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision is the legal ancestor of the Single Account's allocation rule, and what cascade does it set?",
+   "options": {
+    "A": "Section 72(8) — provisional credits applied successively: first against the year's tax, then against any other amount due, with only the residue refundable",
+    "B": "Section 80A — the tax-clearance status rule",
+    "C": "Section 28(2) — the nil-return rule"
+   },
+   "correct": "A",
+   "explanation": "Section 72(8) directs that provisional-payment credits be applied successively (year's tax → any other amount due → refundable residue) — the statutory DNA of the allocation engine's oldest-first cascade. B and C govern clearance and nil returns, not allocation.",
+   "source_ref": "Sections B.2, H Q5; ITA s 72(8)",
+   "tags": [
+    "s72(8)",
+    "successive-set-off",
+    "allocation-ancestor"
+   ]
+  },
+  {
+   "qid": 4427,
+   "qref": "TT-004427",
+   "id": "tarmssingleaccount-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does section 37AA require, and what is the currency of account?",
+   "options": {
+    "A": "Separate returns where any part of income is earned in foreign currency, with the USD as the currency of account",
+    "B": "A single blended return in ZiG only",
+    "C": "Returns only in the taxpayer's currency of choice"
+   },
+   "correct": "A",
+   "explanation": "Section 37AA requires separate returns where any income is earned in foreign currency, with USD as the currency of account — the income-tax root of the dual ledger. B and C breach the separate-stream requirement.",
+   "source_ref": "Sections B.3, H Q1; ITA s 37AA",
+   "tags": [
+    "s37AA",
+    "separate-fx-returns",
+    "usd-currency-of-account"
+   ]
+  },
+  {
+   "qid": 4428,
+   "qref": "TT-004428",
+   "id": "tarmssingleaccount-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 38(4), what happens if a USD VAT liability is paid in ZiG?",
+   "options": {
+    "A": "It is treated as non-payment of that matched obligation — VAT must be paid in the currency of the supply (Delta Beverages / Inamo)",
+    "B": "It is fine, because the ZiG amount equals the USD value at the interbank rate",
+    "C": "It reduces the USD debt by the converted amount"
+   },
+   "correct": "A",
+   "explanation": "Section 38(4) requires payment in the currency of the supply; paying a USD VAT debt in ZiG leaves the USD debt unpaid (the ZiG ledger merely gains a credit), per the Delta Beverages / Inamo line. B and C wrongly assume conversion discharges the matched debt.",
+   "source_ref": "Sections B.3, C.3; VAT Act s 38(4); Delta 23-HH-577; Inamo 23-SC-096",
+   "tags": [
+    "s38(4)",
+    "currency-matching",
+    "non-payment",
+    "delta-inamo"
+   ]
+  },
+  {
+   "qid": 4429,
+   "qref": "TT-004429",
+   "id": "tarmssingleaccount-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which page is the monthly reconciliation anchor showing the net balance per tax type?",
+   "options": {
+    "A": "Taxpayer Accounting → Summary Report",
+    "B": "Payments → New Payment",
+    "C": "Tax Return Management → Pending"
+   },
+   "correct": "A",
+   "explanation": "The Summary Report gives the net balance per tax type for a date range and is the monthly reconciliation anchor. B is a payment screen; C lists expected returns, neither of which is the reconciliation anchor.",
+   "source_ref": "Sections Executive Summary, C.1, C.4; Summary Report",
+   "tags": [
+    "summary-report",
+    "reconciliation",
+    "net-per-head"
+   ]
+  },
+  {
+   "qid": 4430,
+   "qref": "TT-004430",
+   "id": "tarmssingleaccount-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How often does the guide instruct the taxpayer to reconcile the Summary Report?",
+   "options": {
+    "A": "Monthly — because the account's consumers (P2, VAT 7, customer ITF 263 checks) run monthly and interest accrues daily",
+    "B": "Annually, at year-end only",
+    "C": "Never — ZIMRA reconciles it for you"
+   },
+   "correct": "A",
+   "explanation": "The guide instructs monthly reconciliation; monthly is the right cadence because the account's consumers run monthly or faster and interest runs daily, so an annual check discovers cascades only after they compound. B and C invite exactly that problem.",
+   "source_ref": "Sections Executive Summary, C.4, F; monthly reconciliation",
+   "tags": [
+    "monthly-reconciliation",
+    "cadence",
+    "control"
+   ]
+  },
+  {
+   "qid": 4431,
+   "qref": "TT-004431",
+   "id": "tarmssingleaccount-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi believes it is current but has a forgotten USD 3,000 PAYE shortfall from 14 months ago. It pays USD 8,000 intending the August VAT 7. What happens?",
+   "options": {
+    "A": "The engine settles the older PAYE debt (USD 3,000 plus interest) first, leaving the VAT assessment part-paid and roughly USD 3,000-plus short",
+    "B": "The full USD 8,000 settles the VAT, because the bank narration said VAT",
+    "C": "The payment is rejected because two heads cannot share an account"
+   },
+   "correct": "A",
+   "explanation": "Oldest-first allocation applies USD 3,000 (plus accrued interest) to the old PAYE debit before the remainder reaches VAT, so the VAT assessment is part-paid and short — manufacturing fresh VAT arrears. B trusts the narration (which directs nothing); C misunderstands the single-account design.",
+   "source_ref": "Section C.2 (Pamberi); allocation doctrine",
+   "tags": [
+    "scenario",
+    "misallocation-cascade",
+    "oldest-first",
+    "part-paid"
+   ]
+  },
+  {
+   "qid": 4432,
+   "qref": "TT-004432",
+   "id": "tarmssingleaccount-q10",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A taxpayer pays USD 12,000 intending a current VAT 7 of USD 12,000, unaware of a USD 4,500 PAYE debt plus USD 380 accrued interest. How much VAT remains unpaid after allocation?",
+   "options": {
+    "A": "USD 4,880",
+    "B": "USD 7,120",
+    "C": "USD 4,500"
+   },
+   "correct": "A",
+   "explanation": "The oldest debt is settled first: USD 4,500 + USD 380 = USD 4,880 goes to PAYE, leaving USD 7,120 to reach VAT, so USD 4,880 of the VAT remains unpaid. B (7,120) is the amount that reached VAT, not the shortfall; C (4,500) omits the accrued interest.",
+   "source_ref": "Sections G Q2, H Q2; allocation doctrine",
+   "tags": [
+    "calculation",
+    "allocation",
+    "oldest-first",
+    "shortfall"
+   ]
+  },
+  {
+   "qid": 4433,
+   "qref": "TT-004433",
+   "id": "tarmssingleaccount-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What are the downstream consequences of the misallocation cascade once a current head is left part-paid?",
+   "options": {
+    "A": "Interest accrues on the shortfall, penalty exposure arises, the next ITF 263 check fails on the head, and a lapsed certificate triggers s 80's 30% withholding on gross receipts",
+    "B": "Nothing — a part-paid head is treated as fully paid",
+    "C": "ZIMRA automatically tops up the shortfall from other heads"
+   },
+   "correct": "A",
+   "explanation": "A part-paid head accrues Fifth Schedule interest from its due date, carries penalty exposure on the unpaid portion, fails the next ITF 263 real-time check, and — if the certificate lapses — triggers the s 80 30% bleed on receipts. One stale debt disturbs three heads of consequence. B and C deny how the cascade propagates.",
+   "source_ref": "Sections Executive Summary, C.2; misallocation cascade",
+   "tags": [
+    "cascade",
+    "interest",
+    "itf-263",
+    "s80-bleed"
+   ]
+  },
+  {
+   "qid": 4434,
+   "qref": "TT-004434",
+   "id": "tarmssingleaccount-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Per the guide, a Summary Report discrepancy almost always indicates one of two causes — what are they, and how is each cured?",
+   "options": {
+    "A": "An unallocated payment (cured via E-Messaging) or an assessment the taxpayer never received notice of (cured via a Case Management objection within 30 days)",
+    "B": "A bank error or a software bug, both cured by waiting",
+    "C": "A currency conversion or a rounding error, both ignorable"
+   },
+   "correct": "A",
+   "explanation": "The guide states discrepancies are almost always (a) an unallocated payment needing ZIMRA to allocate — raised via E-Messaging — or (b) an assessment the taxpayer hasn't received notice of — objected to via Case Management within the 30-day window. B and C misdiagnose and misroute the cure.",
+   "source_ref": "Sections Executive Summary, C.4; E-Messaging / Case Management",
+   "tags": [
+    "discrepancy",
+    "e-messaging",
+    "case-management",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 4435,
+   "qref": "TT-004435",
+   "id": "tarmssingleaccount-q13",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukai (Pvt) Ltd holds a ZiG credit worth about USD 5,000 and has a USD 4,200 VAT debt. Is the company compliant?",
+   "options": {
+    "A": "No — the USD VAT debt is wholly unpaid; the ledgers are sealed, so the ZiG credit cannot discharge it (s 37AA; VAT s 38(4))",
+    "B": "Yes — the ZiG credit more than covers the USD debt",
+    "C": "Yes, after ZIMRA converts the ZiG credit to USD automatically"
+   },
+   "correct": "A",
+   "explanation": "The ledgers never net: under s 37AA and VAT s 38(4) the USD VAT debt remains wholly unpaid (interest accrues at 10% FX, the ITF 263 check fails on VAT) while the ZiG credit sits idle and must find its own exit. B and C assume a netting or conversion that the system never performs.",
+   "source_ref": "Sections C.3, G Q3, H Q3; s 37AA; VAT s 38(4)",
+   "tags": [
+    "scenario",
+    "phantom-credit",
+    "currency-segregation",
+    "non-compliant"
+   ]
+  },
+  {
+   "qid": 4436,
+   "qref": "TT-004436",
+   "id": "tarmssingleaccount-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the doctrine \"explain first, pay second\", and which page supports it?",
+   "options": {
+    "A": "Reconcile and explain any discrepancy before releasing funds — the Balance page accepts historical dates so you can establish the position before money moves",
+    "B": "Pay immediately, then investigate any problem afterwards",
+    "C": "Never reconcile; just keep paying current liabilities"
+   },
+   "correct": "A",
+   "explanation": "Paying into an unexplained ledger position compounds the error, so you reconcile first; the Balance page's historical-date search exists precisely so you can establish the position before funds move. B and C feed a dirty ledger and complicate the unwind.",
+   "source_ref": "Sections C.2, F; Balance page; reconcile-before-you-pay",
+   "tags": [
+    "explain-first-pay-second",
+    "balance-historical-date",
+    "reconcile"
+   ]
+  },
+  {
+   "qid": 4437,
+   "qref": "TT-004437",
+   "id": "tarmssingleaccount-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is a disputed or migrated old debt urgent rather than neutral while it waits?",
+   "options": {
+    "A": "Because anything sitting at the head of the allocation queue is eating today's payments — it must be objected to (Case Management, 30 days) or queried (E-Messaging) now",
+    "B": "Because it expires harmlessly after a month",
+    "C": "Because ZIMRA ignores migrated balances"
+   },
+   "correct": "A",
+   "explanation": "A debt at the head of the queue — even one believed wrong (a migration error or an estimate to be objected to) — silently consumes subsequent payments while it waits, so it must be routed to Case Management (objection, 30-day window) or E-Messaging immediately. B and C wrongly treat it as inert.",
+   "source_ref": "Sections C.2, F; disputed old debts",
+   "tags": [
+    "disputed-debt",
+    "migrated-balance",
+    "urgent",
+    "allocation-queue"
+   ]
+  },
+  {
+   "qid": 4438,
+   "qref": "TT-004438",
+   "id": "tarmssingleaccount-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 71(2), how does interest accrue on unpaid balances in the Single Account?",
+   "options": {
+    "A": "Automatically and continuously from the due date (VAT Fifth Schedule per SI 25/2025: policy rate + 5% local, 10% foreign currency)",
+    "B": "Only once the taxpayer is notified of the debt",
+    "C": "As a one-off flat charge with no daily accrual"
+   },
+   "correct": "A",
+   "explanation": "Section 71(2) attaches automatic, continuous interest from the due date (VAT Fifth Schedule rates per SI 25/2025: policy + 5% local, 10% foreign), so every day a debt sits at the head of the queue it grows. B and C misstate when and how interest runs.",
+   "source_ref": "Sections B.1, C.2; ITA s 71(2); VAT Fifth Schedule (SI 25/2025)",
+   "tags": [
+    "s71(2)",
+    "continuous-interest",
+    "due-date",
+    "si-25-2025"
+   ]
+  },
+  {
+   "qid": 4439,
+   "qref": "TT-004439",
+   "id": "tarmssingleaccount-q17",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the four exits available to a credit in the Single Account?",
+   "options": {
+    "A": "Sit as a buffer, be set off, be refunded, or be lost to time (the six-year clocks)",
+    "B": "Only refunded or forfeited",
+    "C": "Only converted to the other currency"
+   },
+   "correct": "A",
+   "explanation": "A credit has four exits: sit as a buffer, be set off (VAT s 44(6) / s 72(8)), be refunded (s 48; VAT ss 44–45, gated by the s 44(7) freeze), or be lost to the six-year time bars. B and C omit most of the exits.",
+   "source_ref": "Sections B.4, F; four exits",
+   "tags": [
+    "four-exits",
+    "buffer",
+    "set-off",
+    "refund",
+    "lost-to-time"
+   ]
+  },
+  {
+   "qid": 4440,
+   "qref": "TT-004440",
+   "id": "tarmssingleaccount-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act s 4B, when is the taxpayer discharged, and whose cost is a bank's delay?",
+   "options": {
+    "A": "The taxpayer is discharged on paying the approved intermediary; the bank must credit the Consolidated Revenue Fund within 24 hours, and a delay beyond that is the bank's cost (intermediary interest)",
+    "B": "The taxpayer is only discharged when ZIMRA posts the credit, whenever that happens",
+    "C": "The taxpayer bears any bank delay as additional tax"
+   },
+   "correct": "A",
+   "explanation": "Section 4B makes payment complete when the approved intermediary (the bank) is paid; the bank must credit the CRF within 24 hours, and a delay beyond that attracts intermediary-level interest borne by the bank, not the taxpayer. B and C wrongly shift the bank's lag onto the taxpayer.",
+   "source_ref": "Sections B.4, D.3; Finance Act s 4B",
+   "tags": [
+    "s4B",
+    "24-hour-remittance",
+    "intermediary",
+    "discharge"
+   ]
+  },
+  {
+   "qid": 4441,
+   "qref": "TT-004441",
+   "id": "tarmssingleaccount-q19",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which page shows the raw Single Account ledger in both currencies for a date range?",
+   "options": {
+    "A": "Payments → Single Account Transactions",
+    "B": "Taxpayer Accounting → Summary Report",
+    "C": "Tax Return Management → Submitted Tax Returns"
+   },
+   "correct": "A",
+   "explanation": "Single Account Transactions shows the raw ledger in both USD and ZWG (ZiG) for a date range. The Summary Report (B) gives net positions per head; Submitted Tax Returns (C) holds filed returns.",
+   "source_ref": "Sections C.1, Table; Single Account Transactions",
+   "tags": [
+    "single-account-transactions",
+    "both-currencies",
+    "raw-ledger"
+   ]
+  },
+  {
+   "qid": 4442,
+   "qref": "TT-004442",
+   "id": "tarmssingleaccount-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What capability of the Balance page makes \"reconcile before you pay\" possible?",
+   "options": {
+    "A": "It shows the balance today or at any earlier date entered in the search field, so you can establish the position before funds move",
+    "B": "It lets the taxpayer direct exactly which assessment a payment settles",
+    "C": "It automatically pays the oldest debt for you"
+   },
+   "correct": "A",
+   "explanation": "The Balance page accepts a historical date, so the taxpayer can reconstruct the position the allocation engine will see before releasing a payment run. B is false (allocation cannot be directed); C is not what the page does.",
+   "source_ref": "Sections C.2, C.3; Balance historical date",
+   "tags": [
+    "balance",
+    "historical-date",
+    "reconcile-before-pay"
+   ]
+  },
+  {
+   "qid": 4443,
+   "qref": "TT-004443",
+   "id": "tarmssingleaccount-q21",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the doctrinal lesson \"you cannot out-pay a dirty ledger\" mean?",
+   "options": {
+    "A": "Paying current liabilities precisely while an older debt exists merely re-routes money backwards to the old debt, leaving the current head short",
+    "B": "Paying more than you owe always clears every head",
+    "C": "ZIMRA forgives old debts once current ones are paid"
+   },
+   "correct": "A",
+   "explanation": "Because allocation runs oldest-first, paying current liabilities while an older debt sits in the ledger simply re-routes the money backward to that old debt, leaving the current head part-paid — so the ledger must be cleaned first. B and C misunderstand the cascade.",
+   "source_ref": "Section C.2; doctrinal lessons",
+   "tags": [
+    "out-pay-dirty-ledger",
+    "doctrine",
+    "oldest-first"
+   ]
+  },
+  {
+   "qid": 4444,
+   "qref": "TT-004444",
+   "id": "tarmssingleaccount-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is \"Single Account hygiene is clearance strategy\"?",
+   "options": {
+    "A": "Because the ITF 263 automatic check reads the Single Account in real time, so every certificate consequence (refusal, revocation, the 30% bleed) is downstream of this ledger",
+    "B": "Because clearance is unrelated to the account balance",
+    "C": "Because the ITF 263 only reads the VAT head"
+   },
+   "correct": "A",
+   "explanation": "The ITF 263 real-time check reads the Single Account, so a clean ledger keeps clearance green and a dirty one triggers refusal/revocation and the s 80 30% bleed — making account hygiene the clearance strategy. B denies the link; C wrongly limits the check to VAT.",
+   "source_ref": "Sections B.4, F, I; ITF 263 / s 80",
+   "tags": [
+    "itf-263",
+    "clearance-strategy",
+    "real-time-check"
+   ]
+  },
+  {
+   "qid": 4445,
+   "qref": "TT-004445",
+   "id": "tarmssingleaccount-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is \"up to date on VAT but behind on PAYE\" not a meaningful statement under the Single Account?",
+   "options": {
+    "A": "Because there is only one balance per currency — the ledger is either clean or not; per-head compliance thinking is obsolete",
+    "B": "Because VAT and PAYE are still kept in separate accounts",
+    "C": "Because PAYE always ranks ahead of VAT"
+   },
+   "correct": "A",
+   "explanation": "With one pooled ledger and oldest-first allocation, a VAT-intended payment may be applied elsewhere, so there is only one net position per currency — clean or not. B describes the abolished legacy world; C overstates a fixed priority the guide does not confirm.",
+   "source_ref": "Section A; per-head thinking obsolete",
+   "tags": [
+    "per-head-obsolete",
+    "one-balance",
+    "single-account"
+   ]
+  },
+  {
+   "qid": 4446,
+   "qref": "TT-004446",
+   "id": "tarmssingleaccount-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a Summary Report head shows an unexpected balance, which page gives the line-level detail to find the first divergent entry?",
+   "options": {
+    "A": "Taxpayer Accounting → Tax Type Report (every assessment, payment and adjustment for that head)",
+    "B": "Payments → Withdrawal Application History",
+    "C": "Notifications"
+   },
+   "correct": "A",
+   "explanation": "The Tax Type Report drills into a head, showing every assessment, payment and adjustment in the period, so you can find the first line diverging from your books. B tracks refund withdrawals; C carries correspondence.",
+   "source_ref": "Sections C.1, C.4; Tax Type Report",
+   "tags": [
+    "tax-type-report",
+    "drill-down",
+    "diagnostic"
+   ]
+  },
+  {
+   "qid": 4447,
+   "qref": "TT-004447",
+   "id": "tarmssingleaccount-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A clerk pays a USD VAT liability from the ZiG e-banking profile at the interbank equivalent. What is the effect?",
+   "options": {
+    "A": "The ZiG ledger gains a credit but the USD VAT debt remains unpaid — real money was moved, but it was not payment of that debt (s 38(4); Delta/Inamo)",
+    "B": "The USD VAT debt is cleared at the converted value",
+    "C": "ZIMRA reallocates the ZiG credit to the USD debt automatically"
+   },
+   "correct": "A",
+   "explanation": "Under the s 38(4) matching rule (Delta/Inamo), paying a USD debt from the ZiG profile leaves the USD VAT debt unpaid and merely credits the ZiG ledger — real money, but not payment of that obligation. B and C assume a conversion/reallocation the system does not perform.",
+   "source_ref": "Section C.3 (trap two); VAT s 38(4)",
+   "tags": [
+    "scenario",
+    "wrong-currency",
+    "s38(4)",
+    "non-payment"
+   ]
+  },
+  {
+   "qid": 4448,
+   "qref": "TT-004448",
+   "id": "tarmssingleaccount-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the guide's phrase \"then by tax type priority\" leave unconfirmed?",
+   "options": {
+    "A": "The content of the inter-head priority order — which tax type ranks ahead of which once oldest-first within a head is exhausted",
+    "B": "Whether allocation runs oldest-first at all",
+    "C": "Whether the account is in one or two currencies"
+   },
+   "correct": "A",
+   "explanation": "The guide names \"tax type priority\" without listing the sequence, so the inter-head ranking (which head outranks which after oldest-first within a head) is unconfirmed and flagged for verification. The oldest-first rule (B) and the two-currency design (C) are confirmed.",
+   "source_ref": "Sections B.2, H Q5; inter-head priority [VERIFY]",
+   "tags": [
+    "tax-type-priority",
+    "unconfirmed",
+    "inter-head-order"
+   ]
+  },
+  {
+   "qid": 4449,
+   "qref": "TT-004449",
+   "id": "tarmssingleaccount-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which cases form the litigated backbone of the VAT currency-matching rule?",
+   "options": {
+    "A": "Delta Beverages (23-HH-577), Inamo (23-SC-096) and Prosperous Days (21-HH-024)",
+    "B": "Packers International (16-SC-028) and Trek (17-SC-056)",
+    "C": "Delta Beverages (16-HH-378) on refund interest"
+   },
+   "correct": "A",
+   "explanation": "The s 38(4) currency-matching line is enforced by Delta Beverages (23-HH-577), Inamo (23-SC-096) and Prosperous Days (21-HH-024). B concerns nil returns and assessment finality; C is a different Delta case on refund interest.",
+   "source_ref": "Sections B.3, E; currency-matching cases",
+   "tags": [
+    "case-law",
+    "delta",
+    "inamo",
+    "currency-matching"
+   ]
+  },
+  {
+   "qid": 4450,
+   "qref": "TT-004450",
+   "id": "tarmssingleaccount-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does MR Bank (19-HH-779) illustrate about the section 71(2) interest?",
+   "options": {
+    "A": "There is a special-circumstances interest-free extension proviso — interest relief is possible but exceptional, and must be sought, not assumed",
+    "B": "Interest is always waived on request",
+    "C": "Interest never applies to unpaid tax"
+   },
+   "correct": "A",
+   "explanation": "MR Bank (19-HH-779) addresses the s 71(2) special-circumstances proviso: an interest-free extension is possible but exceptional, and it is sought rather than assumed. B and C wrongly treat interest relief as automatic or interest as inapplicable.",
+   "source_ref": "Sections B.1, E; ITA s 71(2); MR Bank 19-HH-779",
+   "tags": [
+    "case-law",
+    "mr-bank",
+    "s71(2)",
+    "interest-free-proviso"
+   ]
+  },
+  {
+   "qid": 4451,
+   "qref": "TT-004451",
+   "id": "tarmssingleaccount-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a shortfall is coming, what does the guide advise about instalment plans?",
+   "options": {
+    "A": "Apply for an instalment plan before the due date — ZIMRA is more receptive to instalments for tax not yet overdue (s 71(1); Mayor Logistics 14-CC-007), though interest still runs",
+    "B": "Wait until the tax is overdue, then ask for an instalment plan",
+    "C": "Instalment plans are not permitted under TaRMS"
+   },
+   "correct": "A",
+   "explanation": "Section 71(1) authorises instalments (Mayor Logistics 14-CC-007), and the guide notes ZIMRA is more receptive to instalment plans for tax not yet overdue, so the application should be lodged before the due date — though s 71(2) interest still runs. B forfeits the receptiveness; C is false.",
+   "source_ref": "Sections B.1, C.4, I, E; ITA s 71(1); Mayor Logistics 14-CC-007",
+   "tags": [
+    "instalments",
+    "s71(1)",
+    "pre-due-date",
+    "mayor-logistics"
+   ]
+  },
+  {
+   "qid": 4452,
+   "qref": "TT-004452",
+   "id": "tarmssingleaccount-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on the Single Account itself?",
+   "options": {
+    "A": "There is none — the construct post-dates the litigated era; the authorities attach to the statutory behaviours it mechanises (currency matching, s 72 machinery, return-is-assessment)",
+    "B": "There is binding precedent governing the allocation engine",
+    "C": "The Single Account has been declared unlawful"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no reported case addresses the Single Account or its allocation engine; the relevant cases attach to the statutory rules it mechanises (Delta/Inamo on currency, Redan/SZ on s 72, the s 37A line on return-is-assessment). B and C contradict the honest position — allocation disputes are resolved administratively before they could ripen into case law.",
+   "source_ref": "Section E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-account",
+    "administrative-resolution"
+   ]
+  },
+  {
+   "qid": 4453,
+   "qref": "TT-004453",
+   "id": "tarmssingleaccount-q31",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "After its USD 3,000 lesson, Pamberi runs the monthly routine and a stale USD 240 withholding-tax interest accrual appears. What is the outcome compared with the uncaught cascade?",
+   "options": {
+    "A": "It is caught at month-end as a USD 240 discrepancy, paid cheaply, and never reaches the allocation queue — versus three heads disturbed, certificate risk and the 30% bleed if left uncaught",
+    "B": "It must be ignored until year-end",
+    "C": "It forces Pamberi to close all its tax accounts"
+   },
+   "correct": "A",
+   "explanation": "The monthly routine catches the USD 240 item as a small discrepancy, paid for the price of lunch, before it can sit at the head of the queue and consume later payments — the entire business case for an hour-a-month control versus the uncaught version (three heads disturbed, certificate risk, 30% bleed). B and C are not supported.",
+   "source_ref": "Section D.2 (Pamberi routine)",
+   "tags": [
+    "scenario",
+    "routine",
+    "caught-early",
+    "business-case"
+   ]
+  },
+  {
+   "qid": 4454,
+   "qref": "TT-004454",
+   "id": "tarmssingleaccount-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is \"treating a credit as a refund\" a pitfall?",
+   "options": {
+    "A": "Because the refund exit is gated — it needs an application referencing the return, officer review, and is frozen under s 44(7) while any return is unfiled; an unmanaged credit is a buffer at best and a loss to the six-year clocks at worst",
+    "B": "Because a credit is automatically refunded the moment it arises",
+    "C": "Because credits cannot be refunded at all"
+   },
+   "correct": "A",
+   "explanation": "A credit has four exits and the refund exit is gated: an application referencing the return, officer review, the s 44(7) freeze while any return is unfiled, de-minimis carry-forwards, and a withdrawal to a verified bank account. Left unmanaged, a credit is a buffer at best and a loss to the six-year clocks at worst. B and C overstate or deny the refund route.",
+   "source_ref": "Sections B.4, F; credit exits; VAT s 44(7)",
+   "tags": [
+    "credit-vs-refund",
+    "gated-exit",
+    "s44(7)",
+    "pitfall"
+   ]
+  }
+ ]
+}

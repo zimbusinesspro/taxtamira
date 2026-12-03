@@ -1,0 +1,743 @@
+{
+ "lesson_slug": "cgtpracticalapplications",
+ "module": "Capital Gains Tax (CGT)",
+ "lesson_title": "Capital Gains Tax — Practical Applications",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 2276,
+   "qref": "TT-002276",
+   "id": "cgtpracticalapplications-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the universal CGT algorithm, Step 1 asks whether the thing disposed of is a 'specified asset'. Which description is correct?",
+   "options": {
+    "A": "Zimbabwean immovable property or a marketable security of a Zimbabwean entity — and essentially nothing else",
+    "B": "Any asset of value, including motor vehicles, foreign shares and trading stock",
+    "C": "Only immovable property situated anywhere in the world"
+   },
+   "correct": "A",
+   "explanation": "Step 1 (Section C) defines a specified asset as immovable property situated in Zimbabwe or a marketable security of a Zimbabwean entity. A car, a foreign share, a patent or a herd of cattle is not a specified asset, so its disposal is not a CGT event at all and the analysis stops. Option B wrongly sweeps in non-specified assets; option C ignores the Zimbabwe-situs requirement.",
+   "source_ref": "Section A; Section C Step 1; CGT Act s 6, s 8(1)(a)",
+   "tags": [
+    "specified asset",
+    "scope",
+    "step 1"
+   ]
+  },
+  {
+   "qid": 2277,
+   "qref": "TT-002277",
+   "id": "cgtpracticalapplications-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which single provision creates the split between the 5%-of-gross and 20%-of-gain capital gains tax regimes?",
+   "options": {
+    "A": "Section 38 of the Finance Act [Chapter 23:04]",
+    "B": "Section 6 of the Capital Gains Tax Act",
+    "C": "Section 30A of the Capital Gains Tax Act"
+   },
+   "correct": "A",
+   "explanation": "Section 38 of the Finance Act fixes the final rates: 38(a) is 5% of the gross capital amount for assets acquired before 22 February 2019, and 38(b) is 20% of the capital gain for assets acquired on or after that date. Section 6 (CGT Act) merely imposes the charge; section 30A is the no-certificate-no-transfer chokepoint, not a rate provision.",
+   "source_ref": "Section B; Finance Act s 38(a)/(b)",
+   "tags": [
+    "section 38",
+    "rate split",
+    "22 Feb 2019"
+   ]
+  },
+  {
+   "qid": 2278,
+   "qref": "TT-002278",
+   "id": "cgtpracticalapplications-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the tax computed on a specified asset acquired BEFORE 22 February 2019?",
+   "options": {
+    "A": "5% of the gross capital amount, with no deductions allowed",
+    "B": "20% of the capital gain after section 11 deductions",
+    "C": "5% of the capital gain after the inflation allowance"
+   },
+   "correct": "A",
+   "explanation": "Under section 38(a) a pre-22 Feb 2019 asset is taxed at 5% of the gross capital amount — the whole selling price with no deductions at all (section 11 is irrelevant to a 5% computation). Option B is the post-2019 regime; option C wrongly applies deductions to the 5% base.",
+   "source_ref": "Section B; Section C Steps 3 & 7; Finance Act s 38(a)",
+   "tags": [
+    "section 38(a)",
+    "5%",
+    "gross capital amount",
+    "no deductions"
+   ]
+  },
+  {
+   "qid": 2279,
+   "qref": "TT-002279",
+   "id": "cgtpracticalapplications-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the tax computed on a specified asset acquired ON OR AFTER 22 February 2019?",
+   "options": {
+    "A": "20% of the capital gain (selling price less the available section 11 deductions)",
+    "B": "5% of the gross selling price",
+    "C": "20% of the gross selling price"
+   },
+   "correct": "A",
+   "explanation": "Section 38(b) taxes a post-22 Feb 2019 asset at 20% of the capital gain, i.e. the selling price reduced by the available section 11 deductions. Option B is the pre-2019 regime; option C wrongly applies the 20% rate to the gross rather than to the gain.",
+   "source_ref": "Section B; Section C Step 7; Finance Act s 38(b)",
+   "tags": [
+    "section 38(b)",
+    "20%",
+    "capital gain"
+   ]
+  },
+  {
+   "qid": 2280,
+   "qref": "TT-002280",
+   "id": "cgtpracticalapplications-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the capital gains withholding treatment of a sale of LISTED marketable securities?",
+   "options": {
+    "A": "1% of the sale price, and that 1% is the FINAL tax — no CGT 1 is filed",
+    "B": "15% of the sale price, provisional and reconciled on a CGT 1",
+    "C": "5% of the sale price, provisional and reconciled on a CGT 1"
+   },
+   "correct": "A",
+   "explanation": "Under section 39(a) the broker withholds 1% of the sale price on a listed marketable security and that 1% is the final tax — no section 38 computation and no CGT 1. The 15% (option B) is the provisional rate on immovable property and 5% (option C) is the provisional rate on unlisted securities; only the 1% on listed shares is final.",
+   "source_ref": "Section B; Section D.8; Finance Act s 39(a)",
+   "tags": [
+    "section 39(a)",
+    "1%",
+    "listed",
+    "final tax"
+   ]
+  },
+  {
+   "qid": 2281,
+   "qref": "TT-002281",
+   "id": "cgtpracticalapplications-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 8(1) sets out the three figures every computation moves through. What is the correct order of the funnel?",
+   "options": {
+    "A": "Gross capital amount → (less exemptions) → capital amount → (less section 11 deductions) → capital gain",
+    "B": "Capital gain → (less exemptions) → capital amount → (less deductions) → gross capital amount",
+    "C": "Capital amount → (add deductions) → gross capital amount → (less exemptions) → capital gain"
+   },
+   "correct": "A",
+   "explanation": "Section 8(1) defines gross capital amount (the selling price), then capital amount (gross less exemptions), then capital gain (capital amount less section 11 deductions). The 5% rate bites at the gross/capital-amount stage and the 20% rate at the capital-gain stage. Options B and C reverse or scramble the funnel.",
+   "source_ref": "Section B; CGT Act s 8(1)(a)-(c)",
+   "tags": [
+    "section 8(1)",
+    "funnel",
+    "capital gain"
+   ]
+  },
+  {
+   "qid": 2282,
+   "qref": "TT-002282",
+   "id": "cgtpracticalapplications-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does section 30A of the Capital Gains Tax Act require before the Registrar of Deeds may register a transfer of title?",
+   "options": {
+    "A": "Production of ZIMRA's paid-up capital gains tax clearance certificate",
+    "B": "Proof that the buyer is a Zimbabwean resident",
+    "C": "A valuation report from an independent estate agent"
+   },
+   "correct": "A",
+   "explanation": "Section 30A forbids the Registrar of Deeds (and share registrars) from registering a transfer until ZIMRA's paid-up clearance certificate is produced — the collection chokepoint that can freeze a transaction. Residence of the buyer (B) and an estate-agent valuation (C) are not the statutory precondition.",
+   "source_ref": "Section B; Section C Step 8; CGT Act s 30A",
+   "tags": [
+    "section 30A",
+    "clearance certificate",
+    "chokepoint"
+   ]
+  },
+  {
+   "qid": 2283,
+   "qref": "TT-002283",
+   "id": "cgtpracticalapplications-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within what period must capital gains tax be paid following the relevant transfer or accrual?",
+   "options": {
+    "A": "Within 30 days (section 26)",
+    "B": "Within 6 months of the year-end",
+    "C": "Within 3 working days of the sale agreement"
+   },
+   "correct": "A",
+   "explanation": "Section 26 sets payment within 30 days of the relevant transfer/accrual. Six months (B) is not the CGT payment clock, and the third-working-day rule (C) is the depositary's remittance deadline for withheld tax, not the seller's 30-day final-payment obligation.",
+   "source_ref": "Section B; Section C Step 8; CGT Act s 26",
+   "tags": [
+    "section 26",
+    "30 days",
+    "payment"
+   ]
+  },
+  {
+   "qid": 2284,
+   "qref": "TT-002284",
+   "id": "cgtpracticalapplications-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The sale of a principal private residence by a person aged 55 or over is exempt under which provision?",
+   "options": {
+    "A": "Section 10(l)",
+    "B": "Section 10(b)",
+    "C": "Section 21"
+   },
+   "correct": "A",
+   "explanation": "Section 10(l) exempts the sale of a principal private residence by a person aged 55 or over. Section 10(b) (option B) exempts the executor's realisation of a deceased-estate asset; section 21 (option C) is the reinvestment rollover, which defers rather than exempts.",
+   "source_ref": "Section B; Section D.3; CGT Act s 10(l)",
+   "tags": [
+    "section 10(l)",
+    "over-55",
+    "PPR exemption"
+   ]
+  },
+  {
+   "qid": 2285,
+   "qref": "TT-002285",
+   "id": "cgtpracticalapplications-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For the 22 February 2019 rate split, which date fixes when an asset was 'acquired' by the seller?",
+   "options": {
+    "A": "The date of registration of transfer to the seller (the Deed of Transfer date)",
+    "B": "The date the seller first signed the original agreement of sale",
+    "C": "The date the seller first occupied or took possession of the property"
+   },
+   "correct": "A",
+   "explanation": "Step 3 and the pitfalls section direct using the date of registration of transfer to the seller — the Deed of Transfer date — not the original agreement date, which can be months earlier and straddle the 22 Feb 2019 line. Possession (option C) is not the test. Misreading this is the single most expensive error because it flips 5%-of-gross against 20%-of-gain.",
+   "source_ref": "Section C Step 3; Section F; CGT 1 guide",
+   "tags": [
+    "acquisition date",
+    "registration",
+    "22 Feb 2019"
+   ]
+  },
+  {
+   "qid": 2286,
+   "qref": "TT-002286",
+   "id": "cgtpracticalapplications-q11",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Mrs. Chimuka bought a rental house in March 2010 for USD 80,000 and sells it in January 2026 for USD 240,000 (not her PPR; she is 52). What is the final CGT?",
+   "options": {
+    "A": "USD 12,000",
+    "B": "USD 48,000",
+    "C": "USD 32,000"
+   },
+   "correct": "A",
+   "explanation": "The asset was acquired before 22 February 2019, so section 38(a) applies: 5% of the gross capital amount = 5% x USD 240,000 = USD 12,000, with no deductions. Option B (USD 48,000) wrongly applies 20%; option C wrongly nets the USD 80,000 cost (240,000-80,000=160,000 x 20% = 32,000) even though pre-2019 assets allow no deductions.",
+   "source_ref": "Section D.1; Finance Act s 38(a)",
+   "tags": [
+    "pre-2019",
+    "5% of gross",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 2287,
+   "qref": "TT-002287",
+   "id": "cgtpracticalapplications-q12",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "On Mrs. Chimuka's USD 240,000 sale, the conveyancer withholds the standard 15% provisional capital gains withholding tax. Given a final CGT of USD 12,000, what is the cash outcome?",
+   "options": {
+    "A": "Refund due to the seller of USD 24,000",
+    "B": "Top-up payable by the seller of USD 24,000",
+    "C": "No further action — the 15% withheld is the final tax"
+   },
+   "correct": "A",
+   "explanation": "The conveyancer withholds 15% x USD 240,000 = USD 36,000 provisionally. Final tax is only USD 12,000, so the seller is over-withheld by USD 36,000 - 12,000 = USD 24,000 and is owed a refund. Option B reverses the direction; option C wrongly treats the 15% as final — only the 1% on listed securities is final.",
+   "source_ref": "Section D.1; Section F; Finance Act s 39(b)",
+   "tags": [
+    "15% provisional",
+    "refund",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 2288,
+   "qref": "TT-002288",
+   "id": "cgtpracticalapplications-q13",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Mr. Sibanda sells 50,000 ZSE-listed shares through his broker for USD 25,000. What tax is collected and what must he file?",
+   "options": {
+    "A": "USD 250 withheld as the final tax; no CGT 1 is filed",
+    "B": "USD 1,250 provisional, reconciled to 20% of the gain on a CGT 1",
+    "C": "USD 3,750 provisional (15%), refundable on a CGT 1"
+   },
+   "correct": "A",
+   "explanation": "Under section 39(a) the broker withholds 1% x USD 25,000 = USD 250 and that 1% is the final tax — no section 38 computation and no CGT 1. Option B applies the 5% unlisted rate and a non-existent reconciliation; option C applies the 15% immovable-property rate. Listed shares are a flat 1% turnover tax collected at source.",
+   "source_ref": "Section D.8; Finance Act s 39(a)",
+   "tags": [
+    "listed shares",
+    "1% final",
+    "no CGT 1"
+   ]
+  },
+  {
+   "qid": 2289,
+   "qref": "TT-002289",
+   "id": "cgtpracticalapplications-q14",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Ms. Ndlovu sells unlisted shares in a private Zimbabwean company for USD 350,000. How much does the depositary withhold provisionally, and under which provision?",
+   "options": {
+    "A": "USD 17,500 (5% of the price) under section 39(d), provisional",
+    "B": "USD 3,500 (1% of the price) under section 39(a), final",
+    "C": "USD 52,500 (15% of the price) under section 39(b), provisional"
+   },
+   "correct": "A",
+   "explanation": "Unlisted marketable securities attract 5% provisional withholding under section 39(d): 5% x USD 350,000 = USD 17,500, credited later against the 20% final tax on the gain. The 1% (option B) is for listed securities and is final; the 15% (option C) is for immovable property.",
+   "source_ref": "Section D.9; Finance Act s 39(d)",
+   "tags": [
+    "unlisted shares",
+    "5% provisional",
+    "section 39(d)"
+   ]
+  },
+  {
+   "qid": 2290,
+   "qref": "TT-002290",
+   "id": "cgtpracticalapplications-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A seller realises a gain on a USD (foreign-currency) disposal of a post-2019 asset. Which inflation allowance applies?",
+   "options": {
+    "A": "A flat 2.5% per year (or part-year) of the purchase price and of improvement cost — the CPI formula is switched off",
+    "B": "The CPI inflation allowance computed as A/B x C under section 11(2)(c)",
+    "C": "No inflation allowance of any kind is available on a foreign-currency gain"
+   },
+   "correct": "A",
+   "explanation": "For a foreign-currency (USD) gain, section 39A(9a) displaces the section 11(2)(c) CPI allowance and substitutes a flat 2.5% per year (or part-year) of the purchase price plus 2.5% per year of improvement cost. The CPI A/B x C formula (option B) survives only for ZiG gains. Option C is wrong — an allowance is available, just the flat 2.5% version.",
+   "source_ref": "Section B; Section C Step 4; Table 2; Finance Act s 39A(9a)",
+   "tags": [
+    "section 39A(9a)",
+    "2.5% allowance",
+    "USD",
+    "currency"
+   ]
+  },
+  {
+   "qid": 2291,
+   "qref": "TT-002291",
+   "id": "cgtpracticalapplications-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a ZiG-currency gain, the CPI inflation allowance is computed as A/B x C. What do A, B and C represent?",
+   "options": {
+    "A": "A = CPI at disposal; B = CPI in the month of purchase/improvement; C = the purchase price or revalued cost including improvements",
+    "B": "A = selling price; B = purchase price; C = number of years held",
+    "C": "A = the capital gain; B = total consideration; C = the amount reinvested"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(c) computes the CPI allowance as A/B x C where A is the CPI at disposal, B is the CPI in the month of purchase or improvement, and C is the purchase price/revalued cost including improvements. Option C describes the section 21 reinvestment-rollover formula, not the CPI allowance; option B invents variables.",
+   "source_ref": "Section B; Section H Answer 3; CGT Act s 11(2)(c)",
+   "tags": [
+    "CPI",
+    "A/B x C",
+    "ZiG",
+    "inflation allowance"
+   ]
+  },
+  {
+   "qid": 2292,
+   "qref": "TT-002292",
+   "id": "cgtpracticalapplications-q17",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mr. Gumbo donates a residential stand (not his PPR) to his nephew; he received no money. Is there a CGT charge, and on what amount?",
+   "options": {
+    "A": "Yes — it is a deemed sale at fair market value under section 8(2)(b), taxing Mr. Gumbo as if he had sold at the FMV",
+    "B": "No — because no consideration was received there is no disposal and no CGT",
+    "C": "Yes — but the nephew (donee) is the taxpayer because he received the asset"
+   },
+   "correct": "A",
+   "explanation": "A disposal otherwise than by sale is a deemed sale at fair market price under section 8(2)(b), so the donation triggers CGT in the donor Mr. Gumbo's hands as though he sold at FMV — a 'dry charge' (tax with no cash). Option B forgets the deeming rule; option C mistakes the donee for the taxpayer, but it is the donor who is taxed on the disposal.",
+   "source_ref": "Section D.11; Section F; CGT Act s 8(2)(b)",
+   "tags": [
+    "donation",
+    "deemed sale",
+    "section 8(2)(b)",
+    "fair market value"
+   ]
+  },
+  {
+   "qid": 2293,
+   "qref": "TT-002293",
+   "id": "cgtpracticalapplications-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "After a donation of property taxed under section 8(2)(b), what base cost does the donee take for a future disposal?",
+   "options": {
+    "A": "The fair market value brought into the donor's gross capital amount on the donation",
+    "B": "The donor's original historic acquisition cost",
+    "C": "Nil, because the donee paid nothing for the asset"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(a)(ii)B gives the donee a base cost equal to the value brought into the donor's gross capital amount — the fair market value on which the donor was taxed. Option B (the donor's historic cost) would double-tax the gain; option C (nil) ignores the deeming that the donee acquires at FMV.",
+   "source_ref": "Section D.11; CGT Act s 11(2)(a)(ii)B",
+   "tags": [
+    "donation",
+    "base cost",
+    "donee",
+    "fair market value"
+   ]
+  },
+  {
+   "qid": 2294,
+   "qref": "TT-002294",
+   "id": "cgtpracticalapplications-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An executor sells a deceased estate's house (estate-inventory value USD 150,000) to a third party for USD 160,000 to pay creditors. What is the CGT treatment?",
+   "options": {
+    "A": "Exempt under section 10(b) in the estate's hands; the heir inherits the asset at the deceased-estate valuation of USD 150,000",
+    "B": "Taxed at 20% on the USD 10,000 difference between sale price and estate value",
+    "C": "A deemed sale at fair market value triggering CGT in the deceased's hands"
+   },
+   "correct": "A",
+   "explanation": "Section 10(b) exempts the executor's realisation/distribution of a deceased-estate asset, so the sale is not a CGT event in the estate's hands; under section 11(2)(a)(i) the heir inherits at the deceased-estate valuation (USD 150,000) as the new base cost. Option B invents a gain; option C wrongly treats death as a deemed disposal — it is not in Zimbabwe.",
+   "source_ref": "Section D.6; CGT Act s 10(b), s 11(2)(a)(i)",
+   "tags": [
+    "deceased estate",
+    "section 10(b)",
+    "executor",
+    "base cost"
+   ]
+  },
+  {
+   "qid": 2295,
+   "qref": "TT-002295",
+   "id": "cgtpracticalapplications-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An SME sells commercial premises on which it earlier claimed USD 40,000 of income-tax capital allowances. How is that USD 40,000 treated on disposal?",
+   "options": {
+    "A": "Recouped into the income-tax computation and EXCLUDED from the CGT base (and disclosed on the CGT 1)",
+    "B": "Added to the CGT capital gain and taxed at 20%",
+    "C": "Ignored entirely because capital allowances have no effect on disposal"
+   },
+   "correct": "A",
+   "explanation": "Where capital allowances were claimed, disposal triggers a recoupment taxed under the Income Tax Act (gross income paragraph (j)), so the recouped amount is excluded from the CGT base — and disclosed on the CGT 1 — to avoid double taxation. Option B double-taxes the same value under CGT; option C forgets recoupment altogether. A CGT loss does not shelter the recoupment.",
+   "source_ref": "Section D.4; Section F; Income Tax Act recoupment paragraph",
+   "tags": [
+    "recoupment",
+    "capital allowances",
+    "income tax",
+    "double tax"
+   ]
+  },
+  {
+   "qid": 2296,
+   "qref": "TT-002296",
+   "id": "cgtpracticalapplications-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the section 21 principal-private-residence reinvestment rollover, what part of the gain is taxed when only part of the proceeds is reinvested?",
+   "options": {
+    "A": "Only the unreinvested proportion, taxed via the formula (A/B) x C",
+    "B": "The whole gain, because the rollover is forfeited unless 100% is reinvested",
+    "C": "None of the gain, because any reinvestment fully exempts the gain"
+   },
+   "correct": "A",
+   "explanation": "Section 21 taxes only the unreinvested proportion using A/B x C (A = consideration not reinvested; B = total consideration; C = the capital gain); the reinvested portion is rolled over and reduces the new asset's base cost under section 21(3). Option B wrongly treats partial reinvestment as forfeiture; option C wrongly treats any reinvestment as a full exemption.",
+   "source_ref": "Section B; Section D.2; CGT Act s 21",
+   "tags": [
+    "section 21",
+    "rollover",
+    "A/B x C",
+    "partial reinvestment"
+   ]
+  },
+  {
+   "qid": 2297,
+   "qref": "TT-002297",
+   "id": "cgtpracticalapplications-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A non-resident individual sells immovable property situated in Mutare (acquired in 2017) for USD 100,000. Is the gain within the Zimbabwean CGT charge, and at what rate?",
+   "options": {
+    "A": "Yes — CGT is source-based, so the Zimbabwean situs brings it fully within the charge; 5% of the gross = USD 5,000 (pre-2019 asset)",
+    "B": "No — a non-resident seller is outside the Zimbabwean CGT net",
+    "C": "Yes — but at 20% of the gain because all immovable-property sales use the 20% rate"
+   },
+   "correct": "A",
+   "explanation": "CGT is a source-based tax (section 8(1)(a): 'from a source within Zimbabwe'); the seller's location is irrelevant where the asset is situated in Zimbabwe. The 2017 acquisition is pre-22 Feb 2019, so section 38(a) gives 5% x USD 100,000 = USD 5,000. Option B forgets source-based taxation; option C ignores the pre-2019 5% regime.",
+   "source_ref": "Section D.10; CGT Act s 8(1)(a); Finance Act s 38(a)",
+   "tags": [
+    "non-resident",
+    "source",
+    "situs",
+    "5% pre-2019"
+   ]
+  },
+  {
+   "qid": 2298,
+   "qref": "TT-002298",
+   "id": "cgtpracticalapplications-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which expenditure may be added to the cost base of a specified asset under section 11(2)(b)?",
+   "options": {
+    "A": "Capital improvements, additions and alterations — but not repairs or maintenance",
+    "B": "All repairs, maintenance and improvements equally",
+    "C": "Only routine repainting and roof patching"
+   },
+   "correct": "A",
+   "explanation": "Section 11(2)(b) allows expenditure on additions, alterations or improvements but not repairs; repairs and maintenance are an income-tax matter, not a CGT cost-base item. Adding a repainting or roof patch (option C) to the CGT cost base is a documentation failure ZIMRA flags on audit. Option B wrongly equates repairs with improvements.",
+   "source_ref": "Section B; Section F; CGT Act s 11(2)(b)",
+   "tags": [
+    "improvements",
+    "repairs",
+    "section 11(2)(b)",
+    "cost base"
+   ]
+  },
+  {
+   "qid": 2299,
+   "qref": "TT-002299",
+   "id": "cgtpracticalapplications-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following statements about capital gains withholding tax is correct?",
+   "options": {
+    "A": "The 15% on immovable property and 5% on unlisted shares are provisional and reconciled on a CGT 1; only the 1% on listed shares is final",
+    "B": "All capital gains withholding is final once the depositary has remitted it",
+    "C": "The 15% on immovable property is final, while the 1% on listed shares is provisional"
+   },
+   "correct": "A",
+   "explanation": "Only the 1% withheld on listed marketable securities is the final tax; the 15% (immovable property) and 5% (unlisted shares) are provisional, credited against the section 38 final tax and routinely refunded where they over-collect. Option B over-generalises finality; option C reverses which rate is final.",
+   "source_ref": "Section B; Section C Step 8; Section F; Finance Act s 39",
+   "tags": [
+    "withholding",
+    "provisional",
+    "final",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 2300,
+   "qref": "TT-002300",
+   "id": "cgtpracticalapplications-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "By when must the section 21 reinvestment-rollover election be made?",
+   "options": {
+    "A": "No later than the date the CGT 1 is submitted (section 21(2a))",
+    "B": "Within six years after the replacement property is bought",
+    "C": "At any time before ZIMRA audits the transaction"
+   },
+   "correct": "A",
+   "explanation": "Section 21(2a) requires the rollover election to be made no later than the date the CGT 1 is submitted; missing the election forfeits the relief. Six years (option B) is the refund-claim window, not the election deadline; option C invents an open-ended deadline.",
+   "source_ref": "Section D.2; Section F; CGT Act s 21(2a)",
+   "tags": [
+    "section 21(2a)",
+    "election",
+    "rollover deadline"
+   ]
+  },
+  {
+   "qid": 2301,
+   "qref": "TT-002301",
+   "id": "cgtpracticalapplications-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a foreign-currency (USD) gain restricted by section 39A(9a), which section 11 item is NOT available?",
+   "options": {
+    "A": "The section 11(2)(h) US$50 de-minimis and the section 11(2)(c) CPI allowance",
+    "B": "The section 11(2)(a) acquisition cost",
+    "C": "The section 11(2)(d) selling costs"
+   },
+   "correct": "A",
+   "explanation": "Section 39A(9a) limits a USD gain to the deductions in section 11(2)(a), (b), (d), (e), (f) and (g) plus the flat 2.5%/year allowance — it does NOT list (c) (CPI) or (h) (the US$50 de-minimis), so both are unavailable. Acquisition cost (B) and selling costs (D) remain available because (a) and (d) are on the list.",
+   "source_ref": "Section B; Table 2; Finance Act s 39A(9a)",
+   "tags": [
+    "section 39A(9a)",
+    "US$50 de-minimis",
+    "CPI",
+    "restricted deductions"
+   ]
+  },
+  {
+   "qid": 2302,
+   "qref": "TT-002302",
+   "id": "cgtpracticalapplications-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mr. and Mrs. Banda's home gives a capital gain (before rollover) of USD 123,250 on a total selling price of USD 260,000; they reinvest USD 200,000 in a replacement PPR and elect the section 21 rollover. What is the CGT at 20% on the taxable proportion?",
+   "options": {
+    "A": "About USD 5,688",
+    "B": "About USD 24,650",
+    "C": "About USD 18,962"
+   },
+   "correct": "A",
+   "explanation": "Section 21 taxes only the unreinvested proportion via (A/B) x C: A = 260,000 - 200,000 = 60,000; B = 260,000; C = 123,250. Taxable gain = (60,000/260,000) x 123,250 = USD 28,442; CGT at 20% = USD 5,688. Option B applies 20% to the whole gain (123,250 x 20% = 24,650), ignoring the rollover; option C taxes the full 123,250 at the reinvested-fraction proportion in error.",
+   "source_ref": "Section D.2; CGT Act s 21; Finance Act s 38(b)",
+   "tags": [
+    "section 21",
+    "A/B x C",
+    "calculation",
+    "20%"
+   ]
+  },
+  {
+   "qid": 2303,
+   "qref": "TT-002303",
+   "id": "cgtpracticalapplications-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tatenda's post-2019 USD flat sells for USD 180,000 and his capital gain is correctly computed at USD 87,500. The conveyancer withheld the standard 15% provisional tax. What is the final cash outcome?",
+   "options": {
+    "A": "Refund due of USD 9,500 (final tax USD 17,500 vs withholding USD 27,000)",
+    "B": "Top-up payable of USD 9,500",
+    "C": "No refund or top-up — USD 27,000 is the final tax"
+   },
+   "correct": "A",
+   "explanation": "Final tax = 20% x USD 87,500 = USD 17,500. Provisional withholding = 15% x USD 180,000 = USD 27,000. The withholding exceeds the final tax by USD 27,000 - 17,500 = USD 9,500, so a refund of USD 9,500 is due. Option B reverses the direction; option C wrongly treats the 15% provisional withholding as final.",
+   "source_ref": "Section H Answer 1; Finance Act s 38(b), s 39(b)",
+   "tags": [
+    "reconciliation",
+    "refund",
+    "15% provisional",
+    "20%"
+   ]
+  },
+  {
+   "qid": 2304,
+   "qref": "TT-002304",
+   "id": "cgtpracticalapplications-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A conveyancer withholds USD 30,000 on a post-2019 commercial building sold for USD 200,000; the correctly computed final CGT is USD 11,000. What does the seller do?",
+   "options": {
+    "A": "Files the CGT 1, credits the USD 30,000, and claims a refund of USD 19,000",
+    "B": "Pays a further USD 11,000 because the withholding and the final tax are separate liabilities",
+    "C": "Does nothing — the USD 30,000 withholding is the final tax"
+   },
+   "correct": "A",
+   "explanation": "The 15% withholding (USD 30,000) is provisional, not final. Against a final CGT of USD 11,000 the seller is over-withheld by USD 19,000, so on the CGT 1 (section 26) the provisional tax is credited against the section 38 final tax and a refund of USD 19,000 is claimed (within six years; ZIMRA pays interest if it delays a properly due refund beyond 60 days through its own fault). Option B double-counts; option C wrongly treats provisional withholding as final.",
+   "source_ref": "Section H Answer 5; CGT Act s 26; Finance Act s 39(b)",
+   "tags": [
+    "reconciliation",
+    "refund",
+    "provisional",
+    "section 26"
+   ]
+  },
+  {
+   "qid": 2305,
+   "qref": "TT-002305",
+   "id": "cgtpracticalapplications-q30",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "On the SME commercial-premises disposal, the CGT deductions and inflation allowance exceed the net selling price, producing an assessed capital loss, while the disposal also triggers an income-tax recoupment. Which statement is correct?",
+   "options": {
+    "A": "CGT payable is nil and the loss carries forward under section 11(3); the recoupment is still taxed under income tax — a CGT loss does not shelter it",
+    "B": "The CGT capital loss is set off against the income-tax recoupment, reducing the income-tax bill",
+    "C": "Because there is a CGT loss, the recoupment is also cancelled and no tax arises"
+   },
+   "correct": "A",
+   "explanation": "CGT and income tax are separate heads. The assessed capital loss carries forward under section 11(3) to offset future capital gains, so CGT is nil — but the recoupment is taxed in the income-tax computation regardless, and a CGT loss does not shelter it. Options B and C wrongly conflate the two taxes, a frequent SME error.",
+   "source_ref": "Section D.4; CGT Act s 11(3); Section F",
+   "tags": [
+    "capital loss",
+    "recoupment",
+    "separate heads",
+    "section 11(3)"
+   ]
+  },
+  {
+   "qid": 2306,
+   "qref": "TT-002306",
+   "id": "cgtpracticalapplications-q31",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Holdco transfers a factory (market value USD 1,200,000; cost USD 700,000) to its wholly-owned subsidiary and elects the section 15 rollover. What is the effect?",
+   "options": {
+    "A": "The selling price is deemed equal to Holdco's deductions, producing a nil gain — a deferral, not an exemption — with Holdco's cost and acquisition date carried forward to Subco",
+    "B": "The latent USD 500,000 gain is permanently exempt and never taxed",
+    "C": "CGT of 20% x USD 500,000 is payable now because intra-group transfers are taxed at market value"
+   },
+   "correct": "A",
+   "explanation": "Where companies are under the same control, the section 15 election deems the selling price equal to the transferor's section 11(2)(a)-(d) deductions, producing a nil gain — a deferral. Holdco's cost base and original acquisition date carry forward to Subco, so the deferred gain (and the 5%/20% acquisition-date test) is recaptured on a later non-qualifying sale. Option B wrongly calls it an exemption; option C ignores the election.",
+   "source_ref": "Section D.7; CGT Act s 15",
+   "tags": [
+    "section 15",
+    "group rollover",
+    "deferral",
+    "same control"
+   ]
+  },
+  {
+   "qid": 2307,
+   "qref": "TT-002307",
+   "id": "cgtpracticalapplications-q32",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What principle does Commissioner-General v Sabeta (HH 79-2012) establish at the section 30A chokepoint?",
+   "options": {
+    "A": "ZIMRA must assess and issue the CGT clearance certificate once the tax has been paid — it is not a discretion to withhold for more",
+    "B": "ZIMRA may refuse a clearance certificate indefinitely to negotiate a higher assessment",
+    "C": "A clearance certificate is unnecessary once any withholding tax has been remitted"
+   },
+   "correct": "A",
+   "explanation": "Sabeta holds that ZIMRA may not refuse to assess and issue a CGT clearance certificate once the tax has been paid — the certificate is a ministerial act that follows payment, the taxpayer's protection at the section 30A chokepoint. (Sibanda v Masanga complements it: the certificate may be refused only where the selling price/tax is genuinely in doubt.) Option B contradicts the holding; option C ignores that section 30A still requires the certificate.",
+   "source_ref": "Section E; CGT Act s 30A; Sabeta (HH 79-2012)",
+   "tags": [
+    "case law",
+    "Sabeta",
+    "section 30A",
+    "clearance certificate"
+   ]
+  },
+  {
+   "qid": 2308,
+   "qref": "TT-002308",
+   "id": "cgtpracticalapplications-q33",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "In Old Mutual Zimbabwe Ltd v Commissioner-General of ZIMRA (HH 143-2016), employees' shares were sold through a trust to meet PAYE obligations. What did the court hold?",
+   "options": {
+    "A": "The proceeds were liable to CGT — the purpose for which a marketable security is sold does not remove the disposal from the charge",
+    "B": "The sale was exempt because it was forced by a tax obligation, not a voluntary investment decision",
+    "C": "The proceeds were taxed as employment income only, with no CGT arising"
+   },
+   "correct": "A",
+   "explanation": "Old Mutual establishes that a disposal of a marketable security is a disposal whatever the proceeds are used for; selling shares to fund a PAYE bill does not take the gain out of the CGT net. Option B is the very argument the case rejected; option C wrongly excludes CGT on a share disposal.",
+   "source_ref": "Section E; Old Mutual (HH 143-2016)",
+   "tags": [
+    "case law",
+    "Old Mutual",
+    "marketable security",
+    "purpose irrelevant"
+   ]
+  },
+  {
+   "qid": 2309,
+   "qref": "TT-002309",
+   "id": "cgtpracticalapplications-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under a section 18 suspensive sale of immovable property, how is the gain treated when part of the price is not yet receivable at year-end?",
+   "options": {
+    "A": "The whole price is deemed to accrue on the agreement date, but a spreading allowance defers the gain on the portion not yet receivable to a later year",
+    "B": "Only the cash actually received is ever taxed, and the balance escapes CGT entirely",
+    "C": "The whole gain is taxed immediately in the year of the agreement with no deferral"
+   },
+   "correct": "A",
+   "explanation": "Section 18(1) deems the whole amount to accrue on the date of the agreement, but the Commissioner deducts a spreading allowance so the seller is not taxed on the portion of the price not yet receivable at year-end; that deferred amount is added back to the capital amount in the following year as instalments fall due. Option B wrongly lets the balance escape; option C ignores the spreading allowance.",
+   "source_ref": "Section B; Section D.5; CGT Act s 18(1)",
+   "tags": [
+    "section 18",
+    "suspensive sale",
+    "spreading allowance",
+    "deferral"
+   ]
+  }
+ ]
+}

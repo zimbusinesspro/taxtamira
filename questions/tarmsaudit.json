@@ -1,0 +1,691 @@
+{
+ "lesson_slug": "tarmsaudit",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Audits via TaRMS - The Full Audit Life Cycle on the Self-Service Portal",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3545,
+   "qref": "TT-003545",
+   "id": "tarmsaudit-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Conceptually, why does a self-assessment system like TaRMS require audits?",
+   "options": {
+    "A": "because ZIMRA must approve every return before it is filed",
+    "B": "the audit is the structural counterweight that makes self-assessment honest - ZIMRA's right to come back and test whether the filing told the truth",
+    "C": "because audits replace the need for taxpayers to keep records"
+   },
+   "correct": "B",
+   "explanation": "Self-assessment trusts the taxpayer to compute, file and pay without ZIMRA first checking; the price of that trust is the audit, the structural counterweight that keeps the system honest. ZIMRA does not pre-approve returns (A), and audits test - rather than replace - the taxpayer's records (C).",
+   "source_ref": "Section A (what an audit is and why)",
+   "tags": [
+    "audit",
+    "self-assessment",
+    "counterweight"
+   ]
+  },
+  {
+   "qid": 3546,
+   "qref": "TT-003546",
+   "id": "tarmsaudit-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Income Tax Act section is the master audit-power provision ('Production of documents and evidence on oath')?",
+   "options": {
+    "A": "section 44",
+    "B": "section 66",
+    "C": "section 37A"
+   },
+   "correct": "A",
+   "explanation": "Section 44 of the Income Tax Act is the master audit-power section: production (s 44(1)), retention, oath examination, warrant, warrantless inspection and the offences. Section 66 (B) is the VAT evasion-penalty provision; s 37A (C) is the self-assessment/deemed-assessment provision.",
+   "source_ref": "Section B1 (s 44)",
+   "tags": [
+    "s44",
+    "audit-power"
+   ]
+  },
+  {
+   "qid": 3547,
+   "qref": "TT-003547",
+   "id": "tarmsaudit-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Counter-intuitively, where in TaRMS does a ZIMRA-INITIATED audit (notice, information requests, correspondence) appear?",
+   "options": {
+    "A": "the Audit Management module",
+    "B": "the Case Management module",
+    "C": "the Payments module"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA-initiated audits - their notices, information requests, correspondence and the objections - appear in Case Management. The Audit Management module (A), despite its name, is the entry point for TAXPAYER-initiated documents (above all the VDA01). Payments (C) is unrelated.",
+   "source_ref": "Executive Summary; Section C (TaRMS module map)",
+   "tags": [
+    "Case-Management",
+    "module-map"
+   ]
+  },
+  {
+   "qid": 3548,
+   "qref": "TT-003548",
+   "id": "tarmsaudit-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The Audit Management module in TaRMS is actually the entry point for:",
+   "options": {
+    "A": "ZIMRA's audit of the taxpayer",
+    "B": "taxpayer-initiated audit documents - above all the VDA01 Voluntary Disclosure Application",
+    "C": "the post-audit assessment notice"
+   },
+   "correct": "B",
+   "explanation": "Despite its name, Audit Management is for taxpayer-initiated submissions - chiefly the VDA01 Voluntary Disclosure Application. ZIMRA's audit of the taxpayer lives in Case Management (A); the post-audit assessment lands under Taxpayer Accounting -> Audit Assessment Notices (C).",
+   "source_ref": "Executive Summary; Section C (module map); Section H Answer 1",
+   "tags": [
+    "Audit-Management",
+    "VDA01",
+    "module-map"
+   ]
+  },
+  {
+   "qid": 3549,
+   "qref": "TT-003549",
+   "id": "tarmsaudit-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On a warrantless business-premises inspection under s 44(8), an officer may take computer print-outs but:",
+   "options": {
+    "A": "may also seize the laptop/computer itself",
+    "B": "may NOT seize the computer or laptop itself (PIL; Hilmax)",
+    "C": "may seize the computer only with the taxpayer's verbal consent"
+   },
+   "correct": "B",
+   "explanation": "Section 44(8) allows entry to business premises and taking print-outs of computer-stored data, but the officer may not seize the computer/laptop itself - PIL (Pvt) Ltd 17-HH-213 (no seizure of computers/information-retrieval systems) and Hilmax 22-HH-832 ('but not the laptop itself'). The law does not allow seizure even with verbal consent (C).",
+   "source_ref": "Section B1 (s 44(8)); PIL 17-HH-213; Hilmax 22-HH-832",
+   "tags": [
+    "s44(8)",
+    "PIL",
+    "Hilmax",
+    "computer-seizure"
+   ]
+  },
+  {
+   "qid": 3550,
+   "qref": "TT-003550",
+   "id": "tarmsaudit-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 44(6), a person attending an examination on oath is entitled to:",
+   "options": {
+    "A": "be accompanied by a legal practitioner, accountant or other adviser, and to a copy of any statement made",
+    "B": "refuse to answer any question at all",
+    "C": "have the examination conducted only at a magistrate's court"
+   },
+   "correct": "A",
+   "explanation": "Section 44(6) gives the absolute right to be accompanied by a legal practitioner, accountant or other adviser and to a copy of any signed statement (with the statement read, corrected and signed under s 44(5)). It is not a blanket right to refuse all questions (B), and the examination is not confined to a magistrate's court (C).",
+   "source_ref": "Section B1 (s 44(5)-(6)); Section C (rights checklist)",
+   "tags": [
+    "s44(6)",
+    "oath",
+    "adviser-right"
+   ]
+  },
+  {
+   "qid": 3551,
+   "qref": "TT-003551",
+   "id": "tarmsaudit-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under VAT s 60, a premises audit must be conducted:",
+   "options": {
+    "A": "at any hour, including in a private dwelling, without notice",
+    "B": "with reasonable prior notice, during normal business hours, with no entry to a dwelling without consent, and the officer producing the authorisation document on demand",
+    "C": "only after a criminal conviction"
+   },
+   "correct": "B",
+   "explanation": "Section 60 requires reasonable prior notice (s 60), normal business hours (s 60(2)), no entry to a dwelling-house without the occupant's consent (s 60(3)), and production of the authorisation document on demand (s 60(4)). It is therefore not an any-hour/no-notice/dwelling power (A), and needs no prior conviction (C).",
+   "source_ref": "Section B2 (s 60); Section C (rights checklist)",
+   "tags": [
+    "VAT",
+    "s60",
+    "premises-audit"
+   ]
+  },
+  {
+   "qid": 3552,
+   "qref": "TT-003552",
+   "id": "tarmsaudit-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which TaRMS module ANNOUNCES the existence of an audit and its findings?",
+   "options": {
+    "A": "Notifications",
+    "B": "Tax Return Management",
+    "C": "Assignee Management"
+   },
+   "correct": "A",
+   "explanation": "Notifications is where the audit's existence and its findings are announced (configure email forwarding so the opening notice is not missed). Tax Return Management (B) is for returns; Assignee Management (C) is for agent grants.",
+   "source_ref": "Executive Summary; Section C (module map)",
+   "tags": [
+    "Notifications",
+    "findings",
+    "module-map"
+   ]
+  },
+  {
+   "qid": 3553,
+   "qref": "TT-003553",
+   "id": "tarmsaudit-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For deliberately suppressed sales, VAT s 66 additional tax is intent-based and can reach:",
+   "options": {
+    "A": "up to twice (200%) the tax, separately assessed under s 66(2)",
+    "B": "a flat 10% of turnover",
+    "C": "nothing, because VAT carries no penalty for evasion"
+   },
+   "correct": "A",
+   "explanation": "Section 66 is intent-based and charges additional tax of up to twice (200%) the evaded tax (or excess refund), separately assessed under s 66(2), plus s 39 penalty/interest. It is not a flat 10% turnover charge (B), and evasion is heavily penalised, not free (C).",
+   "source_ref": "Section B3; Section H Answer 5 (s 66)",
+   "tags": [
+    "VAT",
+    "s66",
+    "200%",
+    "evasion"
+   ]
+  },
+  {
+   "qid": 3554,
+   "qref": "TT-003554",
+   "id": "tarmsaudit-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A disclosure is 'voluntary' (VDA01) only if, at lodgement, which conditions ALL hold?",
+   "options": {
+    "A": "ZIMRA has not commenced an audit/enquiry, the taxpayer has not been notified one will, no third party has referred the matter, and the taxpayer is the moving party",
+    "B": "the taxpayer has already received an audit notice but responds quickly",
+    "C": "the tax involved is below a small de minimis amount"
+   },
+   "correct": "A",
+   "explanation": "All four conditions must hold: no audit/investigation/enquiry commenced; no notification that one will commence; no third-party referral acted upon; and the taxpayer is the moving party (own initiative). Receiving an audit notice (B) defeats voluntariness; there is no de minimis test (C).",
+   "source_ref": "Section B4 (VDA01 four conditions)",
+   "tags": [
+    "VDA01",
+    "voluntary",
+    "conditions"
+   ]
+  },
+  {
+   "qid": 3555,
+   "qref": "TT-003555",
+   "id": "tarmsaudit-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where a VDA01 succeeds, the relief is:",
+   "options": {
+    "A": "the principal tax is waived but the penalty stands",
+    "B": "the principal tax remains payable, but the penalty is waived in whole or large part and prosecution risk is extinguished or substantially reduced",
+    "C": "both principal and penalty are cancelled entirely"
+   },
+   "correct": "B",
+   "explanation": "A successful voluntary disclosure leaves the principal tax payable but waives the penalty in whole or large part and extinguishes/substantially reduces prosecution risk - the carrot offered in exchange for the audit stick. The principal is never waived (so A and C are wrong).",
+   "source_ref": "Section B4; Section I (VDA01 off-ramp)",
+   "tags": [
+    "VDA01",
+    "relief",
+    "penalty-waiver"
+   ]
+  },
+  {
+   "qid": 3556,
+   "qref": "TT-003556",
+   "id": "tarmsaudit-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "At which stage of the audit life cycle does the VDA01 'door' close for the matters concerned?",
+   "options": {
+    "A": "at Stage 1 (internal risk selection), before any contact",
+    "B": "at Stage 2 (Notification) - the moment the audit notice issues, the VDA01 door shuts for those matters",
+    "C": "only at Stage 6 (Resolution), after the assessment is paid"
+   },
+   "correct": "B",
+   "explanation": "A VDA01 stays voluntary through Stage 1 (selection is internal), but the moment the Stage 2 audit notice issues, the door slams shut for the noticed matters - the notice defeats the 'not notified' condition. It is not still open after the assessment (C).",
+   "source_ref": "Section C (Stages 1-2); Section B4",
+   "tags": [
+    "VDA01",
+    "notification",
+    "off-ramp",
+    "timing"
+   ]
+  },
+  {
+   "qid": 3557,
+   "qref": "TT-003557",
+   "id": "tarmsaudit-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Modern audit selection is increasingly data-driven. Which is a genuine selection engine named in the lesson?",
+   "options": {
+    "A": "FDMS mismatch - where the VAT 7 output tax is lower than the FDMS total of invoices issued, or input tax exceeds the invoices FDMS holds",
+    "B": "the alphabetical order of the taxpayer's name",
+    "C": "the number of times the taxpayer logs into the SSP"
+   },
+   "correct": "A",
+   "explanation": "FDMS mismatch is a core selection engine: every fiscal invoice streams to ZIMRA in real time, so a VAT 7 that under-reports output tax versus FDMS, or over-claims input tax, flags automatically. Cross-head inconsistency and third-party/lifestyle data are the other two. Name order (B) and login frequency (C) are not selection criteria.",
+   "source_ref": "Section A (selection engines); Section D.2 (Acme)",
+   "tags": [
+    "FDMS",
+    "selection",
+    "data-driven"
+   ]
+  },
+  {
+   "qid": 3558,
+   "qref": "TT-003558",
+   "id": "tarmsaudit-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 44(7), entry to premises WITHOUT notice to search, open articles and seize requires:",
+   "options": {
+    "A": "nothing more than the officer's own decision",
+    "B": "a magistrate's warrant, issued on the officer's sworn statement of reasonable grounds to suspect an offence",
+    "C": "the taxpayer's written invitation"
+   },
+   "correct": "B",
+   "explanation": "Section 44(7) requires a magistrate's warrant, granted on the officer's sworn statement of reasonable grounds to suspect an offence, before warrantless-style entry, search, opening of articles and seizure. An officer cannot decide alone (A); no taxpayer invitation is involved (C). The warranted officer must produce the warrant on demand (s 44(9)).",
+   "source_ref": "Section B1 (s 44(7), s 44(9))",
+   "tags": [
+    "s44(7)",
+    "warrant",
+    "search-seizure"
+   ]
+  },
+  {
+   "qid": 3559,
+   "qref": "TT-003559",
+   "id": "tarmsaudit-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Nestle Zimbabwe v ZIMRA 21-SC-148 established that an assessment expressed to be 'subject to an audit' is:",
+   "options": {
+    "A": "valid but provisional",
+    "B": "invalid, because an assessment must be a definite determination of liability, not a provisional placeholder",
+    "C": "valid only for VAT"
+   },
+   "correct": "B",
+   "explanation": "Nestle 21-SC-148 holds an assessment expressed 'subject to an audit' is invalid - an assessment must be a definite determination, not a provisional placeholder. It is a direct check on premature post-audit assessments. The case makes it invalid, not merely provisional (A), and applies to assessments generally (C).",
+   "source_ref": "Section C Stage 5; Section E; Nestle 21-SC-148",
+   "tags": [
+    "Nestle",
+    "validity",
+    "subject-to-audit"
+   ]
+  },
+  {
+   "qid": 3560,
+   "qref": "TT-003560",
+   "id": "tarmsaudit-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "TL v ZIMRA 20-HH-413 is authority for the proposition that an audit assessment with:",
+   "options": {
+    "A": "lumped-up figures and no explanation is 'meaningless'",
+    "B": "a single tax head is always invalid",
+    "C": "any estimate at all cannot be raised"
+   },
+   "correct": "A",
+   "explanation": "TL 20-HH-413 holds lumped-up figures without explanation are 'meaningless' - an audit assessment must show its workings, dovetailing with the mandatory notice-content rules (s 51(3); VAT s 31(5), Contitouch). It does not bar single-head assessments (B) or estimates as such (C).",
+   "source_ref": "Section C Stage 5; Section E; TL 20-HH-413",
+   "tags": [
+    "TL",
+    "lumped-figures",
+    "validity"
+   ]
+  },
+  {
+   "qid": 3561,
+   "qref": "TT-003561",
+   "id": "tarmsaudit-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 58, before inspecting, auditing or examining, an officer must carry and (under s 60(4)) produce on demand:",
+   "options": {
+    "A": "a court conviction",
+    "B": "an authorisation document - a written authorisation from the Commissioner",
+    "C": "a copy of the taxpayer's last VAT 7"
+   },
+   "correct": "B",
+   "explanation": "Section 58 defines the authorisation document as a written authorisation from the Commissioner to an officer to inspect, audit, examine or obtain; s 60(4) requires it be produced on demand. It is not a conviction (A) or the taxpayer's return (C). The income-tax analogue is the warrant produced on demand under s 44(9).",
+   "source_ref": "Section B2 (s 58, s 60(4))",
+   "tags": [
+    "VAT",
+    "s58",
+    "authorisation-document"
+   ]
+  },
+  {
+   "qid": 3562,
+   "qref": "TT-003562",
+   "id": "tarmsaudit-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An audit assessment that re-opens a past income-tax year is raised under which provisions, and within what ordinary window?",
+   "options": {
+    "A": "s 45 (estimated) or s 47 (additional); s 47 ordinarily within 6 years from the end of the year of assessment",
+    "B": "s 62 (objections); within 30 days",
+    "C": "s 48 (reduced assessment); within 60 days"
+   },
+   "correct": "A",
+   "explanation": "An audit produces an estimated assessment (s 45) or an additional assessment (s 47); s 47 allows re-opening within 6 years from the end of the year of assessment, expanding to any time on fraud, misrepresentation or wilful default, and is shielded by the prevailing-practice proviso (XYZ; Astra). Section 62 (B) is the objection route; s 48 (C) is the taxpayer-favourable reduced assessment.",
+   "source_ref": "Section B3; Section C Stage 5 (s 45/s 47)",
+   "tags": [
+    "s47",
+    "additional-assessment",
+    "6-year"
+   ]
+  },
+  {
+   "qid": 3563,
+   "qref": "TT-003563",
+   "id": "tarmsaudit-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When may ZIMRA re-open an income-tax year MORE than 6 years after the end of the year of assessment?",
+   "options": {
+    "A": "never - 6 years is an absolute limit",
+    "B": "at any time, where there has been fraud, misrepresentation or wilful default",
+    "C": "only with the taxpayer's written consent"
+   },
+   "correct": "B",
+   "explanation": "The s 47 window expands to any time where there has been fraud, misrepresentation or wilful default; otherwise the 6-year bar (and the prevailing-practice proviso) applies. It is therefore not absolute (A), and no taxpayer consent is needed to invoke the fraud gate (C).",
+   "source_ref": "Section B3; Executive Summary (6-year expands to any time)",
+   "tags": [
+    "s47",
+    "fraud",
+    "prescription"
+   ]
+  },
+  {
+   "qid": 3564,
+   "qref": "TT-003564",
+   "id": "tarmsaudit-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The audit tests the taxpayer's records. What is the income-tax retention period and the penalty for inadequate records?",
+   "options": {
+    "A": "s 37B - 6-year retention; penalty the greater of a level-7 fine or 10% of taxable income (NYS 19-HH-617)",
+    "B": "s 37B - 2-year retention; no penalty",
+    "C": "s 57 - 10-year retention; flat fine"
+   },
+   "correct": "A",
+   "explanation": "Section 37B requires 6-year retention (in English); inadequate records draw a penalty of the greater of a level-7 fine or 10% of taxable income (NYS 19-HH-617). The VAT analogue is s 57 (6 years, systems documentation). The period is 6 not 2 years and there is a penalty (B); s 57 is VAT and also 6 years (C).",
+   "source_ref": "Section B3; Section F pitfall 7 (s 37B; NYS 19-HH-617)",
+   "tags": [
+    "s37B",
+    "records",
+    "retention",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 3565,
+   "qref": "TT-003565",
+   "id": "tarmsaudit-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 44(3), where a taxpayer produces a document it is NOT statutorily required to keep, the Commissioner:",
+   "options": {
+    "A": "must refuse to look at it",
+    "B": "may allow reasonable expenses of producing or copying it",
+    "C": "must pay double the document's value"
+   },
+   "correct": "B",
+   "explanation": "Section 44(3) allows the Commissioner to allow reasonable expenses of producing or copying a document that is not among the books the taxpayer is statutorily required to keep. He does not refuse it (A) or pay double its value (C).",
+   "source_ref": "Section B1 (s 44(3)); Section C Stage 3",
+   "tags": [
+    "s44(3)",
+    "expenses",
+    "non-statutory-documents"
+   ]
+  },
+  {
+   "qid": 3566,
+   "qref": "TT-003566",
+   "id": "tarmsaudit-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 44(10) (and VAT s 61(2)), in relation to documents retained or seized in an audit, the taxpayer has the right to:",
+   "options": {
+    "A": "destroy the originals once copies are made",
+    "B": "examine and make extracts from the retained/seized documents during office hours",
+    "C": "demand ZIMRA pay rent for holding them"
+   },
+   "correct": "B",
+   "explanation": "Section 44(10) (and VAT s 61(2)) preserves the taxpayer's right to examine and make extracts from retained or seized records during office hours. There is no right to destroy originals (A) or to charge rent (C).",
+   "source_ref": "Section B1 (s 44(10)); Section C (rights checklist)",
+   "tags": [
+    "s44(10)",
+    "right-to-extract",
+    "seized-records"
+   ]
+  },
+  {
+   "qid": 3567,
+   "qref": "TT-003567",
+   "id": "tarmsaudit-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Objections to an audit assessment are lodged where, and within what period?",
+   "options": {
+    "A": "through E-Messaging, within 6 months",
+    "B": "through Case Management, within 30 days of the notice date (s 62 / VAT s 32) - and the pay-now rule still applies",
+    "C": "automatically, with no action by the taxpayer"
+   },
+   "correct": "B",
+   "explanation": "Objections go through Case Management (never E-Messaging), within 30 days from the notice date (ITA s 62; VAT s 32; Trek 17-SC-056 on finality), and the pay-now rule (s 69 / VAT s 36) means objecting does not suspend payment unless suspension is granted. It is neither E-Messaging/6 months (A) nor automatic (C).",
+   "source_ref": "Section C Stage 6; Section F pitfalls 1, 5, 8",
+   "tags": [
+    "objection",
+    "Case-Management",
+    "30-day",
+    "pay-now"
+   ]
+  },
+  {
+   "qid": 3568,
+   "qref": "TT-003568",
+   "id": "tarmsaudit-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 44(11) and s 44(12), the offences attaching to the audit power carry which penalties?",
+   "options": {
+    "A": "a false statement on oath: level 7 or up to 2 years; obstruction/impersonation: level 7 or up to 6 months",
+    "B": "both offences carry only a written warning",
+    "C": "both offences carry mandatory life imprisonment"
+   },
+   "correct": "A",
+   "explanation": "Section 44(11) makes a false statement on oath an offence (fine up to level 7 or imprisonment up to 2 years or both); s 44(12) makes impersonating an officer, obstructing/assaulting an officer, or wilfully failing to comply an offence (level 7 / 6 months / both). They are not mere warnings (B) or life imprisonment (C).",
+   "source_ref": "Section B1 (s 44(11)-(12))",
+   "tags": [
+    "s44(11)",
+    "s44(12)",
+    "offences"
+   ]
+  },
+  {
+   "qid": 3569,
+   "qref": "TT-003569",
+   "id": "tarmsaudit-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer receives a Notification that ZIMRA has opened a VAT audit and wants three months of records, and also wants to disclose an UNRELATED PAYE under-declaration. Where does each item live in TaRMS?",
+   "options": {
+    "A": "Both in Audit Management",
+    "B": "The audit correspondence/information request in Case Management; the unrelated Voluntary Disclosure (VDA01) in Audit Management",
+    "C": "Both in Notifications"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA-initiated audit correspondence and the information request appear in Case Management, while the taxpayer lodges the unrelated VDA01 in Audit Management (Audit Documents/Drafts). The naming trap: 'Audit Management' is for the taxpayer's own submissions; ZIMRA's audit lives in Case Management. They are not both in one module (A or C).",
+   "source_ref": "Section G/H Question and Answer 1; Section C (module map)",
+   "tags": [
+    "module-map",
+    "VDA01",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 3570,
+   "qref": "TT-003570",
+   "id": "tarmsaudit-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "During a field audit, an officer demands to take the company's laptop and to enter the managing director's home office inside his house. What does the law permit and forbid?",
+   "options": {
+    "A": "Both are permitted as ordinary audit acts",
+    "B": "The officer may read/take the data but NOT the laptop itself (PIL; Hilmax); the dwelling cannot be entered without consent (VAT s 60(3)) or, for income tax, a s 44(7) warrant",
+    "C": "Neither the data nor the premises may be examined without a criminal conviction"
+   },
+   "correct": "B",
+   "explanation": "Under s 44(8)/VAT s 61 the officer may take print-outs/data but not the computer/laptop itself (PIL 17-HH-213; Hilmax 22-HH-832). The home office in a dwelling cannot be entered without the occupant's consent (VAT s 60(3)); warrantless income-tax entry is confined to business premises, so a private dwelling needs a s 44(7) magistrate's warrant. So both acts as demanded are not simply permitted (A), and no prior conviction is required to audit at all (C).",
+   "source_ref": "Section G/H Question and Answer 2; Section B (s 44(8), s 60(3), s 44(7))",
+   "tags": [
+    "scenario",
+    "laptop",
+    "dwelling",
+    "powers"
+   ]
+  },
+  {
+   "qid": 3571,
+   "qref": "TT-003571",
+   "id": "tarmsaudit-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company knows it under-declared income for TWO prior years. Six weeks later it receives an audit notice covering ONE of those years. Which year(s) remain VDA01-eligible?",
+   "options": {
+    "A": "both years, because the disclosure relates to old periods",
+    "B": "neither year, because any audit notice ends all VDA eligibility",
+    "C": "only the un-noticed year remains eligible; the noticed year is no longer voluntary (the notice defeats the 'not notified' condition)"
+   },
+   "correct": "C",
+   "explanation": "Before the notice a VDA01 was available for both years. The audit notice defeats limbs 1-2 of the voluntary test for the year it covers, so that year is no longer eligible; the other, un-noticed year remains eligible provided no audit/enquiry or third-party referral touches it. So it is neither both (A) nor neither (B). File the VDA01 the moment an exposure is known.",
+   "source_ref": "Section G/H Question and Answer 3; Section B4",
+   "tags": [
+    "VDA01",
+    "scenario",
+    "eligibility",
+    "audit-notice"
+   ]
+  },
+  {
+   "qid": 3572,
+   "qref": "TT-003572",
+   "id": "tarmsaudit-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An audit assessment reads 'tax due: US$480,000 (subject to completion of the audit)' with no breakdown. What are the defects, and what must the taxpayer still do?",
+   "options": {
+    "A": "It is fully valid and must simply be paid",
+    "B": "Two defects - it is 'subject to' the audit so not a definite determination (invalid: Nestle 21-SC-148), and it is a lumped figure with no breakdown ('meaningless': TL 20-HH-413) - but the taxpayer must STILL object within 30 days via Case Management and raise validity within the objection",
+    "C": "It is invalid, so the taxpayer can safely ignore it"
+   },
+   "correct": "B",
+   "explanation": "Defect one: 'subject to completion of the audit' is not a definite determination, hence invalid (Nestle 21-SC-148). Defect two: a lumped figure with no breakdown is 'meaningless' (TL 20-HH-413) and breaches s 51(3)/VAT s 31(5) (Contitouch). Nonetheless the taxpayer must object within 30 days via Case Management and raise invalidity WITHIN the objection - validity is not self-executing (Linda Shoes/JK Motors; finality Trek 17-SC-056), so neither paying it blindly (A) nor ignoring it (C) is safe.",
+   "source_ref": "Section G/H Question and Answer 4; Section C Stage 5; Section E",
+   "tags": [
+    "validity",
+    "Nestle",
+    "TL",
+    "scenario",
+    "object-in-time"
+   ]
+  },
+  {
+   "qid": 3573,
+   "qref": "TT-003573",
+   "id": "tarmsaudit-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "After a VAT audit ZIMRA finds deliberately suppressed sales. How does the VAT additional-tax ceiling compare with the income-tax position?",
+   "options": {
+    "A": "VAT s 66 is intent-based with a ceiling of up to twice (200%) the tax; income-tax s 46 additional tax is generally the greater of 100% or a level-7 fine (remission under s 46(6))",
+    "B": "VAT carries no penalty; income tax carries 500%",
+    "C": "Both are capped at exactly 50% of the tax"
+   },
+   "correct": "A",
+   "explanation": "Deliberate suppression engages VAT s 66 - intent-based additional tax up to twice (200%) the tax, separately assessed under s 66(2), plus s 39 penalty/interest. The income-tax comparator is s 46 additional tax (greater of 100% or a level-7 fine, remission under s 46(6)), re-opened under s 47, plus s 71 interest. The headline difference: VAT's intent-based ceiling is twice the tax; income tax's is generally 100%. So neither 'VAT no penalty / income 500%' (B) nor a 50% cap (C) is correct.",
+   "source_ref": "Section G/H Question and Answer 5; Section B3",
+   "tags": [
+    "s66",
+    "s46",
+    "additional-tax",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 3574,
+   "qref": "TT-003574",
+   "id": "tarmsaudit-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Farai, a sole-trader importer, declares taxable income of US$9,000 but ZIMRA's third-party data shows US$140,000 of bank deposits and a new vehicle. Unable to explain the inflows in a desk audit, what does he face - and what would have helped him beforehand?",
+   "options": {
+    "A": "no consequences, since bank deposits are not income",
+    "B": "an estimated assessment (s 45) grossing the unexplained deposits, additional tax up to 100% (s 46) and interest (s 71); a VDA01 filed BEFORE the notice would have left the principal but largely removed the penalty",
+    "C": "automatic prosecution with no assessment"
+   },
+   "correct": "B",
+   "explanation": "Unexplained inflows in a lifestyle/desk audit (s 44(1)/(4)) lead to an estimated assessment under s 45 grossing the deposits, additional tax up to 100% under s 46, and interest under s 71. A VDA01 filed before the audit notice would have kept the principal payable but largely waived the penalty and extinguished prosecution risk. Bank inflows are not immune (A), and the process yields an assessment, not bare prosecution (C).",
+   "source_ref": "Section D (Farai scenario)",
+   "tags": [
+    "scenario",
+    "lifestyle-audit",
+    "s45",
+    "VDA01"
+   ]
+  },
+  {
+   "qid": 3575,
+   "qref": "TT-003575",
+   "id": "tarmsaudit-q31",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Acme Cables is selected because its VAT 7 input tax exceeded the FDMS-held invoices by US$180. It turns out the two supplier invoices were non-fiscalised. What is the audit outcome and the lesson's takeaway?",
+   "options": {
+    "A": "the input tax stands because the supplies were genuine",
+    "B": "the US$180 input tax is correctly deniable under s 15(2)(a) (non-fiscalised invoices), so the auditor disallows it with s 39 penalty and interest - a clean prior reconciliation would have avoided the claim and the query",
+    "C": "ZIMRA must refund Acme for the inconvenience"
+   },
+   "correct": "B",
+   "explanation": "Non-fiscalised supplier invoices make the input tax deniable under s 15(2)(a); the auditor disallows the US$180 with s 39 penalty and interest on the shortfall. The lesson's point: a clean FDMS reconciliation before filing would have avoided both the claim and the audit query. The input tax does not stand (A), and there is no refund for inconvenience (C).",
+   "source_ref": "Section D.2 (Acme Cables scenario)",
+   "tags": [
+    "scenario",
+    "FDMS",
+    "input-tax",
+    "s15(2)(a)"
+   ]
+  },
+  {
+   "qid": 3576,
+   "qref": "TT-003576",
+   "id": "tarmsaudit-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Which combination of audit defences best protects a large corporate facing a full-scope field audit and oath examinations of its finance staff?",
+   "options": {
+    "A": "share login credentials with the auditors to speed things up and answer oath questions without an adviser",
+    "B": "disciplined 6-year document retention (s 37B / s 57), contemporaneous transfer-pricing documentation, and adviser-attended oath sessions (s 44(6))",
+    "C": "refuse all information requests and obstruct the officers"
+   },
+   "correct": "B",
+   "explanation": "The lesson's corporate defences are disciplined 6-year retention (s 37B / s 57), contemporaneous transfer-pricing documentation, and adviser-attended oath sessions (the absolute s 44(6) right). Sharing credentials and facing oath alone (A) is self-harm, and obstruction (C) is itself an offence under s 44(12)/VAT s 62.",
+   "source_ref": "Section D (large corporates); Section C (rights checklist); Section F",
+   "tags": [
+    "scenario",
+    "corporate",
+    "defences",
+    "s44(6)"
+   ]
+  }
+ ]
+}

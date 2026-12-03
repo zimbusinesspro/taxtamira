@@ -1,0 +1,647 @@
+{
+ "lesson_slug": "itccalculation",
+ "module": "Income Tax",
+ "lesson_title": "Calculation of Income Tax Liability",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 79,
+   "qref": "TT-000079",
+   "id": "itccalculation-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 7 of the Income Tax Act requires income tax to be calculated \"in accordance with the charging Act\" by reference to three things. Which set states them correctly?",
+   "options": {
+    "A": "Gross income, the rates of tax, and allowable deductions",
+    "B": "The taxable income, the appropriate rates of tax, and the credits",
+    "C": "The taxable income, the Third Schedule exemptions, and the AIDS levy"
+   },
+   "correct": "B",
+   "explanation": "Section 7(1) directs calculation by reference to (a) the taxable income, (b) the appropriate rates fixed by the charging Act, and (c) the credits. A lists gross income and deductions, which are inputs that build taxable income rather than the s 7 triad. C wrongly substitutes exemptions and the levy for rates and credits.",
+   "source_ref": "Section B.1; ITA s 7(1)",
+   "tags": [
+    "s7",
+    "calculation triad"
+   ]
+  },
+  {
+   "qid": 80,
+   "qref": "TT-000080",
+   "id": "itccalculation-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the section 7 computation, the \"charging Act\" whose Schedule fixes the rates and credits for a year of assessment is:",
+   "options": {
+    "A": "The Income Tax Act [Chapter 23:06]",
+    "B": "The Finance Act [Chapter 23:04]",
+    "C": "The Reserve Bank of Zimbabwe Act"
+   },
+   "correct": "B",
+   "explanation": "By the s 2 definition the charging Act is the enactment that fixes credits and rates — the Finance Act [Chapter 23:04], whose Chapter I Schedule sets credits (Part I) and rates (Part II) annually. The Income Tax Act provides the permanent structure but not the money figures; the RBZ Act is unrelated.",
+   "source_ref": "Section A / B.1; ITA s 2 definition; Finance Act [Chapter 23:04]",
+   "tags": [
+    "charging act",
+    "Finance Act"
+   ]
+  },
+  {
+   "qid": 81,
+   "qref": "TT-000081",
+   "id": "itccalculation-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An individual's taxable income from trade or investment (sole-trade profit, rentals, taxable interest) is charged at:",
+   "options": {
+    "A": "The progressive scale, with a US$1,200 tax-free threshold",
+    "B": "A flat 25% with no tax-free threshold",
+    "C": "A flat 15%"
+   },
+   "correct": "B",
+   "explanation": "FA s 14(2)(b) charges individuals' trade or investment income at a flat 25% with no tax-free band. The progressive scale (0% up to US$1,200 rising to 40%) applies only to employment remuneration. 15% is the special mining lease rate, not the general trade rate.",
+   "source_ref": "Section B.2; FA s 14(2)(b)",
+   "tags": [
+    "baskets",
+    "rate",
+    "trade income"
+   ]
+  },
+  {
+   "qid": 82,
+   "qref": "TT-000082",
+   "id": "itccalculation-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The income tax rate for companies and trusts under Finance Act s 14(2)(c) for the 2025 year of assessment is:",
+   "options": {
+    "A": "25%",
+    "B": "30%",
+    "C": "40%"
+   },
+   "correct": "A",
+   "explanation": "Companies and trusts pay 25% under FA s 14(2)(c). 40% is the top marginal rate on individual employment income; 30% is an intermediate individual band — neither applies to companies.",
+   "source_ref": "Section B.2; FA s 14(2)(c)",
+   "tags": [
+    "company rate"
+   ]
+  },
+  {
+   "qid": 83,
+   "qref": "TT-000083",
+   "id": "itccalculation-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the AIDS levy applied in the income tax computation?",
+   "options": {
+    "A": "3% of taxable income, computed before credits",
+    "B": "3% of the income tax payable, after credits are deducted",
+    "C": "5% of gross income"
+   },
+   "correct": "B",
+   "explanation": "The AIDS levy is 3% of the tax after credits (per the ZIMRA 2025 tables and applied in every worked example). Computing it on taxable income, or before credits, overstates it; it is not a 5% charge on gross income.",
+   "source_ref": "Section B.4 / Step 8; AIDS levy 3% of tax after credits",
+   "tags": [
+    "AIDS levy"
+   ]
+  },
+  {
+   "qid": 84,
+   "qref": "TT-000084",
+   "id": "itccalculation-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Finance Act s 5(1), the Part II credits (elderly, blind, medical and the rest) are deducted from:",
+   "options": {
+    "A": "Gross income",
+    "B": "Taxable income",
+    "C": "The income tax chargeable under section 7"
+   },
+   "correct": "C",
+   "explanation": "Section 5(1) makes the credits deductible from the income tax chargeable under s 7 — credits reduce tax, never income. Deducting them from gross income or taxable income would understate the base and misstate the liability.",
+   "source_ref": "Section B.3; FA s 5(1)",
+   "tags": [
+    "credits"
+   ]
+  },
+  {
+   "qid": 85,
+   "qref": "TT-000085",
+   "id": "itccalculation-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The four provisional tax (QPD) instalments under s 72 are due, in order, in the following proportions:",
+   "options": {
+    "A": "10% (25 Mar), 25% (25 Jun), 30% (25 Sep), 35% (20 Dec)",
+    "B": "25% on each of 25 Mar, 25 Jun, 25 Sep and 20 Dec",
+    "C": "30% (25 Mar), 35% (25 Jun), 25% (25 Sep), 10% (20 Dec)"
+   },
+   "correct": "A",
+   "explanation": "Section 72(7) sets the instalments at 10%, 25%, 30% and 35% on 25 March, 25 June, 25 September and 20 December respectively. Equal 25% quarters (B) and the reversed schedule (C) are common misstatements.",
+   "source_ref": "Section B.7 / Step 10; ITA s 72(7)",
+   "tags": [
+    "QPD",
+    "provisional tax"
+   ]
+  },
+  {
+   "qid": 86,
+   "qref": "TT-000086",
+   "id": "itccalculation-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The elderly (over-55) credit of US$900 is available only where the taxpayer:",
+   "options": {
+    "A": "Turns 55 at any time during the year of assessment",
+    "B": "Attained the age of 55 before the year of assessment began",
+    "C": "Is aged 55 at the date the return is filed"
+   },
+   "correct": "B",
+   "explanation": "FA s 10 grants the credit where the taxpayer attained 55 prior to the commencement of the year of assessment. A taxpayer turning 55 during the year qualifies only from the following year; the filing date is irrelevant.",
+   "source_ref": "Section B.3 / C.2; FA s 10",
+   "tags": [
+    "elderly credit"
+   ]
+  },
+  {
+   "qid": 87,
+   "qref": "TT-000087",
+   "id": "itccalculation-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Despite the general denial of credits to companies and trusts, which credits may such entities still claim?",
+   "options": {
+    "A": "None at all",
+    "B": "The elderly and medical credits",
+    "C": "The youth employment (s 13A) and physically-challenged-employee (s 13B) credits"
+   },
+   "correct": "C",
+   "explanation": "Section 5(3) denies companies and trusts all credits except the two employment credits, ss 13A and 13B. The elderly and medical credits are personal credits unavailable to entities.",
+   "source_ref": "Section B.3; FA s 5(3)",
+   "tags": [
+    "credits",
+    "companies"
+   ]
+  },
+  {
+   "qid": 88,
+   "qref": "TT-000088",
+   "id": "itccalculation-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Mr Banda's Part II credits for the year exceed his income tax chargeable. What is the effect?",
+   "options": {
+    "A": "The excess credit is refunded to him in cash",
+    "B": "Credits are capped at the tax — the excess is lost (no refund), except the s 13A/13B employment credits which carry over",
+    "C": "The excess is carried back and set against the prior year's tax"
+   },
+   "correct": "B",
+   "explanation": "Section 5(2)(d) caps total credits at the tax chargeable; ordinary credits are non-refundable and non-carry-forward, so the excess is simply lost. Only the s 13A/13B employment credits carry over. There is no cash refund and no carry-back.",
+   "source_ref": "Section B.3 / C.2; FA s 5(2)(d)",
+   "tags": [
+    "credits",
+    "cap"
+   ]
+  },
+  {
+   "qid": 89,
+   "qref": "TT-000089",
+   "id": "itccalculation-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does ZIMRA scrutinise genuine employment income routed through a \"consultancy\" arrangement?",
+   "options": {
+    "A": "To move it onto the progressive scale and tax it at up to 40%",
+    "B": "Because trade/investment income is taxed at a flat 25%, so disguising remuneration as trade income can dodge the higher marginal employment rates",
+    "C": "Because consultancy income is exempt from tax"
+   },
+   "correct": "B",
+   "explanation": "Routing remuneration through a sham consultancy accesses the flat 25% trade basket instead of the progressive scale (up to 40%), so ZIMRA reclassifies on substance over form with PAYE recovery and s 98 exposure. The progressive scale is the higher-rate regime here, and consultancy income is not exempt.",
+   "source_ref": "Section A / C.2 / F; FA s 14; ITA s 98",
+   "tags": [
+    "baskets",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 90,
+   "qref": "TT-000090",
+   "id": "itccalculation-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which taxpayer is excused from filing an income tax return under s 37A(8)?",
+   "options": {
+    "A": "Any individual whose tax is fully covered by PAYE plus rental QPDs",
+    "B": "A person whose sole income is employment income handled under the Final Deduction System",
+    "C": "Any company that pays QPDs"
+   },
+   "correct": "B",
+   "explanation": "Section 37A(8) excuses only the person whose sole income is FDS-handled employment income, because the employer's withholding equals the annual liability. One dollar of rental or trade income revives the full return and QPD machinery; companies always file.",
+   "source_ref": "Section B.7 / F; ITA s 37A(8); 13th Sch para 20A",
+   "tags": [
+    "FDS",
+    "returns"
+   ]
+  },
+  {
+   "qid": 91,
+   "qref": "TT-000091",
+   "id": "itccalculation-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A resident individual receives non-executive director's (NED) fees subject to the 20% withholding under the Thirty-Third Schedule. How do those fees enter the year-end computation?",
+   "options": {
+    "A": "They are added to employment income and taxed on the progressive scale",
+    "B": "They stay outside the computation, because the 20% is a final withholding tax",
+    "C": "They are taxed at the flat 25% trade basket"
+   },
+   "correct": "B",
+   "explanation": "NED fees suffer a final 20% withholding under the Thirty-Third Schedule and therefore stay out of the year-end computation entirely. They are neither added to the progressive employment basket nor taxed again at 25%.",
+   "source_ref": "Section C Step 5 / D.5 / F; 33rd Schedule (NED fees 20% final)",
+   "tags": [
+    "withholding",
+    "NED fees"
+   ]
+  },
+  {
+   "qid": 92,
+   "qref": "TT-000092",
+   "id": "itccalculation-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Finance Act s 4A requires that income tax on income earned in foreign currency be:",
+   "options": {
+    "A": "Converted to ZiG and paid in ZiG at the auction rate",
+    "B": "Paid in that foreign currency, with the computation run separately for each currency",
+    "C": "Paid in whichever currency the taxpayer prefers"
+   },
+   "correct": "B",
+   "explanation": "Section 4A requires tax on foreign-currency income to be paid in that currency, with the computation run separately per currency (s 4A(2); ITA s 37AA separate returns). There is no automatic conversion to ZiG and no free choice of currency.",
+   "source_ref": "Section B.5 / Step 6; FA s 4A(1)-(2); ITA s 37AA",
+   "tags": [
+    "currency",
+    "s4A"
+   ]
+  },
+  {
+   "qid": 93,
+   "qref": "TT-000093",
+   "id": "itccalculation-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "From 1 July 2024, the Finance Act \"account for tax as if half the income is foreign currency\" rule applies to a taxpayer who:",
+   "options": {
+    "A": "Earns any income at all in foreign currency",
+    "B": "Received or accrued more than 50% of total income in foreign currency",
+    "C": "Earns exactly 50% of total income in foreign currency"
+   },
+   "correct": "B",
+   "explanation": "The FA 2024 proviso (effective 1 July 2024) applies the 50/50 accounting rule where a person received or accrued more than 50% of total income in foreign currency. Any FX income (A) or an exactly-even split (C) does not meet the >50% threshold.",
+   "source_ref": "Section B.5 / D.3; FA s 4A proviso (FA 2024, eff 1 Jul 2024)",
+   "tags": [
+    "currency",
+    "50/50 rule"
+   ]
+  },
+  {
+   "qid": 94,
+   "qref": "TT-000094",
+   "id": "itccalculation-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where a taxpayer uses false books or returns to avoid a foreign-currency tax liability, s 4A(5) permits the Commissioner to:",
+   "options": {
+    "A": "Deem the whole of the income to be foreign-currency income",
+    "B": "Impose a 100% PAYE loading on the employer",
+    "C": "Refuse the elderly credit"
+   },
+   "correct": "A",
+   "explanation": "Section 4A(5) lets the Commissioner deem the entire income to be foreign-currency income where false records are used to dodge the FX liability. The 100% loading is a PAYE-recovery mechanism, and refusing the elderly credit is unrelated.",
+   "source_ref": "Section B.5 / F; FA s 4A(5)",
+   "tags": [
+    "currency",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 95,
+   "qref": "TT-000095",
+   "id": "itccalculation-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under ss 91-93, foreign tax relief on doubly-taxed income is:",
+   "options": {
+    "A": "Applied to reduce income before the domestic charge is computed",
+    "B": "A credit against tax, capped at the Zimbabwean tax attributable to the foreign income, applied after the domestic charge",
+    "C": "A full cash refund of all foreign tax paid"
+   },
+   "correct": "B",
+   "explanation": "The sequencing rule is compute the domestic charge first, then relieve: ss 91-93 give a credit against tax, capped by the statutory formula at the Zimbabwean tax attributable to the foreign income. Relief never re-defines income and never exceeds the domestic tax, so there is no refund of foreign tax.",
+   "source_ref": "Section B.6 / Step 9; ITA ss 91-93",
+   "tags": [
+    "foreign tax credit"
+   ]
+  },
+  {
+   "qid": 96,
+   "qref": "TT-000096",
+   "id": "itccalculation-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What did Redan Petroleum (Pvt) Ltd v ZIMRA 23-HH-637 establish about provisional tax?",
+   "options": {
+    "A": "QPDs may be deferred and paid in a single lump sum at year-end",
+    "B": "QPD instalments are due on the statutory quarterly dates, not at year-end",
+    "C": "QPDs are optional for companies"
+   },
+   "correct": "B",
+   "explanation": "Redan confirms that provisional tax is payable per instalment on the statutory dates, \"not to be made at the end of each year\". Deferring to year-end (A) is precisely what the case forecloses, and QPDs are mandatory.",
+   "source_ref": "Section E / B.7; Redan Petroleum 23-HH-637; ITA s 72",
+   "tags": [
+    "case law",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 97,
+   "qref": "TT-000097",
+   "id": "itccalculation-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Gonese v Minister of Finance 22-HH-265, annotated to s 7, stands for the principle that:",
+   "options": {
+    "A": "Rates of tax are fixed by Parliament through the charging Act, not by the Executive through a statutory instrument",
+    "B": "Companies may not claim any credits",
+    "C": "The AIDS levy is unconstitutional"
+   },
+   "correct": "A",
+   "explanation": "Gonese polices the constitutional rule that taxation is by or under an Act of Parliament: rates are set by the charging Act, not by Executive statutory instrument. The credit denial (a s 5(3) point) and any levy challenge are different issues.",
+   "source_ref": "Section B.1 / E; Gonese 22-HH-265; ITA s 7(1)(b)",
+   "tags": [
+    "case law",
+    "constitutional"
+   ]
+  },
+  {
+   "qid": 98,
+   "qref": "TT-000098",
+   "id": "itccalculation-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An assessment is raised before the year's Finance Act has commenced. Under s 50, the tax is:",
+   "options": {
+    "A": "Not calculated at all until the new Finance Act commences",
+    "B": "Calculated using the last enacted charging Act, then adjusted by the Commissioner once the new charging Act commences with different provisions",
+    "C": "Calculated at a flat 25% in every case"
+   },
+   "correct": "B",
+   "explanation": "Section 50 bridges the timing seam: the calculation provisionally uses the last enacted charging Act, and the Commissioner adjusts once the new charging Act commences, so no taxpayer is ultimately taxed on stale rates. The assessment is not suspended, and there is no default flat rate.",
+   "source_ref": "Section B.1; ITA s 50",
+   "tags": [
+    "s50",
+    "timing"
+   ]
+  },
+  {
+   "qid": 99,
+   "qref": "TT-000099",
+   "id": "itccalculation-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The medical (invalid appliances and medical expenses) credit under FA s 12 is:",
+   "options": {
+    "A": "100% of qualifying payments",
+    "B": "50% of qualifying payments (\"$1 for every $2 paid\"), reduced by any refund entitlement and denied to a person not ordinarily resident in the period",
+    "C": "A fixed US$900 regardless of spend"
+   },
+   "correct": "B",
+   "explanation": "FA s 12 gives a credit of 50% of qualifying medical payments, reduced by any medical-aid refund and denied where the taxpayer was not ordinarily resident at any time in the period. It is neither a full 100% credit nor a fixed US$900 (that is the elderly/blind/disabled figure).",
+   "source_ref": "Section B.3 / C.2; FA s 12",
+   "tags": [
+    "medical credit"
+   ]
+  },
+  {
+   "qid": 100,
+   "qref": "TT-000100",
+   "id": "itccalculation-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai's taxable income from employment is US$27,000 (YA2025). Using the annual USD scale (35% band, 24,000-36,000, with deduct constant 2,220), the income tax before credits and levy is:",
+   "options": {
+    "A": "US$7,080.00",
+    "B": "US$7,230.00",
+    "C": "US$9,450.00"
+   },
+   "correct": "B",
+   "explanation": "27,000 falls in the 35% band, so tax = 27,000 x 35% - 2,220 = 9,450 - 2,220 = 7,230.00. A (7,080) wrongly applies the 30% band and constant (27,000 x 30% - 1,020). C (9,450) forgets to subtract the deduct constant.",
+   "source_ref": "Section D.1; FA s 14(2)(a) 2025 USD scale",
+   "tags": [
+    "calculation",
+    "employment scale"
+   ]
+  },
+  {
+   "qid": 101,
+   "qref": "TT-000101",
+   "id": "itccalculation-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "If the income tax after credits is US$7,230.00, the AIDS levy to be added is:",
+   "options": {
+    "A": "US$72.30",
+    "B": "US$216.90",
+    "C": "US$361.50"
+   },
+   "correct": "B",
+   "explanation": "AIDS levy = 3% x 7,230.00 = 216.90. A applies 1% and C applies 5%; the levy rate is 3% of the tax after credits.",
+   "source_ref": "Section D.1 / Step 8; AIDS levy 3%",
+   "tags": [
+    "calculation",
+    "AIDS levy"
+   ]
+  },
+  {
+   "qid": 102,
+   "qref": "TT-000102",
+   "id": "itccalculation-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mrs Chiweshe (58) has employment tax of US$4,380 and rental (trade) tax of US$2,250 — US$6,630 before credits. Her credits are the elderly US$900 and the medical credit on US$2,400 of qualifying spend. Her tax after credits is:",
+   "options": {
+    "A": "US$5,730.00",
+    "B": "US$4,530.00",
+    "C": "US$3,330.00"
+   },
+   "correct": "B",
+   "explanation": "Medical credit = 50% x 2,400 = 1,200; total credits = 900 + 1,200 = 2,100; 6,630 - 2,100 = 4,530.00. A deducts only the elderly 900. C wrongly deducts the medical spend at 100% (6,630 - 900 - 2,400 = 3,330).",
+   "source_ref": "Section D.2; FA ss 10, 12",
+   "tags": [
+    "calculation",
+    "credits",
+    "two baskets"
+   ]
+  },
+  {
+   "qid": 103,
+   "qref": "TT-000103",
+   "id": "itccalculation-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Partner Moyo's taxable partnership share is US$84,400, all trade income. His income tax plus AIDS levy (and no credits) is:",
+   "options": {
+    "A": "US$21,100.00",
+    "B": "US$21,733.00",
+    "C": "US$25,320.00"
+   },
+   "correct": "B",
+   "explanation": "Trade income at the flat 25%: 84,400 x 25% = 21,100; plus 3% levy (633) = 21,733.00. A omits the AIDS levy; C wrongly applies a 30% rate.",
+   "source_ref": "Section D.5; FA s 14(2)(b)",
+   "tags": [
+    "calculation",
+    "trade income",
+    "partner"
+   ]
+  },
+  {
+   "qid": 104,
+   "qref": "TT-000104",
+   "id": "itccalculation-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mashava Logistics (Pvt) Ltd estimates its 2025 liability (tax plus levy) at US$51,500. Its second QPD instalment, due 25 June 2025 (25%), is:",
+   "options": {
+    "A": "US$5,150",
+    "B": "US$12,875",
+    "C": "US$18,025"
+   },
+   "correct": "B",
+   "explanation": "The 2nd QPD is 25% of the estimated liability: 25% x 51,500 = 12,875. A (5,150) is the 1st instalment (10%); C (18,025) is the 4th instalment (35%).",
+   "source_ref": "Section D.4; ITA s 72(7)",
+   "tags": [
+    "calculation",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 105,
+   "qref": "TT-000105",
+   "id": "itccalculation-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rufaro (60, blind) has a total liability after credits and the 3% levy of US$2,451.40. She had PAYE of US$2,300 and QPDs of US$1,400. On assessment her position is:",
+   "options": {
+    "A": "US$1,248.60 refund due",
+    "B": "US$1,248.60 payable",
+    "C": "US$751.40 payable"
+   },
+   "correct": "A",
+   "explanation": "Prepayments = 2,300 + 1,400 = 3,700; 2,451.40 - 3,700 = -1,248.60, a refund mandated by s 72(8)(b). B reverses the sign; C ignores the QPDs (2,451.40 - 2,300 + ... ) and misstates the figure.",
+   "source_ref": "Section H Answer 2; ITA s 72(8)",
+   "tags": [
+    "calculation",
+    "set-off",
+    "refund"
+   ]
+  },
+  {
+   "qid": 106,
+   "qref": "TT-000106",
+   "id": "itccalculation-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tsanga Mills (Pvt) Ltd paid QPDs totalling US$30,900 on an estimate of US$120,000 taxable income. Actual taxable income on the ITF 12C was US$150,000. Its balance payable (tax at 25% plus 3% levy) is:",
+   "options": {
+    "A": "US$6,600",
+    "B": "US$7,725",
+    "C": "US$7,500"
+   },
+   "correct": "B",
+   "explanation": "Actual tax = 150,000 x 25% = 37,500; plus 3% levy (1,125) = 38,625; less QPDs 30,900 = 7,725 payable (s 72(8)). A (6,600) omits the AIDS levy; C (7,500) just rates the US$30,000 income increase and ignores the levy.",
+   "source_ref": "Section H Answer 3; ITA s 72(8)",
+   "tags": [
+    "calculation",
+    "self-assessment",
+    "company"
+   ]
+  },
+  {
+   "qid": 107,
+   "qref": "TT-000107",
+   "id": "itccalculation-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A trading trust (turnover US$400,000) employs two 25-year-olds for a full 12 months at compliant wages, and also wants the elderly credit for its 70-year-old beneficiary. Which can the trust claim?",
+   "options": {
+    "A": "Both the elderly credit and the youth employment credit",
+    "B": "Only the youth employment credit (s 13A) — the elderly credit is denied to trusts by s 5(3)",
+    "C": "Neither, because trusts receive no credits whatsoever"
+   },
+   "correct": "B",
+   "explanation": "Section 5(3) denies trusts all credits except ss 13A/13B, so the elderly credit fails (the beneficiary's age is irrelevant to the trust as taxpayer). The youth credit qualifies: employees are 30 or under, completed 12 months, and turnover (US$400,000) is below the US$1,000,000 bar.",
+   "source_ref": "Section H Answer 5; FA ss 5(3), 13A",
+   "tags": [
+    "credits",
+    "trust",
+    "youth credit"
+   ]
+  },
+  {
+   "qid": 108,
+   "qref": "TT-000108",
+   "id": "itccalculation-q30",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company employs additional under-30 staff for a full 12 months at compliant wages and wants the s 13A youth employment credit, but its annual turnover is US$1,200,000. The credit is:",
+   "options": {
+    "A": "Available at US$50 per month per qualifying employee",
+    "B": "Denied, because turnover is at least US$1,000,000",
+    "C": "Available but capped at US$900"
+   },
+   "correct": "B",
+   "explanation": "The s 13A credit is denied where annual turnover is US$1,000,000 or more, so a US$1,200,000-turnover company cannot claim despite meeting the 12-month and age conditions. The US$50/month figure and US$2,250 cap only matter once the turnover bar is cleared; US$900 is the elderly/blind/disabled figure, not the youth cap.",
+   "source_ref": "Section B.3 / D.4; FA s 13A (turnover bar US$1,000,000)",
+   "tags": [
+    "youth credit",
+    "turnover bar"
+   ]
+  },
+  {
+   "qid": 109,
+   "qref": "TT-000109",
+   "id": "itccalculation-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which sequence correctly states the statutory order of the final computation steps?",
+   "options": {
+    "A": "Taxable income -> rate -> AIDS levy -> credits -> foreign relief -> set-off of PAYE/QPDs",
+    "B": "Taxable income -> rate -> credits -> AIDS levy -> foreign relief -> set-off of PAYE/QPDs",
+    "C": "Taxable income -> credits -> rate -> set-off -> AIDS levy -> foreign relief"
+   },
+   "correct": "B",
+   "explanation": "The statutory order is taxable income -> rate -> credits -> AIDS levy (3% of tax after credits) -> foreign relief -> set-off of prepayments. A puts the levy before credits (overstating it); C deducts credits before applying the rate, which is wrong because credits reduce tax, not income.",
+   "source_ref": "Section F / C; ITA s 7; Steps 5-10",
+   "tags": [
+    "order of operations"
+   ]
+  },
+  {
+   "qid": 110,
+   "qref": "TT-000110",
+   "id": "itccalculation-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is the s 80 30% contract withholding (deducted where the payee lacks a tax clearance) treated at year-end?",
+   "options": {
+    "A": "It is a final tax and the income stays out of the computation",
+    "B": "It is a creditable advance, set off against the computed liability under the s 72(8) reconciliation",
+    "C": "It is added to the AIDS levy"
+   },
+   "correct": "B",
+   "explanation": "The s 80 30% withholding is a creditable advance, set off in the s 72(8) reconciliation against the computed liability (unlike final withholdings such as RTI interest or NED fees, which keep their income out of the computation). It is not added to the levy.",
+   "source_ref": "Section B.7 / Step 10; ITA s 80, s 72(8)",
+   "tags": [
+    "withholding",
+    "set-off"
+   ]
+  }
+ ]
+}

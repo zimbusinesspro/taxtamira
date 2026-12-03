@@ -1,0 +1,695 @@
+{
+ "lesson_slug": "tarmssummaryreport",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Summary Reports in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4487,
+   "qref": "TT-004487",
+   "id": "tarmssummaryreport-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the guide define the Summary Report?",
+   "options": {
+    "A": "The balance summary report — net balance per tax type for the date range",
+    "B": "A line-by-line list of every assessment and payment",
+    "C": "The taxpayer's bank statement"
+   },
+   "correct": "A",
+   "explanation": "The guide defines the Summary Report as the balance summary report — net balance per tax type for the date range. The line-by-line drill-down (B) is the Tax Type Report; C is a bank document, not an SSP report.",
+   "source_ref": "Executive Summary; Section B; SSP guide",
+   "tags": [
+    "summary-report",
+    "net-per-head",
+    "definition"
+   ]
+  },
+  {
+   "qid": 4488,
+   "qref": "TT-004488",
+   "id": "tarmssummaryreport-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What job does the guide assign to the Summary Report?",
+   "options": {
+    "A": "Use it monthly to reconcile the taxpayer's accounting records to the SSP",
+    "B": "Use it once a year to file the annual return",
+    "C": "Use it to pay liabilities directly"
+   },
+   "correct": "A",
+   "explanation": "The guide instructs using the Summary Report monthly to reconcile the taxpayer's accounting records to the SSP — it is the monthly reconciliation instrument, not a return or a payment screen. B and C misstate its purpose.",
+   "source_ref": "Executive Summary; Sections A, B; SSP guide",
+   "tags": [
+    "monthly-reconciliation",
+    "instrument",
+    "job"
+   ]
+  },
+  {
+   "qid": 4489,
+   "qref": "TT-004489",
+   "id": "tarmssummaryreport-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Per the guide, a Summary Report discrepancy almost always indicates which two causes?",
+   "options": {
+    "A": "An unallocated payment that needs ZIMRA to allocate, or an assessment the taxpayer hasn't received notice of",
+    "B": "A currency conversion error or a rounding error",
+    "C": "A software bug or a ZIMRA typo"
+   },
+   "correct": "A",
+   "explanation": "The guide names two species: (a) an unallocated payment needing ZIMRA to allocate, and (b) an assessment the taxpayer hasn't received notice of and may want to object to — each with its own remedy and clock. B and C are not the guide's diagnosis.",
+   "source_ref": "Executive Summary; Sections B, H Q1; two species",
+   "tags": [
+    "two-species",
+    "unallocated-payment",
+    "unnotified-assessment"
+   ]
+  },
+  {
+   "qid": 4490,
+   "qref": "TT-004490",
+   "id": "tarmssummaryreport-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which question does the Summary Report answer, compared with the Balance and Tax Type Report pages?",
+   "options": {
+    "A": "\"Per revenue head, where does ZIMRA's trial balance stand for this period?\" — while Balance answers \"what do I owe now?\" and the Tax Type Report answers \"what happened, line by line?\"",
+    "B": "\"What is my bank balance?\"",
+    "C": "\"Which returns are pending?\""
+   },
+   "correct": "A",
+   "explanation": "The Summary Report is the per-head net position for the period (the reconciliation triage layer); Balance answers the point-in-time \"what do I owe now?\" and the Tax Type Report the line-level \"what happened?\" B and C are answered by other tools entirely.",
+   "source_ref": "Sections Executive Summary, A; reading surfaces",
+   "tags": [
+    "summary-vs-balance",
+    "tax-type-report",
+    "triage"
+   ]
+  },
+  {
+   "qid": 4491,
+   "qref": "TT-004491",
+   "id": "tarmssummaryreport-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is a \"tax control account\" and how is it structured?",
+   "options": {
+    "A": "A liability account in your own ledger, one per revenue head per currency, that is your version of the Summary Report's net-per-head figure",
+    "B": "A single combined account for all heads and currencies",
+    "C": "ZIMRA's internal allocation account"
+   },
+   "correct": "A",
+   "explanation": "A tax control account is one liability account per head per currency (PAYE-USD, VAT-ZWG, etc.) in your general ledger; its closing balance is your version of the Summary Report's net-per-head figure, giving reconciliation something to tie to. B collapses heads/currencies (guaranteeing false agreement); C is ZIMRA's side, not yours.",
+   "source_ref": "Sections C (step zero), H Q4; tax control accounts",
+   "tags": [
+    "control-account",
+    "per-head-per-currency",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 4492,
+   "qref": "TT-004492",
+   "id": "tarmssummaryreport-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What are the two posting disciplines that keep a control account reconciliation-grade?",
+   "options": {
+    "A": "Event-dated posting (credit the liability at the statutory event, debit at the irrevocable bank debit) and no plugs (interest/penalties only from instruments; never a balancing entry to force agreement)",
+    "B": "Post everything on the filing date, and use balancing figures to make it agree",
+    "C": "Post only at year-end and ignore currency"
+   },
+   "correct": "A",
+   "explanation": "The disciplines are (i) event-dated posting — credit at the statutory event (payroll/period close, estimate fixing) and debit at the irrevocable bank debit, so timing differences are identifiable — and (ii) no plugs — interest/penalties enter only from instruments or section-based computations, never as a forced balancing entry. B and C destroy the difference list and the dating independence.",
+   "source_ref": "Sections C (step zero), H Q4; posting disciplines",
+   "tags": [
+    "event-dated",
+    "no-plugs",
+    "control-account-discipline"
+   ]
+  },
+  {
+   "qid": 4493,
+   "qref": "TT-004493",
+   "id": "tarmssummaryreport-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What three things does a professional reconciliation tie together (the \"three-way tie\")?",
+   "options": {
+    "A": "Your control account, the Summary Report, and the instrument file (returns filed, payments made, assessment notices received)",
+    "B": "The Balance page, the bank statement and the VAT 7 only",
+    "C": "Two records: your books and ZIMRA's, with nothing else"
+   },
+   "correct": "A",
+   "explanation": "The three-way tie links your control account (what your books say), the Summary Report (what ZIMRA's ledger says), and the instrument file (the returns, payments and notices for the period). The third leg converts \"the numbers differ\" into \"here is why.\" B and C omit the crucial instrument leg.",
+   "source_ref": "Section C (three-way tie); H",
+   "tags": [
+    "three-way-tie",
+    "instrument-file",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 4494,
+   "qref": "TT-004494",
+   "id": "tarmssummaryreport-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "In the five-class difference taxonomy, which class is an SSP liability line your books have never seen, and how is it routed?",
+   "options": {
+    "A": "Class 2 — unnotified assessment; pull the instrument, test against s 51(2)–(3), then book it or object via Case Management within 30 days",
+    "B": "Class 3 — timing difference; just let it clear next month",
+    "C": "Class 5 — own error; correct your own books"
+   },
+   "correct": "A",
+   "explanation": "An SSP liability line with no instrument in your file is Class 2 (unnotified assessment): pull it from Assessment Notices, test against s 51(2)–(3) (was notice given and did it announce the objection window?), then either book it or object via Case Management within 30 days. B and C misclassify a live 30-day-clock item as benign.",
+   "source_ref": "Sections C (taxonomy), Table; five-class taxonomy",
+   "tags": [
+    "taxonomy",
+    "class-2",
+    "unnotified-assessment",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 4495,
+   "qref": "TT-004495",
+   "id": "tarmssummaryreport-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi's VAT-USD head nets to zero on the Summary Report, but the period included a disputed s 31 estimate and a misallocated payment. What is the trap and the correct procedure?",
+   "options": {
+    "A": "False agreement by netting — an unpaid disputed estimate and a stray credit can cancel; drill the agreeing head anyway and tie the Tax Type Report's components to instruments, not just the total",
+    "B": "Net-zero proves the head is clean, so no further work is needed",
+    "C": "Re-file the VAT 7 to reset the head to zero"
+   },
+   "correct": "A",
+   "explanation": "A head can net to zero across an unpaid disputed assessment (+) and a misallocated credit (−), concealing two live problems (a running objection clock and a credit belonging to another head accruing interest). Whenever a period saw disputes, misallocations or audit activity, drill the agreeing head and tie components to instruments. B trusts the deceptive net; C is not a reconciliation step.",
+   "source_ref": "Sections C (what it cannot do), G Q3, H Q3; net-zero trap",
+   "tags": [
+    "scenario",
+    "net-zero-trap",
+    "tie-components",
+    "false-agreement"
+   ]
+  },
+  {
+   "qid": 4496,
+   "qref": "TT-004496",
+   "id": "tarmssummaryreport-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a Class 1 unallocated/misallocated payment routed?",
+   "options": {
+    "A": "The four-hop trace (Payment History → Single Account Transactions → Tax Type Report), then an E-Messaging allocation query with bank confirmation and exports attached",
+    "B": "A Case Management objection within 30 days",
+    "C": "Ignore it until year-end"
+   },
+   "correct": "A",
+   "explanation": "An unallocated/misallocated payment is traced through the four hops and resolved via an E-Messaging allocation query with proofs attached; there is no statutory clock, but interest accrues on whatever the payment failed to settle, so move within days. B is the route for an unnotified assessment (Class 2); C lets interest compound.",
+   "source_ref": "Sections C (taxonomy), Table, H Q1; Class 1",
+   "tags": [
+    "class-1",
+    "four-hop-trace",
+    "e-messaging",
+    "allocation-query"
+   ]
+  },
+  {
+   "qid": 4497,
+   "qref": "TT-004497",
+   "id": "tarmssummaryreport-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "For a Class 2 unnotified assessment, what argument does Barclays Bank (04-HH-162) provide?",
+   "options": {
+    "A": "Under s 51(3) the notice itself must announce the 30-day objection window; where no served notice announced it, the taxpayer can argue the 30-day clock never properly started",
+    "B": "That assessments can never be objected to",
+    "C": "That the taxpayer has six years to object"
+   },
+   "correct": "A",
+   "explanation": "Section 51(2) requires notice to be given and s 51(3) requires the notice itself to announce the objection window (Barclays Bank 04-HH-162); a liability line for which no served notice announced the window has not properly started the 30-day clock, which is the first ground to press. B and C misstate the objection regime.",
+   "source_ref": "Sections B, C, E, H Q5; ITA s 51(2)–(3); Barclays 04-HH-162",
+   "tags": [
+    "class-2",
+    "s51(3)",
+    "barclays",
+    "objection-window"
+   ]
+  },
+  {
+   "qid": 4498,
+   "qref": "TT-004498",
+   "id": "tarmssummaryreport-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What should be done with a \"timing difference\" that survives two reconciliation cycles?",
+   "options": {
+    "A": "Reclassify and trace it — a timing difference surviving two cycles is a misallocation wearing a disguise",
+    "B": "Keep treating it as timing indefinitely",
+    "C": "Plug it to make the head agree"
+   },
+   "correct": "A",
+   "explanation": "A genuine timing difference clears next cycle; one surviving two cycles is almost certainly a misallocation in disguise and must be reclassified and traced. B lets a real problem hide; C destroys the difference list.",
+   "source_ref": "Sections C (taxonomy), F, Table; Class 3",
+   "tags": [
+    "class-3",
+    "timing-difference",
+    "reclassify",
+    "two-cycles"
+   ]
+  },
+  {
+   "qid": 4499,
+   "qref": "TT-004499",
+   "id": "tarmssummaryreport-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a Class 4 interest/penalty accrual gap resolved?",
+   "options": {
+    "A": "Recompute from the section (s 71(2); Fifth Schedule rates), book the accrual, and contest any disputable penalty separately on its own instrument",
+    "B": "Post a balancing entry equal to the gap",
+    "C": "Ignore interest because it is ZIMRA's problem"
+   },
+   "correct": "A",
+   "explanation": "An accrual gap (ZIMRA's daily interest vs your monthly books, or an unbooked penalty) is resolved by recomputing from the section (s 71(2); Fifth Schedule), booking the accrual, and contesting any disputable penalty separately on its own instrument. B is a forbidden plug; C ignores a real, compounding liability.",
+   "source_ref": "Sections C (taxonomy), Table; Class 4; ITA s 71(2)",
+   "tags": [
+    "class-4",
+    "interest-accrual",
+    "recompute",
+    "s71(2)"
+   ]
+  },
+  {
+   "qid": 4500,
+   "qref": "TT-004500",
+   "id": "tarmssummaryreport-q14",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the Class 5 difference, and what does it imply about an honest reconciliation?",
+   "options": {
+    "A": "Your own error (mis-posted entry, wrong currency column, missed accrual) — corrected in your books; a reconciliation that never finds your own errors is not being done honestly",
+    "B": "A ZIMRA error that you cannot fix",
+    "C": "A difference that should always be plugged"
+   },
+   "correct": "A",
+   "explanation": "Class 5 is your own error, corrected in your ledger; the lesson notes that a reconciliation that never surfaces your own mistakes is not honest. B wrongly externalises the error; C is the forbidden plug.",
+   "source_ref": "Sections C (taxonomy), Table; Class 5",
+   "tags": [
+    "class-5",
+    "own-error",
+    "honest-reconciliation"
+   ]
+  },
+  {
+   "qid": 4501,
+   "qref": "TT-004501",
+   "id": "tarmssummaryreport-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A reconciliation finds an SSP liability line with no notice in Notifications and no instrument in Assessment Notices. What is the correct response?",
+   "options": {
+    "A": "Treat it as species (b): export and date the evidence, request the instrument via E-Messaging, test against s 51(2)–(3), state in writing that no served notice started the clock, and lodge a protective objection via Case Management",
+    "B": "Book it immediately as a valid liability and move on",
+    "C": "Delete the line from the Summary Report"
+   },
+   "correct": "A",
+   "explanation": "This is a full-alert species (b): document the lines, request the instrument, test against s 51(2)–(3) (notice must be given and must announce the window — Nestlé/Barclays), assert in writing that an un-served notice never started the 30-day clock, and lodge a protective objection via Case Management (never bet the deadline on the notice argument alone), while honouring pay-now obligations. B forfeits the dispute; C is not a taxpayer capability.",
+   "source_ref": "Sections C, G Q5, H Q5; ITA s 51(2)–(3), s 52",
+   "tags": [
+    "scenario",
+    "species-b",
+    "s51",
+    "protective-objection"
+   ]
+  },
+  {
+   "qid": 4502,
+   "qref": "TT-004502",
+   "id": "tarmssummaryreport-q16",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does a monthly reconciliation change a taxpayer's position under ss 78(2) and 79, even though those sections never mention reconciliation?",
+   "options": {
+    "A": "Because those sections fix when arguments die — s 78(2) makes the assessment's correctness unchallengeable in recovery and s 79 makes ZIMRA's certified extract conclusive — so a discrepancy must be noticed and disputed in the 30-day window the reconciliation guarantees catching",
+    "B": "Because reconciliation overrides ss 78(2) and 79 entirely",
+    "C": "Because those sections require monthly reconciliation by statute"
+   },
+   "correct": "A",
+   "explanation": "In recovery, s 78(2) bars challenging the assessment's correctness and s 79 makes the certified extract conclusive (Trek Petroleum); the only correcting forums are the 30-day objection and the allocation query, both requiring the taxpayer to have noticed the discrepancy. Monthly reconciliation guarantees noticing within ~30 days of any new line — the width of the objection window. B and C misstate the relationship.",
+   "source_ref": "Sections A, B, G Q2, H Q2; ITA s 78(2), s 79; Trek 17-SC-056",
+   "tags": [
+    "s78(2)",
+    "s79",
+    "early-warning",
+    "objection-window"
+   ]
+  },
+  {
+   "qid": 4503,
+   "qref": "TT-004503",
+   "id": "tarmssummaryreport-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does Trek Petroleum (17-SC-056) establish that sets the stakes for reconciliation?",
+   "options": {
+    "A": "A certified extract from ZIMRA's records is conclusive evidence in recovery (s 79), so discrepancies must be fought before recovery, while the objection window is still open",
+    "B": "ZIMRA's records carry no special evidentiary weight",
+    "C": "Recovery proceedings must wait for any objection to be decided"
+   },
+   "correct": "A",
+   "explanation": "Trek Petroleum (17-SC-056) confirms the s 79 certified extract is conclusive in recovery (with s 78(2) barring a correctness challenge there), so a discrepancy not surfaced and disputed in time hardens into an unarguable number — the reason the reconciliation must catch it early. B and C contradict the holding.",
+   "source_ref": "Sections A, B, E; ITA s 79; Trek 17-SC-056",
+   "tags": [
+    "trek",
+    "conclusive-extract",
+    "stakes",
+    "s79"
+   ]
+  },
+  {
+   "qid": 4504,
+   "qref": "TT-004504",
+   "id": "tarmssummaryreport-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What do s 51(2) and s 51(3) together require of an assessment notice?",
+   "options": {
+    "A": "Notice of the assessment shall be given (s 51(2)), and the notice itself must announce the 30-day objection window (s 51(3))",
+    "B": "Notice is optional and the objection window is unlimited",
+    "C": "Only the Tax Type Report need show the assessment; no notice is required"
+   },
+   "correct": "A",
+   "explanation": "Section 51(2) requires that notice of an assessment be given (Nestlé line), and s 51(3) requires the notice itself to announce the objection window (Barclays 04-HH-162) — the legal handle on an unnotified-assessment discrepancy. B and C deny the notice requirements.",
+   "source_ref": "Sections B, E; ITA s 51(2)–(3); Barclays 04-HH-162",
+   "tags": [
+    "s51(2)",
+    "s51(3)",
+    "notice",
+    "objection-window"
+   ]
+  },
+  {
+   "qid": 4505,
+   "qref": "TT-004505",
+   "id": "tarmssummaryreport-q19",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What can the Summary Report NOT do?",
+   "options": {
+    "A": "It is not a formal statement of account for third parties, is not conclusive evidence, and does not decompose the story behind a net figure",
+    "B": "It cannot show any balances at all",
+    "C": "It cannot be exported"
+   },
+   "correct": "A",
+   "explanation": "The Summary Report is not a formal third-party statement (that is the ITF 263 for standing / s 52 certified copies), is not conclusive evidence (s 79 belongs to ZIMRA's certified extracts), and does not decompose a net figure (a head can net to zero while hiding problems). B and C misstate its capabilities.",
+   "source_ref": "Sections C (what it cannot do), I; boundaries",
+   "tags": [
+    "boundaries",
+    "not-formal-statement",
+    "not-conclusive",
+    "net-can-lie"
+   ]
+  },
+  {
+   "qid": 4506,
+   "qref": "TT-004506",
+   "id": "tarmssummaryreport-q20",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why is \"net figures can lie\" a core warning of the lesson?",
+   "options": {
+    "A": "Because a head can net to zero across an unpaid assessment and a misallocated credit, so you must tie the components (each assessment, payment, adjustment) to instruments, not just the total — in any period with disputes or misallocations",
+    "B": "Because the Summary Report deliberately reports false totals",
+    "C": "Because net figures are always wrong and should be ignored"
+   },
+   "correct": "A",
+   "explanation": "A net-per-head figure can conceal an unpaid assessment offset by a stray credit, so net-zero is where reconciliation starts, not stops; whenever the period saw disputes, misallocations or audit activity, tie the components to instruments rather than trusting the total. B and C overstate the point into distrust of the report itself.",
+   "source_ref": "Sections C (what it cannot do), I; tie components",
+   "tags": [
+    "net-can-lie",
+    "tie-components",
+    "warning"
+   ]
+  },
+  {
+   "qid": 4507,
+   "qref": "TT-004507",
+   "id": "tarmssummaryreport-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is minuting the monthly reconciliation important?",
+   "options": {
+    "A": "The minute is s 37B-grade evidence of vigilance (relevant to just-cause/remission arguments), can be inherited by a successor, and answers a s 37B/s 57 inspection — it is the real deliverable",
+    "B": "It is unnecessary paperwork with no value",
+    "C": "It replaces the need to keep any other records"
+   },
+   "correct": "A",
+   "explanation": "The one-page monthly minute (differences found, classes, routes, clearance of last month's items) is s 37B-grade evidence proving vigilance, is the working paper a successor or auditor will ask for, and answers a records inspection — the agreement of the numbers is merely its best paragraph. B and C undervalue or overstate it.",
+   "source_ref": "Sections C (routine), F, I; the minute",
+   "tags": [
+    "minute",
+    "evidence",
+    "vigilance",
+    "s37B-grade"
+   ]
+  },
+  {
+   "qid": 4508,
+   "qref": "TT-004508",
+   "id": "tarmssummaryreport-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens to a reconciling item that survives two cycles?",
+   "options": {
+    "A": "It gets a named owner and, if a dispute, the formal channel (objection/Case Management) rather than another month of E-Messaging patience",
+    "B": "It is automatically written off",
+    "C": "It is left open indefinitely with no owner"
+   },
+   "correct": "A",
+   "explanation": "Any item surviving two cycles is escalated: a named owner and, for disputes, the formal channel (objection via Case Management) instead of indefinite E-Messaging follow-ups. B and C abandon the discipline that keeps the difference list from rotting.",
+   "source_ref": "Sections C (routine step 6), Table; escalate the stale",
+   "tags": [
+    "escalation",
+    "two-cycles",
+    "named-owner",
+    "formal-channel"
+   ]
+  },
+  {
+   "qid": 4509,
+   "qref": "TT-004509",
+   "id": "tarmssummaryreport-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must reconciliation be done per currency?",
+   "options": {
+    "A": "Because USD and ZWG reconcile separately — one control account and one Summary Report read per currency; a combined column is a guaranteed false agreement",
+    "B": "Because ZIMRA converts everything to one currency anyway",
+    "C": "Because currency does not affect the net figure"
+   },
+   "correct": "A",
+   "explanation": "The two ledgers are sealed, so each head reconciles separately in USD and ZWG; collapsing them into one column produces a false agreement that hides a real per-currency difference. B and C deny the currency segregation.",
+   "source_ref": "Sections C, F; per-currency reconciliation",
+   "tags": [
+    "per-currency",
+    "false-agreement",
+    "two-ledgers"
+   ]
+  },
+  {
+   "qid": 4510,
+   "qref": "TT-004510",
+   "id": "tarmssummaryreport-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the pitfall of \"reading instead of reconciling\"?",
+   "options": {
+    "A": "Opening the report, nodding at familiar numbers and closing it checks ZIMRA's ledger against memory (which always agrees) — without a control account there is nothing to reconcile to",
+    "B": "Reading the report is the same as reconciling it",
+    "C": "Reconciliation requires no records of your own"
+   },
+   "correct": "A",
+   "explanation": "Reconciliation is the disciplined comparison of two independently maintained records; merely reading the Summary Report checks it against memory, which always agrees. You need a control account on your side to reconcile to. B and C deny the need for an independent record.",
+   "source_ref": "Sections A, F; reading vs reconciling",
+   "tags": [
+    "reading-vs-reconciling",
+    "control-account",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 4511,
+   "qref": "TT-004511",
+   "id": "tarmssummaryreport-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is \"plugging\" a difference forbidden?",
+   "options": {
+    "A": "Because a balancing entry to force agreement destroys the difference list — the only thing reconciliation produces; every item must get a class and a route or stay on the list",
+    "B": "Because plugs are slower to post than real entries",
+    "C": "Because ZIMRA charges a fee for plugged entries"
+   },
+   "correct": "A",
+   "explanation": "A plug forces agreement but destroys the difference list, which is the entire output of reconciliation; an unexplained difference is information, and every item must be classified and routed rather than hidden. B and C miss the real harm.",
+   "source_ref": "Sections C (step zero), F; no plugs",
+   "tags": [
+    "no-plugs",
+    "difference-list",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 4512,
+   "qref": "TT-004512",
+   "id": "tarmssummaryreport-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When in the month does the confirmed workflow place the Summary Report reconciliation?",
+   "options": {
+    "A": "Between the 25th and the end of the month",
+    "B": "On the 1st of every month only",
+    "C": "Only at the financial year-end"
+   },
+   "correct": "A",
+   "explanation": "The confirmed monthly workflow (§19.1) places the Summary Report review against the company's ledger between the 25th and month-end, with allocation queries raised via E-Messaging. B and C misstate the cadence.",
+   "source_ref": "Section B; SSP guide §19.1",
+   "tags": [
+    "workflow",
+    "after-25th",
+    "monthly"
+   ]
+  },
+  {
+   "qid": 4513,
+   "qref": "TT-004513",
+   "id": "tarmssummaryreport-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo's income-tax (USD) head differs from her schedule by USD 412, which the Tax Type Report shows as an interest line dated to a prior late fourth QPD. Which class is it and what does she do?",
+   "options": {
+    "A": "Class 4 (interest accrual) — recompute from s 71(2), book the accrual, pay the residue and minute it",
+    "B": "Class 2 (unnotified assessment) — object within 30 days",
+    "C": "Class 1 (unallocated payment) — raise an E-Messaging query"
+   },
+   "correct": "A",
+   "explanation": "The USD 412 is an interest line from a prior late QPD — a Class 4 accrual gap; she recomputes from s 71(2) (rate per SI 212/2022), books it, pays the residue and minutes it, for fifteen minutes and the interest she always owed. B and C misclassify a genuine interest accrual.",
+   "source_ref": "Section D.1 (Rudo); Class 4; ITA s 71(2)",
+   "tags": [
+    "scenario",
+    "class-4",
+    "interest",
+    "qpd"
+   ]
+  },
+  {
+   "qid": 4514,
+   "qref": "TT-004514",
+   "id": "tarmssummaryreport-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Pamberi's books show ZWG 14,000 of PAYE paid but the SSP shows nothing on PAYE-ZWG. Which class is it and how is it routed?",
+   "options": {
+    "A": "Class 1 (unallocated payment) — a manual transfer with a malformed reference; four-hop trace then an E-Messaging allocation query with bank proof attached",
+    "B": "Class 2 (unnotified assessment) — object via Case Management",
+    "C": "Class 5 (own error) — correct your own ledger"
+   },
+   "correct": "A",
+   "explanation": "A payment your books record but the SSP does not show is a Class 1 unallocated payment (here a manual transfer with a malformed reference); trace it through the four hops and raise an E-Messaging allocation query with the bank confirmation attached. B and C misroute a payment-allocation problem.",
+   "source_ref": "Section D.2 (Pamberi); Class 1",
+   "tags": [
+    "scenario",
+    "class-1",
+    "unallocated-payment",
+    "malformed-reference"
+   ]
+  },
+  {
+   "qid": 4515,
+   "qref": "TT-004515",
+   "id": "tarmssummaryreport-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the third leg of the three-way tie (the instrument file) add to a reconciliation?",
+   "options": {
+    "A": "It converts \"the numbers differ\" into \"here is why they differ\" — every reconciling item is attached to an instrument or to the telling absence of one",
+    "B": "It is decorative and adds nothing",
+    "C": "It replaces the need for a control account"
+   },
+   "correct": "A",
+   "explanation": "The instrument file (returns filed, payments made, notices received) is what turns a bare difference into a finding; each reconciling item ties to an instrument or to its absence (a payment with no landing, a liability with no notice), which is itself the finding. B and C misunderstand its role.",
+   "source_ref": "Section C (three-way tie); instrument file",
+   "tags": [
+    "instrument-file",
+    "three-way-tie",
+    "findings"
+   ]
+  },
+  {
+   "qid": 4516,
+   "qref": "TT-004516",
+   "id": "tarmssummaryreport-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the four pages of the Taxpayer Accounting module?",
+   "options": {
+    "A": "Assessment Notices, Audit Assessment Notices, Summary Report, Tax Type Report",
+    "B": "Balance, New Payment, E-Banking, Withdrawal",
+    "C": "Pending, Submitted, Drafts, E-Agreement"
+   },
+   "correct": "A",
+   "explanation": "Taxpayer Accounting has four pages: Assessment Notices, Audit Assessment Notices, Summary Report and Tax Type Report. B lists Payments-module pages; C lists Tax Return Management pages.",
+   "source_ref": "Section B; Taxpayer Accounting module",
+   "tags": [
+    "taxpayer-accounting",
+    "four-pages",
+    "module"
+   ]
+  },
+  {
+   "qid": 4517,
+   "qref": "TT-004517",
+   "id": "tarmssummaryreport-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about statute and case law on the Summary Report itself?",
+   "options": {
+    "A": "There is none — it is an administrative rendering of the Single Account; its law is borrowed from the provisions that populate, police and demand records of the ledger",
+    "B": "A dedicated statute governs the Summary Report",
+    "C": "The Supreme Court has construed the Summary Report"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no statute or case addresses the Summary Report itself; its legal force is borrowed (s 37A populates it, the allocation engine shuffles it, the s 51 notice rules police it, s 37B/s 57 demand your own version). B and C are contradicted by the honest position.",
+   "source_ref": "Sections Executive Summary, E; case law",
+   "tags": [
+    "case-law",
+    "no-statute-on-report",
+    "borrowed-law"
+   ]
+  },
+  {
+   "qid": 4518,
+   "qref": "TT-004518",
+   "id": "tarmssummaryreport-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is a clean monthly reconciliation described as a \"pre-passed clearance check\"?",
+   "options": {
+    "A": "Because the ITF 263 compliance grid runs the same data (every head, returns and payments) — so a clean Summary Report reconciliation rehearses the Compliance Status check twelve times a year",
+    "B": "Because reconciliation issues the ITF 263 certificate automatically",
+    "C": "Because the ITF 263 ignores the Single Account"
+   },
+   "correct": "A",
+   "explanation": "The ITF 263 grid reads the same ledger data the Summary Report reflects, so a clean monthly reconciliation is the cheapest rehearsal of the clearance check — a clean reconciliation is a clearance application rehearsed twelve times a year. B overstates it (reconciliation does not issue the certificate); C is false.",
+   "source_ref": "Sections B, I; ITF 263 grid",
+   "tags": [
+    "itf-263",
+    "clearance-rehearsal",
+    "same-data"
+   ]
+  }
+ ]
+}

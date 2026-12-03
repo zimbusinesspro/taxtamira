@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsemployees",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Managing Employees in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3839,
+   "qref": "TT-003839",
+   "id": "tarmsemployees-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the relationship between the Employee Management module and the monthly P2 return?",
+   "options": {
+    "A": "The P2 is the source document, and Employee Management merely archives a copy",
+    "B": "Employee Management is the source; the P2 is a report whose totals are derived from the per-employee earnings recorded there",
+    "C": "They are independent — the P2 is computed off-system and unrelated to the module"
+   },
+   "correct": "B",
+   "explanation": "The lesson's organising principle is 'the P2 is the report; Employee Management is the source' — the SSP derives the P2 totals from the per-employee Employees and Earnings data. A reverses the relationship; C describes the legacy off-system approach TaRMS replaced.",
+   "source_ref": "Executive Summary; Section A; Section C.4",
+   "tags": [
+    "Employee Management",
+    "P2",
+    "data flow"
+   ]
+  },
+  {
+   "qid": 3840,
+   "qref": "TT-003840",
+   "id": "tarmsemployees-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the three pages of the Employee Management module?",
+   "options": {
+    "A": "Employees, Earnings, and Assessment of Employee Earnings",
+    "B": "Registration, Returns, and Reconciliation",
+    "C": "Payroll, P2, and ITF 16"
+   },
+   "correct": "A",
+   "explanation": "The module has three pages: Employees (register/maintain workers and initiate income generation), Earnings (set method, capture/upload income, generate tax), and Assessment of Employee Earnings (review before the P2 is submitted). B and C list documents and processes, not the module's pages.",
+   "source_ref": "Executive Summary; Section C (the three pages)",
+   "tags": [
+    "module pages",
+    "Employees",
+    "Earnings"
+   ]
+  },
+  {
+   "qid": 3841,
+   "qref": "TT-003841",
+   "id": "tarmsemployees-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which schedule to the Income Tax Act [Chapter 23:06] governs PAYE (employees' tax)?",
+   "options": {
+    "A": "The Sixth Schedule",
+    "B": "The Thirteenth Schedule, made under sections 71, 72 and 73",
+    "C": "The Thirty-Third Schedule"
+   },
+   "correct": "B",
+   "explanation": "PAYE is the Thirteenth Schedule ('Employees' Tax'), made under ss 71-73. The Sixth Schedule deals with pension contributions; the Thirty-Third Schedule covers non-executive directors' fees withholding. s 73 is the charging hook for employees' tax.",
+   "source_ref": "Executive Summary; Section B; ITA Thirteenth Schedule",
+   "tags": [
+    "Thirteenth Schedule",
+    "PAYE",
+    "ss 71-73"
+   ]
+  },
+  {
+   "qid": 3842,
+   "qref": "TT-003842",
+   "id": "tarmsemployees-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 1, an 'employee' for withholding purposes is an individual paid remuneration at an annual rate above which figure for the 2025 year of assessment?",
+   "options": {
+    "A": "The tax-free threshold in s 14(2)(a)(i) of the Finance Act — ZiG 33,600 / USD 1,200 per year",
+    "B": "Any amount at all — every worker is an employee regardless of pay",
+    "C": "ZiG 100,000 / USD 5,000 per year"
+   },
+   "correct": "A",
+   "explanation": "The para 1 'employee' definition is pegged to the s 14(2)(a)(i) tax-free threshold — for 2025, ZiG 33,600 / USD 1,200 p.a. (ZiG 2,800 / USD 100 per month). A worker paid at or below it has no tax to withhold. B ignores the threshold peg; C states the wrong figures.",
+   "source_ref": "Executive Summary; Section B (para 1); FA s 14(2)(a)(i)",
+   "tags": [
+    "para 1",
+    "employee definition",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 3843,
+   "qref": "TT-003843",
+   "id": "tarmsemployees-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does paragraph 1 treat a genuine independent contractor?",
+   "options": {
+    "A": "As an employee whose fees go on the P2 like any other worker",
+    "B": "Excluded from 'remuneration' by the para 1(a) carve-out — not an employee, not on the P2; instead exposed to s 80 30% withholding on a REV 5 where no valid tax clearance exists",
+    "C": "As exempt from all Zimbabwean tax"
+   },
+   "correct": "B",
+   "explanation": "Para 1(a) carves amounts paid for services in an independently-conducted trade out of 'remuneration', so a contractor is not an employee, does not belong in a P2, and is instead within s 80's 30% withholding on a REV 5 absent a valid ITF 263. A wrongly puts them on the P2; C wrongly exempts them entirely.",
+   "source_ref": "Executive Summary; Sections B (para 1(a)), C.1; s 80",
+   "tags": [
+    "contractor",
+    "para 1(a)",
+    "s 80"
+   ]
+  },
+  {
+   "qid": 3844,
+   "qref": "TT-003844",
+   "id": "tarmsemployees-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Within what time of becoming an employer must a person register, under paragraph 2(1)?",
+   "options": {
+    "A": "Within 14 days",
+    "B": "Within 30 days",
+    "C": "Within 7 days"
+   },
+   "correct": "A",
+   "explanation": "Para 2(1) requires registration as an employer within 14 days of becoming an employer; para 2(2) adds a further 14-day duty to notify an address change or cessation. 30 days (B) is the annual-return/ITF 16 deadline; 7 days (C) is the employee's tax-code declaration period under para 16.",
+   "source_ref": "Section B (para 2); Table 3",
+   "tags": [
+    "para 2",
+    "registration",
+    "14 days"
+   ]
+  },
+  {
+   "qid": 3845,
+   "qref": "TT-003845",
+   "id": "tarmsemployees-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By what date must an employer remit withheld PAYE under paragraph 3(1)?",
+   "options": {
+    "A": "The 15th day of the following month",
+    "B": "The 10th day of the following month",
+    "C": "The last day of the same month"
+   },
+   "correct": "B",
+   "explanation": "Para 3(1) requires payment by the 10th day of the month following (with a possible extension not exceeding 7 days for good cause). The 15th (A) is the VAT deadline — conflating the two is a named pitfall. There is no same-month rule (C).",
+   "source_ref": "Section B (para 3); Table 3; F(9)",
+   "tags": [
+    "para 3",
+    "10th",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 3846,
+   "qref": "TT-003846",
+   "id": "tarmsemployees-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does the paragraph 3 duty to withhold depend on the employer having registered?",
+   "options": {
+    "A": "Yes — there is no duty to withhold until registration is complete",
+    "B": "No — the duty bites 'whether or not he has registered'; non-registration is no escape",
+    "C": "Only for employers with more than 10 staff"
+   },
+   "correct": "B",
+   "explanation": "Para 3(1) imposes the withholding duty 'whether or not he has registered', so late or non-registration does not defer the tax — it merely adds exposure under para 10. A and C invent preconditions the Schedule does not contain.",
+   "source_ref": "Section B (para 3, point (i)); Section H(1)",
+   "tags": [
+    "para 3",
+    "withholding duty",
+    "registration"
+   ]
+  },
+  {
+   "qid": 3847,
+   "qref": "TT-003847",
+   "id": "tarmsemployees-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 3(1b) and section 37AA, how must foreign-currency and local-currency remuneration be handled?",
+   "options": {
+    "A": "Netted into a single P2 at the prevailing exchange rate",
+    "B": "Determined and paid separately — USD payroll generates a USD P2 and ZiG payroll a ZiG P2, never netted",
+    "C": "Converted entirely into USD before computing tax"
+   },
+   "correct": "B",
+   "explanation": "Para 3(1b) requires foreign-currency remuneration to be determined separately, and s 37AA keeps the two streams on separate rails: a USD P2 and a ZiG P2, never netted — two returns, two payments. A and C both improperly merge or convert the streams.",
+   "source_ref": "Executive Summary; Sections B (para 3(1b)), C.2, F(5); s 37AA",
+   "tags": [
+    "para 3(1b)",
+    "s 37AA",
+    "currency separation"
+   ]
+  },
+  {
+   "qid": 3848,
+   "qref": "TT-003848",
+   "id": "tarmsemployees-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under paragraph 10, what is an employer who fails to withhold or remit personally liable for?",
+   "options": {
+    "A": "The unpaid tax only",
+    "B": "The unpaid tax plus a further amount equal to it (a 100% penalty), recoverable as debts due to the State",
+    "C": "A flat fine of USD 30 per employee"
+   },
+   "correct": "B",
+   "explanation": "Para 10(1) makes the employer personally liable for (a) the tax not withheld/paid and (b) a further amount equal to it — a 100% penalty — both debts due to the State (para 10(2)), with the Commissioner able to estimate under para 10(3)/s 45. A omits the penalty; C invents a flat fine.",
+   "source_ref": "Executive Summary; Section B (para 10); H(4)",
+   "tags": [
+    "para 10",
+    "personal liability",
+    "100% penalty"
+   ]
+  },
+  {
+   "qid": 3849,
+   "qref": "TT-003849",
+   "id": "tarmsemployees-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under paragraphs 11 and 12, which amounts can be remitted or recovered, and on what basis?",
+   "options": {
+    "A": "The penalty is remissible only where there was no intent to evade (para 11); the employer may recover the tax from the employee (para 12) but NOT the further amount (penalty)",
+    "B": "Both the tax and the penalty may always be recovered from the employee",
+    "C": "Neither the tax nor the penalty may ever be remitted or recovered"
+   },
+   "correct": "A",
+   "explanation": "Para 11 allows remission of the further amount (penalty) only where the Commissioner is satisfied there was no intent to evade (Endeavour Foundation 95-SC-095). Para 12 lets the employer recover the tax from the employee but para 12(4) bars recovering the penalty. B wrongly allows recovering the penalty; C overstates the position.",
+   "source_ref": "Section B (paras 11-12); E (Endeavour Foundation); H(4)",
+   "tags": [
+    "para 11",
+    "para 12",
+    "remission"
+   ]
+  },
+  {
+   "qid": 3850,
+   "qref": "TT-003850",
+   "id": "tarmsemployees-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case is the anchor for the paragraph 11 remission discretion (penalty remissible only where the failure was not due to an intent to evade)?",
+   "options": {
+    "A": "PIL v ZIMRA (17-HH-213)",
+    "B": "The Endeavour Foundation and UDC Ltd v COT (95-SC-095)",
+    "C": "Mayor Logistics (Pvt) Ltd v ZIMRA (14-CC-007)"
+   },
+   "correct": "B",
+   "explanation": "Endeavour Foundation 95-SC-095 is annotated to para 10/11 and is the doctrinal hinge for para 11 remission — the 100% penalty is remissible only absent an intent to evade. PIL (A) concerns records/computer evidence; Mayor Logistics (C) concerns the s 71(1) payment master clause.",
+   "source_ref": "Section E (case law); H(2)",
+   "tags": [
+    "Endeavour Foundation",
+    "remission",
+    "case law"
+   ]
+  },
+  {
+   "qid": 3851,
+   "qref": "TT-003851",
+   "id": "tarmsemployees-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the employees' tax certificate the module generates at year-end, and within what time must it be furnished?",
+   "options": {
+    "A": "The ITF 263, due within 7 days of year-end",
+    "B": "The ITF 16, delivered to each employee and copied to ZIMRA within 30 days of year-end (14 days on cessation)",
+    "C": "The REV 5, due within 90 days of year-end"
+   },
+   "correct": "B",
+   "explanation": "Para 14 requires delivery of an employees' tax certificate — the ITF 16 — to each employee and a copy to the Commissioner within 30 days after year-end (14 days on cessation), retained 6 years (para 15(9)). The ITF 263 (A) is a tax clearance; the REV 5 (C) is the contractor-withholding form.",
+   "source_ref": "Executive Summary; Section B (paras 14-15)",
+   "tags": [
+    "ITF 16",
+    "para 14",
+    "year-end"
+   ]
+  },
+  {
+   "qid": 3852,
+   "qref": "TT-003852",
+   "id": "tarmsemployees-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson insist you keep leavers, casuals and below-threshold staff on the Employees register rather than deleting them mid-year?",
+   "options": {
+    "A": "Because ZIMRA charges a fee for each deletion",
+    "B": "So part-year earnings and ITF 16s are captured and the year-end reconciliation (twelve P2s = sum of ITF 16s) balances; a below-threshold worker also stays in place if a mid-year raise crosses the threshold",
+    "C": "Because deleting any record is technically impossible in TaRMS"
+   },
+   "correct": "B",
+   "explanation": "The register is the whole workforce: retaining leavers and casuals captures their part-year earnings and ITF 16 (para 4 reconciliation), and keeping below-threshold staff means a mid-year raise above the threshold is picked up automatically. Manage status, do not delete. A and C invent fees and technical limits.",
+   "source_ref": "Sections C.1, F(6)-(7), I; para 4",
+   "tags": [
+    "register",
+    "status management",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3853,
+   "qref": "TT-003853",
+   "id": "tarmsemployees-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the Earnings page, how is the AIDS Levy computed?",
+   "options": {
+    "A": "3% of each employee's remuneration",
+    "B": "3% of the PAYE (the tax), not of pay",
+    "C": "3% of the employer's total wage bill"
+   },
+   "correct": "B",
+   "explanation": "The AIDS Levy is 3% of the PAYE tax, not of remuneration — the lesson calls computing it on pay 'the single most-mis-computed figure'. On the Earnings page the base is the tax. A and C apply the 3% to the wrong base.",
+   "source_ref": "Sections C.2, F(4); National AIDS Council Act read with Finance Act",
+   "tags": [
+    "AIDS Levy",
+    "3% of tax",
+    "Earnings"
+   ]
+  },
+  {
+   "qid": 3854,
+   "qref": "TT-003854",
+   "id": "tarmsemployees-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the purpose of the 'Assessment of Employee Earnings' page?",
+   "options": {
+    "A": "It is where ZIMRA raises an estimated assessment against the employer",
+    "B": "It is the pre-submission control gate — review the system's computed earnings, PAYE and AIDS Levy before the P2 totals harden into a return",
+    "C": "It is where employees lodge objections to their tax codes"
+   },
+   "correct": "B",
+   "explanation": "The page lets the employer review computed earnings before submitting the P2 — the last cheap correction point to catch omitted benefits, a wrongly-swept-in contractor, wrong currency stream or stale tax code. A confuses it with ZIMRA's estimation power (para 10(3)); C invents an objection function.",
+   "source_ref": "Sections C.3, F(10); Table 1",
+   "tags": [
+    "Assessment of Employee Earnings",
+    "control gate",
+    "review"
+   ]
+  },
+  {
+   "qid": 3855,
+   "qref": "TT-003855",
+   "id": "tarmsemployees-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mbare Hardware's USD staff: a manager on USD 1,800 (tax 455) and two sales staff on USD 800 (tax 165 each). Using the confirmed 2025 table points, what is the USD P2 total including the 3% AIDS Levy?",
+   "options": {
+    "A": "USD 785.00",
+    "B": "USD 808.55",
+    "C": "USD 950.00"
+   },
+   "correct": "B",
+   "explanation": "PAYE = 455 + 165 + 165 = USD 785; AIDS Levy = 3% × 785 = USD 23.55; total = 785 + 23.55 = USD 808.55. A omits the AIDS Levy; C (950) is the different Knowledge-Check scenario (1,800 + three × 800) PAYE, not this one.",
+   "source_ref": "Section D.2; C.2 table reference points",
+   "tags": [
+    "calculation",
+    "USD P2",
+    "AIDS Levy"
+   ]
+  },
+  {
+   "qid": 3856,
+   "qref": "TT-003856",
+   "id": "tarmsemployees-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mbare Hardware's ZiG staff: two supervisors on ZiG 18,000 (tax 3,520 each) and three assistants on ZiG 5,000 (tax 440 each). What is the ZiG P2 total including the 3% AIDS Levy?",
+   "options": {
+    "A": "ZiG 8,360.00",
+    "B": "ZiG 8,610.80",
+    "C": "ZiG 10,876.80"
+   },
+   "correct": "B",
+   "explanation": "PAYE = (3,520 × 2) + (440 × 3) = 7,040 + 1,320 = ZiG 8,360; AIDS Levy = 3% × 8,360 = ZiG 250.80; total = 8,360 + 250.80 = ZiG 8,610.80. A omits the AIDS Levy; C (10,876.80) is the Knowledge-Check scenario with three supervisors, not this one.",
+   "source_ref": "Section D.2; C.2 table reference points",
+   "tags": [
+    "calculation",
+    "ZiG P2",
+    "AIDS Levy"
+   ]
+  },
+  {
+   "qid": 3857,
+   "qref": "TT-003857",
+   "id": "tarmsemployees-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Zhou (Pvt) Ltd pays 4 staff in USD (one at 1,800 → 455; three at 800 → 165 each) and 3 staff in ZiG (all at 18,000 → 3,520 each). How many returns/payments are filed and what is the ZiG P2 total including AIDS Levy?",
+   "options": {
+    "A": "One combined return; ZiG total 10,560.00",
+    "B": "Two returns and two payments; ZiG P2 total 10,876.80",
+    "C": "Two returns; ZiG P2 total 3,520.00"
+   },
+   "correct": "B",
+   "explanation": "Two returns and two payments — one per currency, both due by the 10th, never netted. ZiG PAYE = 3 × 3,520 = 10,560; AIDS Levy = 3% × 10,560 = 316.80; ZiG P2 total = 10,876.80. A wrongly combines the streams and omits the levy; C uses one employee's tax only.",
+   "source_ref": "Sections G(3), H(3); para 3(1b)/s 37AA",
+   "tags": [
+    "calculation",
+    "two P2s",
+    "currency"
+   ]
+  },
+  {
+   "qid": 3858,
+   "qref": "TT-003858",
+   "id": "tarmsemployees-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company pays a software developer USD 1,200/month under a contract calling him an 'independent consultant', but he works set hours, only for this company, using its equipment, and nothing is put on the P2. What is the risk?",
+   "options": {
+    "A": "None — the contract label is conclusive, so he is correctly off the P2",
+    "B": "He is almost certainly a disguised employee; the para 1(a) carve-out needs a genuinely independent trade, so leaving him off the P2 is an under-withholding that para 10 turns into the company's personal liability plus 100%",
+    "C": "He must be charged VAT, not PAYE"
+   },
+   "correct": "B",
+   "explanation": "Fixed hours, exclusivity and use of the company's equipment point to a contract of service (employment), so the para 1(a) carve-out — which needs a genuinely independent trade — does not apply. Treating him as a contractor is an under-withholding that para 10 makes the company's personal liability plus a 100% penalty (remission only absent intent to evade, para 11). A treats the label as conclusive; C misidentifies the tax.",
+   "source_ref": "Sections G(2), H(2); paras 1(a), 10, 11",
+   "tags": [
+    "scenario",
+    "disguised employee",
+    "classification"
+   ]
+  },
+  {
+   "qid": 3859,
+   "qref": "TT-003859",
+   "id": "tarmsemployees-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mrs Chari employs a domestic worker (ZiG 4,000/month) and a part-time gardener (ZiG 2,500/month), both in ZiG, when the 2025 monthly tax-free figure is ZiG 2,800. How are they treated?",
+   "options": {
+    "A": "Neither needs to be registered because she is a sole trader",
+    "B": "Both go on the Employees register; the gardener (ZiG 2,500, below ZiG 2,800) attracts no PAYE, while the domestic (ZiG 4,000, above the threshold) has PAYE computed on the ZiG table",
+    "C": "Both attract PAYE because any wage is taxable"
+   },
+   "correct": "B",
+   "explanation": "Both workers go on the register, but the gardener at ZiG 2,500 is below the ZiG 2,800 monthly threshold (no PAYE), while the domestic at ZiG 4,000 is above it (PAYE on the ZiG table). If the gardener's pay later rises above the threshold, the register already holds him. A wrongly exempts a sole trader; C ignores the threshold.",
+   "source_ref": "Section D.1; para 1; FA s 14(2)(a)(i)",
+   "tags": [
+    "scenario",
+    "threshold",
+    "sole trader"
+   ]
+  },
+  {
+   "qid": 3860,
+   "qref": "TT-003860",
+   "id": "tarmsemployees-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mrs Moyo starts a business on 3 March and hires two employees that day, paying them at month-end. By when must she register, and is her March/April PAYE excused if she only registers in May?",
+   "options": {
+    "A": "By 17 March (within 14 days, para 2(1)); the PAYE is NOT excused — para 3(1) imposes the duty whether or not registered, so March and April PAYE were due on 10 April and 10 May",
+    "B": "By 31 March; late registration cancels the March/April PAYE",
+    "C": "By 2 April (30 days); PAYE only starts once registered"
+   },
+   "correct": "A",
+   "explanation": "She became an employer on 3 March, so para 2(1) requires registration within 14 days — by 17 March. Late registration does not defer the tax: para 3(1) imposes the withholding duty whether or not registered, and para 10 makes any failure her personal liability plus a further equal amount. B and C both wrongly tie the tax to the registration date.",
+   "source_ref": "Sections G(1), H(1); paras 2(1), 3(1), 10",
+   "tags": [
+    "scenario",
+    "registration",
+    "14 days"
+   ]
+  },
+  {
+   "qid": 3861,
+   "qref": "TT-003861",
+   "id": "tarmsemployees-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 20A, what is the Final Deduction System (FDS) and why does it matter for most employees?",
+   "options": {
+    "A": "A system letting employees defer all tax to year-end",
+    "B": "A directive to withhold so that the year's PAYE is as nearly as possible the same as the income tax payable, making monthly PAYE the employee's final tax — so most employees need not file an ITF 1",
+    "C": "A scheme that exempts employees earning in USD from PAYE"
+   },
+   "correct": "B",
+   "explanation": "Para 20A lets the Commissioner direct withholding so the year's PAYE is as nearly as possible equal to the income tax payable, making monthly deductions the employee's final tax. With nothing left to assess, those employees fall within the para 20A / s 37A(8) filing exemption and need not lodge an ITF 1 — the Employee Management module is the FDS in software. A and C misdescribe it.",
+   "source_ref": "Sections B (para 20A), D.3, H(5); s 37A(8)",
+   "tags": [
+    "para 20A",
+    "FDS",
+    "ITF 1"
+   ]
+  },
+  {
+   "qid": 3862,
+   "qref": "TT-003862",
+   "id": "tarmsemployees-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employer omits company-car and housing benefits from the Earnings page for a year and is then audited. Who bears the under-withheld tax and penalty, and can any of it be recovered from staff?",
+   "options": {
+    "A": "The employees bear everything because the benefits were theirs",
+    "B": "The employer bears the tax plus a further equal amount (para 10); it may recover the tax from employees (para 12(1)) but para 12(4) bars recovering the penalty, which is remissible only absent intent to evade (para 11)",
+    "C": "Nothing is owed because benefits are not remuneration"
+   },
+   "correct": "B",
+   "explanation": "Benefits are remuneration via para 1 (drawing in s 8(1)(b)/(c)/(f)), so omitting them under-withholds. The employer bears the tax plus a 100% further amount (para 10), may recover the tax from employees (para 12(1)) but not the penalty (para 12(4)); remission needs no intent to evade (para 11). A misallocates liability; C wrongly says benefits are not remuneration.",
+   "source_ref": "Sections G(4), H(4), F(3); paras 1, 10, 11, 12",
+   "tags": [
+    "scenario",
+    "benefits",
+    "para 10/12"
+   ]
+  },
+  {
+   "qid": 3863,
+   "qref": "TT-003863",
+   "id": "tarmsemployees-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A non-resident parent company pays three seconded expatriates working at a Zimbabwean subsidiary. How must PAYE be handled under paragraph 2(4)-(6)?",
+   "options": {
+    "A": "No PAYE applies because the payer is non-resident",
+    "B": "A resident representative must be appointed to register and operate PAYE on the parent's behalf, and the expatriates still go on the Zimbabwean entity's Employee Management register",
+    "C": "The expatriates must each register themselves as employers"
+   },
+   "correct": "B",
+   "explanation": "A non-resident employer is caught by the Schedule, and para 2(4)-(6) forces it to appoint a resident representative to register and act as its agent; the seconded expatriates still appear on the Zimbabwean entity's Employee Management register. A wrongly exempts non-resident payers; C misplaces the registration duty.",
+   "source_ref": "Sections B (para 2(4)-(6)), D.3; para 2",
+   "tags": [
+    "scenario",
+    "non-resident employer",
+    "resident representative"
+   ]
+  },
+  {
+   "qid": 3864,
+   "qref": "TT-003864",
+   "id": "tarmsemployees-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 8, how does PAYE rank against a garnishee or attachment order on an employee's pay?",
+   "options": {
+    "A": "The garnishee takes priority; PAYE comes off whatever is left",
+    "B": "PAYE operates in derogation of any other law or agreement governing deductions, so it comes off BEFORE any garnishee or attachment, which only bites the net",
+    "C": "PAYE and the garnishee share the pay equally"
+   },
+   "correct": "B",
+   "explanation": "Para 8 makes paragraph 3 operate in derogation of any other law, instrument or agreement governing deductions, so PAYE comes off first and a garnishee or attachment only ever bites the net pay. A and C wrongly subordinate or equalise PAYE against the garnishee.",
+   "source_ref": "Section B (para 8)",
+   "tags": [
+    "para 8",
+    "garnishee",
+    "priority"
+   ]
+  },
+  {
+   "qid": 3865,
+   "qref": "TT-003865",
+   "id": "tarmsemployees-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under paragraph 16, within what time must an employee give the employer a tax-code declaration?",
+   "options": {
+    "A": "Within 7 days of becoming an employee (and a fresh one within 7 days of any change)",
+    "B": "Within 14 days of becoming an employee",
+    "C": "Only at the end of the tax year"
+   },
+   "correct": "A",
+   "explanation": "Para 16 requires the employee to give a tax-code declaration within 7 days of becoming an employee, and a fresh one within 7 days of any change; without a current declaration the employer must withhold on the prescribed tables (para 3(3)). B and C state the wrong period.",
+   "source_ref": "Sections B (para 16), F(11)",
+   "tags": [
+    "para 16",
+    "tax code",
+    "7 days"
+   ]
+  },
+  {
+   "qid": 3866,
+   "qref": "TT-003866",
+   "id": "tarmsemployees-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson contrasts the PAYE deadline with the VAT deadline as a named pitfall. Which is correct?",
+   "options": {
+    "A": "PAYE (P2) is due on the 10th; VAT 7 is due on the 15th — pacing payroll to the VAT date files PAYE five days late every month",
+    "B": "Both PAYE and VAT are due on the 15th",
+    "C": "PAYE is due on the 15th and VAT on the 10th"
+   },
+   "correct": "A",
+   "explanation": "Table 3 and pitfall 9 distinguish the P2 (PAYE) deadline of the 10th from the VAT 7 deadline of the 15th (shortened from the 25th by FA(No.2) 7/2024); pacing payroll to the VAT date files PAYE five days late every month. B and C state the deadlines wrongly.",
+   "source_ref": "Sections F(9), Table 3; VAT Act s 28(1)",
+   "tags": [
+    "deadlines",
+    "10th vs 15th",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 3867,
+   "qref": "TT-003867",
+   "id": "tarmsemployees-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on the SSP Employee Management screens themselves?",
+   "options": {
+    "A": "Yes — several Supreme Court cases construe the screens directly",
+    "B": "No — stated honestly, there is no reported case on the screens; the load-bearing authority (Endeavour Foundation) is on the personal-liability/remission machinery, and classification turns on common-law contract-of/for-service tests",
+    "C": "Yes — PIL v ZIMRA was decided on the Earnings page"
+   },
+   "correct": "B",
+   "explanation": "The lesson says honestly that no reported Zimbabwean case addresses the Employee Management screens; PAYE administration is statute-driven, with Endeavour Foundation 95-SC-095 the load-bearing authority on para 10/11 and PIL relevant only by analogy (records are scrutinised). A and C overstate the case law.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "classification"
+   ]
+  },
+  {
+   "qid": 3868,
+   "qref": "TT-003868",
+   "id": "tarmsemployees-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A single PAYE default has consequences beyond the P2 itself. What is the system-wide effect under section 80A / ITF 263?",
+   "options": {
+    "A": "It only affects future PAYE returns",
+    "B": "It disables tax clearance across every head — payroll discipline therefore protects the whole business, not just the P2",
+    "C": "It results in immediate deregistration of the company"
+   },
+   "correct": "B",
+   "explanation": "The lesson stresses that a single PAYE default disables tax clearance (ITF 263) across every tax head under s 80A — so keeping the Employee Management module clean protects the whole business, not merely the payroll return. A understates the reach; C invents automatic deregistration.",
+   "source_ref": "Executive Summary; Section I; s 80A/ITF 263",
+   "tags": [
+    "s 80A",
+    "ITF 263",
+    "tax clearance"
+   ]
+  }
+ ]
+}

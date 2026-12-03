@@ -1,0 +1,646 @@
+{
+ "lesson_slug": "tarmsautoclearance",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Automatic Tax Clearance: The Real-Time Compliance Check and Immediate ITF 263 Issuance",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3607,
+   "qref": "TT-003607",
+   "id": "tarmsautoclearance-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On the SSP, how is the ITF 263 Tax Clearance Certificate now issued?",
+   "options": {
+    "A": "a human Checking Officer decides whether to grant it",
+    "B": "the system runs a real-time compliance check across every registered revenue head and either issues immediately or surfaces the gaps",
+    "C": "it is mailed automatically every January regardless of compliance"
+   },
+   "correct": "B",
+   "explanation": "The ITF 263 is computed, not granted: on Submit the SSP runs a real-time check across every registered revenue head and either issues the certificate immediately or shows a Compliance Status panel listing the gaps. A human officer no longer decides (A), and it is not mailed regardless of compliance (C).",
+   "source_ref": "Executive Summary; Section A",
+   "tags": [
+    "ITF263",
+    "automatic",
+    "real-time"
+   ]
+  },
+  {
+   "qid": 3608,
+   "qref": "TT-003608",
+   "id": "tarmsautoclearance-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 80, a paying officer must withhold what percentage of a contract payment where the payee has no valid ITF 263?",
+   "options": {
+    "A": "10%",
+    "B": "15%",
+    "C": "30%"
+   },
+   "correct": "C",
+   "explanation": "Section 80 requires the paying officer to withhold 30% of the gross payment unless the payee produces a valid ITF 263; the withheld 30% is a provisional credit against the payee's income tax. 10% (A) and 15% (B) are not the s 80 rate.",
+   "source_ref": "Section B.1 (s 80)",
+   "tags": [
+    "s80",
+    "30%",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 3609,
+   "qref": "TT-003609",
+   "id": "tarmsautoclearance-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The s 80 withholding bites on contracts where the obligation to pay totals at least:",
+   "options": {
+    "A": "US$1,000 or more in a year of assessment (FA 13/2023)",
+    "B": "US$25,000 or more in a year of assessment",
+    "C": "US$100 per invoice"
+   },
+   "correct": "A",
+   "explanation": "Section 80 defines a 'contract' as an agreement to pay one or more persons US$1,000 or more in a year of assessment (threshold per Finance Act 13/2023), excluding employment, ordinary shop sales and specified agricultural deliveries. US$25,000 (B) is the VAT registration threshold; there is no US$100-per-invoice rule (C).",
+   "source_ref": "Section B.1 (s 80 contract definition)",
+   "tags": [
+    "s80",
+    "US$1000",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 3610,
+   "qref": "TT-003610",
+   "id": "tarmsautoclearance-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The 30% withheld under s 80 is best described as:",
+   "options": {
+    "A": "a penalty that is lost forever",
+    "B": "a provisional credit against the payee's eventual income tax - the harm is to working capital",
+    "C": "an additional tax on top of the income tax due"
+   },
+   "correct": "B",
+   "explanation": "The withheld 30% is remitted to ZIMRA and stands as a provisional credit against the payee's eventual income tax - not a penalty or extra tax. The real sanction is the working-capital damage of receiving 70 cents in the dollar for months. So it is neither lost (A) nor an additional charge (C).",
+   "source_ref": "Section B.1; Executive Summary",
+   "tags": [
+    "s80",
+    "provisional-credit",
+    "working-capital"
+   ]
+  },
+  {
+   "qid": 3611,
+   "qref": "TT-003611",
+   "id": "tarmsautoclearance-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An ITF 263 is normally valid until when, and the renewal window historically opens in which month?",
+   "options": {
+    "A": "valid to 31 December; renew from October",
+    "B": "valid for exactly 12 months from issue; renew in any month",
+    "C": "valid to 30 June; renew from January"
+   },
+   "correct": "A",
+   "explanation": "The certificate is normally valid for one calendar year expiring 31 December (shorter conditional periods possible), and renewal is applied for before expiry, the window historically running from October. It is not a rolling 12-month-from-issue validity (B) or a 30 June expiry (C).",
+   "source_ref": "Section B.4 (validity, renewal)",
+   "tags": [
+    "validity",
+    "renewal",
+    "October",
+    "31-December"
+   ]
+  },
+  {
+   "qid": 3612,
+   "qref": "TT-003612",
+   "id": "tarmsautoclearance-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When the automatic check fails, what does the SSP show?",
+   "options": {
+    "A": "a Compliance Status panel listing each missing return or payment to cure",
+    "B": "an immediate certificate with a warning watermark",
+    "C": "a fine notice for applying while non-compliant"
+   },
+   "correct": "A",
+   "explanation": "On failure the SSP shows a Compliance Status panel listing each missing return or payment; the taxpayer cures the items from Tax Return Management and Payments and re-runs. There is no watermarked certificate (B) and no fine for merely applying (C).",
+   "source_ref": "Executive Summary; Section C.1 Branch B",
+   "tags": [
+    "Compliance-Status-panel",
+    "cure",
+    "worklist"
+   ]
+  },
+  {
+   "qid": 3613,
+   "qref": "TT-003613",
+   "id": "tarmsautoclearance-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A counterparty checks a certificate's current validity through:",
+   "options": {
+    "A": "the Public Verification -> Tax Clearance Certificate facility (certificate number -> Valid/Invalid)",
+    "B": "phoning the taxpayer to confirm",
+    "C": "looking at the PDF's issue date alone"
+   },
+   "correct": "A",
+   "explanation": "The verification facility (Public Verification -> Tax Clearance Certificate) takes the certificate number and returns Valid/Invalid; paying officers must verify before each payment, because a certificate valid yesterday can be revoked today. Phoning the taxpayer (B) or trusting the PDF's issue date (C) does not catch a mid-year revocation.",
+   "source_ref": "Section C.4 (verification); Section B.4",
+   "tags": [
+    "verification",
+    "Valid-Invalid",
+    "counterparty"
+   ]
+  },
+  {
+   "qid": 3614,
+   "qref": "TT-003614",
+   "id": "tarmsautoclearance-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Mid-year revocation of an ITF 263 takes effect from:",
+   "options": {
+    "A": "the start of the calendar year, retroactively unwinding all gross payments",
+    "B": "the date of the revocation notice - payments after that revert to the 30% regime, but earlier gross payments are not unwound",
+    "C": "the date the taxpayer next applies for renewal"
+   },
+   "correct": "B",
+   "explanation": "Revocation operates from the date of the revocation notice: there is no retroactive unwinding of gross payments already received, but every payment after the notice reverts to the 70% (30% withheld) regime. It is neither retroactive to year-start (A) nor deferred to renewal (C).",
+   "source_ref": "Section B.4; Section C.4",
+   "tags": [
+    "revocation",
+    "notice-date",
+    "mid-year"
+   ]
+  },
+  {
+   "qid": 3615,
+   "qref": "TT-003615",
+   "id": "tarmsautoclearance-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the application, the 'withholding taxes' registration tick asks whether the taxpayer:",
+   "options": {
+    "A": "is a withholding AGENT (obliged to withhold and remit), not whether its own receipts suffer withholding",
+    "B": "has ever had any payment withheld from it",
+    "C": "wants to opt out of all withholding taxes"
+   },
+   "correct": "A",
+   "explanation": "The guide flags that the withholding-taxes tick refers to the taxpayer's role AS a withholding agent (obliged to withhold and remit), not its own subject-to-WHT receipts. Mis-ticking - e.g. ticking because your receipts suffer WHT (B) - triggers a query and stalls the automated path; there is no opt-out tick (C).",
+   "source_ref": "Section C.1 step 5; Section F pitfall 4",
+   "tags": [
+    "withholding-agent",
+    "tick",
+    "registration-head"
+   ]
+  },
+  {
+   "qid": 3616,
+   "qref": "TT-003616",
+   "id": "tarmsautoclearance-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The guide is categorical that an outstanding grid item is only cured when the taxpayer has:",
+   "options": {
+    "A": "filed the missing return only",
+    "B": "filed the missing return AND paid any amount due, together with any penalty and interest",
+    "C": "lodged an objection to the assessment"
+   },
+   "correct": "B",
+   "explanation": "Curing a gap requires both the return AND the money: file the missing return and pay any amount due together with any penalty and interest. A filed-but-unpaid period still blocks (pitfall 5), so filing alone (A) is insufficient; objecting (C) does not clean the ledger (pay-now-argue-later).",
+   "source_ref": "Section B.3; Section F pitfall 5",
+   "tags": [
+    "cure",
+    "return-and-money",
+    "penalty-interest"
+   ]
+  },
+  {
+   "qid": 3617,
+   "qref": "TT-003617",
+   "id": "tarmsautoclearance-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 60B (FA(No.2) 7/2024) widens the impact of a failed clearance check by barring:",
+   "options": {
+    "A": "credit above US$20,000 in any 12 months to corporates and trustees without clearance (5% civil default and a level-14 fine for the lender)",
+    "B": "all bank accounts for non-compliant taxpayers",
+    "C": "any export of goods without clearance"
+   },
+   "correct": "A",
+   "explanation": "Section 60B (w.e.f. 1 January 2025) bars credit above US$20,000 in any 12 months to corporates and trustees without clearance, on pain of a 5% civil default and a level-14 fine for the lender - so a failed check can technically freeze bank drawdowns above that ceiling. It does not bar all bank accounts (B) or all exports (C).",
+   "source_ref": "Section B.2 (s 60B)",
+   "tags": [
+    "s60B",
+    "credit",
+    "US$20000",
+    "blast-radius"
+   ]
+  },
+  {
+   "qid": 3618,
+   "qref": "TT-003618",
+   "id": "tarmsautoclearance-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80A (FA 2024), the nine listed professions cannot be certified, licensed or renewed without a tax clearance that is:",
+   "options": {
+    "A": "valid no earlier than 30 days before its production",
+    "B": "at least three years old",
+    "C": "issued by a private auditor"
+   },
+   "correct": "A",
+   "explanation": "Section 80A(4) requires the nine professions (architects, engineers, land surveyors, legal practitioners, auditors/accountants, health professions, veterinarians, estate agents, quantity surveyors) to produce a clearance valid no earlier than 30 days before its production - a 'fresh' certificate. It is not an aged certificate (B) and is issued by ZIMRA, not a private auditor (C).",
+   "source_ref": "Section B.2 (s 80A)",
+   "tags": [
+    "s80A",
+    "professions",
+    "30-day-fresh"
+   ]
+  },
+  {
+   "qid": 3619,
+   "qref": "TT-003619",
+   "id": "tarmsautoclearance-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson say automation makes applying EARLY (October) rational?",
+   "options": {
+    "A": "because the check costs a fee each time, so October is cheapest",
+    "B": "because the check is repeatable and effectively free - a failure in October leaves two months of cure time before the 31 December expiry, while a January failure is already bleeding 30%",
+    "C": "because certificates issued in October last longer than those issued later"
+   },
+   "correct": "B",
+   "explanation": "The automated check is repeatable at no cost, so applying early turns it into a free pre-audit with two months of cure time before 31 December; a failure discovered on 5 January is already bleeding 30% on every receipt. The check is not fee-charged (A), and issue month does not change the 31 December expiry (C).",
+   "source_ref": "Section C.2; Section F pitfall 1; Section H Answer 3",
+   "tags": [
+    "October",
+    "repeatable",
+    "free-check",
+    "strategy"
+   ]
+  },
+  {
+   "qid": 3620,
+   "qref": "TT-003620",
+   "id": "tarmsautoclearance-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The real-time check tests which records?",
+   "options": {
+    "A": "the taxpayer's in-house accounting records",
+    "B": "ZIMRA's own ledger of returns and payments - so a mis-allocated payment or a return still in 'Waiting for Approval' may not register as compliant",
+    "C": "the taxpayer's bank statements directly"
+   },
+   "correct": "B",
+   "explanation": "The check is real-time against ZIMRA's records, not the taxpayer's in-house books - so a mis-allocated payment or a return still in Waiting for Approval may not yet register as compliant. The safe sequence is to reconcile the Summary Report before applying. It does not read in-house records (A) or bank statements directly (C).",
+   "source_ref": "Section C.2 (what real-time means)",
+   "tags": [
+    "real-time",
+    "ZIMRA-ledger",
+    "reconcile-first"
+   ]
+  },
+  {
+   "qid": 3621,
+   "qref": "TT-003621",
+   "id": "tarmsautoclearance-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which is the correct FIRST cure when the Compliance Status panel lists a missing NIL return?",
+   "options": {
+    "A": "ignore it - nil returns are not required",
+    "B": "file the nil return now - it is the cheapest cure on the panel (a nil return is a return; Packers principle)",
+    "C": "wait until renewal to deal with it"
+   },
+   "correct": "B",
+   "explanation": "A missing nil return is the zero-cost cure - file it now (s 28(2)/Packers on the VAT side; s 37A(2)); a nil return is a return. Ignoring it (A) leaves the grid blocked, and waiting until renewal (C) keeps the certificate unissuable.",
+   "source_ref": "Section C.3 (cure loop); Section H Answer 2",
+   "tags": [
+    "nil-return",
+    "cure-order",
+    "Packers"
+   ]
+  },
+  {
+   "qid": 3622,
+   "qref": "TT-003622",
+   "id": "tarmsautoclearance-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the registered LEGAL name (not the trade name) required in the application header?",
+   "options": {
+    "A": "the header pre-populates from the taxpayer profile and ZIMRA cross-checks the application against it; using the trade name in the legal-name field is a flagged error that delays clearance",
+    "B": "trade names are illegal in Zimbabwe",
+    "C": "the legal name is only needed for VAT registration"
+   },
+   "correct": "A",
+   "explanation": "The header pre-populates from the taxpayer profile and ZIMRA cross-checks the application against it; the guide flags putting the trade name in the legal-name field as a classic error that delays clearance - so fix the profile first, then apply. Trade names are lawful (B), and the legal name is needed for the clearance, not only VAT (C).",
+   "source_ref": "Section C.1 step 4; Section F pitfall 3",
+   "tags": [
+    "legal-name",
+    "profile",
+    "cross-check"
+   ]
+  },
+  {
+   "qid": 3623,
+   "qref": "TT-003623",
+   "id": "tarmsautoclearance-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson's 'strategic inversion' is that, under automation:",
+   "options": {
+    "A": "clearance is best obtained by clever application technique at year-end",
+    "B": "the only durable clearance strategy is continuous month-by-month compliance - the certificate becomes a by-product of a clean ledger",
+    "C": "taxpayers should apply only once every few years"
+   },
+   "correct": "B",
+   "explanation": "Because the check reads the live ledger, the only strategy that reliably produces a certificate on demand and keeps it alive all year is the monthly compliance routine (P2 by the 10th, VAT 7 by the 15th, QPDs on their dates); the certificate is a by-product. Application technique (A) cannot substitute for a clean ledger, and infrequent application (C) ignores the annual validity.",
+   "source_ref": "Section C.5 (strategic inversion)",
+   "tags": [
+    "monthly-compliance",
+    "by-product",
+    "strategy"
+   ]
+  },
+  {
+   "qid": 3624,
+   "qref": "TT-003624",
+   "id": "tarmsautoclearance-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which grid item corresponds to the QPD provisional-tax instalments, and on what dates do they fall?",
+   "options": {
+    "A": "ITF 16; 30 days after year-end",
+    "B": "QPD payment (s 72(7)) at 10/25/30/35% on 25 March, 25 June, 25 September and 20 December",
+    "C": "VAT 7; the 15th of each month"
+   },
+   "correct": "B",
+   "explanation": "The QPD payment grid item rests on s 72(7): provisional instalments of 10%, 25%, 30% and 35% on 25 March, 25 June, 25 September and 20 December. ITF 16 (A) is the annual employer reconciliation; VAT 7 (C) is the VAT return due the 15th.",
+   "source_ref": "Section B.3 (compliance grid)",
+   "tags": [
+    "QPD",
+    "s72(7)",
+    "10-25-30-35"
+   ]
+  },
+  {
+   "qid": 3625,
+   "qref": "TT-003625",
+   "id": "tarmsautoclearance-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson say 'an ITF 263 problem is never really an ITF 263 problem'?",
+   "options": {
+    "A": "because clearance is purely cosmetic",
+    "B": "because it is really a returns, payments or profile problem in disguise, cured in those modules - not in the Certificates module",
+    "C": "because ITF 263s are issued at random"
+   },
+   "correct": "B",
+   "explanation": "Since the check reads the live ledger, a failed clearance is a returns problem, a payments problem or a profile problem wearing the certificate's clothes - cured in Tax Return Management, Payments or the Profile module, not in the Certificates module. Clearance is not cosmetic (A) or random (C).",
+   "source_ref": "Section C.5",
+   "tags": [
+    "root-cause",
+    "returns-payments-profile"
+   ]
+  },
+  {
+   "qid": 3626,
+   "qref": "TT-003626",
+   "id": "tarmsautoclearance-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does lodging an objection to a blocking assessment clean the compliance grid for the automatic check?",
+   "options": {
+    "A": "yes - objecting suspends the debt and clears the grid",
+    "B": "no - pay-now-argue-later (s 69; VAT s 36) means the ledger still shows the debt; the binary check still refuses, and such cases are routed to manual clearance",
+    "C": "yes, but only for VAT assessments"
+   },
+   "correct": "B",
+   "explanation": "Objecting does not clean the ledger: pay-now-argue-later (s 69; VAT s 36) means the debt still shows, and the binary automatic check refuses. Genuinely contested items (or debts under an instalment plan) are routed to the manual-clearance route. So objecting neither suspends the debt (A) nor works for VAT only (C).",
+   "source_ref": "Section C.3 item 4; Section F pitfall 7; Section H Answer 5",
+   "tags": [
+    "pay-now-argue-later",
+    "objection",
+    "manual-clearance"
+   ]
+  },
+  {
+   "qid": 3627,
+   "qref": "TT-003627",
+   "id": "tarmsautoclearance-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tafara applies on 6 January having missed QPD 4 (due 20 December). Before he cures it, two clients run their January payment cycles on the 8th on invoices of USD 9,000 each. How much is withheld in total, and what is its character?",
+   "options": {
+    "A": "USD 2,700 withheld (30% of USD 9,000) - a provisional credit recoverable at year-end, but locked from cash flow for over a year",
+    "B": "USD 5,400 withheld - a permanent penalty",
+    "C": "nothing - the certificate lapse has no effect on payments"
+   },
+   "correct": "A",
+   "explanation": "With no valid ITF 263, each USD 9,000 invoice suffers 30% withholding, but the lesson prices the loss on a single invoice example of USD 9,000 -> USD 2,700 withheld; it is a provisional credit recoverable at year-end, not a penalty, but gone from cash flow for over a year. It is not a permanent penalty (B), and the lapse plainly bites on payments (C).",
+   "source_ref": "Section D.1 (Tafara scenario)",
+   "tags": [
+    "calculation",
+    "30%",
+    "provisional-credit",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 3628,
+   "qref": "TT-003628",
+   "id": "tarmsautoclearance-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A business receives USD 45,000 per month from registered-taxpayer customers. What is the cash withheld during a six-week (about 1.5-month) clearance lapse?",
+   "options": {
+    "A": "USD 6,750",
+    "B": "USD 20,250",
+    "C": "USD 13,500"
+   },
+   "correct": "B",
+   "explanation": "Six weeks is about 1.5 months: 1.5 x USD 45,000 x 30% = USD 20,250 withheld. USD 6,750 (A) is 30% of one month only x 0.5; USD 13,500 (C) is 30% of one month. The sum is a provisional credit, but it is working capital locked until the year's assessment is finalised, plus the s 80A/60B knock-ons.",
+   "source_ref": "Section G/H Question and Answer 3",
+   "tags": [
+    "calculation",
+    "lapse-cost",
+    "30%"
+   ]
+  },
+  {
+   "qid": 3629,
+   "qref": "TT-003629",
+   "id": "tarmsautoclearance-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Pamberi Hardware receives roughly USD 60,000 per month. If it lets its ITF 263 lapse in January, what is the monthly cash withheld at the s 80 rate?",
+   "options": {
+    "A": "USD 6,000",
+    "B": "USD 18,000",
+    "C": "USD 9,000"
+   },
+   "correct": "B",
+   "explanation": "At 30% on roughly USD 60,000 of monthly receipts, USD 18,000 per month is withheld - which is why the lesson calls treating the Compliance Status panel as a worklist 'the cheapest audit Pamberi will ever get'. USD 6,000 (A) is 10% and USD 9,000 (C) is 15%, not the s 80 rate.",
+   "source_ref": "Section D.2 (Pamberi scenario)",
+   "tags": [
+    "calculation",
+    "30%",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 3630,
+   "qref": "TT-003630",
+   "id": "tarmsautoclearance-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An automatic check fails for (i) an unfiled nil P2, (ii) a filed-but-unpaid foreign-currency VAT 7 of USD 4,000, and (iii) the prior-year ITF 12C unfiled with USD 6,500 estimated tax. What is the correct cure sequence and the penalty exposure on item (iii)?",
+   "options": {
+    "A": "pay item (iii) first; the nil P2 needs no action",
+    "B": "file the nil P2 first (zero cost); pay the VAT USD 4,000 plus Fifth Schedule interest at the 10% foreign-currency rate; file the ITF 12C and pay USD 6,500 plus interest, with s 46(1)(a) exposure of the greater of 100% of the tax (USD 6,500) or the level-7 fine, subject to s 46(6) remission",
+    "C": "lodge a single objection covering all three items instead of curing them"
+   },
+   "correct": "B",
+   "explanation": "Cure cheapest first: file the nil P2 (a nil return is a return). Then pay the VAT USD 4,000 plus Fifth Schedule interest at the 10% foreign-currency rate (SI 25/2025) from the due date. Then file the late ITF 12C (s 37A) and pay USD 6,500 plus interest; the penalty is s 46(1)(a) - the greater of 100% of the tax (USD 6,500) or the level-7 fine - subject to s 46(6) remission absent intent. The nil P2 does need filing (A), and objecting does not clean the grid (C).",
+   "source_ref": "Section G/H Question and Answer 2; Section B.3",
+   "tags": [
+    "scenario",
+    "cure-sequence",
+    "s46(1)(a)",
+    "10%-interest"
+   ]
+  },
+  {
+   "qid": 3631,
+   "qref": "TT-003631",
+   "id": "tarmsautoclearance-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A paying officer receives a supplier's ITF 263 PDF in January, files it, and pays gross all year. In July ZIMRA revokes the supplier's certificate. What should the officer have done, and what is the exposure?",
+   "options": {
+    "A": "nothing more was needed - a January PDF covers the whole year",
+    "B": "the officer should have verified the certificate's current status before each payment; from the revocation-notice date the certificate is invalid, and gross payments made after that without withholding expose the paying officer personally under s 80 (pre-notice payments are safe)",
+    "C": "the supplier, not the officer, bears all exposure for any post-revocation payments"
+   },
+   "correct": "B",
+   "explanation": "The officer should have verified status before each payment (certificate number -> Valid/Invalid), not relied on the January PDF. From the revocation-notice date the certificate is invalid, so gross payments after that without withholding expose the paying officer personally under s 80 to the 30% that should have been withheld; payments before the notice are safe (revocation is not retroactive). A January PDF does not cover the year (A), and the personal exposure is the officer's, not solely the supplier's (C).",
+   "source_ref": "Section G/H Question and Answer 4; Section C.4",
+   "tags": [
+    "scenario",
+    "verification",
+    "s80",
+    "paying-officer"
+   ]
+  },
+  {
+   "qid": 3632,
+   "qref": "TT-003632",
+   "id": "tarmsautoclearance-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Name a situation where the binary automatic check may refuse a taxpayer whose position is actually defensible, and where such cases go.",
+   "options": {
+    "A": "a blocking assessment under live objection, a debt under an approved instalment arrangement, or a migration-era ledger discrepancy - all routed to the manual-clearance pathway",
+    "B": "any case where the taxpayer simply forgot to file - routed to prosecution",
+    "C": "there are no such situations; the automatic check is always correct"
+   },
+   "correct": "A",
+   "explanation": "The binary check can refuse a defensible taxpayer where the records are unreadable to it: an assessment under live objection (the debt still shows), a debt under an approved instalment plan in good standing, or a migration-era discrepancy where a legacy payment/return did not migrate. These are routed to the manual-clearance pathway (the next lesson). A simple unfiled return is cured by filing, not prosecution (B), and the check is not infallible (C).",
+   "source_ref": "Section C.2; Section H Answer 5",
+   "tags": [
+    "scenario",
+    "manual-clearance",
+    "defensible",
+    "binary-check"
+   ]
+  },
+  {
+   "qid": 3633,
+   "qref": "TT-003633",
+   "id": "tarmsautoclearance-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which exclusions take a payment OUTSIDE the s 80 contract definition (so no ITF 263 is needed for gross payment)?",
+   "options": {
+    "A": "employment contracts, sales effected in shops in the ordinary course of business, and specified agricultural deliveries (e.g. GMB, small-scale gold)",
+    "B": "all payments to companies",
+    "C": "any payment under US$25,000"
+   },
+   "correct": "A",
+   "explanation": "Section 80 excludes employment contracts, sales effected in shops in the ordinary course of business, and specified agricultural deliveries (GMB; small-scale gold deliveries). It does not exclude all company payments (B), and the relevant threshold is US$1,000, not US$25,000 (C).",
+   "source_ref": "Section B.1 (s 80 contract definition exclusions)",
+   "tags": [
+    "s80",
+    "exclusions",
+    "employment"
+   ]
+  },
+  {
+   "qid": 3634,
+   "qref": "TT-003634",
+   "id": "tarmsautoclearance-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the compliance grid, the VAT 7 return deadline is now the:",
+   "options": {
+    "A": "15th of the following month (FA(No.2) 7/2024), and a nil return is still required (Packers International)",
+    "B": "10th of the following month",
+    "C": "end of the quarter"
+   },
+   "correct": "A",
+   "explanation": "The VAT 7 return is furnished by the 15th of the following month (deadline per FA(No.2) 7/2024), and nil periods must still be returned (Packers International 16-SC-028). The 10th (B) is the PAYE remittance date; VAT is monthly, not quarterly (C).",
+   "source_ref": "Section B.3 (compliance grid; VAT s 28)",
+   "tags": [
+    "VAT7",
+    "15th",
+    "nil-return",
+    "Packers"
+   ]
+  },
+  {
+   "qid": 3635,
+   "qref": "TT-003635",
+   "id": "tarmsautoclearance-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Holdings treats clearance as a continuous control. One subsidiary's missed VAT 7 in June triggers mid-year revocation. Why does the group catch it the same day, and what is the payoff?",
+   "options": {
+    "A": "because Notifications forward to the tax manager's mailbox, so the revocation is caught the same day, the return filed and re-issue sought before month-end payment cycles - the difference between a one-day and a one-month 30% bleed across the debtor book",
+    "B": "because ZIMRA phones every director personally on revocation",
+    "C": "because revocation cannot take effect until the next renewal"
+   },
+   "correct": "A",
+   "explanation": "Because Notifications forward to the tax manager's mailbox, the revocation notice is caught the same day, the missing VAT 7 filed, and re-issue sought before the month-end payment cycles - turning a potential one-month 30% bleed across the group's debtor book into a one-day event. ZIMRA does not phone directors (B), and revocation takes effect from the notice, not at renewal (C).",
+   "source_ref": "Section D.3 (Mukonde Holdings); Section C.4",
+   "tags": [
+    "scenario",
+    "Notifications",
+    "revocation",
+    "control"
+   ]
+  },
+  {
+   "qid": 3636,
+   "qref": "TT-003636",
+   "id": "tarmsautoclearance-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On the application, where the taxpayer holds both USD and ZiG accounts, the bank-details step should:",
+   "options": {
+    "A": "list both accounts, because refunds are made in the currency of the overpayment (the never-net doctrine)",
+    "B": "list only the USD account",
+    "C": "omit bank details entirely"
+   },
+   "correct": "A",
+   "explanation": "Both accounts should be listed because refunds are made in the currency of the overpayment - USD and ZiG never net (the never-net doctrine). Listing only USD (B) can misdirect a ZiG refund, and bank details are required, not optional (C).",
+   "source_ref": "Section C.1 step 6 (bank details)",
+   "tags": [
+    "bank-details",
+    "currency",
+    "never-net"
+   ]
+  }
+ ]
+}

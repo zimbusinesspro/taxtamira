@@ -1,0 +1,683 @@
+{
+ "lesson_slug": "taxfs-current-tax",
+ "module": "Tax in Financial Statements",
+ "lesson_title": "Current Tax — From Accounting Profit to Tax Payable",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6525,
+   "qref": "TT-006525",
+   "id": "taxfs-current-tax-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 5, 'current tax' is defined as:",
+   "options": {
+    "A": "The aggregate amount included in profit or loss in respect of current tax and deferred tax",
+    "B": "The amount of income taxes payable (recoverable) in respect of the taxable profit (tax loss) for a period",
+    "C": "Profit or loss for a period before deducting tax expense"
+   },
+   "correct": "B",
+   "explanation": "IAS 12 para 5 defines current tax as the amount of income taxes payable (recoverable) on the period's taxable profit. Option A is the definition of total 'tax expense' (current + deferred, para 6); Option C is the definition of 'accounting profit'. Both are different defined terms in the same paragraph.",
+   "source_ref": "Section B; IAS 12 para 5",
+   "tags": [
+    "IAS12",
+    "para5",
+    "definition"
+   ]
+  },
+  {
+   "qid": 6526,
+   "qref": "TT-006526",
+   "id": "taxfs-current-tax-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "At what rate is the taxable income of a company taxed for the year of assessment, and under which provision?",
+   "options": {
+    "A": "25% under Finance Act section 14(2)(c)",
+    "B": "15% under Finance Act section 14(2)(c)",
+    "C": "30% under Income Tax Act section 8"
+   },
+   "correct": "A",
+   "explanation": "The lesson fixes the company rate at 25% under Finance Act [Chapter 23:04] section 14(2)(c). 15% is not the company rate, and section 8 of the Income Tax Act is the gross-income provision, not a rate-charging section.",
+   "source_ref": "Section B; Finance Act s 14(2)(c)",
+   "tags": [
+    "rate",
+    "25percent",
+    "FinanceAct"
+   ]
+  },
+  {
+   "qid": 6527,
+   "qref": "TT-006527",
+   "id": "taxfs-current-tax-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which accounting standard governs the tax line in IFRS financial statements?",
+   "options": {
+    "A": "IAS 16 Property, Plant and Equipment",
+    "B": "IFRS 9 Financial Instruments",
+    "C": "IAS 12 Income Taxes"
+   },
+   "correct": "C",
+   "explanation": "IAS 12 Income Taxes prescribes the accounting for both current and deferred tax. IAS 16 governs depreciation and IFRS 9 governs expected credit losses; both create reconciling items but neither governs the tax line itself.",
+   "source_ref": "Section B; IAS 12",
+   "tags": [
+    "IAS12",
+    "standard"
+   ]
+  },
+  {
+   "qid": 6528,
+   "qref": "TT-006528",
+   "id": "taxfs-current-tax-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the accounting-profit-to-taxable-income bridge, accounting depreciation is:",
+   "options": {
+    "A": "Added back, because it is capital in nature and disallowed by the section 15(2)(a) proviso",
+    "B": "Deducted, because it is an allowable trading expense",
+    "C": "Ignored, because it equals the capital allowances granted"
+   },
+   "correct": "A",
+   "explanation": "Depreciation is the write-off of capital expenditure, so it is disallowed by the proviso to section 15(2)(a) and added back in full; the Act grants Fourth Schedule capital allowances instead. It is not a deductible expense, and it does not equal the capital allowances (the gap is the textbook temporary difference).",
+   "source_ref": "Section C.3; Section F Pitfall 2; ITA s 15(2)(a)",
+   "tags": [
+    "depreciation",
+    "addback",
+    "temporary"
+   ]
+  },
+  {
+   "qid": 6529,
+   "qref": "TT-006529",
+   "id": "taxfs-current-tax-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the income tax expense shown in profit or loss never itself a deduction in computing taxable income?",
+   "options": {
+    "A": "Because section 15(2)(a) treats it as expenditure of a capital nature",
+    "B": "Because section 16(1)(d) prohibits a deduction for tax upon the income of the taxpayer",
+    "C": "Because section 8 excludes it from gross income"
+   },
+   "correct": "B",
+   "explanation": "Section 16(1)(d) of the Income Tax Act expressly prohibits deducting 'tax upon the income of the taxpayer', making income tax a permanent add-back. Section 15(2)(a) is the general deduction formula (not the prohibition), and section 8 defines gross income, not deductions.",
+   "source_ref": "Section B; Section C.2; Section F Pitfall 4; ITA s 16(1)(d)",
+   "tags": [
+    "permanent",
+    "s16(1)(d)",
+    "incometax"
+   ]
+  },
+  {
+   "qid": 6530,
+   "qref": "TT-006530",
+   "id": "taxfs-current-tax-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is a PERMANENT difference?",
+   "options": {
+    "A": "Accounting depreciation versus Fourth Schedule capital allowances",
+    "B": "An IFRS 9 general expected credit loss allowance",
+    "C": "An exempt dividend from a Zimbabwean company credited to accounting profit"
+   },
+   "correct": "C",
+   "explanation": "An exempt dividend sits in accounting profit but is never taxed — a one-way, irreversible divergence, hence permanent. Depreciation-versus-capital-allowances and a general ECL allowance both reverse over time, so they are temporary differences.",
+   "source_ref": "Section C.2; Table 1",
+   "tags": [
+    "permanent",
+    "temporary",
+    "exemptdividend"
+   ]
+  },
+  {
+   "qid": 6531,
+   "qref": "TT-006531",
+   "id": "taxfs-current-tax-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Only one kind of reconciling item generates a deferred tax balance. Which, and why?",
+   "options": {
+    "A": "Permanent differences, because they move the effective rate forever",
+    "B": "Temporary differences, because deferred tax accounts now for the future reversal",
+    "C": "Both equally, because every reconciling item reverses"
+   },
+   "correct": "B",
+   "explanation": "Deferred tax (IAS 12) recognises today the tax effect of a future reversal, so only temporary differences — which reverse — generate it. Permanent differences never reverse, so there is nothing to defer; and not every item reverses, so 'both equally' is wrong.",
+   "source_ref": "Section C.2; Table 1",
+   "tags": [
+    "deferredtax",
+    "temporary",
+    "reversal"
+   ]
+  },
+  {
+   "qid": 6532,
+   "qref": "TT-006532",
+   "id": "taxfs-current-tax-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In place of accounting depreciation, the Income Tax Act grants capital allowances under:",
+   "options": {
+    "A": "The Fourth Schedule (including the special initial allowance)",
+    "B": "Section 8 (gross income)",
+    "C": "Section 16 (prohibited deductions)"
+   },
+   "correct": "A",
+   "explanation": "The Fourth Schedule grants capital allowances — the special initial allowance under paragraph 2 and wear-and-tear — in place of disallowed accounting depreciation. Section 8 defines gross income and section 16 lists prohibited deductions; neither grants allowances.",
+   "source_ref": "Section B; Section C.3; ITA Fourth Schedule",
+   "tags": [
+    "capitalallowances",
+    "SIA",
+    "FourthSchedule"
+   ]
+  },
+  {
+   "qid": 6533,
+   "qref": "TT-006533",
+   "id": "taxfs-current-tax-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 12, how is current tax recognised at year-end?",
+   "options": {
+    "A": "Always as a liability equal to the year's tax expense",
+    "B": "To the extent unpaid as a liability; any excess already paid as an asset",
+    "C": "Only as a note disclosure, never on the statement of financial position"
+   },
+   "correct": "B",
+   "explanation": "IAS 12 para 12 requires current tax for current and prior periods, to the extent unpaid, to be recognised as a liability, and any over-payment as an asset. It is not always a liability (QPDs can produce an asset), and it is a recognised balance-sheet item, not merely a note.",
+   "source_ref": "Section B; Section C.4; IAS 12 para 12",
+   "tags": [
+    "IAS12",
+    "para12",
+    "recognition"
+   ]
+  },
+  {
+   "qid": 6534,
+   "qref": "TT-006534",
+   "id": "taxfs-current-tax-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 46 requires current tax to be measured using:",
+   "options": {
+    "A": "The tax rate proposed for the following year of assessment",
+    "B": "A rolling average of recent statutory rates",
+    "C": "The tax rates enacted or substantively enacted by the end of the reporting period (i.e. the rate for the year of assessment)"
+   },
+   "correct": "C",
+   "explanation": "Para 46 requires measurement at the amount expected to be paid using rates enacted or substantively enacted by the reporting date — the rate for the year of assessment. A future proposed rate (Pitfall 7) and an averaged rate are both wrong.",
+   "source_ref": "Section B; Section F Pitfall 7; IAS 12 para 46",
+   "tags": [
+    "IAS12",
+    "para46",
+    "measurement",
+    "rate"
+   ]
+  },
+  {
+   "qid": 6535,
+   "qref": "TT-006535",
+   "id": "taxfs-current-tax-q11",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Highfield Manufacturing reports profit before tax of USD 480,000, including: depreciation USD 90,000; capital allowances USD 150,000; fines USD 8,000; non-qualifying donation USD 12,000; exempt dividend USD 20,000. Taxable income is:",
+   "options": {
+    "A": "USD 420,000",
+    "B": "USD 480,000",
+    "C": "USD 400,000"
+   },
+   "correct": "A",
+   "explanation": "Bridge: 480,000 + add-backs (depreciation 90,000 + fines 8,000 + donation 12,000 = 110,000) − deductions (capital allowances 150,000 + exempt dividend 20,000 = 170,000) = 420,000. USD 480,000 ignores all adjustments; USD 400,000 wrongly omits the fines and donation add-backs.",
+   "source_ref": "Section D.1; ITA s 15/s 16/Fourth Schedule",
+   "tags": [
+    "calculation",
+    "bridge",
+    "Highfield"
+   ]
+  },
+  {
+   "qid": 6536,
+   "qref": "TT-006536",
+   "id": "taxfs-current-tax-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Using Highfield's taxable income of USD 420,000, the income tax (before any levy) at the company rate is:",
+   "options": {
+    "A": "USD 120,000",
+    "B": "USD 105,000",
+    "C": "USD 100,000"
+   },
+   "correct": "B",
+   "explanation": "25% × 420,000 = USD 105,000 (Finance Act s 14(2)(c)). USD 120,000 is the cardinal error of taxing accounting profit (25% × 480,000); USD 100,000 is 25% of an incorrectly computed taxable income of 400,000.",
+   "source_ref": "Section D.1; Section F Pitfall 1; Finance Act s 14(2)(c)",
+   "tags": [
+    "calculation",
+    "rate",
+    "Highfield"
+   ]
+  },
+  {
+   "qid": 6537,
+   "qref": "TT-006537",
+   "id": "taxfs-current-tax-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Tax at 25% on Highfield's accounting profit (USD 480,000) is USD 120,000, yet the actual income tax is USD 105,000. The USD 15,000 difference is:",
+   "options": {
+    "A": "An arithmetic error that must be corrected",
+    "B": "Explained entirely by the net tax effect of the permanent and temporary reconciling items",
+    "C": "The AIDS levy for the year"
+   },
+   "correct": "B",
+   "explanation": "The reconciling items net to −USD 60,000 pre-tax, i.e. −USD 15,000 of tax at 25%, exactly reconciling 120,000 to 105,000 — the embryo of the effective-tax-rate reconciliation. It is not an error, and it is not the levy (the levy is added on top of the 105,000).",
+   "source_ref": "Section D.2",
+   "tags": [
+    "reconciliation",
+    "ETR",
+    "permanent",
+    "temporary"
+   ]
+  },
+  {
+   "qid": 6538,
+   "qref": "TT-006538",
+   "id": "taxfs-current-tax-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kadoma Steel reports profit before tax of USD 600,000, including: depreciation USD 120,000; capital allowances USD 200,000; fines USD 5,000; a general ECL allowance USD 30,000 (no debt written off); exempt dividend USD 15,000. Taxable income is:",
+   "options": {
+    "A": "USD 600,000",
+    "B": "USD 510,000",
+    "C": "USD 540,000"
+   },
+   "correct": "C",
+   "explanation": "600,000 + add-backs (depreciation 120,000 + fines 5,000 + ECL 30,000 = 155,000) − deductions (capital allowances 200,000 + exempt dividend 15,000 = 215,000) = 540,000. USD 600,000 ignores adjustments; USD 510,000 wrongly omits the ECL add-back.",
+   "source_ref": "Section G/H Answer 1; ITA s 15/s 16/Fourth Schedule",
+   "tags": [
+    "calculation",
+    "Kadoma",
+    "ECL"
+   ]
+  },
+  {
+   "qid": 6539,
+   "qref": "TT-006539",
+   "id": "taxfs-current-tax-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kadoma Steel's income tax (before levy) on taxable income of USD 540,000 is:",
+   "options": {
+    "A": "USD 150,000",
+    "B": "USD 135,000",
+    "C": "USD 127,500"
+   },
+   "correct": "B",
+   "explanation": "25% × 540,000 = USD 135,000. USD 150,000 wrongly taxes accounting profit (25% × 600,000); USD 127,500 is 25% of an incorrect taxable income of 510,000 (ECL add-back omitted).",
+   "source_ref": "Section H Answer 1(b); Finance Act s 14(2)(c)",
+   "tags": [
+    "calculation",
+    "Kadoma",
+    "rate"
+   ]
+  },
+  {
+   "qid": 6540,
+   "qref": "TT-006540",
+   "id": "taxfs-current-tax-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Kadoma Steel's computation, the general expected credit loss (ECL) allowance is classified as:",
+   "options": {
+    "A": "A temporary difference — deductible only when the debt is actually bad",
+    "B": "A permanent difference — never deductible",
+    "C": "Not a difference at all — IFRS 9 and the Act treat it identically"
+   },
+   "correct": "A",
+   "explanation": "A general ECL allowance is added back now and deducted when the debt actually goes bad, so it reverses — a temporary difference carrying deferred tax. It is not permanent (the deduction does eventually arise), and IFRS 9 and the Act clearly differ on timing.",
+   "source_ref": "Section C.2; Section H Answer 1(c); Section F Pitfall 6",
+   "tags": [
+    "temporary",
+    "ECL",
+    "IFRS9"
+   ]
+  },
+  {
+   "qid": 6541,
+   "qref": "TT-006541",
+   "id": "taxfs-current-tax-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Gweru Retail paid QPDs of USD 88,000 during the year; its final income tax (25% × taxable income of USD 320,000, ignore the levy) is USD 80,000. The CLOSING current tax balance is:",
+   "options": {
+    "A": "A liability of USD 80,000",
+    "B": "An asset of USD 8,000",
+    "C": "A liability of USD 8,000"
+   },
+   "correct": "B",
+   "explanation": "Income tax of USD 80,000 less QPDs of USD 88,000 = USD 8,000 overpaid, recognised as a current tax ASSET under IAS 12 para 12. USD 80,000 is the expense, not the closing balance; and an USD 8,000 liability has the sign reversed (QPDs exceeded the liability).",
+   "source_ref": "Section H Answer 3; IAS 12 para 12",
+   "tags": [
+    "scenario",
+    "QPD",
+    "asset",
+    "Gweru"
+   ]
+  },
+  {
+   "qid": 6542,
+   "qref": "TT-006542",
+   "id": "taxfs-current-tax-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For Gweru Retail (income tax USD 80,000, QPDs USD 88,000), the current tax EXPENSE recognised in profit or loss is:",
+   "options": {
+    "A": "USD 80,000",
+    "B": "USD 8,000",
+    "C": "Nil, because the QPDs exceed the liability"
+   },
+   "correct": "A",
+   "explanation": "The current tax expense (IAS 12 para 58) is the tax on the period's taxable income, USD 80,000 — independent of what has been paid. The USD 8,000 is the balance-sheet asset, and the expense is never nil merely because QPDs exceeded it. Expense and balance are distinct figures.",
+   "source_ref": "Section C.4; Section H Answer 3; IAS 12 para 58",
+   "tags": [
+    "expense",
+    "balance",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 6543,
+   "qref": "TT-006543",
+   "id": "taxfs-current-tax-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Bulawayo Foods paid QPDs totalling USD 140,000; its final income tax at 25% on taxable income of USD 500,000 (ignore the levy) is USD 125,000. The year-end current tax position is:",
+   "options": {
+    "A": "An asset of USD 15,000",
+    "B": "A liability of USD 15,000",
+    "C": "An asset of USD 140,000"
+   },
+   "correct": "A",
+   "explanation": "QPDs of USD 140,000 exceed the USD 125,000 liability by USD 15,000, recognised as a current tax asset (refund/credit) under IAS 12 para 12. A USD 15,000 liability reverses the sign; USD 140,000 is the QPDs paid, not the overpayment.",
+   "source_ref": "Section D.4; IAS 12 para 12",
+   "tags": [
+    "scenario",
+    "QPD",
+    "asset",
+    "Bulawayo"
+   ]
+  },
+  {
+   "qid": 6544,
+   "qref": "TT-006544",
+   "id": "taxfs-current-tax-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Mbare Logistics has an assessed loss for the year. Its current tax for the year and the treatment of the loss are:",
+   "options": {
+    "A": "Current tax is nil; the assessed loss is carried forward under section 15(3)",
+    "B": "A current tax asset arises from carrying the loss back to the prior year",
+    "C": "Current tax is charged at 25% of the accounting loss as a credit"
+   },
+   "correct": "A",
+   "explanation": "With no taxable income there is nil current tax, and because Zimbabwe has no loss carry-back the assessed loss is carried forward under section 15(3). The IAS 12 paras 13–14 carry-back asset does not arise locally, and tax is never charged on an accounting loss.",
+   "source_ref": "Section D.3; Section F Pitfall 8; ITA s 15(3)",
+   "tags": [
+    "loss",
+    "carryforward",
+    "s15(3)"
+   ]
+  },
+  {
+   "qid": 6545,
+   "qref": "TT-006545",
+   "id": "taxfs-current-tax-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mbare Logistics reports an accounting loss before tax of USD 200,000, with depreciation added back USD 40,000, non-deductible entertainment added back USD 10,000, and capital allowances deducted USD 70,000. The assessed loss is:",
+   "options": {
+    "A": "USD 200,000",
+    "B": "USD 220,000",
+    "C": "USD 170,000"
+   },
+   "correct": "B",
+   "explanation": "(200,000) + 40,000 + 10,000 − 70,000 = (220,000) assessed loss. USD 200,000 ignores the adjustments; USD 170,000 wrongly omits the entertainment add-back (and mishandles signs).",
+   "source_ref": "Section D.3; ITA s 15(2)(a)/Fourth Schedule",
+   "tags": [
+    "calculation",
+    "loss",
+    "Mbare"
+   ]
+  },
+  {
+   "qid": 6546,
+   "qref": "TT-006546",
+   "id": "taxfs-current-tax-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the IAS 12 paragraphs 13–14 carry-back asset rarely arise in Zimbabwe?",
+   "options": {
+    "A": "Because Zimbabwe operates loss carry-forward, not carry-back",
+    "B": "Because Zimbabwe prohibits the recognition of any tax loss",
+    "C": "Because losses must be surrendered to group companies"
+   },
+   "correct": "A",
+   "explanation": "Paras 13–14 recognise the benefit of a loss carried BACK to recover prior-year tax as an asset, but Zimbabwe uses carry-FORWARD (section 15(3)), so the provision is largely theoretical locally. Losses are recognised (carried forward), not prohibited or surrendered.",
+   "source_ref": "Section B; Section D.3; IAS 12 paras 13–14; ITA s 15(3)",
+   "tags": [
+    "carryback",
+    "carryforward",
+    "IAS12"
+   ]
+  },
+  {
+   "qid": 6547,
+   "qref": "TT-006547",
+   "id": "taxfs-current-tax-q23",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Masvingo Mills provided current tax of USD 74,000 last year; ZIMRA's assessment, received this year, is USD 70,500. The adjustment is:",
+   "options": {
+    "A": "A prior-year over-provision of USD 3,500, credited (reducing) current tax expense this year",
+    "B": "A prior-year under-provision of USD 3,500, an extra expense this year",
+    "C": "An over-provision of USD 70,500 written off as an error"
+   },
+   "correct": "A",
+   "explanation": "The company provided USD 3,500 more than was assessed, so it over-provided; the excess is released as a credit reducing this year's current tax expense, shown as 'adjustment in respect of prior periods'. It is not an under-provision (that needs the assessment to exceed the provision), nor a USD 70,500 error.",
+   "source_ref": "Section C.5; Section H Answer 5",
+   "tags": [
+    "priorYear",
+    "overprovision",
+    "Masvingo"
+   ]
+  },
+  {
+   "qid": 6548,
+   "qref": "TT-006548",
+   "id": "taxfs-current-tax-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "In the following year ZIMRA assesses Highfield's prior-year tax at USD 112,000 against the USD 108,150 provided. This is:",
+   "options": {
+    "A": "A prior-year under-provision of USD 3,850, recognised as additional current tax expense this year",
+    "B": "A prior-year over-provision of USD 3,850, credited to expense this year",
+    "C": "An under-provision of USD 112,000 restated retrospectively"
+   },
+   "correct": "A",
+   "explanation": "The assessment (112,000) exceeds the provision (108,150) by USD 3,850, so the company under-provided and recognises the extra USD 3,850 as additional current tax expense in the year the assessment is received. It is not an over-provision (sign reversed), and it is a change in estimate, not a retrospective restatement.",
+   "source_ref": "Section D.5; Section C.5",
+   "tags": [
+    "priorYear",
+    "underprovision",
+    "Highfield"
+   ]
+  },
+  {
+   "qid": 6549,
+   "qref": "TT-006549",
+   "id": "taxfs-current-tax-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A prior-year under- or over-provision of current tax is generally recognised:",
+   "options": {
+    "A": "Retrospectively, by restating the prior year as an error",
+    "B": "In the current tax expense of the period in which the final assessment is identified, as a change in estimate",
+    "C": "Directly in equity, bypassing profit or loss"
+   },
+   "correct": "B",
+   "explanation": "Prior-year adjustments are changes in estimate (the year-end charge is an estimate), recognised in the period the assessment is received as an 'adjustment in respect of prior periods'. They are not errors requiring restatement, and they go through profit or loss, not equity.",
+   "source_ref": "Section C.5; Section H Answer 5",
+   "tags": [
+    "priorYear",
+    "changeInEstimate"
+   ]
+  },
+  {
+   "qid": 6550,
+   "qref": "TT-006550",
+   "id": "taxfs-current-tax-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The cardinal error warned against in this lesson is to compute the tax charge as:",
+   "options": {
+    "A": "Taxable income times 25%",
+    "B": "25% of accounting profit, without building the bridge",
+    "C": "Accounting profit less capital allowances times 25%"
+   },
+   "correct": "B",
+   "explanation": "Pitfall 1: tax is charged on taxable income under the Income Tax Act, not on the IFRS accounting profit; one must always build the bridge of add-backs and deductions first. Taxing taxable income at 25% is correct; the third option is an incomplete, ad hoc bridge.",
+   "source_ref": "Section A; Section F Pitfall 1",
+   "tags": [
+    "pitfall",
+    "bridge",
+    "accountingprofit"
+   ]
+  },
+  {
+   "qid": 6551,
+   "qref": "TT-006551",
+   "id": "taxfs-current-tax-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 37 provisions and IFRS 9 ECLs are added back now and deducted later because the Income Tax Act allows a deduction only when:",
+   "options": {
+    "A": "The board approves the provision",
+    "B": "The expense is 'incurred' (or the debt is actually bad) as section 15(2)(a) requires",
+    "C": "The cash is physically paid in a later year, regardless of incurral"
+   },
+   "correct": "B",
+   "explanation": "Section 15(2)(a) allows a deduction when expenditure is incurred; forward-looking provisions and general ECLs are not yet incurred, so they are added back and deducted on crystallisation — a temporary difference. Board approval is irrelevant, and the test is incurral, not cash payment.",
+   "source_ref": "Section C.2; Section F Pitfall 6; ITA s 15(2)(a)",
+   "tags": [
+    "provisions",
+    "ECL",
+    "incurred",
+    "temporary"
+   ]
+  },
+  {
+   "qid": 6552,
+   "qref": "TT-006552",
+   "id": "taxfs-current-tax-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In NOC (Pvt) Ltd v ZIMRA 19-HH-765 the court held that:",
+   "options": {
+    "A": "Accounting depreciation is deductible if disclosed in the notes",
+    "B": "It is improper to split a payment of expenditure into deductible and non-deductible segments",
+    "C": "Foreign tax authority is binding on Zimbabwean courts"
+   },
+   "correct": "B",
+   "explanation": "NOC v ZIMRA held it improper to arbitrarily split a single payment into deductible and non-deductible parts, demanding a principled basis where an expense has mixed character. Depreciation remains disallowed, and foreign authority is persuasive only, never binding.",
+   "source_ref": "Section E; NOC (Pvt) Ltd v ZIMRA 19-HH-765",
+   "tags": [
+    "caselaw",
+    "NOC",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 6553,
+   "qref": "TT-006553",
+   "id": "taxfs-current-tax-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "ZIMRA v Stanbic Bank Zimbabwe Ltd 19-SC-013 is significant for the current tax bridge because it:",
+   "options": {
+    "A": "Abolished the special initial allowance",
+    "B": "Addressed the special initial allowance on computer software, showing the 'qualifying' boundary is contested and fact-specific",
+    "C": "Held that QPDs are optional for companies"
+   },
+   "correct": "B",
+   "explanation": "The Supreme Court considered the SIA on computer software, underlining that the boundary of 'qualifying' capital expenditure is contested — so the capital allowance deducted in the bridge must rest on genuinely qualifying assets. It did not abolish the SIA or make QPDs optional.",
+   "source_ref": "Section C.3; Section E; ZIMRA v Stanbic Bank 19-SC-013",
+   "tags": [
+    "caselaw",
+    "Stanbic",
+    "SIA"
+   ]
+  },
+  {
+   "qid": 6554,
+   "qref": "TT-006554",
+   "id": "taxfs-current-tax-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where current tax relates to an item recognised in other comprehensive income (e.g. a revaluation surplus realised through OCI), IAS 12 requires that tax to be:",
+   "options": {
+    "A": "Recognised in profit or loss regardless",
+    "B": "Recognised in OCI, following the item (IAS 12 para 61A)",
+    "C": "Recognised directly in retained earnings as a reserve transfer"
+   },
+   "correct": "B",
+   "explanation": "Para 58 routes most current tax to profit or loss, but para 61A requires tax on an item recognised in OCI to be recognised in OCI (and tax on items in equity, in equity). It is therefore not always in profit or loss, and it is not a discretionary reserve transfer.",
+   "source_ref": "Section B; IAS 12 paras 58, 61A",
+   "tags": [
+    "IAS12",
+    "para61A",
+    "OCI"
+   ]
+  },
+  {
+   "qid": 6555,
+   "qref": "TT-006555",
+   "id": "taxfs-current-tax-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Per IAS 12 paragraph 6, total 'tax expense (tax income)' for the period comprises:",
+   "options": {
+    "A": "Current tax expense and deferred tax expense",
+    "B": "Current tax expense only",
+    "C": "Income tax plus VAT output tax"
+   },
+   "correct": "A",
+   "explanation": "Para 6 states tax expense comprises current tax expense and deferred tax expense. Current tax alone is incomplete, and VAT is a separate indirect tax that never forms part of the IAS 12 income-tax expense line.",
+   "source_ref": "Section B; IAS 12 para 6",
+   "tags": [
+    "IAS12",
+    "para6",
+    "taxexpense"
+   ]
+  },
+  {
+   "qid": 6556,
+   "qref": "TT-006556",
+   "id": "taxfs-current-tax-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 71, current tax assets and current tax liabilities may be offset only if the entity:",
+   "options": {
+    "A": "Prepares consolidated financial statements",
+    "B": "Has a legally enforceable right of set-off and intends to settle net or simultaneously",
+    "C": "Has a current tax asset smaller than its current tax liability"
+   },
+   "correct": "B",
+   "explanation": "Para 71 permits offset only where there is a legally enforceable right of set-off and an intention to settle net or simultaneously. Consolidation status and the relative size of the balances are irrelevant to the offset test.",
+   "source_ref": "Section B; IAS 12 para 71",
+   "tags": [
+    "IAS12",
+    "para71",
+    "offset"
+   ]
+  }
+ ]
+}

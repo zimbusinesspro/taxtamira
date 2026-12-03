@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "debtidentification",
+ "module": "Tax Debt Management",
+ "lesson_title": "Identification and Classification of Tax Debt",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3029,
+   "qref": "TT-003029",
+   "id": "debtidentification-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the Income Tax Act, what is the anchor provision deeming tax, once due or payable, to be a debt due to the State recoverable by court action?",
+   "options": {
+    "A": "Section 77(1)",
+    "B": "Section 71(1)",
+    "C": "Section 79"
+   },
+   "correct": "A",
+   "explanation": "Section 77(1) deems tax, when due or payable, a 'debt due to the State' payable to the Commissioner and recoverable by action in any court of competent jurisdiction. B (s 71(1)) fixes the due date, not the debt-due character. C (s 79) makes the certified assessment conclusive evidence; it is an evidentiary provision, not the deeming of debt.",
+   "source_ref": "Executive Summary; B.6; ITA s 77(1)",
+   "tags": [
+    "recovery",
+    "debt-due-to-state",
+    "section-77"
+   ]
+  },
+  {
+   "qid": 3030,
+   "qref": "TT-003030",
+   "id": "debtidentification-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Following the Finance (No. 2) Act 7 of 2024 (w.e.f. 31 December 2024), the definition of 'tax' in section 2 of the Income Tax Act was widened to expressly include which item?",
+   "options": {
+    "A": "Customs duties collected by ZIMRA",
+    "B": "Any mining royalty chargeable under the Act",
+    "C": "Local authority rates and levies"
+   },
+   "correct": "B",
+   "explanation": "Section 2 now reads 'tax' means any tax or levy leviable under the Act or any mining royalty chargeable under the Act, pulling royalties into the income-tax recovery machinery. A is wrong: customs duties are not mentioned; the widening concerns mining royalties. C is wrong: local authority rates are not part of the ITA definition.",
+   "source_ref": "Executive Summary; B.1; ITA s 2 (subst. Finance (No. 2) Act 7/2024)",
+   "tags": [
+    "definition-of-tax",
+    "mining-royalties",
+    "section-2"
+   ]
+  },
+  {
+   "qid": 3031,
+   "qref": "TT-003031",
+   "id": "debtidentification-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson separates three distinct legal moments in a tax debt's life. Which sequence correctly maps each moment to its effect?",
+   "options": {
+    "A": "The assessment creates the debt, the charge counts it, the due date arms it",
+    "B": "The charge creates the debt, the assessment counts it, the due date arms it",
+    "C": "The due date creates the debt, the charge counts it, the assessment arms it"
+   },
+   "correct": "B",
+   "explanation": "The lesson's mnemonic is 'the charge creates the debt, the assessment counts it, the due date arms it.' The charge (e.g. ITA s 6) imposes liability; quantification (assessment) liquidates it; the due date (s 71(1)) makes it enforceable. A and C scramble these roles and are therefore wrong.",
+   "source_ref": "C.1 (the three moments); Executive Summary",
+   "tags": [
+    "charge",
+    "quantification",
+    "due-date"
+   ]
+  },
+  {
+   "qid": 3032,
+   "qref": "TT-003032",
+   "id": "debtidentification-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A specified taxpayer files a self-assessment return showing US$50,000 of tax and pays nothing. Under s 37A(10)-(11), what is the legal position the instant the compliant return is lodged?",
+   "options": {
+    "A": "No debt exists until ZIMRA issues a notice of assessment quantifying the liability",
+    "B": "A fully assessed, due-and-payable tax debt of US$50,000 exists by operation of law",
+    "C": "Only a latent charge exists; the debt crystallises only after a ZIMRA audit"
+   },
+   "correct": "B",
+   "explanation": "Under s 37A(10) the return is deemed an assessment and under s 37A(11) it is treated as served on the later of the due date or filing date. Filing creates the assessed debt by operation of law with no ZIMRA action needed. A is the classic 'waiting for a bill' pitfall; no demand is required. C is wrong because the debt is quantified and served, not merely latent.",
+   "source_ref": "B.3 (s 37A(10)-(13)); C.1 Moment 2; F.1",
+   "tags": [
+    "self-assessment",
+    "deemed-assessment",
+    "section-37A"
+   ]
+  },
+  {
+   "qid": 3033,
+   "qref": "TT-003033",
+   "id": "debtidentification-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of the four debt components is described as compensatory rather than punitive, pricing the time value of money the State was kept out of?",
+   "options": {
+    "A": "Interest",
+    "B": "Additional tax under s 46",
+    "C": "Civil penalty under s 80FF"
+   },
+   "correct": "A",
+   "explanation": "Interest is compensatory: it runs automatically with time, is symmetric (the State pays it on delayed refunds), and is set at externally fixed rates. B (additional tax) is punitive and keyed to the culpability event, not time. C (the s 80FF civil penalty) is a fixed formula-liquidated compliance penalty, not compensatory.",
+   "source_ref": "C.2(b) interest; Table 1",
+   "tags": [
+    "components",
+    "interest",
+    "compensatory"
+   ]
+  },
+  {
+   "qid": 3034,
+   "qref": "TT-003034",
+   "id": "debtidentification-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Of the four debt components, which is essentially immovable, with no general administrative power to remit it (relief coming only from statute, successful objection/appeal, or write-off)?",
+   "options": {
+    "A": "Additional tax / penalty",
+    "B": "Interest",
+    "C": "Principal tax"
+   },
+   "correct": "C",
+   "explanation": "Principal is the substantive liability that can never be remitted by administrative grace; relief comes only from the statute (exemptions/deductions), a successful objection or appeal, or the write-off/compromise machinery. A (additional tax) moves through the s 46(6) intent test. B (interest) moves through the narrow statutory gateways (s 71(2) proviso, s 72(11), s 73(3), VAT s 39(5)). Negotiability is inversely ordered, with principal least movable.",
+   "source_ref": "C.2(a) principal; C.2 corollary; Table 1",
+   "tags": [
+    "components",
+    "principal",
+    "remission"
+   ]
+  },
+  {
+   "qid": 3035,
+   "qref": "TT-003035",
+   "id": "debtidentification-q07",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Matopos Hardware's VAT of US$8,000 for the April 2025 tax period (USD receipts) was paid on 20 August 2025. The period ended 15 May 2025, so interest runs from 1 June for each month or part of a month at the Fifth Schedule foreign-currency rate. What is the s 39(2)(a)(ii) interest charge?",
+   "options": {
+    "A": "US$160.00",
+    "B": "US$200.00",
+    "C": "US$266.67"
+   },
+   "correct": "B",
+   "explanation": "Foreign-currency rate is 10% p.a. (Fifth Schedule, SI 25/2025). Months June, July, August = 3 months. Interest = 8,000 x 10% x 3/12 = 8,000 x 0.10 x 0.25 = US$200.00. A (US$160) wrongly counts only 2 months. C (US$266.67) counts 4 months, which would apply only if payment slipped to 1 September (adding a part-month).",
+   "source_ref": "D.2(a) worked computation; VAT s 39(2)(a)(ii); SI 25/2025",
+   "tags": [
+    "calculation",
+    "VAT-interest",
+    "section-39"
+   ]
+  },
+  {
+   "qid": 3036,
+   "qref": "TT-003036",
+   "id": "debtidentification-q08",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "For the same Matopos Hardware VAT line (principal US$8,000, interest US$200), the s 39(2)(a)(i) penalty is equal to the unpaid tax. What is the total VAT-line debt?",
+   "options": {
+    "A": "US$8,200.00",
+    "B": "US$16,200.00",
+    "C": "US$16,000.00"
+   },
+   "correct": "B",
+   "explanation": "Penalty under s 39(2)(a)(i) is an amount equal to the tax = US$8,000. Total = 8,000 (principal) + 8,000 (penalty) + 200 (interest) = US$16,200.00. A (US$8,200) omits the 100% penalty. C (US$16,000) adds the penalty but omits the interest.",
+   "source_ref": "D.2(a) worked total; VAT s 39(2)(a)(i)-(ii)",
+   "tags": [
+    "calculation",
+    "VAT-penalty",
+    "section-39"
+   ]
+  },
+  {
+   "qid": 3037,
+   "qref": "TT-003037",
+   "id": "debtidentification-q09",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Category C operator's VAT of US$15,000 for the May 2025 period (USD receipts) was paid on 3 October 2025. The period ended 15 June (in June), so interest runs from 1 July for each month or part of a month at 10% p.a. How many months count, and what is the interest?",
+   "options": {
+    "A": "3 months; US$375.00",
+    "B": "4 months; US$500.00",
+    "C": "4 months; US$600.00"
+   },
+   "correct": "B",
+   "explanation": "Months counted: July, August, September, plus the part of October (3 Oct) which counts as a full month = 4 months. Interest = 15,000 x 10% x 4/12 = US$500.00. A (3 months) forgets that the days of October are a 'part of a month' counting as a full month. C uses 4 months but miscalculates (15,000 x 10% x 4/12 is 500, not 600).",
+   "source_ref": "G/H Answer 2; VAT s 39(2)(a)(ii); SI 25/2025",
+   "tags": [
+    "calculation",
+    "VAT-interest",
+    "part-of-a-month"
+   ]
+  },
+  {
+   "qid": 3038,
+   "qref": "TT-003038",
+   "id": "debtidentification-q10",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Continuing the Category C operator (VAT principal US$15,000, penalty equal to the tax, interest US$500), what is the total amount payable?",
+   "options": {
+    "A": "US$30,500.00",
+    "B": "US$15,500.00",
+    "C": "US$30,000.00"
+   },
+   "correct": "A",
+   "explanation": "Total = 15,000 (tax) + 15,000 (penalty equal to the tax, s 39(2)(a)(i)) + 500 (interest) = US$30,500.00. B (US$15,500) omits the 100% penalty. C (US$30,000) omits the interest.",
+   "source_ref": "H Answer 2; VAT s 39(2)(a)(i)-(ii)",
+   "tags": [
+    "calculation",
+    "VAT-total",
+    "section-39"
+   ]
+  },
+  {
+   "qid": 3039,
+   "qref": "TT-003039",
+   "id": "debtidentification-q11",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A VAT period ended on 30 April 2025. By when must the registered operator furnish the return and pay the tax under s 28(1) as amended w.e.f. 1 January 2025?",
+   "options": {
+    "A": "25 May 2025",
+    "B": "15 May 2025",
+    "C": "10 May 2025"
+   },
+   "correct": "B",
+   "explanation": "Section 28(1), as amended by the Finance (No. 2) Act 7/2024 w.e.f. 1 January 2025, requires the return and payment within the period ending on the 15th day of the first month after the tax period - 15 May. A (25th) is the pre-2025 rule that no longer applies. C (10th) is the PAYE/withholding remittance date, not VAT.",
+   "source_ref": "B.4 (VAT s 28(1)); F.5; Diagram 2",
+   "tags": [
+    "VAT-deadline",
+    "section-28",
+    "2025-amendment"
+   ]
+  },
+  {
+   "qid": 3040,
+   "qref": "TT-003040",
+   "id": "debtidentification-q12",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the pay-now-argue-later rule (ITA s 69; VAT s 36), what is the effect of lodging an objection on the obligation to pay an assessed debt?",
+   "options": {
+    "A": "It automatically suspends collection until the dispute is resolved",
+    "B": "It does not suspend the obligation to pay unless the Commissioner so directs",
+    "C": "It suspends only the penalty and interest components, not the principal"
+   },
+   "correct": "B",
+   "explanation": "Under s 69 and VAT s 36 an objection or appeal does not suspend the obligation to pay unless the Commissioner directs otherwise; 'disputed' is a management label, not a legal shield. A is the common pitfall. C invents a component-based suspension that the provisions do not provide.",
+   "source_ref": "A.1; B.7 (s 69 / VAT s 36); F.3; Axis 4",
+   "tags": [
+    "pay-now-argue-later",
+    "dispute",
+    "section-69"
+   ]
+  },
+  {
+   "qid": 3041,
+   "qref": "TT-003041",
+   "id": "debtidentification-q13",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Sable Engineering owes PAYE for February 2025 (US$3,000, due 10 March) and VAT for June 2025 (US$5,000, due 15 July). On 20 July it pays US$5,000 intending to settle the VAT. What does the TaRMS Single Account do with the payment?",
+   "options": {
+    "A": "Posts the full US$5,000 to the VAT line as the taxpayer intended",
+    "B": "Splits it equally between the PAYE and VAT lines",
+    "C": "Applies it oldest-first, consuming the PAYE debt first and leaving the VAT short"
+   },
+   "correct": "C",
+   "explanation": "Payments are not posted to the targeted assessment; the Single Account allocates oldest-first within tax type, then by tax-type priority. The February PAYE is oldest, so it is consumed first (plus accrued interest), leaving the VAT line short and exposed to the s 39 penalty. A is the taxpayer's mistaken assumption. B is not how allocation works - it is not split proportionally.",
+   "source_ref": "B.8; C.6 allocation trap; D.2(d); H Answer 4",
+   "tags": [
+    "single-account",
+    "allocation",
+    "oldest-first"
+   ]
+  },
+  {
+   "qid": 3042,
+   "qref": "TT-003042",
+   "id": "debtidentification-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tariro files her ITF 12C for the year ended 31 December 2024 on time on 30 April 2025 showing US$6,000 tax, paying nothing. From what date does s 71(2) interest run on the unpaid amount?",
+   "options": {
+    "A": "From 1 May 2025",
+    "B": "From 31 December 2024",
+    "C": "From the date ZIMRA issues a demand"
+   },
+   "correct": "A",
+   "explanation": "The return is treated as served on 30 April 2025; the tax was payable with the return, so from 1 May 2025 s 71(2) interest runs on the US$6,000 until payment in full. B is wrong: the year-end is when the charge crystallises, not the payment due date. C is wrong: no demand is required - interest runs automatically.",
+   "source_ref": "D.1 identification analysis; ITA s 71(2); s 37A(1),(11)",
+   "tags": [
+    "self-assessment",
+    "interest",
+    "section-71"
+   ]
+  },
+  {
+   "qid": 3043,
+   "qref": "TT-003043",
+   "id": "debtidentification-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Munya, a specified taxpayer, files nothing. ZIMRA raises an estimated assessment (s 45(1)) of US$7,500 and adds s 46(1)(a) additional tax of the greater of 100% or the s 81(1) amount (here US$7,500). What is his identified debt before any remission, excluding interest?",
+   "options": {
+    "A": "US$7,500 plus interest",
+    "B": "US$15,000",
+    "C": "US$11,250"
+   },
+   "correct": "B",
+   "explanation": "Principal US$7,500 + s 46(1)(a) additional tax US$7,500 (greater of 100% of tax or the s 81(1)-keyed amount) = US$15,000, double the honest filer's exposure, before any s 46(6) remission argument. A counts only the principal. C wrongly applies a 50% penalty, but s 46(1)(a) is 100% (or the fine floor, whichever is greater).",
+   "source_ref": "D.1 non-filer contrast; ITA ss 45(1), 46(1)(a)",
+   "tags": [
+    "estimated-assessment",
+    "additional-tax",
+    "section-46"
+   ]
+  },
+  {
+   "qid": 3044,
+   "qref": "TT-003044",
+   "id": "debtidentification-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Zambezi Beverages' audit restores US$400,000 of fictitious marketing fees to taxable income (a deemed omission, s 46(4)) at the 25.75% effective rate used in the course. What is the principal tax difference?",
+   "options": {
+    "A": "US$100,000.00",
+    "B": "US$103,000.00",
+    "C": "US$400,000.00"
+   },
+   "correct": "B",
+   "explanation": "Principal tax difference = 400,000 x 25.75% = US$103,000.00 (25% corporate rate + 3% AIDS levy = 25.75% effective). A (US$100,000) uses 25% and ignores the AIDS levy. C (US$400,000) is the restored income itself, not the tax on it.",
+   "source_ref": "D.3(a) worked computation; ITA ss 46(4), 47",
+   "tags": [
+    "calculation",
+    "additional-assessment",
+    "deemed-omission"
+   ]
+  },
+  {
+   "qid": 3045,
+   "qref": "TT-003045",
+   "id": "debtidentification-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For Zambezi Beverages (principal tax difference US$103,000), the s 46(1)(b) additional tax read with s 46(4) is 100%, and a prior s 46 event exists so s 46(1a) applies. What is the additional tax?",
+   "options": {
+    "A": "US$103,000.00",
+    "B": "US$206,000.00",
+    "C": "US$309,000.00"
+   },
+   "correct": "B",
+   "explanation": "Base additional tax under s 46(1)(b) is 100% = US$103,000. Because a prior s 46 event exists, s 46(1a) doubles it: 103,000 x 2 = US$206,000.00. A is the single (non-repeat) figure. C wrongly trebles the base; s 46(1a) doubles, it does not treble.",
+   "source_ref": "D.3(a); ITA ss 46(1)(b), 46(1a), 46(4)",
+   "tags": [
+    "calculation",
+    "recidivism-multiplier",
+    "section-46"
+   ]
+  },
+  {
+   "qid": 3046,
+   "qref": "TT-003046",
+   "id": "debtidentification-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Zambezi Beverages remitted US$120,000 of USD-collected VAT in ZiG equivalents. Under s 38A the primary civil penalty for the forex mismatch is what amount?",
+   "options": {
+    "A": "US$120,000 (equal to the tax)",
+    "B": "US$240,000 (double the foreign-currency tax)",
+    "C": "US$60,000 (half the tax)"
+   },
+   "correct": "B",
+   "explanation": "Section 38A imposes a civil penalty of double the amount of tax payable in the foreign currency concerned: 120,000 x 2 = US$240,000, raised by s 31 assessment after a 7-day right of reply. A confuses it with the s 39 100% penalty. C halves it, which no provision supports. The debt is USD-only - no ZiG balance can settle it.",
+   "source_ref": "B.4 (s 38A); D.3(b); VAT s 38(4), s 38A",
+   "tags": [
+    "forex-penalty",
+    "currency-matching",
+    "section-38A"
+   ]
+  },
+  {
+   "qid": 3047,
+   "qref": "TT-003047",
+   "id": "debtidentification-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80, a payee who fails to produce a valid tax clearance certificate (ITF 263) suffers what consequence on qualifying contract payments?",
+   "options": {
+    "A": "A flat US$1,000 fixed penalty per contract",
+    "B": "A 30% withholding off the top of the payment",
+    "C": "A 100% penalty equal to the contract value"
+   },
+   "correct": "B",
+   "explanation": "Section 80 imposes a 30% withholding from each payment under qualifying contracts (aggregating US$1,000+ in a year) where the payee cannot produce a valid ITF 263 - usually far more punishing than the underlying debt. A confuses the US$1,000 figure (the contract threshold, not a penalty). C invents a 100% figure not applicable here.",
+   "source_ref": "A.1; B.7 (s 80); D.1 management consequence; F.9",
+   "tags": [
+    "withholding",
+    "tax-clearance",
+    "section-80"
+   ]
+  },
+  {
+   "qid": 3048,
+   "qref": "TT-003048",
+   "id": "debtidentification-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 60B (w.e.f. 1 January 2025) caps credit a financial institution may advance to a covered 'person' without a valid tax clearance certificate. What is the threshold?",
+   "options": {
+    "A": "US$10,000 in any 12-month period",
+    "B": "US$20,000 in any 12-month period",
+    "C": "US$50,000 in any 12-month period"
+   },
+   "correct": "B",
+   "explanation": "Section 60B bars advancing credit exceeding US$20,000 (or local equivalent), in one sum or cumulatively, during any uninterrupted 12-month period to a covered person without a valid clearance certificate. A and C state incorrect ceilings; the lesson repeatedly fixes the figure at US$20,000.",
+   "source_ref": "Executive Summary; B.7 (s 60B); D.2(e); Key takeaways",
+   "tags": [
+    "credit-bar",
+    "tax-clearance",
+    "section-60B"
+   ]
+  },
+  {
+   "qid": 3049,
+   "qref": "TT-003049",
+   "id": "debtidentification-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A building society lends US$150,000 to a trust (through its trustee) in March 2026 without sighting a valid ITF 263. Under s 60B(5), what is the institution's civil default?",
+   "options": {
+    "A": "5% of the credit advanced (US$7,500), recoverable as a debt due to the State with interest",
+    "B": "A penalty equal to the credit advanced (US$150,000)",
+    "C": "No penalty, because the borrower (not the lender) bears the s 60B duty"
+   },
+   "correct": "A",
+   "explanation": "Section 60B(5) makes the contravening institution liable to a civil default of 5% of the credit advanced (150,000 x 5% = US$7,500), recoverable by the Commissioner as a debt due to the State with interest. B overstates the penalty. C is wrong: the duty and the 5% default fall on the financial institution, and a trustee of a trust is a covered 'person' under s 60B(1)(b).",
+   "source_ref": "B.7 (s 60B(5)); H Answer 5",
+   "tags": [
+    "credit-bar",
+    "civil-penalty",
+    "section-60B"
+   ]
+  },
+  {
+   "qid": 3050,
+   "qref": "TT-003050",
+   "id": "debtidentification-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 46(1a) introduces a multiplier for a taxpayer who, having previously been required to pay additional tax under any paragraph, again defaults. What is the effect?",
+   "options": {
+    "A": "The additional tax is reduced by half as a first-offence credit is forfeited",
+    "B": "Twice the s 46(1) amount - up to 200%",
+    "C": "A flat fixed civil penalty replaces the percentage charge"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1a) imposes twice the s 46(1) amount on a repeat default - up to 200%. The lesson treats penalty history as a classification datum because it doubles future exposure. A inverts the rule. C is wrong: the percentage (doubled) charge applies, not a fixed civil penalty.",
+   "source_ref": "B.5; C.3 (s 46(1a)); F.7; Axis 6",
+   "tags": [
+    "recidivism-multiplier",
+    "additional-tax",
+    "section-46"
+   ]
+  },
+  {
+   "qid": 3051,
+   "qref": "TT-003051",
+   "id": "debtidentification-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the VAT Fifth Schedule as substituted by SI 25 of 2025, what interest rate applies to VAT outstanding in foreign currency?",
+   "options": {
+    "A": "Bank policy rate plus 5%",
+    "B": "10% per annum",
+    "C": "25% per annum"
+   },
+   "correct": "B",
+   "explanation": "SI 25/2025 sets the foreign-currency interest rate at 10% per annum (the foreign-currency paragraph effective from 1 January 2020). A (policy rate + 5%) is the local-currency rate. C (25%) was the prior rate under SI 53/2021, paragraph 1, now superseded.",
+   "source_ref": "Executive Summary; B.5 (Fifth Schedule, SI 25/2025); Table 1",
+   "tags": [
+    "VAT-interest-rate",
+    "foreign-currency",
+    "SI-25-2025"
+   ]
+  },
+  {
+   "qid": 3052,
+   "qref": "TT-003052",
+   "id": "debtidentification-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 72(7) fixes the Quarterly Payment Dates (QPDs) for provisional tax. Which set of percentages and dates is correct?",
+   "options": {
+    "A": "10% by 25 March, 25% by 25 June, 30% by 25 September, 35% by 20 December",
+    "B": "25% by 25 March, 25% by 25 June, 25% by 25 September, 25% by 20 December",
+    "C": "10% by 31 March, 20% by 30 June, 30% by 30 September, 40% by 31 December"
+   },
+   "correct": "A",
+   "explanation": "Section 72(7) fixes 10% by 25 March, 25% by 25 June, 30% by 25 September and 35% by 20 December. B uses equal 25% splits that the section does not provide. C uses incorrect percentages and incorrect (month-end) dates.",
+   "source_ref": "B.4 (s 72(7) QPDs); References",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "section-72"
+   ]
+  },
+  {
+   "qid": 3053,
+   "qref": "TT-003053",
+   "id": "debtidentification-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 79 (and VAT s 42), what is the evidentiary status of the Commissioner's certified copy or extract of a notice of assessment?",
+   "options": {
+    "A": "Prima facie evidence that the taxpayer may rebut in recovery proceedings",
+    "B": "Conclusive evidence of the assessment, its amount and particulars, except on appeal",
+    "C": "Inadmissible unless the original assessment file is also produced"
+   },
+   "correct": "B",
+   "explanation": "Section 79 (Trek Petroleum 17-SC-056) makes the certified extract conclusive evidence of the assessment, its amount and particulars, except in appeal proceedings; s 78(2) bars contesting correctness in recovery. A understates this to mere prima facie evidence. C invents an original-file requirement that the section does not impose.",
+   "source_ref": "A.2; B.6 (ss 78-79); E (Trek Petroleum)",
+   "tags": [
+    "conclusive-evidence",
+    "recovery",
+    "section-79"
+   ]
+  },
+  {
+   "qid": 3054,
+   "qref": "TT-003054",
+   "id": "debtidentification-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 41(d), recovery of unreturned VAT is barred after six years in what circumstances, and what does Triangle Ltd & Hippo Valley Estates v ZIMRA 21-SC-082 add?",
+   "options": {
+    "A": "Barred automatically after six years regardless of intent; ZIMRA must prove fraud to recover",
+    "B": "Barred only where the failure was not intentional and the person acted in good faith on an assumed exemption or zero-rating; the bar must be raised by the taxpayer",
+    "C": "Barred after three years where an objection is pending; the bar applies of the court's own motion"
+   },
+   "correct": "B",
+   "explanation": "Section 41(d) bars recovery after six years only where the failure was not intentional and the person acted in good faith on an assumed exemption or zero-rating. Triangle/Hippo Valley (21-SC-082) holds the bar must be raised - the appellants failed to take the point for assessments outside the six years. A omits the good-faith/intent conditions and reverses the onus. C states the wrong period and wrongly says it applies of the court's own motion.",
+   "source_ref": "Executive Summary; B.6 (VAT s 41(d)); E (Triangle); Axis 6",
+   "tags": [
+    "six-year-bar",
+    "good-faith",
+    "section-41"
+   ]
+  },
+  {
+   "qid": 3055,
+   "qref": "TT-003055",
+   "id": "debtidentification-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why must the USD and ZiG ledgers in the TaRMS Single Account be treated separately when classifying a taxpayer's debt by currency?",
+   "options": {
+    "A": "Because the Single Account automatically converts ZiG to USD daily",
+    "B": "Because the currencies are never netted against each other - a taxpayer can hold a ZiG credit and a USD debt simultaneously and remain a debtor",
+    "C": "Because ZiG debts always rank ahead of USD debts in allocation"
+   },
+   "correct": "B",
+   "explanation": "The Single Account keeps USD and ZiG side by side and never nets them; a USD payment cannot settle a ZiG debt or vice versa, so a taxpayer can hold a ZiG credit and a USD debt at once and still be a debtor. A is wrong: there is no automatic daily netting/conversion in the account. C invents a currency-priority rule not stated in the lesson.",
+   "source_ref": "B.8; C.5 Axis 5; C.6; Key takeaways",
+   "tags": [
+    "currency",
+    "single-account",
+    "netting"
+   ]
+  },
+  {
+   "qid": 3056,
+   "qref": "TT-003056",
+   "id": "debtidentification-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Matopos Hardware's QPD 2 instalment (25% = US$5,000) was unpaid. Annual tax actually due proves to be US$20,000. Under s 72(9)-(11), what is the position and the SME's best remission route?",
+   "options": {
+    "A": "The deficit is deemed unpaid provisional tax attracting s 71(2) interest; interest may be waived under s 72(11) for special circumstances or a ≤10% underestimate",
+    "B": "The deficit converts into a s 46 additional tax of 100% with no waiver available",
+    "C": "No consequence arises because provisional tax may be settled at year-end"
+   },
+   "correct": "A",
+   "explanation": "Under s 72(10) the unpaid instalment is deemed unpaid provisional tax from 25 June, attracting s 71(2) interest via s 72(9); s 72(11) lets the Commissioner waive that interest for special circumstances (SZ (Pvt) Ltd 20-HH-142) or where the estimate was out by not more than 10%. B is wrong: the deficit attracts interest, not s 46 additional tax. C contradicts Redan Petroleum 23-HH-637 - provisional tax is payable through the QPDs, not at year-end.",
+   "source_ref": "B.4 (s 72(9)-(11)); D.2(c); E (Redan, SZ)",
+   "tags": [
+    "provisional-tax",
+    "interest-waiver",
+    "section-72"
+   ]
+  },
+  {
+   "qid": 3057,
+   "qref": "TT-003057",
+   "id": "debtidentification-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In ZIMRA's practical moral hierarchy of revenue heads, which type of debt is described as 'trust-type' and attracts the fastest escalation?",
+   "options": {
+    "A": "Income tax on the taxpayer's own profits",
+    "B": "PAYE, VAT and the withholding taxes - money collected from third parties for the State",
+    "C": "Provisional tax instalments under s 72"
+   },
+   "correct": "B",
+   "explanation": "PAYE, VAT and the withholding taxes are trust-type debts - money the taxpayer collected from employees and customers but did not remit - attracting the least sympathy and fastest escalation. A (income tax on own profits) is 'own-money' debt, historically allowed marginally more patience. C (provisional tax) is the taxpayer's own anticipated liability, not third-party trust money.",
+   "source_ref": "A.4; C.5 Axis 1; C.7; D.2(b)",
+   "tags": [
+    "trust-debt",
+    "revenue-head",
+    "escalation"
+   ]
+  },
+  {
+   "qid": 3058,
+   "qref": "TT-003058",
+   "id": "debtidentification-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Aging of a tax debt is measured from which date, per the lesson's mechanics?",
+   "options": {
+    "A": "The assessment date",
+    "B": "The due date",
+    "C": "The end of the period to which the debt relates"
+   },
+   "correct": "B",
+   "explanation": "Aging runs from the due date, not the assessment date or the period the debt relates to (audit-origin debts should additionally carry their origin year as a separate risk attribute). A and C are the two wrong reference points the lesson expressly warns against in pitfall 10.",
+   "source_ref": "C.6 aging mechanics; F.10; Axis 6",
+   "tags": [
+    "aging",
+    "due-date",
+    "classification"
+   ]
+  }
+ ]
+}

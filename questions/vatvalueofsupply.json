@@ -1,0 +1,722 @@
+{
+ "lesson_slug": "vatvalueofsupply",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "Value of Supply",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1744,
+   "qref": "TT-001744",
+   "id": "vatvalueofsupply-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section of the VAT Act provides the value-of-supply code, and what is its general structure?",
+   "options": {
+    "A": "Section 9 — a general rule plus a long schedule of special values matched to deeming provisions",
+    "B": "Section 8 — the time-of-supply rules",
+    "C": "Section 12 — the importation value rules"
+   },
+   "correct": "A",
+   "explanation": "Section 9 is the value code: a general rule (ss 9(2)-(3)) plus special values for each deemed supply. Section 8 fixes timing; section 12 governs import value, not supplies.",
+   "source_ref": "Executive Summary; Section B; VAT Act s 9",
+   "tags": [
+    "s9",
+    "framework"
+   ]
+  },
+  {
+   "qid": 1745,
+   "qref": "TT-001745",
+   "id": "vatvalueofsupply-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the general rule in section 9(2), the value of a supply is:",
+   "options": {
+    "A": "The consideration plus the tax",
+    "B": "The value of the consideration LESS so much of it as represents the tax",
+    "C": "The cost of the goods to the supplier"
+   },
+   "correct": "B",
+   "explanation": "Section 9(2) values a supply at the consideration less the tax element — VAT is charged on the tax-exclusive amount. It is not consideration plus tax, nor the supplier's cost.",
+   "source_ref": "Section B.1; Section C.1; VAT Act s 9(2)",
+   "tags": [
+    "s9(2)",
+    "general rule",
+    "consideration less tax"
+   ]
+  },
+  {
+   "qid": 1746,
+   "qref": "TT-001746",
+   "id": "vatvalueofsupply-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(3), consideration NOT in money is valued at:",
+   "options": {
+    "A": "Its book value",
+    "B": "Its open market value (OMV), ascertained under section 3",
+    "C": "Zero, because no money changed hands"
+   },
+   "correct": "B",
+   "explanation": "Section 9(3)(b) values non-money consideration at OMV through the section 3 cascade — this is how barter is priced (Mylo). Book value or nil is not the rule.",
+   "source_ref": "Section B.1; Section C; VAT Act s 9(3)(b), s 3",
+   "tags": [
+    "s9(3)",
+    "non-money",
+    "OMV",
+    "barter"
+   ]
+  },
+  {
+   "qid": 1747,
+   "qref": "TT-001747",
+   "id": "vatvalueofsupply-q04",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "An operator charged USD 1,000 but showed no VAT on the slip. Per proviso (b) to section 9(2) and Triangle & Hippo Valley, how much VAT does he owe?",
+   "options": {
+    "A": "USD 155 (1,000 × 15.5%)",
+    "B": "USD 134.20 (1,000 × 15.5/115.5), extracted from the consideration",
+    "C": "USD 0 — no VAT was charged, so none is due"
+   },
+   "correct": "B",
+   "explanation": "Where the tax is not separately accounted for, it is deemed the tax fraction OF the consideration: 1,000 × 15.5/115.5 = USD 134.20 — extracted from, not added to, the price (Triangle & Hippo Valley). Adding 15.5% (USD 155) overstates it; failing to charge VAT does not escape it.",
+   "source_ref": "Section B.1; Section C.1; Section E; VAT Act s 9(2) proviso (b)",
+   "tags": [
+    "calculation",
+    "tax fraction",
+    "Triangle"
+   ]
+  },
+  {
+   "qid": 1748,
+   "qref": "TT-001748",
+   "id": "vatvalueofsupply-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The Triangle & Hippo Valley principle on the tax fraction is that it is:",
+   "options": {
+    "A": "Calculated from the consideration, not in addition to it",
+    "B": "Added on top of the consideration",
+    "C": "Ignored where no invoice was issued"
+   },
+   "correct": "A",
+   "explanation": "Triangle Ltd & Hippo Valley Estates v ZIMRA (20-HMA-028; 21-SC-082) holds the tax fraction is calculated FROM the consideration, not in addition to it. An operator who did not charge VAT simply has it embedded in gross receipts.",
+   "source_ref": "Executive Summary; Section B.1; Section E; VAT Act s 9(2) proviso (b)",
+   "tags": [
+    "case law",
+    "Triangle",
+    "tax fraction"
+   ]
+  },
+  {
+   "qid": 1749,
+   "qref": "TT-001749",
+   "id": "vatvalueofsupply-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Section 9(4) (connected-persons OMV substitution) applies only when ALL three conditions hold. Which is the third (economic-filter) condition?",
+   "options": {
+    "A": "The supply is for no consideration or below OMV",
+    "B": "Had the recipient paid OMV, he would NOT have been entitled to a full input tax deduction",
+    "C": "The supply is of trading stock"
+   },
+   "correct": "B",
+   "explanation": "The three conditions are: (1) no/below-OMV consideration; (2) connected persons; (3) the recipient would not have had a full input deduction at OMV. Condition 3 is the filter: a fully recovering recipient makes the undervalue revenue-neutral, so the rule stands down.",
+   "source_ref": "Section B.2; Section C.2; VAT Act s 9(4)",
+   "tags": [
+    "s9(4)",
+    "connected persons",
+    "third condition"
+   ]
+  },
+  {
+   "qid": 1750,
+   "qref": "TT-001750",
+   "id": "vatvalueofsupply-q07",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Moyo Hardware gives its 60% shareholder-director a trading-stock bakkie for USD 1,000 when OMV is USD 9,240. The director recovers no input tax. What is the output tax?",
+   "options": {
+    "A": "USD 134.20 (on the USD 1,000 actually charged)",
+    "B": "USD 1,240 (on the deemed OMV of USD 9,240: 9,240 × 15.5/115.5)",
+    "C": "USD 0 — a gift to a director is not a supply"
+   },
+   "correct": "B",
+   "explanation": "All three s 9(4) conditions hold (below OMV; connected; director recovers nothing), so consideration is deemed OMV of USD 9,240: 9,240 × 15.5/115.5 = USD 1,240. The actual USD 1,000 is displaced; the transfer is a taxable supply.",
+   "source_ref": "Section D.1 Scenario 2; VAT Act s 9(4)",
+   "tags": [
+    "scenario",
+    "s9(4)",
+    "OMV substitution"
+   ]
+  },
+  {
+   "qid": 1751,
+   "qref": "TT-001751",
+   "id": "vatvalueofsupply-q08",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A 100% subsidiary sells plant at half OMV to its FULLY TAXABLE parent. Does section 9(4) substitute OMV?",
+   "options": {
+    "A": "Yes — they are connected and the price is below OMV",
+    "B": "No — condition 3 fails: a fully recovering parent makes the undervalue revenue-neutral, so the actual price stands",
+    "C": "Yes — section 9(4) always applies between group companies"
+   },
+   "correct": "B",
+   "explanation": "Conditions 1 and 2 are met, but condition 3 fails because the parent would have had a full input deduction at OMV — the undervalue merely shifts tax between returns with no net loss. So the actual price stands; s 9(4) is not automatic between group companies.",
+   "source_ref": "Section C.2; Section G Q2; Section H Answer 2; VAT Act s 9(4)",
+   "tags": [
+    "s9(4)",
+    "fully taxable recipient",
+    "revenue neutral"
+   ]
+  },
+  {
+   "qid": 1752,
+   "qref": "TT-001752",
+   "id": "vatvalueofsupply-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 9(4) expressly does NOT apply to which kind of supply?",
+   "options": {
+    "A": "Employment fringe benefits (which are valued under section 9(11))",
+    "B": "Sales to exempt group members",
+    "C": "Gifts to shareholders"
+   },
+   "correct": "A",
+   "explanation": "The proviso to s 9(4) carves out employment fringe benefits, which are valued exclusively under s 9(11) (the PAYE cash equivalent), even though employer and employee may be connected. Sales to exempt members and gifts to shareholders are exactly what s 9(4) targets.",
+   "source_ref": "Section B.2; Section B.8; Section F pitfall 8; VAT Act s 9(4) proviso, s 9(11)",
+   "tags": [
+    "s9(4) proviso",
+    "fringe benefits"
+   ]
+  },
+  {
+   "qid": 1753,
+   "qref": "TT-001753",
+   "id": "vatvalueofsupply-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(5), the exit charge (deregistration, s 7(2)) and foreign-branch transfers (s 7(8)) are valued at:",
+   "options": {
+    "A": "Always the open market value",
+    "B": "The LESSER of tax-inclusive cost (with add-ons) or open market value",
+    "C": "Always the original cost"
+   },
+   "correct": "B",
+   "explanation": "Section 9(5) takes the lesser of tax-inclusive cost or OMV — so appreciated assets exit at cost and depreciated assets at OMV. It is neither always OMV nor always cost.",
+   "source_ref": "Section B.3; Section C.3; VAT Act s 9(5)",
+   "tags": [
+    "s9(5)",
+    "exit charge",
+    "lesser of"
+   ]
+  },
+  {
+   "qid": 1754,
+   "qref": "TT-001754",
+   "id": "vatvalueofsupply-q11",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On deregistration, Matobo Cement holds cement stock costing USD 46,200 (tax-inclusive) with OMV USD 57,750. What is the section 9(5) consideration and the output tax?",
+   "options": {
+    "A": "Consideration USD 57,750; tax USD 7,750",
+    "B": "Consideration USD 46,200; tax USD 6,200 (46,200 × 15.5/115.5)",
+    "C": "Consideration USD 46,200; tax USD 7,161"
+   },
+   "correct": "B",
+   "explanation": "The lesser of cost (46,200) and OMV (57,750) is USD 46,200 — the appreciated stock exits at cost. Tax = 46,200 × 15.5/115.5 = USD 6,200. Using OMV overstates it; option C wrongly adds 15.5%.",
+   "source_ref": "Section D.3 Scenario 6; VAT Act s 9(5)",
+   "tags": [
+    "calculation",
+    "s9(5)",
+    "exit charge"
+   ]
+  },
+  {
+   "qid": 1755,
+   "qref": "TT-001755",
+   "id": "vatvalueofsupply-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On the same deregistration, a packing line cost USD 80,850 (tax-inclusive) but now has OMV USD 34,650. What is the section 9(5) output tax?",
+   "options": {
+    "A": "USD 4,650 (on USD 34,650, the lower OMV)",
+    "B": "USD 10,850 (on USD 80,850, the cost)",
+    "C": "USD 0 — depreciated assets bear no exit charge"
+   },
+   "correct": "A",
+   "explanation": "The lesser of cost (80,850) and OMV (34,650) is USD 34,650 — the depreciated line exits at market. Tax = 34,650 × 15.5/115.5 = USD 4,650. The cost limb does not govern a depreciated asset, and there is still an exit charge.",
+   "source_ref": "Section D.3 Scenario 6; VAT Act s 9(5)",
+   "tags": [
+    "calculation",
+    "s9(5)",
+    "depreciated asset"
+   ]
+  },
+  {
+   "qid": 1756,
+   "qref": "TT-001756",
+   "id": "vatvalueofsupply-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(6), goods supplied under an instalment credit agreement are valued at:",
+   "options": {
+    "A": "The total of all instalments including finance charges",
+    "B": "The cash value — finance charges are outside the VAT base",
+    "C": "The repossession proceeds"
+   },
+   "correct": "B",
+   "explanation": "Section 9(6) values ICA goods at the cash value; the finance charges (everything above cash value in the instalment stream) are outside the base, consistent with the financial-services exemption for credit. Computing VAT on instalments over-taxes the supply.",
+   "source_ref": "Section B.4; Section C.4; Section F pitfall 4; VAT Act s 9(6)",
+   "tags": [
+    "s9(6)",
+    "ICA",
+    "cash value"
+   ]
+  },
+  {
+   "qid": 1757,
+   "qref": "TT-001757",
+   "id": "vatvalueofsupply-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kombi World supplies a minibus under an ICA on 10 February 2026: cash value USD 34,650 (inclusive); instalments total USD 41,000. What is the delivery output tax?",
+   "options": {
+    "A": "USD 4,650 (34,650 × 15.5/115.5)",
+    "B": "USD 5,502 (41,000 × 15.5/115.5)",
+    "C": "USD 5,371 (34,650 × 15.5%)"
+   },
+   "correct": "A",
+   "explanation": "ICA output tax is on the cash value: 34,650 × 15.5/115.5 = USD 4,650, in February (time of supply at delivery, s 8(3)(c)). The USD 6,350 finance-charge stream is untaxed; computing on the instalment total or adding 15.5% is wrong.",
+   "source_ref": "Section D.2 Scenario 3; VAT Act s 9(6)",
+   "tags": [
+    "calculation",
+    "ICA",
+    "cash value"
+   ]
+  },
+  {
+   "qid": 1758,
+   "qref": "TT-001758",
+   "id": "vatvalueofsupply-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "After the Kombi World buyer's payments of which USD 13,860 is attributable to cash value (cash value USD 34,650), the minibus is repossessed. What is the section 9(13) consideration?",
+   "options": {
+    "A": "USD 20,790 (34,650 − 13,860, the unrecovered cash-value balance)",
+    "B": "USD 13,860 (the cash value already paid)",
+    "C": "USD 34,650 (the full cash value)"
+   },
+   "correct": "A",
+   "explanation": "Section 9(13) values the repossession deemed supply at the unrecovered balance of the cash value: 34,650 − 13,860 = USD 20,790 (payments first apportioned between cash value and finance charges). It is not the amount paid nor the full cash value.",
+   "source_ref": "Section B.4; Section D.2 Scenario 3; VAT Act s 9(13)",
+   "tags": [
+    "calculation",
+    "s9(13)",
+    "repossession"
+   ]
+  },
+  {
+   "qid": 1759,
+   "qref": "TT-001759",
+   "id": "vatvalueofsupply-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(7), goods or services deemed supplied under section 17(1) (full application to non-taxable use) are valued at:",
+   "options": {
+    "A": "Open market value",
+    "B": "Cost less depreciation",
+    "C": "Nil"
+   },
+   "correct": "A",
+   "explanation": "Section 9(7) values a full change-in-use deemed supply at OMV — the operator exits the asset from the taxable sphere at market price, mirroring a sale to himself. It is neither a depreciated-cost figure nor nil.",
+   "source_ref": "Section B.5; Table 1; VAT Act s 9(7), s 17(1)",
+   "tags": [
+    "s9(7)",
+    "change in use",
+    "OMV"
+   ]
+  },
+  {
+   "qid": 1760,
+   "qref": "TT-001760",
+   "id": "vatvalueofsupply-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "In the section 9(8) decrease-in-taxable-use formula, what is the de minimis proviso?",
+   "options": {
+    "A": "No adjustment where B exceeds C by not more than 10% of total use (C is then deemed equal to B)",
+    "B": "No adjustment for the first US$1,000 of value",
+    "C": "An automatic 50% reduction in all cases"
+   },
+   "correct": "A",
+   "explanation": "Section 9(8) provides that where B (prior taxable-use %) exceeds C (current %) by not more than 10 percentage points of total use, C is deemed equal to B — so no adjustment is made for drift within ten points. The other options are not the rule.",
+   "source_ref": "Section B.5; VAT Act s 9(8)",
+   "tags": [
+    "s9(8)",
+    "de minimis",
+    "10 points"
+   ]
+  },
+  {
+   "qid": 1761,
+   "qref": "TT-001761",
+   "id": "vatvalueofsupply-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(11), an employment fringe benefit deemed supplied (s 17(3)) is valued at:",
+   "options": {
+    "A": "The PAYE cash equivalent (ITA s 8(1)(f) / Thirteenth Schedule)",
+    "B": "The open market value under section 9(4)",
+    "C": "Nil, because no money moves"
+   },
+   "correct": "A",
+   "explanation": "Section 9(11) values a fringe benefit at the PAYE cash equivalent (Income Tax Act s 8(1)(f) and Thirteenth Schedule), timed at PAYE month-end (s 8(7)). Section 9(4) is expressly disapplied, and the benefit is not valued at nil.",
+   "source_ref": "Section B.8; Section D.3 Scenario 7; VAT Act s 9(11), s 8(7)",
+   "tags": [
+    "s9(11)",
+    "fringe benefit",
+    "PAYE cash equivalent"
+   ]
+  },
+  {
+   "qid": 1762,
+   "qref": "TT-001762",
+   "id": "vatvalueofsupply-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Hwange Power assigns an executive a company vehicle; the PAYE deemed motoring benefit cash equivalent is USD 1,660 per month. What is the monthly VAT output tax (s 9(11))?",
+   "options": {
+    "A": "USD 257.30 (1,660 × 15.5%)",
+    "B": "USD 222.77 (1,660 × 15.5/115.5)",
+    "C": "USD 0 — fringe benefits are not taxable for VAT"
+   },
+   "correct": "B",
+   "explanation": "The fringe benefit is a monthly deemed supply (s 8(7)) valued at the PAYE cash equivalent USD 1,660 (s 9(11)): 1,660 × 15.5/115.5 = USD 222.77 (the amount is tax-inclusive). Adding 15.5% overstates it; fringe benefits ARE within VAT.",
+   "source_ref": "Section D.3 Scenario 7; VAT Act s 9(11)",
+   "tags": [
+    "calculation",
+    "s9(11)",
+    "fringe benefit"
+   ]
+  },
+  {
+   "qid": 1763,
+   "qref": "TT-001763",
+   "id": "vatvalueofsupply-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(12), a service deemed supplied to a public or local authority (s 7(5)) is valued at:",
+   "options": {
+    "A": "The amount of the payment made by the authority",
+    "B": "Nil",
+    "C": "The open market value of the residents' supplies"
+   },
+   "correct": "A",
+   "explanation": "Section 9(12) values the s 7(5) deemed supply at the amount of the payment made by the authority — treated as tax-inclusive consideration. It is neither nil nor the OMV of the underlying supplies to residents.",
+   "source_ref": "Section B.6; Section D.3 Scenario 8; VAT Act s 9(12), s 7(5)",
+   "tags": [
+    "s9(12)",
+    "public authority",
+    "amount paid"
+   ]
+  },
+  {
+   "qid": 1764,
+   "qref": "TT-001764",
+   "id": "vatvalueofsupply-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A municipality pays Harare Clean a USD 34,650 quarterly subsidy for its taxable refuse-collection supplies. What output tax arises under section 9(12)?",
+   "options": {
+    "A": "USD 4,650 (34,650 × 15.5/115.5), over and above the tax on residents' charges",
+    "B": "USD 0 — subsidies are outside VAT",
+    "C": "USD 5,371 (34,650 × 15.5%)"
+   },
+   "correct": "A",
+   "explanation": "The s 7(5)/9(12) deemed supply is valued at the payment of USD 34,650: 34,650 × 15.5/115.5 = USD 4,650 per quarter, in addition to the output tax on residents' charges. The subsidy is within VAT, and the fraction (not +15.5%) extracts the tax.",
+   "source_ref": "Section D.3 Scenario 8; VAT Act s 9(12)",
+   "tags": [
+    "calculation",
+    "s9(12)",
+    "subsidy"
+   ]
+  },
+  {
+   "qid": 1765,
+   "qref": "TT-001765",
+   "id": "vatvalueofsupply-q22",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 9(16), a monetary-value voucher (e.g. a USD 50 gift card) granted for money is treated how at issue?",
+   "options": {
+    "A": "Taxed in full at issue",
+    "B": "The issue is disregarded for VAT (except any premium over the stated value); the VAT event occurs on redemption",
+    "C": "Valued at nil forever"
+   },
+   "correct": "B",
+   "explanation": "Section 9(16) disregards the issue of a stored-value voucher (taxing only any premium over the stated value); the VAT event happens on redemption when real goods/services are supplied. Taxing it at issue (and again at redemption) double-counts.",
+   "source_ref": "Section B.9; Section C.5; Section F pitfall 6; VAT Act s 9(16)",
+   "tags": [
+    "s9(16)",
+    "monetary voucher",
+    "gift card"
+   ]
+  },
+  {
+   "qid": 1766,
+   "qref": "TT-001766",
+   "id": "vatvalueofsupply-q23",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 9(17), a voucher entitling the holder to SPECIFIED goods/services (sold for cash) is taxed:",
+   "options": {
+    "A": "At issue, with the supply on surrender valued at nil",
+    "B": "Only on surrender, with issue disregarded",
+    "C": "At both issue and surrender"
+   },
+   "correct": "A",
+   "explanation": "Section 9(17) taxes a specified-supply voucher AT ISSUE (a supply of the specified services for the consideration), and values the supply on surrender at nil — preventing double taxation. This is the mirror of the s 9(16) stored-value rule.",
+   "source_ref": "Section B.9; Section C.5; VAT Act s 9(17)",
+   "tags": [
+    "s9(17)",
+    "specified-goods voucher",
+    "issue taxed"
+   ]
+  },
+  {
+   "qid": 1767,
+   "qref": "TT-001767",
+   "id": "vatvalueofsupply-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Avondale issues free 'USD 5 off at PaperHouse' coupons. PaperHouse redeems one against a USD 23.10 sale (and is reimbursed by Avondale). Under section 9(18), what is PaperHouse's output tax?",
+   "options": {
+    "A": "USD 3.10 (on USD 23.10 only)",
+    "B": "USD 3.77 (on 23.10 + 5 = USD 28.10 inclusive)",
+    "C": "USD 0.67 (on the USD 5 coupon only)"
+   },
+   "correct": "B",
+   "explanation": "Section 9(18) grosses the redeeming supplier's consideration up by the voucher's stated value (tax-inclusive): 23.10 + 5 = USD 28.10; tax = 28.10 × 15.5/115.5 = USD 3.77. The discount must not erode the base, because the issuer reimburses the redeemer.",
+   "source_ref": "Section B.9; Section D.2 Scenario 4; VAT Act s 9(18)",
+   "tags": [
+    "calculation",
+    "s9(18)",
+    "discount voucher"
+   ]
+  },
+  {
+   "qid": 1768,
+   "qref": "TT-001768",
+   "id": "vatvalueofsupply-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Gweru Engineering runs a staff canteen on which input tax on food was DENIED as entertainment (s 16), and charges staff a token USD 1 per meal. What is the value of each meal supply?",
+   "options": {
+    "A": "USD 1 (the price charged)",
+    "B": "Nil (s 9(19)) — because the input-credit denial already taxed the consumption",
+    "C": "Open market value of a comparable meal"
+   },
+   "correct": "B",
+   "explanation": "Section 9(19) values entertainment supplied out of input-denied acquisitions at nil — the system taxed the consumption by blocking the credit, so taxing the output too would double-charge. The nil value applies only where the denial actually applied.",
+   "source_ref": "Section B.10; Section C.6; Section D.2 Scenario 5; VAT Act s 9(19)",
+   "tags": [
+    "s9(19)",
+    "entertainment",
+    "nil value"
+   ]
+  },
+  {
+   "qid": 1769,
+   "qref": "TT-001769",
+   "id": "vatvalueofsupply-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(23), a supply made for no consideration is valued at:",
+   "options": {
+    "A": "Nil, save as otherwise provided in section 9",
+    "B": "Always open market value",
+    "C": "The supplier's cost"
+   },
+   "correct": "A",
+   "explanation": "Section 9(23) defaults a no-consideration supply to nil, EXCEPT where another rule overrides (ss 9(4), 9(5), 9(7), 9(8), 9(11)). The 'save as otherwise provided' tail is the warning — genuine free samples are nil, but caught transfers are not.",
+   "source_ref": "Section B.10; VAT Act s 9(23)",
+   "tags": [
+    "s9(23)",
+    "no consideration",
+    "nil default"
+   ]
+  },
+  {
+   "qid": 1770,
+   "qref": "TT-001770",
+   "id": "vatvalueofsupply-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Under section 9(23a), every clearing agent is deemed to charge at least US$25 per bill of entry. What is the minimum output tax floor per bill (2026 rate)?",
+   "options": {
+    "A": "USD 3.88 (25 × 15.5%)",
+    "B": "USD 3.35 (25 × 15.5/115.5)",
+    "C": "USD 25.00"
+   },
+   "correct": "B",
+   "explanation": "The deemed fee of US$25 is tax-inclusive, so output tax floors at 25 × 15.5/115.5 = USD 3.35 per bill of entry regardless of the fee actually charged. Adding 15.5% (USD 3.88) is wrong; USD 25 is the fee, not the tax.",
+   "source_ref": "Section B.10; Section F pitfall 10; VAT Act s 9(23a)",
+   "tags": [
+    "calculation",
+    "s9(23a)",
+    "clearing agent floor"
+   ]
+  },
+  {
+   "qid": 1771,
+   "qref": "TT-001771",
+   "id": "vatvalueofsupply-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An operator banks USD 92,400 of takings in 2026 without having registered or charged VAT. On assessment, what VAT is extracted (Triangle & Hippo Valley)?",
+   "options": {
+    "A": "USD 12,400 (92,400 × 15.5/115.5)",
+    "B": "USD 14,322 (92,400 × 15.5%)",
+    "C": "USD 0 — he never charged VAT"
+   },
+   "correct": "A",
+   "explanation": "The gross takings are treated as inclusive consideration; tax = 92,400 × 15.5/115.5 = USD 12,400 (proviso (b) to s 9(2); Triangle & Hippo Valley). He cannot retroactively add 15.5% to historical prices, and failing to charge VAT does not avoid it.",
+   "source_ref": "Section D.1 Scenario 1; VAT Act s 9(2)",
+   "tags": [
+    "calculation",
+    "assessment",
+    "tax fraction"
+   ]
+  },
+  {
+   "qid": 1772,
+   "qref": "TT-001772",
+   "id": "vatvalueofsupply-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On deregistration an operator holds stock costing USD 11,550 (incl.) with OMV USD 16,170, and a machine costing USD 34,650 with OMV USD 23,100 (the van's input tax was denied). What is the total section 9(5) output tax?",
+   "options": {
+    "A": "USD 4,650 (stock at cost 11,550 → 1,550; machine at OMV 23,100 → 3,100)",
+    "B": "USD 5,279 (both at OMV)",
+    "C": "USD 6,200 (both at cost)"
+   },
+   "correct": "A",
+   "explanation": "Stock: lesser of 11,550 and 16,170 = 11,550 → 11,550 × 15.5/115.5 = USD 1,550. Machine: lesser of 34,650 and 23,100 = 23,100 → USD 3,100. Total USD 4,650. The van is excluded (input-denied carve-out). Appreciated stock exits at cost; depreciated machine at market.",
+   "source_ref": "Section G Q3; Section H Answer 3; VAT Act s 9(5)",
+   "tags": [
+    "calculation",
+    "s9(5)",
+    "exit charge"
+   ]
+  },
+  {
+   "qid": 1773,
+   "qref": "TT-001773",
+   "id": "vatvalueofsupply-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Trader A buys used compressors from non-operators for USD 23,100 (claiming the notional credit) and sells them to connected Trader B for USD 24,000; B exports them. Under section 9(10), at what value is B's export supply taxed?",
+   "options": {
+    "A": "Nil — exports are zero-rated",
+    "B": "The greater of A's and B's purchase prices = USD 24,000, unreduced by the credit (so 24,000 × 15.5/115.5 = USD 3,220.78)",
+    "C": "USD 23,100 (A's purchase price only)"
+   },
+   "correct": "B",
+   "explanation": "The proviso to s 10(1) denies zero-rating where a notional second-hand credit was claimed; s 9(10) values B's supply at the greater of A's and B's purchase prices (USD 24,000), not reduced by the credit — neutralising the harvested credit. Tax = 24,000 × 15.5/115.5 = USD 3,220.78.",
+   "source_ref": "Section B.7; Section D.3 Scenario 9; VAT Act s 9(10)",
+   "tags": [
+    "calculation",
+    "s9(10)",
+    "second-hand goods",
+    "greater of"
+   ]
+  },
+  {
+   "qid": 1774,
+   "qref": "TT-001774",
+   "id": "vatvalueofsupply-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(21), where one consideration relates to a taxable supply AND other matters, the taxable supply is valued at:",
+   "options": {
+    "A": "The whole consideration at the standard rate",
+    "B": "The part of the consideration properly attributable to it",
+    "C": "Nil"
+   },
+   "correct": "B",
+   "explanation": "Section 9(21) (the valuation partner of s 7(13)) values a mixed bundle at the part properly attributable to the taxable supply. Standard-rating the whole overcharges customers; treating it as nil under-taxes the fisc.",
+   "source_ref": "Section B.10; Section F pitfall 9; VAT Act s 9(21), s 7(13)",
+   "tags": [
+    "s9(21)",
+    "apportionment",
+    "mixed consideration"
+   ]
+  },
+  {
+   "qid": 1775,
+   "qref": "TT-001775",
+   "id": "vatvalueofsupply-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(22), goods deemed supplied under the agent-importation rule are valued at:",
+   "options": {
+    "A": "The section 12(2) importation value PLUS the section 6(1)(b) import tax",
+    "B": "The agent's commission only",
+    "C": "Nil"
+   },
+   "correct": "A",
+   "explanation": "Section 9(22) values an agent importation at the s 12(2) import value plus the s 6(1)(b) import tax — the agent passes the goods on at their full landed, tax-paid amount (timed when the agent pays the import tax, s 8(9)). It is not just commission or nil.",
+   "source_ref": "Section B.10; Table 1; VAT Act s 9(22), s 12(2)",
+   "tags": [
+    "s9(22)",
+    "agent importation",
+    "import value plus tax"
+   ]
+  },
+  {
+   "qid": 1776,
+   "qref": "TT-001776",
+   "id": "vatvalueofsupply-q33",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is the barter authority, holding each leg is a supply valued at OMV under section 9(3)(b)?",
+   "options": {
+    "A": "Mylo (Pvt) Ltd v ZIMRA 16-HH-717",
+    "B": "Triangle & Hippo Valley v ZIMRA 20-HMA-028",
+    "C": "R (Pvt) Ltd v ZIMRA 19-HH-792"
+   },
+   "correct": "A",
+   "explanation": "Mylo (Pvt) Ltd 16-HH-717 is the barter authority: each leg is a supply, with the non-money consideration valued at OMV via s 9(3)(b). Triangle concerns the tax fraction; R (Pvt) Ltd concerns s 9(4) OMV substitution.",
+   "source_ref": "Section E; VAT Act s 9(3)(b)",
+   "tags": [
+    "case law",
+    "Mylo",
+    "barter"
+   ]
+  },
+  {
+   "qid": 1777,
+   "qref": "TT-001777",
+   "id": "vatvalueofsupply-q34",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An operator sells goods for USD 4,620 'VAT included' with no tax shown on the slip. What are the value and tax (s 9(2))?",
+   "options": {
+    "A": "Tax USD 620; value USD 4,000 (4,620 × 15.5/115.5)",
+    "B": "Tax USD 716.10; value USD 4,620 (4,620 × 15.5% added)",
+    "C": "Tax USD 0; value USD 4,620"
+   },
+   "correct": "A",
+   "explanation": "Proviso (b) to s 9(2) extracts the tax from the consideration: tax = 4,620 × 15.5/115.5 = USD 620; value = 4,620 − 620 = USD 4,000 (Triangle & Hippo Valley — from, not in addition to). Adding 15.5% or treating it as tax-free is wrong.",
+   "source_ref": "Section G Q1; Section H Answer 1; VAT Act s 9(2)",
+   "tags": [
+    "calculation",
+    "tax fraction",
+    "inclusive price"
+   ]
+  }
+ ]
+}

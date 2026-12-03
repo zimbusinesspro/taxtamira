@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsnewpayment",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Making a New Payment in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4049,
+   "qref": "TT-004049",
+   "id": "tarmsnewpayment-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which two payment methods does the SSP New Payment page offer?",
+   "options": {
+    "A": "Cash at the counter or mobile money only",
+    "B": "Credit card or via E-Banking (the portal lists banks offering e-banking)",
+    "C": "Cheque or barter"
+   },
+   "correct": "B",
+   "explanation": "The New Payment page lets the taxpayer 'pay tax liabilities online by credit card or via E-Banking', with the E-Banking page listing the participating banks. A and C are not the SSP methods.",
+   "source_ref": "Executive Summary; Section B (what the guide confirms)",
+   "tags": [
+    "New Payment",
+    "card",
+    "e-banking"
+   ]
+  },
+  {
+   "qid": 4050,
+   "qref": "TT-004050",
+   "id": "tarmsnewpayment-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision is the 'master clause' making tax due and payable, in one sum or in Commissioner-determined instalments?",
+   "options": {
+    "A": "Section 71(1) of the Income Tax Act",
+    "B": "Section 38A of the VAT Act",
+    "C": "Section 37AA of the Income Tax Act"
+   },
+   "correct": "A",
+   "explanation": "s 71(1) makes tax due and payable on the prescribed date, payable in one sum or in instalments as the Commissioner determines, and preserves the right to pay through the post (Mayor Logistics 14-CC-007). s 38A (B) is the VAT double-tax penalty; s 37AA (C) is the currency of account.",
+   "source_ref": "Executive Summary; Section B (s 71); ITA s 71(1)",
+   "tags": [
+    "s 71(1)",
+    "due and payable",
+    "master clause"
+   ]
+  },
+  {
+   "qid": 4051,
+   "qref": "TT-004051",
+   "id": "tarmsnewpayment-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 71(2) provide, and what is its only proviso?",
+   "options": {
+    "A": "Interest is automatic on tax unpaid after the due date (rate per SI 212/2022); the only proviso lets the Commissioner extend time without charging interest in special circumstances",
+    "B": "Interest is discretionary and ZIMRA usually waives it",
+    "C": "No interest applies to VAT, only to income tax"
+   },
+   "correct": "A",
+   "explanation": "s 71(2) makes interest automatic on tax remaining unpaid after the due date (rate fixed by SI 212/2022), running until paid in full; the only mercy is the proviso letting the Commissioner extend time without charging interest in special circumstances (MR Bank 19-HH-779) — prospectively, not a waiver of accrued interest. B and C misstate the rule.",
+   "source_ref": "Section B (s 71(2)); ITA s 71(2); SI 212/2022",
+   "tags": [
+    "s 71(2)",
+    "automatic interest",
+    "proviso"
+   ]
+  },
+  {
+   "qid": 4052,
+   "qref": "TT-004052",
+   "id": "tarmsnewpayment-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act section 4B, what is the bank's duty after a taxpayer pays an approved financial intermediary, and who bears the delay risk?",
+   "options": {
+    "A": "The bank must credit the Consolidated Revenue Fund within 24 hours; if it delays without valid reason the BANK (not the taxpayer) is liable to the Commissioner-General for interest",
+    "B": "The taxpayer must chase the bank and bears any delay interest",
+    "C": "There is no time limit on the bank's remittance"
+   },
+   "correct": "A",
+   "explanation": "s 4B(3) requires the approved intermediary to credit the CRF within 24 hours (shortened from 48 by Act 7/2024); s 4B(4) places delay interest (15% USD / policy rate +5% local) on the bank, not the taxpayer — so a taxpayer who paid in time has used the statutory channel. B and C misstate the allocation of risk and the time limit.",
+   "source_ref": "Executive Summary; Section B (s 4B); Finance Act s 4B",
+   "tags": [
+    "s 4B",
+    "24 hours",
+    "approved intermediary"
+   ]
+  },
+  {
+   "qid": 4053,
+   "qref": "TT-004053",
+   "id": "tarmsnewpayment-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT section 38(4a), how must a registered operator pay tax depending on the currency the customer paid in?",
+   "options": {
+    "A": "Always in USD regardless of how the customer paid",
+    "B": "Price paid in a foreign currency → tax in THAT foreign currency (no option); price paid in local legal tender → tax in local tender OR, at the operator's option, foreign currency",
+    "C": "Always in local currency at the official rate"
+   },
+   "correct": "B",
+   "explanation": "s 38(4a)(a) locks forex-received tax into that foreign currency (no option); s 38(4a)(b) gives the operator the option to pay local-received tax in local tender or in foreign currency. The asymmetry is deliberate. A and C ignore the currency-pairing rule.",
+   "source_ref": "Section B (s 38(4a)); VAT Act s 38(4a)",
+   "tags": [
+    "s 38(4a)",
+    "currency pairing",
+    "VAT"
+   ]
+  },
+  {
+   "qid": 4054,
+   "qref": "TT-004054",
+   "id": "tarmsnewpayment-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the section 38A civil penalty for breaching section 38(4a) (e.g. paying USD-received VAT in ZiG)?",
+   "options": {
+    "A": "A flat US$30 fine",
+    "B": "An assessment of double the amount of tax payable in the foreign currency concerned (after a 7-day right of reply), with a level-10 offence for continued default",
+    "C": "Forfeiture of the input-tax credit only"
+   },
+   "correct": "B",
+   "explanation": "s 38A imposes a 'primary Civil Penalty' of double the tax payable in the foreign currency concerned (served as a s 31 assessment after at least 7 days' right of reply), with a level-10 fine for continued default beyond the first 7 days of the 181-day period — so paying USD VAT in ZiG risks twice the tax, in USD. A and C understate it.",
+   "source_ref": "Section B (s 38A); D.2; VAT Act s 38A",
+   "tags": [
+    "s 38A",
+    "double tax",
+    "civil penalty"
+   ]
+  },
+  {
+   "qid": 4055,
+   "qref": "TT-004055",
+   "id": "tarmsnewpayment-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37AA, what is the currency of account for foreign-currency income tax, and how is tax split?",
+   "options": {
+    "A": "The Zimbabwe dollar; tax is paid entirely in ZiG",
+    "B": "The United States dollar; tax splits into proportionate USD and ZWG legs (quarterly average auction rate for QPD payers; a binding election otherwise), each leg paid in its own currency",
+    "C": "Whatever currency the taxpayer prefers at year-end"
+   },
+   "correct": "B",
+   "explanation": "s 37AA makes the USD the currency of account for forex income and directs proportionate USD and ZWG assessment (average auction rate for QPD payers under (a); a binding election otherwise under (b)); each leg is paid in its own currency under Single Account segregation. A and C misstate the rule.",
+   "source_ref": "Section B (s 37AA); ITA s 37AA",
+   "tags": [
+    "s 37AA",
+    "currency of account",
+    "proportionate"
+   ]
+  },
+  {
+   "qid": 4056,
+   "qref": "TT-004056",
+   "id": "tarmsnewpayment-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a payment is made through New Payment, where does it go and how is it applied?",
+   "options": {
+    "A": "Directly to the specific assessment the taxpayer intended to pay",
+    "B": "Into the Single Account, where the allocation engine applies it oldest debt first within the tax type, then by tax-type priority, with USD and ZiG ledgers never netting",
+    "C": "To a personal wallet the taxpayer controls"
+   },
+   "correct": "B",
+   "explanation": "A payment is not posted to the assessment you had in mind: it lands in the Single Account and is allocated oldest-debt-first within the tax type, then by tax-type priority, with USD and ZiG never netting — so paying well means paying into a clean account and verifying the landing. A and C misdescribe the destination.",
+   "source_ref": "Executive Summary; Sections A, C; Single Account",
+   "tags": [
+    "Single Account",
+    "allocation",
+    "oldest first"
+   ]
+  },
+  {
+   "qid": 4057,
+   "qref": "TT-004057",
+   "id": "tarmsnewpayment-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By what date is the VAT 7 payment due, per the lesson's due-date catalogue?",
+   "options": {
+    "A": "The 15th of the month following the tax period (accelerated from the 25th by Finance (No.2) Act 7/2024 w.e.f. 1 Jan 2025)",
+    "B": "The 25th of the following month",
+    "C": "The 10th of the following month"
+   },
+   "correct": "A",
+   "explanation": "VAT s 28(1) now fixes the VAT 7 payment at the 15th, accelerated from the 25th by Finance (No.2) Act 7/2024 — the circulating calendar's '25th' is stale and the legislation prevails. The 10th (C) is the PAYE/P2 deadline.",
+   "source_ref": "Section B (due-date catalogue); F(7); VAT Act s 28(1)",
+   "tags": [
+    "VAT 7",
+    "15th",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 4058,
+   "qref": "TT-004058",
+   "id": "tarmsnewpayment-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the QPD instalment percentages and dates under section 72(7)?",
+   "options": {
+    "A": "10% on 25 March, 25% on 25 June, 30% on 25 September, 35% on 20 December",
+    "B": "25% each on the last day of each quarter",
+    "C": "35% / 30% / 25% / 10% on 31 March / 30 June / 30 September / 31 December"
+   },
+   "correct": "A",
+   "explanation": "s 72(7) sets QPDs at 10% (25 Mar), 25% (25 Jun), 30% (25 Sep) and 35% (20 Dec) — provisional tax is paid quarterly, not at year-end (Redan Petroleum 23-HH-637). B and C state the wrong amounts/dates.",
+   "source_ref": "Section B (due-date catalogue); ITA s 72(7)",
+   "tags": [
+    "QPD",
+    "s 72(7)",
+    "instalments"
+   ]
+  },
+  {
+   "qid": 4059,
+   "qref": "TT-004059",
+   "id": "tarmsnewpayment-q11",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo's annual estimated tax is USD 9,200 (all USD income). What is her fourth-quarter (20 December) QPD instalment?",
+   "options": {
+    "A": "USD 3,220",
+    "B": "USD 2,760",
+    "C": "USD 920"
+   },
+   "correct": "A",
+   "explanation": "The Q4 instalment is 35%: 9,200 × 35% = USD 3,220. B (2,760) is 30%; C (920) is 10% (the Q1 figure). She pays in USD, her currency of account under s 37AA.",
+   "source_ref": "Section D.1 (worked table); ITA s 72(7)(e)",
+   "tags": [
+    "calculation",
+    "QPD",
+    "35%"
+   ]
+  },
+  {
+   "qid": 4060,
+   "qref": "TT-004060",
+   "id": "tarmsnewpayment-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mukonde owes ZAR 222,000 of VAT on rand-paid supplies due 15 May; ZIMRA invokes s 38(8) when the cross rate is ZAR 18.00 = USD 1. What USD tender is required?",
+   "options": {
+    "A": "USD 12,333.33",
+    "B": "USD 3,996,000",
+    "C": "USD 11,100.00"
+   },
+   "correct": "A",
+   "explanation": "s 38(8) lets the Commissioner require the USD equivalent at the due-date cross rate: 222,000 ÷ 18.00 = USD 12,333.33. B multiplies instead of divides; C uses a wrong rate. Paying this into a ZWG ledger would not settle the USD debt (segregation).",
+   "source_ref": "Section H(4); D.3; VAT Act s 38(8)",
+   "tags": [
+    "calculation",
+    "s 38(8)",
+    "USD equivalent"
+   ]
+  },
+  {
+   "qid": 4061,
+   "qref": "TT-004061",
+   "id": "tarmsnewpayment-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 38(4), how must an operator who receives payment of tax in foreign currency pay the Commissioner?",
+   "options": {
+    "A": "In local currency at the official rate",
+    "B": "In foreign currency — and an importer must also pay import VAT in foreign currency (Delta, Inamo, Prosperous Days)",
+    "C": "In whichever currency is cheaper at the time"
+   },
+   "correct": "B",
+   "explanation": "s 38(4)(a) requires an operator who receives tax in foreign currency to pay it to the Commissioner in foreign currency (Delta 23-HH-577; Inamo 23-SC-096), and s 38(4)(b) requires import VAT in foreign currency (Prosperous Days 21-HH-024). A and C contradict the currency-matching rule.",
+   "source_ref": "Section B (s 38(4)); E; VAT Act s 38(4)",
+   "tags": [
+    "s 38(4)",
+    "forex received forex paid",
+    "imports"
+   ]
+  },
+  {
+   "qid": 4062,
+   "qref": "TT-004062",
+   "id": "tarmsnewpayment-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the section 38(2)-(3) deposit mechanism?",
+   "options": {
+    "A": "A permanent waiver of tax for distressed operators",
+    "B": "Where the tax cannot be accurately calculated within the time allowed due to circumstances beyond the operator's control, the Commissioner may agree to accept a deposit of the estimated liability, deemed a provisional payment (excess refundable, shortfall recoverable)",
+    "C": "An automatic 50% reduction of the VAT due"
+   },
+   "correct": "B",
+   "explanation": "s 38(2)-(3) lets the Commissioner, in his discretion and on conditions, accept a deposit of the estimated liability where the tax genuinely cannot be calculated in time; it is deemed a provisional payment, with excess refundable and shortfall recoverable — a lifeline that must be sought in writing before the deadline. A and C invent reliefs.",
+   "source_ref": "Section B (s 38(2)-(3)); H(3); VAT Act s 38(2)-(3)",
+   "tags": [
+    "s 38(2)",
+    "deposit",
+    "provisional payment"
+   ]
+  },
+  {
+   "qid": 4063,
+   "qref": "TT-004063",
+   "id": "tarmsnewpayment-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of the section 38(7) deeming power?",
+   "options": {
+    "A": "It exempts small operators from forex VAT",
+    "B": "Where the Commissioner has reasonable grounds to believe an operator kept false books to avoid forex payment, he may deem ALL tax received to be received in foreign currency unless the operator proves transaction by transaction that particular tax was received in local currency",
+    "C": "It converts all ZiG debts to USD automatically for everyone"
+   },
+   "correct": "B",
+   "explanation": "s 38(7) lets the Commissioner deem all tax received to be received in foreign currency where false books/returns avoided forex payment, reversing the onus so the operator must prove per-transaction that particular tax was in local currency — the audit weapon behind currency-split exams. A and C misdescribe it.",
+   "source_ref": "Section B (s 38(7)); D.3; VAT Act s 38(7)",
+   "tags": [
+    "s 38(7)",
+    "deeming",
+    "onus"
+   ]
+  },
+  {
+   "qid": 4064,
+   "qref": "TT-004064",
+   "id": "tarmsnewpayment-q16",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi receives USD 4,000 of VAT on USD-paid supplies and ZWG 30,000 on ZiG-paid supplies, then pays everything in ZiG 'for simplicity'. What is the position?",
+   "options": {
+    "A": "Fully compliant — paying in one currency is simpler and allowed",
+    "B": "The USD 4,000 leg breaches s 38(4a)(a) (it had to be paid in USD), exposing Pamberi to s 38A double tax (USD 8,000) in USD; the ZWG 30,000 leg was validly payable in ZiG; and the ZiG tendered for the USD leg does not discharge the USD debt (segregation), so it keeps accruing interest",
+    "C": "Only a small rate spread is at stake"
+   },
+   "correct": "B",
+   "explanation": "s 38(4a)(a) required the USD 4,000 to be paid in USD; paying it in ZiG breaches it, triggering s 38A's double-tax (USD 8,000) in USD with a level-10 offence behind it, and the wrong-currency ZiG does not settle the USD debt across the segregation wall. The ZWG 30,000 was validly payable in ZiG (s 38(4a)(b)). A and C trivialise the exposure.",
+   "source_ref": "Sections D.2, H(1); VAT Act ss 38(4a), 38A",
+   "tags": [
+    "scenario",
+    "wrong currency",
+    "s 38A"
+   ]
+  },
+  {
+   "qid": 4065,
+   "qref": "TT-004065",
+   "id": "tarmsnewpayment-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer instructs its bank (on the E-Banking list) to pay its QPD at 15:00 on 20 December; the Consolidated Revenue Fund is credited on 22 December. Who is liable, and what evidence decides it?",
+   "options": {
+    "A": "The taxpayer is in default and owes s 71(2) interest",
+    "B": "The taxpayer used the statutory channel in time; the bank breached s 4B(3) (24-hour rule), so the BANK owes s 4B(4) interest to the Commissioner-General — the dated bank confirmation showing payment on 20 December protects the taxpayer",
+    "C": "ZIMRA must absorb the delay with no consequence to anyone"
+   },
+   "correct": "B",
+   "explanation": "Paying an approved intermediary on the due date discharges the taxpayer's leg; the late CRF credit (22 Dec) breaches the bank's 24-hour duty (s 4B(3)), making the bank liable under s 4B(4), and the dated confirmation is the taxpayer's proof of timeous payment. A wrongly defaults the taxpayer; C ignores the bank's liability.",
+   "source_ref": "Sections B (s 4B), D.1, H(2); Finance Act s 4B",
+   "tags": [
+    "scenario",
+    "s 4B",
+    "dated confirmation"
+   ]
+  },
+  {
+   "qid": 4066,
+   "qref": "TT-004066",
+   "id": "tarmsnewpayment-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three lawful mechanisms to mitigate or avoid s 71(2)/Fifth Schedule interest, and what feature do they share?",
+   "options": {
+    "A": "The s 71(2) interest-free extension proviso, a s 71(1) instalment determination, and the VAT s 38(2) deposit — all are prospective indulgences that must be sought before the due date",
+    "B": "Ignoring the debt, partial payment, and waiting for an audit",
+    "C": "Objecting to the assessment, appealing, and requesting a refund"
+   },
+   "correct": "A",
+   "explanation": "The three softeners are the s 71(2) proviso (interest-free extension in special circumstances), a s 71(1) instalment determination via Debt Management, and the VAT s 38(2) deposit against an estimate — and their common feature is that all are prospective and must be invoked before the due date; none forgives interest already running. B and C are not interest-stoppers.",
+   "source_ref": "Sections C (deadline discipline), H(3); ITA s 71, VAT s 38(2)",
+   "tags": [
+    "interest mitigation",
+    "before due date",
+    "prospective"
+   ]
+  },
+  {
+   "qid": 4067,
+   "qref": "TT-004067",
+   "id": "tarmsnewpayment-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is a section 37A(4) extension of time to FILE not an extension of time to PAY?",
+   "options": {
+    "A": "Because s 37A(4) is expressly 'subject to section 71', so paperwork relief never stops the interest clock",
+    "B": "Because filing and payment are unrelated obligations",
+    "C": "Because ZIMRA never grants filing extensions"
+   },
+   "correct": "A",
+   "explanation": "s 37A(4) is expressly subject to s 71, so an extension to file does not extend the time to pay — s 71(2) interest keeps running. The only interest-stoppers are the s 71(2) proviso, an instalment determination, or the VAT s 38(2) deposit. B and C are incorrect.",
+   "source_ref": "Sections B (due-date catalogue), F(4); ITA ss 37A(4), 71",
+   "tags": [
+    "s 37A(4)",
+    "filing vs payment",
+    "interest"
+   ]
+  },
+  {
+   "qid": 4068,
+   "qref": "TT-004068",
+   "id": "tarmsnewpayment-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 71(3) clarify 'for the avoidance of doubt'?",
+   "options": {
+    "A": "That no interest applies to withheld taxes",
+    "B": "That the same automatic interest applies where a person responsible for paying over Schedule taxes (e.g. PAYE under the 13th Schedule, the REV 5 family) fails to pay within the Schedule's time, running from the day after the last day provided",
+    "C": "That QPDs are due at year-end"
+   },
+   "correct": "B",
+   "explanation": "s 71(3) extends the automatic-interest engine to Schedule taxes — late PAYE (13th Schedule) and the REV 5 withholding family — interest running from the day after the Schedule's deadline. A contradicts it; C is about s 72 QPDs.",
+   "source_ref": "Section B (s 71(3)); ITA s 71(3)",
+   "tags": [
+    "s 71(3)",
+    "Schedule taxes",
+    "PAYE interest"
+   ]
+  },
+  {
+   "qid": 4069,
+   "qref": "TT-004069",
+   "id": "tarmsnewpayment-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Pamberi's bookkeeper, short of ZiG on the 15th, proposes paying the ZWG VAT leg's USD equivalent INTO the USD ledger 'to be safe'. Why is this wrong?",
+   "options": {
+    "A": "It is correct and the safest approach",
+    "B": "The s 38(4a)(b) option is exercised by paying the debt in forex as a forex payment, not by parking USD against a ZWG-denominated liability; and a USD credit cannot settle a ZWG debt across the segregation wall, so the ZWG VAT would stand unpaid and accrue interest",
+    "C": "ZIMRA automatically converts the USD credit to settle the ZWG debt"
+   },
+   "correct": "B",
+   "explanation": "To use the s 38(4a)(b) option, the ZWG-period liability itself must be discharged in USD through New Payment as a USD payment — parking USD against a ZWG debt does nothing, because USD and ZWG ledgers never net, leaving the ZWG VAT unpaid and accruing Fifth Schedule interest while a phantom USD credit waits. A and C ignore segregation.",
+   "source_ref": "Section D.2; VAT Act s 38(4a)(b)",
+   "tags": [
+    "scenario",
+    "segregation",
+    "currency option"
+   ]
+  },
+  {
+   "qid": 4070,
+   "qref": "TT-004070",
+   "id": "tarmsnewpayment-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson say 'a payment is not made until it is traced'?",
+   "options": {
+    "A": "Because the most common failure is a successful transfer that landed in the wrong currency ledger or was eaten by an older debt the payer never checked for — so verification (Payment History → Single Account Transactions → Tax Type Report) is essential",
+    "B": "Because ZIMRA never confirms payments",
+    "C": "Because all payments fail on first attempt"
+   },
+   "correct": "A",
+   "explanation": "The common payment failure is not a failed transfer but a successful one that landed in the wrong currency ledger or was absorbed by an older debt, so the discipline is to verify the landing via Payment History, Single Account Transactions and the Tax Type Report and archive the evidence. B and C are false.",
+   "source_ref": "Sections C (journey, step 7), F(6)",
+   "tags": [
+    "verification",
+    "trace",
+    "four-hop"
+   ]
+  },
+  {
+   "qid": 4071,
+   "qref": "TT-004071",
+   "id": "tarmsnewpayment-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 38(9), how is any part of tax paid in foreign currency that must be refunded paid back?",
+   "options": {
+    "A": "In local currency at the official rate",
+    "B": "In foreign currency — s 44 applies so forex overpayments are refunded in forex (Inamo 22-HH-672 / 23-SC-096), the root of the dual-currency bank-detail rule",
+    "C": "It is never refunded"
+   },
+   "correct": "B",
+   "explanation": "s 38(9) applies s 44 so that any part of tax paid in foreign currency that must be refunded is refunded in foreign currency (Inamo) — the statutory root of recording both USD and ZiG refund accounts. A and C contradict the symmetry rule.",
+   "source_ref": "Section B (s 38(9)); E; VAT Act s 38(9)",
+   "tags": [
+    "s 38(9)",
+    "forex refund",
+    "symmetry"
+   ]
+  },
+  {
+   "qid": 4072,
+   "qref": "TT-004072",
+   "id": "tarmsnewpayment-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Why does Rudo pay her QPD on 18 December rather than the 20 December deadline?",
+   "options": {
+    "A": "Because the deadline is actually the 18th",
+    "B": "As deadline-day discipline — even though s 4B places bank-float delay on the bank and her dated confirmation would protect her, she has no appetite to test the boundary on a date when banking queues are heavy",
+    "C": "Because paying early reduces the tax owed"
+   },
+   "correct": "B",
+   "explanation": "Rudo pays on the 18th as prudent deadline discipline: although s 4B(3)-(4) puts bank-float delay on the bank and her dated confirmation would prove timeous payment, she avoids testing the boundary on a busy banking day. A misstates the deadline; C is wrong — early payment does not change the tax.",
+   "source_ref": "Sections C (deadline-day discipline), D.1, F(5)",
+   "tags": [
+    "scenario",
+    "pay early",
+    "deadline discipline"
+   ]
+  },
+  {
+   "qid": 4073,
+   "qref": "TT-004073",
+   "id": "tarmsnewpayment-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which channel carries the highest risk of an 'unallocated credit', and why?",
+   "options": {
+    "A": "Card payment inside the SSP, because cards are slow",
+    "B": "Manual transfers / post outside the e-banking integration — money can arrive without machine-readable identity (a malformed reference) and sit unapplied while the debt accrues interest",
+    "C": "E-Banking through a listed bank, because banks lose payments"
+   },
+   "correct": "B",
+   "explanation": "Manual/legacy transfers maximise unallocated-credit risk: money arrives without machine-readable identity and sits unapplied while the underlying debt accrues interest, which is why the four-hop trace exists mostly for this channel. E-Banking (C) is lowest-risk (system reference + dated proof); card (A) is not the high-risk channel.",
+   "source_ref": "Section C (three channels); Table (channel comparison)",
+   "tags": [
+    "unallocated credit",
+    "manual transfer",
+    "reference"
+   ]
+  },
+  {
+   "qid": 4074,
+   "qref": "TT-004074",
+   "id": "tarmsnewpayment-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does 'pay when you file' mean for an ITF 12C self-assessment, and which provision welds the two?",
+   "options": {
+    "A": "Filing and payment are separate; pay whenever convenient",
+    "B": "Section 37A(1) makes the self-assessment return and the payment one obligation discharged within 4 months of year-end — filing without paying merely illuminates the target while s 71(2) interest runs",
+    "C": "Payment is only due after ZIMRA raises a separate assessment"
+   },
+   "correct": "B",
+   "explanation": "s 37A(1) makes filing and paying limbs of one obligation due within four months of year-end; a filing-only compliance quantifies and arms the debt (the return is a deemed assessment) while s 71(2) interest runs on a fully visible liability. A and C misstate the welded duty.",
+   "source_ref": "Sections C, H(5); ITA s 37A(1)",
+   "tags": [
+    "pay when you file",
+    "s 37A(1)",
+    "self-assessment"
+   ]
+  },
+  {
+   "qid": 4075,
+   "qref": "TT-004075",
+   "id": "tarmsnewpayment-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law construing the SSP New Payment screen or the e-banking integration?",
+   "options": {
+    "A": "Yes — several cases interpret the card-payment flow",
+    "B": "No — the channel is too young; the authorities the lesson rests on concern currency and timing (Mayor Logistics, Man, MR Bank, Redan, Delta, Inamo, Prosperous Days), cited at annotation level",
+    "C": "Yes — Delta Beverages was decided on the New Payment screen"
+   },
+   "correct": "B",
+   "explanation": "The lesson states honestly that no reported case construes the New Payment screen or e-banking integration; the authorities concern currency and timing (e.g. s 71 — Mayor Logistics/Man/MR Bank; s 72 — Redan; s 38(4) — Delta/Inamo/Prosperous Days) and there is no annotated authority on Finance Act s 4B. A and C overstate the case law.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "currency/timing"
+   ]
+  },
+  {
+   "qid": 4076,
+   "qref": "TT-004076",
+   "id": "tarmsnewpayment-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 38(8), at what rate and on what date is the USD equivalent of non-USD foreign-currency tax computed?",
+   "options": {
+    "A": "The interbank rate on the date of payment",
+    "B": "The international cross rate of exchange prevailing on the day the tax concerned becomes due",
+    "C": "An average rate for the whole tax period"
+   },
+   "correct": "B",
+   "explanation": "s 38(8) lets the Commissioner require the USD equivalent of tax tendered in another foreign currency, converted at the international cross rate prevailing on the day the tax becomes due — so a weakening rand between period-end and the due date changes the USD outlay (a treasury control point). A and C use the wrong rate/date.",
+   "source_ref": "Section D.3; VAT Act s 38(8)",
+   "tags": [
+    "s 38(8)",
+    "cross rate",
+    "due date"
+   ]
+  },
+  {
+   "qid": 4077,
+   "qref": "TT-004077",
+   "id": "tarmsnewpayment-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer reads last week's balance and pays that figure today. Why can this still leave a debt alive?",
+   "options": {
+    "A": "It cannot — the balance never changes",
+    "B": "Because interest accrues daily (s 71(2)/Fifth Schedule), so last week's figure underpays this week, leaving a sliver of principal that keeps compounding and will be eaten off the front of the next payment by oldest-first allocation",
+    "C": "Because ZIMRA rounds all balances up"
+   },
+   "correct": "B",
+   "explanation": "Balances are date-stamped and interest accrues daily (s 71(2); VAT Fifth Schedule), so a figure read last week underpays today, leaving live principal that compounds and is absorbed by oldest-first allocation from the next payment — the fix is to read the Balance page per currency on payment day and pay the decomposed residue. A and C are false.",
+   "source_ref": "Sections C (journey step 1), F(1); ITA s 71(2)",
+   "tags": [
+    "scenario",
+    "dated residue",
+    "daily interest"
+   ]
+  },
+  {
+   "qid": 4078,
+   "qref": "TT-004078",
+   "id": "tarmsnewpayment-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the asymmetry built into section 38(4a), and why is it deliberate?",
+   "options": {
+    "A": "Forex receipts lock the tax into that forex (no option), while local receipts give the operator the option to pay in local tender or forex — designed so the State captures forex where the operator actually received it",
+    "B": "Local receipts must always be paid in USD; forex receipts may be paid in ZiG",
+    "C": "There is no asymmetry — both are free choices"
+   },
+   "correct": "A",
+   "explanation": "s 38(4a) is deliberately asymmetric: forex receipts lock the tax into that foreign currency (no option), whereas local receipts give the operator the option of paying in local tender or forex — ensuring the State captures forex tax where the operator was actually paid in forex. B reverses it; C denies the asymmetry.",
+   "source_ref": "Sections A, B (s 38(4a)); Table (currency decision)",
+   "tags": [
+    "s 38(4a)",
+    "asymmetry",
+    "currency"
+   ]
+  }
+ ]
+}

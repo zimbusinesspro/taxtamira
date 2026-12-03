@@ -1,0 +1,804 @@
+{
+ "lesson_slug": "customs-duty-calculation",
+ "module": "Customs & Excise",
+ "lesson_title": "Duty, Surtax, Excise and VAT-on-Import Computation: Assembling the Total Amount Payable to ZIMRA",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 5243,
+   "qref": "TT-005243",
+   "id": "customs-duty-calculation-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section of the Customs and Excise Act charges customs duty on imported goods?",
+   "options": {
+    "A": "Section 86",
+    "B": "Section 95",
+    "C": "Section 97"
+   },
+   "correct": "A",
+   "explanation": "Section 86 charges customs duty 'in respect of goods which are imported', at the rates in the customs tariff. Section 95 charges excise (local manufacture); s 97 charges surtax (imports or local manufacture).",
+   "source_ref": "Section B.1 (s 86)",
+   "tags": [
+    "s86",
+    "customs-duty",
+    "charging-section"
+   ]
+  },
+  {
+   "qid": 5244,
+   "qref": "TT-005244",
+   "id": "customs-duty-calculation-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 97, on what goods may surtax be charged?",
+   "options": {
+    "A": "Only goods that are locally manufactured",
+    "B": "Only second-hand goods, never new goods",
+    "C": "Goods imported into OR manufactured/produced within Zimbabwe — it can attach to both"
+   },
+   "correct": "C",
+   "explanation": "Section 97 charges surtax on goods 'imported into or manufactured or produced within Zimbabwe' — a selective, protective charge that can attach to an import and to a local product. It is not limited to local manufacture or to second-hand goods.",
+   "source_ref": "Section B.1 (s 97); Section C.5",
+   "tags": [
+    "s97",
+    "surtax",
+    "scope"
+   ]
+  },
+  {
+   "qid": 5245,
+   "qref": "TT-005245",
+   "id": "customs-duty-calculation-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section charges excise duty, and on what is it primarily a tax?",
+   "options": {
+    "A": "Section 86 — a tax on importation only",
+    "B": "Section 12 of the VAT Act — a tax on consumption",
+    "C": "Section 95 — primarily a tax on goods manufactured or produced within Zimbabwe (collected at the border on imported excisable goods)"
+   },
+   "correct": "C",
+   "explanation": "Section 95 charges excise on goods manufactured/produced within Zimbabwe; on imported excisable goods it is collected at the border as an administrative matter. Section 86 is customs duty; s 12 of the VAT Act fixes the import-VAT base, not excise.",
+   "source_ref": "Section B.1 (s 95); Section C.6",
+   "tags": [
+    "s95",
+    "excise",
+    "charging-section"
+   ]
+  },
+  {
+   "qid": 5246,
+   "qref": "TT-005246",
+   "id": "customs-duty-calculation-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard rate of VAT on importation with effect from 1 January 2026?",
+   "options": {
+    "A": "15%",
+    "B": "15.5%",
+    "C": "14.5%"
+   },
+   "correct": "B",
+   "explanation": "The standard rate is 15.5% from 1 January 2026 (up from 15% before that date), fixed by the annual Charging Act and charged under s 6(1)(b) of the VAT Act. 15% is the pre-2026 rate; 14.5% is not a Zimbabwean rate.",
+   "source_ref": "Section B.4; Section C.8",
+   "tags": [
+    "vat-rate",
+    "15.5",
+    "2026"
+   ]
+  },
+  {
+   "qid": 5247,
+   "qref": "TT-005247",
+   "id": "customs-duty-calculation-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 12(2) of the VAT Act, what is the base for VAT on importation?",
+   "options": {
+    "A": "The customs value plus customs duty, surtax and excise",
+    "B": "The bare customs value (VDP) only, with no duty added",
+    "C": "The value for customs duty purposes PLUS any duty (customs duty and excise), EXCLUDING surtax"
+   },
+   "correct": "C",
+   "explanation": "Section 12(2) defines the import-VAT base as the customs value plus any duty, excluding surtax — i.e. DPV = VDP + customs duty + excise, with surtax left out. Including surtax over-assesses; excluding the duty (pre-2010 position) under-assesses.",
+   "source_ref": "Section B.4; Section C.7 (s 12(2))",
+   "tags": [
+    "s12",
+    "vat-base",
+    "dpv",
+    "surtax-excluded"
+   ]
+  },
+  {
+   "qid": 5248,
+   "qref": "TT-005248",
+   "id": "customs-duty-calculation-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 226, which rate of customs duty applies to imported goods?",
+   "options": {
+    "A": "Always the rate in force on the date of importation only",
+    "B": "Always the lowest rate in force in the calendar year",
+    "C": "The rate in force at the time of importation OR at the time of entry for consumption, whichever is the LATER"
+   },
+   "correct": "C",
+   "explanation": "Section 226(a) applies the rate at the later of importation or entry, subject to a proviso that the duty shall not be less than that payable at importation. It is not fixed at the importation date alone, nor the year's lowest rate.",
+   "source_ref": "Section B.2 (s 226)",
+   "tags": [
+    "s226",
+    "rate-timing",
+    "whichever-later"
+   ]
+  },
+  {
+   "qid": 5249,
+   "qref": "TT-005249",
+   "id": "customs-duty-calculation-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the s 113(2) deeming provisos, how are freight and insurance treated for goods imported by AIR where they are not separately evidenced?",
+   "options": {
+    "A": "Freight is deemed 5% and insurance 1% of FOB",
+    "B": "Freight and insurance together are deemed 15% of the FOB value",
+    "C": "They are taken as nil, so CIF equals FOB"
+   },
+   "correct": "B",
+   "explanation": "For goods imported by air, s 113(2)(i) deems freight and insurance together at 15% of FOB. The 5%/1% figures are the non-air freight and insurance deemings; they are never taken as nil.",
+   "source_ref": "Section B.3; Section C.2",
+   "tags": [
+    "s113",
+    "deeming",
+    "air",
+    "15-percent"
+   ]
+  },
+  {
+   "qid": 5250,
+   "qref": "TT-005250",
+   "id": "customs-duty-calculation-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 113(2), how is insurance deemed for goods imported OTHER than by air where it is not evidenced?",
+   "options": {
+    "A": "15% of the FOB value",
+    "B": "1% of the FOB value",
+    "C": "10% of the CIF value"
+   },
+   "correct": "B",
+   "explanation": "For non-air imports, insurance is deemed 1% of FOB (and freight, where deemed, 5% of FOB for regional routes or 7.5% otherwise). 15% is the air freight-and-insurance deeming; there is no 10%-of-CIF rule.",
+   "source_ref": "Section B.3; Section C.2",
+   "tags": [
+    "s113",
+    "deeming",
+    "insurance",
+    "one-percent"
+   ]
+  },
+  {
+   "qid": 5251,
+   "qref": "TT-005251",
+   "id": "customs-duty-calculation-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Who fixes the customs, excise and surtax tariff rates, and by what instrument?",
+   "options": {
+    "A": "The Commissioner-General, by internal practice note",
+    "B": "Parliament, line by line in the Customs and Excise Act itself",
+    "C": "The Minister of Finance, by statutory instrument (s 225); the current customs tariff is SI 203 of 2022"
+   },
+   "correct": "C",
+   "explanation": "Section 225 empowers the Minister to impose/amend tariffs by statutory instrument; the rates are not in the Act. The current customs tariff is the SI 203 of 2022 (HS 2022) Tariff Handbook. The Commissioner does not set rates, and the Act does not list them line by line.",
+   "source_ref": "Section B.2 (s 225); Section B.5",
+   "tags": [
+    "s225",
+    "tariff",
+    "statutory-instrument",
+    "si-203"
+   ]
+  },
+  {
+   "qid": 5252,
+   "qref": "TT-005252",
+   "id": "customs-duty-calculation-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is a 'compound' duty?",
+   "options": {
+    "A": "Both an ad valorem (percentage of VDP) and a specific (fixed amount per unit) component, added together",
+    "B": "A duty that compounds with interest over time",
+    "C": "A duty charged twice on the same goods"
+   },
+   "correct": "A",
+   "explanation": "A compound duty combines an ad valorem percentage and a specific per-unit amount (e.g. 40% + US$3/kg on cotton T-shirts), added together — the specific floor defeating under-valuation. It is not interest-based or a double charge.",
+   "source_ref": "Section C.4",
+   "tags": [
+    "compound-duty",
+    "ad-valorem",
+    "specific"
+   ]
+  },
+  {
+   "qid": 5253,
+   "qref": "TT-005253",
+   "id": "customs-duty-calculation-q11",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under SI 244 of 2000, what is the customs-duty treatment of a COMESA-originating good that complies with the COMESA rules of origin?",
+   "options": {
+    "A": "The customs duty is halved",
+    "B": "The customs duty is wholly suspended (0%)",
+    "C": "Surtax replaces the customs duty at 25%"
+   },
+   "correct": "B",
+   "explanation": "SI 244 of 2000 wholly suspends the customs duty on a qualifying COMESA-originating good (the preference acting at the rate step). It is not a halving, and surtax does not substitute for the suspended duty.",
+   "source_ref": "Section B.1; Section C.4; Section J Answer 4",
+   "tags": [
+    "comesa",
+    "si-244",
+    "suspension",
+    "preference"
+   ]
+  },
+  {
+   "qid": 5254,
+   "qref": "TT-005254",
+   "id": "customs-duty-calculation-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is surtax excluded from the import-VAT base while customs duty and excise are included?",
+   "options": {
+    "A": "Section 12(2) defines the base as 'value for customs duty purposes plus any duty, excluding surtax' — a deliberate policy choice not to make the protective surtax itself a base for VAT",
+    "B": "Because surtax is never actually charged on imports",
+    "C": "Because surtax is a kind of VAT and would otherwise be taxed twice by definition"
+   },
+   "correct": "A",
+   "explanation": "Section 12(2) expressly excludes surtax from the base (DPV = VDP + customs duty + excise), reflecting the policy of not 'taxing the protective tax'. Surtax IS charged (and paid) on listed lines; it is simply kept out of the VAT base — it is not itself a VAT.",
+   "source_ref": "Section C.7; Section H",
+   "tags": [
+    "s12",
+    "surtax-excluded",
+    "vat-base",
+    "policy"
+   ]
+  },
+  {
+   "qid": 5255,
+   "qref": "TT-005255",
+   "id": "customs-duty-calculation-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "At which step of the cascade does a valid certificate of origin operate, and what does it change?",
+   "options": {
+    "A": "Only at Step 4 — it changes the RATE (substituting the preferential rate), never the value (VDP)",
+    "B": "At Step 3 — it discounts the VDP for origin",
+    "C": "At Step 8 — it reduces the VAT rate applied to the DPV"
+   },
+   "correct": "A",
+   "explanation": "Preference operates solely at the rate step (Step 4): the VDP is untouched and the preferential rate replaces the General/MFN rate, with the benefit then cascading into a smaller VAT base. Discounting the VDP for 'origin' corrupts the cascade; the VAT rate itself is unchanged.",
+   "source_ref": "Section C.4; Section H",
+   "tags": [
+    "preference",
+    "rate",
+    "step-4",
+    "certificate-of-origin"
+   ]
+  },
+  {
+   "qid": 5256,
+   "qref": "TT-005256",
+   "id": "customs-duty-calculation-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the role of s 98 ('duties shall be subject to certain provisions') in the computation?",
+   "options": {
+    "A": "It fixes the standard rate of customs duty at 40%",
+    "B": "It is the integration clause that makes the charging sections yield to agreements, suspensions, rebates, refunds, drawbacks, remissions and warehousing — the legal doorway for preference and rebate",
+    "C": "It abolishes surtax on all second-hand goods"
+   },
+   "correct": "B",
+   "explanation": "Section 98 subordinates the charges created by ss 86/95/97 to the Act's relief machinery, so a SADC preference, a COMESA suspension or a Second Schedule rebate can lawfully shrink the duty. It sets no rate and abolishes no charge.",
+   "source_ref": "Section B.1 (s 98)",
+   "tags": [
+    "s98",
+    "integration-clause",
+    "relief"
+   ]
+  },
+  {
+   "qid": 5257,
+   "qref": "TT-005257",
+   "id": "customs-duty-calculation-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a foreign-currency value element converted for assessment, and in what currency is duty paid on foreign-currency dutiable items?",
+   "options": {
+    "A": "Converted at the parallel-market rate on the importation date; paid in Zimbabwe dollars only",
+    "B": "Converted at the average annual rate; paid in any convertible currency the importer chooses",
+    "C": "Converted at the customs exchange rate at the time of entry (the fortnightly ZIMRA Rates of Exchange) under s 115A; duty and import VAT on s 115 'foreign currency dutiable items' are paid in US dollars"
+   },
+   "correct": "C",
+   "explanation": "Section 115A converts at the customs (selling) rate designated with the RBZ, published fortnightly, at the time of entry; s 115 lets the Minister designate goods as foreign-currency dutiable items on which duty and VAT are paid in USD. Parallel-market/annual-average rates and free currency choice are wrong.",
+   "source_ref": "Section B.3 (ss 115, 115A)",
+   "tags": [
+    "s115",
+    "s115a",
+    "exchange-rate",
+    "usd"
+   ]
+  },
+  {
+   "qid": 5258,
+   "qref": "TT-005258",
+   "id": "customs-duty-calculation-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is ADDED to the price under s 113(1) to build the customs value?",
+   "options": {
+    "A": "The value of assists (e.g. a mould supplied by the buyer free of charge for producing the goods) and royalties payable as a condition of sale",
+    "B": "Buying commission and internal transport within Zimbabwe",
+    "C": "The importer's expected retail mark-up in Zimbabwe"
+   },
+   "correct": "A",
+   "explanation": "Section 113(1) adds selling commissions/brokerage, containers/packing, assists, and royalties/licence fees that are a condition of sale. Buying commission and internal Zimbabwean transport are DEDUCTED under s 113(3); a domestic retail mark-up is not part of customs value at all.",
+   "source_ref": "Section C.3 (s 113)",
+   "tags": [
+    "s113",
+    "assists",
+    "royalties",
+    "additions"
+   ]
+  },
+  {
+   "qid": 5259,
+   "qref": "TT-005259",
+   "id": "customs-duty-calculation-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does a consignment that attracts a 0% customs-duty rate still bear import VAT?",
+   "options": {
+    "A": "Yes — VAT under s 6(1)(b) is charged on the DPV regardless of the duty rate; with zero duty the DPV simply equals the VDP",
+    "B": "No — if no customs duty is payable, no import VAT arises either",
+    "C": "Only if the importer is a registered operator"
+   },
+   "correct": "A",
+   "explanation": "Duty-free is not charge-free: import VAT is charged on the DPV under s 6(1)(b) whatever the duty rate, and applies to importation 'by any person' (registered or not). With zero duty the DPV equals the VDP and 15.5% is charged on that.",
+   "source_ref": "Section C.8; Section E.4; Section H",
+   "tags": [
+    "duty-free",
+    "import-vat",
+    "s6",
+    "dpv"
+   ]
+  },
+  {
+   "qid": 5260,
+   "qref": "TT-005260",
+   "id": "customs-duty-calculation-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What surtax rate applies to a second-hand light passenger motor vehicle of heading 8703 that is more than five years old?",
+   "options": {
+    "A": "25% ad valorem, the same as all listed lines",
+    "B": "No surtax — only customs duty and excise apply",
+    "C": "35% ad valorem (item inserted by SI 91 of 2015)"
+   },
+   "correct": "C",
+   "explanation": "SI 91 of 2015 charges 35% ad valorem surtax on second-hand light passenger 8703 vehicles over five years old, above the 25% general surtax rate for other listed lines. Such vehicles are squarely within the surtax net.",
+   "source_ref": "Section B.5; Section C.5; Section E.3",
+   "tags": [
+    "surtax",
+    "35-percent",
+    "8703",
+    "second-hand"
+   ]
+  },
+  {
+   "qid": 5261,
+   "qref": "TT-005261",
+   "id": "customs-duty-calculation-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of s 114 on a customs assessment once goods are released?",
+   "options": {
+    "A": "Acceptance of the bill of entry and release do NOT constitute a determination of value — ZIMRA may reopen and revalue within the audit window and recover any shortfall",
+    "B": "Release is a final, conclusive determination that the value was correct",
+    "C": "Release extinguishes all further liability after thirty days"
+   },
+   "correct": "A",
+   "explanation": "Section 114 preserves ZIMRA's right to reassess after release (recovery under s 224, via post-clearance audit s 223A). Release is not a conclusive value determination, and liability is not extinguished after 30 days.",
+   "source_ref": "Section A; Section D step 9 (s 114)",
+   "tags": [
+    "s114",
+    "reassessment",
+    "not-final",
+    "pca"
+   ]
+  },
+  {
+   "qid": 5262,
+   "qref": "TT-005262",
+   "id": "customs-duty-calculation-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the s 226 proviso, what happens if the tariff rate is LOWER at entry than it was at importation?",
+   "options": {
+    "A": "The duty shall not be less than that payable at importation, so the higher importation rate effectively applies — the importer does not get the benefit of the drop",
+    "B": "The lower entry rate always applies because entry is the later event",
+    "C": "The importer chooses whichever rate is more favourable"
+   },
+   "correct": "A",
+   "explanation": "Section 226 applies the rate at the later of importation or entry, but the proviso sets a floor: the duty shall not be less than at importation. So a drop between importation and entry does not benefit the importer; a rise would apply (entry being later). The trader bears the higher of the two — there is no free choice.",
+   "source_ref": "Section B.2; Section J Answer 5",
+   "tags": [
+    "s226",
+    "proviso",
+    "floor",
+    "asymmetry"
+   ]
+  },
+  {
+   "qid": 5263,
+   "qref": "TT-005263",
+   "id": "customs-duty-calculation-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is the AIDS levy a charge collected on importation as part of the customs cascade?",
+   "options": {
+    "A": "Yes — it is a 3% levy added to every import-VAT assessment",
+    "B": "No — the AIDS levy is a 3% surcharge on income tax, not a customs charge, and does not arise on importation",
+    "C": "Yes — it is collected at the border on luxury goods only"
+   },
+   "correct": "B",
+   "explanation": "The lesson flags the AIDS levy as a common confusion: it is a 3% surcharge on income tax, not a customs/import charge, so it is not part of the border cascade. Carbon tax on fuel is the principal ancillary levy at importation, not an AIDS levy.",
+   "source_ref": "Section C.9",
+   "tags": [
+    "aids-levy",
+    "income-tax",
+    "not-customs"
+   ]
+  },
+  {
+   "qid": 5264,
+   "qref": "TT-005264",
+   "id": "customs-duty-calculation-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is excise duty included in the import-VAT base?",
+   "options": {
+    "A": "Yes — excise is 'any duty' within s 12(2), so the DPV is VDP + customs duty + excise (only surtax is excluded)",
+    "B": "No — excise is excluded from the VAT base just like surtax",
+    "C": "Excise is only included if the goods are locally manufactured"
+   },
+   "correct": "A",
+   "explanation": "Section 12(2) includes 'any duty' (customs duty and excise) in the base but excludes surtax. So on imported excisable goods the DPV adds the excise; the exclusion is unique to surtax. The treatment does not turn on local manufacture for imports.",
+   "source_ref": "Section C.6; Section C.7",
+   "tags": [
+    "excise",
+    "vat-base",
+    "s12",
+    "included"
+   ]
+  },
+  {
+   "qid": 5265,
+   "qref": "TT-005265",
+   "id": "customs-duty-calculation-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What relief does s 12A of the VAT Act provide?",
+   "options": {
+    "A": "Deferment of import VAT on capital goods for a prescribed period (up to 180 days, extendable for major investment projects)",
+    "B": "A permanent exemption from import VAT on all machinery",
+    "C": "A reduction of the VAT rate to 5% on capital goods"
+   },
+   "correct": "A",
+   "explanation": "Section 12A allows deferment (not exemption or a reduced rate) of import VAT on capital goods for a prescribed period — up to 180 days, extendable for major investment projects — which is why a manufacturer importing plant may show import VAT deferred rather than paid at clearance.",
+   "source_ref": "Section B.4 (s 12A)",
+   "tags": [
+    "s12a",
+    "deferment",
+    "capital-goods"
+   ]
+  },
+  {
+   "qid": 5266,
+   "qref": "TT-005266",
+   "id": "customs-duty-calculation-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why do compound duties (ad valorem + specific) exist in the tariff?",
+   "options": {
+    "A": "To defeat under-valuation — even if the declared value is suppressed, the specific per-unit floor (e.g. US$/kg) still bites",
+    "B": "To make the duty easier to compute by hand",
+    "C": "To exempt high-value goods from the ad valorem component"
+   },
+   "correct": "A",
+   "explanation": "Compound duties pair an ad valorem percentage with a specific per-unit floor precisely so that suppressing the declared value cannot zero out the duty — the specific component still applies. They are not a computational convenience or a high-value exemption.",
+   "source_ref": "Section C.4; Section E.1",
+   "tags": [
+    "compound-duty",
+    "anti-undervaluation",
+    "specific-floor"
+   ]
+  },
+  {
+   "qid": 5267,
+   "qref": "TT-005267",
+   "id": "customs-duty-calculation-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are anti-dumping and countervailing duties (ss 90-93), and how do they sit in the computation?",
+   "options": {
+    "A": "Trade-remedy charges the Minister may impose by Gazette notice where dumping/subsidisation injures local industry — charged IN ADDITION to ordinary duty under s 93(2)",
+    "B": "Reduced rates that replace ordinary duty for distressed importers",
+    "C": "A refund mechanism for over-paid customs duty"
+   },
+   "correct": "A",
+   "explanation": "Sections 90-93 create anti-dumping and countervailing duties, imposed by notice where dumping or subsidisation injures a Zimbabwean industry, and charged in addition to ordinary duty (s 93(2)). They are extra charges, not reduced rates or a refund mechanism.",
+   "source_ref": "Section B.1 (ss 90-93)",
+   "tags": [
+    "anti-dumping",
+    "countervailing",
+    "additional-charge"
+   ]
+  },
+  {
+   "qid": 5268,
+   "qref": "TT-005268",
+   "id": "customs-duty-calculation-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 225(2), what parliamentary control applies to an SI that imposes or amends a tariff?",
+   "options": {
+    "A": "It must be approved by referendum within one year",
+    "B": "It becomes void unless confirmed by a Bill that passes its second reading within 28 sitting days and becomes law within six months of that reading",
+    "C": "It is permanent and needs no confirmation once gazetted"
+   },
+   "correct": "B",
+   "explanation": "Section 225(2) puts a parliamentary leash on ministerial tax-making: the SI is void unless a confirming Bill passes second reading within 28 sitting days and becomes law within six months of that reading. There is no referendum, and the SI is not self-perpetuating.",
+   "source_ref": "Section B.2 (s 225(2))",
+   "tags": [
+    "s225",
+    "confirmation",
+    "28-sitting-days",
+    "six-months"
+   ]
+  },
+  {
+   "qid": 5269,
+   "qref": "TT-005269",
+   "id": "customs-duty-calculation-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Cotton T-shirts (6109.10.00, 40% + US$3/kg): CIF/VDP USD 4,650, net weight 250 kg, not surtaxed, not excisable. What is the customs duty?",
+   "options": {
+    "A": "USD 1,860.00",
+    "B": "USD 2,610.00",
+    "C": "USD 750.00"
+   },
+   "correct": "B",
+   "explanation": "Compound duty = (40% × 4,650) + (US$3 × 250 kg) = 1,860 + 750 = 2,610. Option A is the ad valorem component alone; option C is the specific component alone.",
+   "source_ref": "Section E.1 Step 4",
+   "tags": [
+    "calculation",
+    "compound-duty",
+    "6109"
+   ]
+  },
+  {
+   "qid": 5270,
+   "qref": "TT-005270",
+   "id": "customs-duty-calculation-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For that consignment (VDP USD 4,650; customs duty USD 2,610; no surtax/excise), what is the import-VAT base (DPV)?",
+   "options": {
+    "A": "USD 4,650.00",
+    "B": "USD 2,610.00",
+    "C": "USD 7,260.00"
+   },
+   "correct": "C",
+   "explanation": "DPV = VDP + customs duty + excise (excluding surtax) = 4,650 + 2,610 + 0 = 7,260. Option A is the VDP alone (omitting duty); option B is the duty alone.",
+   "source_ref": "Section E.1 Step 7",
+   "tags": [
+    "calculation",
+    "dpv",
+    "vat-base"
+   ]
+  },
+  {
+   "qid": 5271,
+   "qref": "TT-005271",
+   "id": "customs-duty-calculation-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Continuing (DPV USD 7,260; import VAT at 15.5%; no surtax/excise/levies), what is the total payable to ZIMRA?",
+   "options": {
+    "A": "USD 2,610.00",
+    "B": "USD 7,260.00",
+    "C": "USD 3,735.30"
+   },
+   "correct": "C",
+   "explanation": "Import VAT = 15.5% × 7,260 = 1,125.30; total = customs duty + VAT = 2,610 + 1,125.30 = 3,735.30. Option A is the duty alone (omitting VAT); option B is the DPV, not the amount payable.",
+   "source_ref": "Section E.1 Steps 8-10",
+   "tags": [
+    "calculation",
+    "total-payable"
+   ]
+  },
+  {
+   "qid": 5272,
+   "qref": "TT-005272",
+   "id": "customs-duty-calculation-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "The identical T-shirt consignment is instead SADC-originating at a 0% preferential rate. Compared with the General-rate clearance (total USD 3,735.30), what is the TOTAL saving from the preference?",
+   "options": {
+    "A": "USD 2,610.00",
+    "B": "USD 3,014.55",
+    "C": "USD 404.55"
+   },
+   "correct": "B",
+   "explanation": "At 0% duty: DPV = 4,650; VAT = 15.5% × 4,650 = 720.75; total = 720.75. Saving = 3,735.30 − 720.75 = 3,014.55 — the whole duty (2,610) PLUS the VAT on that duty (404.55), because removing the duty shrinks the VAT base. Option A is the duty saved only; option C is the VAT saving only.",
+   "source_ref": "Section E.2",
+   "tags": [
+    "calculation",
+    "preference-cascade",
+    "saving"
+   ]
+  },
+  {
+   "qid": 5273,
+   "qref": "TT-005273",
+   "id": "customs-duty-calculation-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A 7-year-old 2,400 cc petrol car (heading 8703): VDP USD 7,260; customs duty 40% = USD 2,904; surtax 35% = USD 2,541; excise 25% = USD 1,815. What is the import-VAT base (DPV)?",
+   "options": {
+    "A": "USD 14,520.00",
+    "B": "USD 11,979.00",
+    "C": "USD 10,164.00"
+   },
+   "correct": "B",
+   "explanation": "DPV = VDP + customs duty + excise, EXCLUDING surtax = 7,260 + 2,904 + 1,815 = 11,979. Option A (14,520) wrongly folds the 2,541 surtax into the base; option C (10,164) wrongly omits the excise.",
+   "source_ref": "Section E.3 Step 7",
+   "tags": [
+    "calculation",
+    "dpv",
+    "surtax-excluded",
+    "8703"
+   ]
+  },
+  {
+   "qid": 5274,
+   "qref": "TT-005274",
+   "id": "customs-duty-calculation-q32",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For that car (duty 2,904; surtax 2,541; excise 1,815; DPV 11,979; import VAT at 15.5%), what is the total payable to ZIMRA?",
+   "options": {
+    "A": "USD 9,510.60",
+    "B": "USD 7,260.00",
+    "C": "USD 9,116.75"
+   },
+   "correct": "C",
+   "explanation": "Import VAT = 15.5% × 11,979 = 1,856.75; total = duty + surtax + excise + VAT = 2,904 + 2,541 + 1,815 + 1,856.75 = 9,116.75. Option A (9,510.60) results from wrongly including surtax in the VAT base; option B is the VDP, not the total.",
+   "source_ref": "Section E.3 Steps 8-10",
+   "tags": [
+    "calculation",
+    "total-payable",
+    "8703"
+   ]
+  },
+  {
+   "qid": 5275,
+   "qref": "TT-005275",
+   "id": "customs-duty-calculation-q33",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On that same car, if surtax (USD 2,541) were wrongly folded into the VAT base, by how much would the importer be over-assessed?",
+   "options": {
+    "A": "USD 393.85",
+    "B": "USD 2,541.00",
+    "C": "USD 1,856.75"
+   },
+   "correct": "A",
+   "explanation": "Correct VAT base 11,979 → VAT 1,856.75; wrong base 14,520 (incl surtax) → VAT 2,250.60; over-assessment = 2,250.60 − 1,856.75 = 393.85 (= 15.5% of the 2,541 surtax). Option B is the surtax itself; option C is the correct VAT figure.",
+   "source_ref": "Section E.3 teaching point; Section H",
+   "tags": [
+    "calculation",
+    "surtax-error",
+    "over-assessment"
+   ]
+  },
+  {
+   "qid": 5276,
+   "qref": "TT-005276",
+   "id": "customs-duty-calculation-q34",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An air-courier import: FOB USD 2,000, no separate freight/insurance, customs duty 0%. Applying the s 113(2) air deeming and 15.5% VAT, what is the total payable to ZIMRA?",
+   "options": {
+    "A": "USD 310.00",
+    "B": "USD 356.50",
+    "C": "USD 300.00"
+   },
+   "correct": "B",
+   "explanation": "Air deeming: freight+insurance = 15% × 2,000 = 300, so CIF/VDP = 2,300; duty 0; DPV = 2,300; VAT = 15.5% × 2,300 = 356.50; total = 356.50 (duty-free still bears VAT). Option A applies 15.5% to bare FOB 2,000; option C is the deemed uplift itself, not the VAT.",
+   "source_ref": "Section E.4",
+   "tags": [
+    "calculation",
+    "air-deeming",
+    "duty-free",
+    "import-vat"
+   ]
+  },
+  {
+   "qid": 5277,
+   "qref": "TT-005277",
+   "id": "customs-duty-calculation-q35",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Worn clothing (6309.00.00, US$5/kg): 400 kg, VDP USD 3,000, no surtax/excise, VAT 15.5%. What is the total payable to ZIMRA?",
+   "options": {
+    "A": "USD 2,000.00",
+    "B": "USD 3,000.00",
+    "C": "USD 2,775.00"
+   },
+   "correct": "C",
+   "explanation": "Specific duty = US$5 × 400 kg = 2,000; DPV = 3,000 + 2,000 = 5,000; VAT = 15.5% × 5,000 = 775; total = 2,000 + 775 = 2,775. Option A is the duty alone (omitting VAT); option B is the VDP. Note the specific duty ignores the VDP, but the VDP still drives the VAT base.",
+   "source_ref": "Section I Q3 / Section J Answer 3",
+   "tags": [
+    "calculation",
+    "specific-duty",
+    "worn-clothing",
+    "total"
+   ]
+  },
+  {
+   "qid": 5278,
+   "qref": "TT-005278",
+   "id": "customs-duty-calculation-q36",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Goods with VDP USD 10,000 carry a General rate of 25% (no surtax/excise), but a valid COMESA certificate wholly suspends the duty under SI 244 of 2000. What is the total payable under the COMESA suspension (VAT 15.5%)?",
+   "options": {
+    "A": "USD 4,437.50",
+    "B": "USD 2,500.00",
+    "C": "USD 1,550.00"
+   },
+   "correct": "C",
+   "explanation": "With duty suspended: DPV = 10,000 + 0 = 10,000; VAT = 15.5% × 10,000 = 1,550; total = 1,550. Option A (4,437.50) is the General-rate total (duty 2,500 + VAT 1,937.50); option B is the General-rate duty alone.",
+   "source_ref": "Section I Q4 / Section J Answer 4",
+   "tags": [
+    "calculation",
+    "comesa",
+    "suspension",
+    "total"
+   ]
+  },
+  {
+   "qid": 5279,
+   "qref": "TT-005279",
+   "id": "customs-duty-calculation-q37",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Goods are imported when the line's rate is 30%, but entered for consumption two weeks later after a new Notice lowered the rate to 20%. Which rate applies under s 226, and what if it had instead risen to 40%?",
+   "options": {
+    "A": "20% applies now because entry is the later event; a rise to 40% would be capped at the 30% importation rate",
+    "B": "30% applies now (the s 226 proviso floors duty at the importation rate, so the drop gives no benefit); had the rate risen to 40%, the later entry rate of 40% would apply",
+    "C": "The importer may elect whichever of the two rates is lower in each case"
+   },
+   "correct": "B",
+   "explanation": "Section 226 applies the rate at the later of importation or entry, but the proviso sets a floor at the importation rate. So a fall (30%→20%) gives no benefit — 30% stands; a rise (to 40%) applies the later entry rate of 40% (a floor, not a ceiling). The trader bears the higher of the two, with no free election.",
+   "source_ref": "Section J Answer 5 (s 226)",
+   "tags": [
+    "scenario",
+    "s226",
+    "timing",
+    "floor"
+   ]
+  }
+ ]
+}

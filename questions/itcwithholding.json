@@ -1,0 +1,662 @@
+{
+ "lesson_slug": "itcwithholding",
+ "module": "Income Tax",
+ "lesson_title": "Withholding Taxes: Dividends, Interest, Fees, Royalties, Remittances and Contracts",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 973,
+   "qref": "TT-000973",
+   "id": "itcwithholding-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In a withholding-tax system, who is obliged to deduct the tax and remit it to ZIMRA?",
+   "options": {
+    "A": "The payer (withholding agent)",
+    "B": "The payee/recipient",
+    "C": "The Reserve Bank"
+   },
+   "correct": "A",
+   "explanation": "A withholding tax is collected at the point money is paid by making the payer deduct the tax from the gross amount and remit it. The payee bears the tax economically but does not remit it; the payer acts as an unpaid tax collector.",
+   "source_ref": "Section A/Executive Summary; withholding mechanism",
+   "tags": [
+    "withholding mechanism",
+    "payer"
+   ]
+  },
+  {
+   "qid": 974,
+   "qref": "TT-000974",
+   "id": "itcwithholding-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which charge is imposed by section 26, and under which Schedule?",
+   "options": {
+    "A": "Non-Resident Shareholders' Tax (NRST), Ninth Schedule",
+    "B": "Resident Shareholders' Tax (RST), Fifteenth Schedule",
+    "C": "Non-Residents' Tax on Fees, Seventeenth Schedule"
+   },
+   "correct": "A",
+   "explanation": "Section 26 imposes Non-Resident Shareholders' Tax (NRST) on dividends, with machinery in the Ninth Schedule. RST is section 28/Fifteenth Schedule; NR tax on fees is section 30/Seventeenth Schedule.",
+   "source_ref": "Section B.2; ITA s 26, Ninth Sch",
+   "tags": [
+    "NRST",
+    "section 26"
+   ]
+  },
+  {
+   "qid": 975,
+   "qref": "TT-000975",
+   "id": "itcwithholding-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the rate of Non-Residents' Tax on Fees under section 30 (as at the 27 May 2025 source)?",
+   "options": {
+    "A": "10%",
+    "B": "15%",
+    "C": "30%"
+   },
+   "correct": "B",
+   "explanation": "Non-residents' tax on fees is 15% (reduced from 20% by Act 10/2009). 10% is a listed-dividend rate; 30% is the section 80 contract withholding absent a tax clearance.",
+   "source_ref": "Section B.3; FA s 19; ITA s 30",
+   "tags": [
+    "NR fees",
+    "15%"
+   ]
+  },
+  {
+   "qid": 976,
+   "qref": "TT-000976",
+   "id": "itcwithholding-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 34, residents' tax on interest is charged at 5% in which case?",
+   "options": {
+    "A": "On interest from a fixed-term deposit with a tenure of at least 90 days",
+    "B": "On all interest paid to residents",
+    "C": "Only on interest paid to non-residents"
+   },
+   "correct": "A",
+   "explanation": "The 5% rate applies where interest is on a fixed-term deposit with a tenure of at least 90 days; otherwise the rate is 15%. The reduced rate is a policy incentive for longer-tenure savings. Non-resident interest withholding (old s 29) was repealed.",
+   "source_ref": "Section B.3/C.6; ITA s 34; FA s 22",
+   "tags": [
+    "residents' interest",
+    "90-day deposit",
+    "5%"
+   ]
+  },
+  {
+   "qid": 977,
+   "qref": "TT-000977",
+   "id": "itcwithholding-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 80, how much must a paying officer withhold from a contract payment if the payee does not furnish a valid tax clearance certificate (ITF 263)?",
+   "options": {
+    "A": "10%",
+    "B": "15%",
+    "C": "30%"
+   },
+   "correct": "C",
+   "explanation": "Section 80 requires 30% of each contract amount to be withheld unless the payee produces a valid ITF 263, remitted by the 10th of the following month. The 30% is an advance (not a final tax) recoverable on assessment.",
+   "source_ref": "Section B/C.8; ITA s 80",
+   "tags": [
+    "contract withholding",
+    "30%",
+    "ITF 263"
+   ]
+  },
+  {
+   "qid": 978,
+   "qref": "TT-000978",
+   "id": "itcwithholding-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the NRST rate on a dividend from a Victoria Falls Stock Exchange (VFEX)-listed security?",
+   "options": {
+    "A": "5%",
+    "B": "10%",
+    "C": "15%"
+   },
+   "correct": "A",
+   "explanation": "NRST is 5% for a VFEX-listed security - the lowest rate, a deliberate incentive to list on the Victoria Falls Stock Exchange. 10% applies to other registered-exchange listings and 15% to any other dividend.",
+   "source_ref": "Section B.3/C.1; FA s 15; ITA s 26",
+   "tags": [
+    "NRST",
+    "VFEX",
+    "5%"
+   ]
+  },
+  {
+   "qid": 979,
+   "qref": "TT-000979",
+   "id": "itcwithholding-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By when must withheld tax generally be remitted to ZIMRA?",
+   "options": {
+    "A": "By the 10th day of the month following payment",
+    "B": "Within 24 hours of payment",
+    "C": "By the end of the year of assessment"
+   },
+   "correct": "A",
+   "explanation": "Withheld tax is generally due by the 10th day of the month following payment. The agent holds the tax in trust, not as working capital; late remittance exposes the agent to penalties and interest.",
+   "source_ref": "Section B.1/F.10; remittance timing",
+   "tags": [
+    "remittance deadline",
+    "10th"
+   ]
+  },
+  {
+   "qid": 980,
+   "qref": "TT-000980",
+   "id": "itcwithholding-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which two withholding charges in the section 26-34 run have been repealed?",
+   "options": {
+    "A": "Section 27 and section 29 (non-residents' tax on interest)",
+    "B": "Section 26 and section 28",
+    "C": "Section 30 and section 32"
+   },
+   "correct": "A",
+   "explanation": "The old section 27 charge (repealed by Act 29/1998) and section 29 non-residents' tax on interest (repealed by Act 5/2009) are no longer live charges. Sections 26, 28, 30 and 32 remain in force.",
+   "source_ref": "Section B.2/B.5; repealed charges",
+   "tags": [
+    "repealed",
+    "s27",
+    "s29"
+   ]
+  },
+  {
+   "qid": 981,
+   "qref": "TT-000981",
+   "id": "itcwithholding-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of the following is NOT a 'dividend' for NRST/RST purposes under the Ninth/Fifteenth Schedules?",
+   "options": {
+    "A": "A cash distribution of profits to shareholders",
+    "B": "Bonus shares (a capitalisation of reserves)",
+    "C": "An interim profit distribution"
+   },
+   "correct": "B",
+   "explanation": "The dividend definition excludes bonus shares and genuine returns of capital. Capitalising reserves into bonus shares is not a distribution of value out of the company, so no NRST/RST arises on the bonus issue. Cash and interim profit distributions are dividends.",
+   "source_ref": "Section B.4/C.1/F.4; Ninth Sch 'dividend'",
+   "tags": [
+    "dividend definition",
+    "bonus shares"
+   ]
+  },
+  {
+   "qid": 982,
+   "qref": "TT-000982",
+   "id": "itcwithholding-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 32 imposes Non-Residents' Tax on Royalties at what rate, under which Schedule?",
+   "options": {
+    "A": "15%, Nineteenth Schedule",
+    "B": "10%, Ninth Schedule",
+    "C": "5%, Twenty-First Schedule"
+   },
+   "correct": "A",
+   "explanation": "Section 32 charges non-residents' tax on royalties at 15% under the Nineteenth Schedule. The Ninth Schedule is NRST on dividends; the Twenty-First Schedule is residents' tax on interest.",
+   "source_ref": "Section B.2/B.3/C.5; ITA s 32, Nineteenth Sch",
+   "tags": [
+    "NR royalties",
+    "15%",
+    "Nineteenth Sch"
+   ]
+  },
+  {
+   "qid": 983,
+   "qref": "TT-000983",
+   "id": "itcwithholding-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On what amounts do the section 30 (fees) and section 32 (royalties) charges bite?",
+   "options": {
+    "A": "Any amounts paid to a non-resident, wherever sourced",
+    "B": "Only amounts 'from a source within Zimbabwe'",
+    "C": "Only amounts paid in foreign currency"
+   },
+   "correct": "B",
+   "explanation": "Both 'fees' (Seventeenth Schedule) and 'royalties' (Nineteenth Schedule) are defined as amounts 'from a source within Zimbabwe'. So the source rules are decisive - a payment that is not Zimbabwe-sourced is not caught. Currency is irrelevant.",
+   "source_ref": "Section B.4/C.3/C.5; source requirement",
+   "tags": [
+    "source",
+    "fees",
+    "royalties"
+   ]
+  },
+  {
+   "qid": 984,
+   "qref": "TT-000984",
+   "id": "itcwithholding-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is expressly EXCLUDED from 'fees' under the Seventeenth Schedule?",
+   "options": {
+    "A": "Technical advice delivered and used in Zimbabwe",
+    "B": "The repair of goods outside Zimbabwe",
+    "C": "Management services to a Zimbabwean parastatal"
+   },
+   "correct": "B",
+   "explanation": "The fees definition excludes, among others, the repair of goods outside Zimbabwe, employee services (other than a director), education/technical training, services to an SEZ licensed investor, and specified/inter-governmental projects. Technical advice used in Zimbabwe and managerial services are within 'fees'.",
+   "source_ref": "Section B.4/C.3; Seventeenth Sch exclusions",
+   "tags": [
+    "fees exclusions",
+    "repair abroad"
+   ]
+  },
+  {
+   "qid": 985,
+   "qref": "TT-000985",
+   "id": "itcwithholding-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When does the liability to shareholders' tax on a dividend accrue, per Delta Corporation Ltd v ZIMRA 15-HH-621?",
+   "options": {
+    "A": "On the date the dividend is actually paid into the shareholder's account",
+    "B": "On the act of declaring the dividend",
+    "C": "At the end of the company's financial year"
+   },
+   "correct": "B",
+   "explanation": "Per Delta Corporation 15-HH-621, the liability crystallises on the act of declaring the dividend, not on actual payment - fixing the timing of the withholding obligation at declaration.",
+   "source_ref": "Section C.1/E; Delta Corporation 15-HH-621",
+   "tags": [
+    "dividend timing",
+    "declaration"
+   ]
+  },
+  {
+   "qid": 986,
+   "qref": "TT-000986",
+   "id": "itcwithholding-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do sections 26(2) and 28(2) link the prohibited-deduction rules to the shareholders'-tax charge?",
+   "options": {
+    "A": "They exempt all related-party payments from withholding",
+    "B": "They deem the excess of s 16(2)(q)/(r)/(t) amounts (thin-cap interest, management fees, royalties) disallowed as deductions to be a dividend - bearing NRST if paid outside Zimbabwe (s 26(2)) or RST if paid inside (s 28(2))",
+    "C": "They reduce the corporate tax rate for groups"
+   },
+   "correct": "B",
+   "explanation": "Sections 26(2)/28(2) (substituted by FA(No.2) 7/2024 w.e.f. 1 Jan 2025) deem the disallowed slice of thin-cap interest, management fees and royalties under s 16(2)(q)/(r)/(t) to be a dividend - NRST if paid outside Zimbabwe, RST if inside. This closes a profit-shifting gap so the extracted profit bears shareholder tax.",
+   "source_ref": "Section B.5/C.1/H Answer 3; ITA ss 26(2),28(2)",
+   "tags": [
+    "deemed dividend",
+    "s 16(2)",
+    "FA 7/2024"
+   ]
+  },
+  {
+   "qid": 987,
+   "qref": "TT-000987",
+   "id": "itcwithholding-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the character of the 30% section 80 contract withholding in the payee's hands?",
+   "options": {
+    "A": "A final tax that discharges the payee's liability",
+    "B": "A penalty for non-compliance",
+    "C": "An advance against the contractor's income tax, creditable on assessment"
+   },
+   "correct": "C",
+   "explanation": "The 30% is not a final tax and not a penalty - it is an advance against the contractor's income tax for the year, creditable on assessment. Its purpose is to compel tax clearance: a contractor with a valid ITF 263 avoids it entirely.",
+   "source_ref": "Section C.8/D.2/F.7; ITA s 80",
+   "tags": [
+    "contract withholding",
+    "advance"
+   ]
+  },
+  {
+   "qid": 988,
+   "qref": "TT-000988",
+   "id": "itcwithholding-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "If a Zimbabwean payer fails to withhold the section 30 fees tax on a cross-border payment, what is the consequence?",
+   "options": {
+    "A": "Nothing - the obligation rests solely on the non-resident payee",
+    "B": "ZIMRA recovers the tax from the payer, typically with penalties and interest",
+    "C": "The payment becomes automatically exempt"
+   },
+   "correct": "B",
+   "explanation": "Where the payer omits to withhold, ZIMRA recovers the tax it should have deducted from the payer, typically with penalties and interest. This is why every payment to a non-resident must be tested for a withholding obligation before payment.",
+   "source_ref": "Section A/F.1; payer liability",
+   "tags": [
+    "payer liability",
+    "failure to withhold"
+   ]
+  },
+  {
+   "qid": 989,
+   "qref": "TT-000989",
+   "id": "itcwithholding-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 31 (Non-Residents' Tax on Remittances) primarily target?",
+   "options": {
+    "A": "Dividends paid by a resident subsidiary",
+    "B": "Remittances of amounts abroad (e.g. branch profits) where they have not otherwise borne shareholders' tax",
+    "C": "Interest on local fixed deposits"
+   },
+   "correct": "B",
+   "explanation": "Section 31 targets the remittance of amounts abroad - classically branch profits or head-office expenditure remitted out of a Zimbabwean branch of a foreign enterprise - complementing NRST by capturing profit outflow that a dividend tax would otherwise miss when a foreign company operates through a branch rather than a subsidiary.",
+   "source_ref": "Section C.4/F.9; ITA s 31",
+   "tags": [
+    "remittances",
+    "branch",
+    "section 31"
+   ]
+  },
+  {
+   "qid": 990,
+   "qref": "TT-000990",
+   "id": "itcwithholding-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How can a Double Taxation Agreement (section 25) affect the domestic withholding rates?",
+   "options": {
+    "A": "A DTA always increases the domestic rate",
+    "B": "A DTA may reduce or eliminate the statutory rate for a treaty resident, but the payer must hold evidence of treaty residence before applying it",
+    "C": "A DTA has no effect on withholding taxes"
+   },
+   "correct": "B",
+   "explanation": "A DTA between Zimbabwe and the payee's country of residence may reduce or eliminate the domestic rate (treaty rates on dividends, interest, royalties and fees are often lower than 15%). The lower treaty rate governs - but only where the payer holds evidence of the payee's treaty residence.",
+   "source_ref": "Section C.9/F.8; ITA s 25; DTAs",
+   "tags": [
+    "DTA",
+    "treaty rate"
+   ]
+  },
+  {
+   "qid": 991,
+   "qref": "TT-000991",
+   "id": "itcwithholding-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Per Zacks E v COT 93-HB-104, how can a director's 'loan' that is in substance a distribution of profit be treated?",
+   "options": {
+    "A": "As an exempt capital advance",
+    "B": "As a deemed dividend, with substance prevailing over the loan label",
+    "C": "As a non-residents' fee"
+   },
+   "correct": "B",
+   "explanation": "Per Zacks E 93-HB-104 (annotated against s 28), amounts extracted by directors as 'loans' can be treated as deemed dividends for shareholders' tax - substance prevails over the loan label. Missing such disguised distributions under-withholds.",
+   "source_ref": "Section C.1/E/F.4; Zacks E 93-HB-104",
+   "tags": [
+    "disguised distribution",
+    "directors' loan"
+   ]
+  },
+  {
+   "qid": 992,
+   "qref": "TT-000992",
+   "id": "itcwithholding-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which sections provide credits where non-residents' tax on fees and on royalties has been withheld and paid?",
+   "options": {
+    "A": "Sections 95 (fees) and 96 (royalties)",
+    "B": "Sections 26 and 28",
+    "C": "Sections 80 and 81"
+   },
+   "correct": "A",
+   "explanation": "Section 95 gives a credit for non-residents' tax on fees withheld, and section 96 for non-residents' tax on royalties - relevant where the same income is also assessed in Zimbabwe (e.g. through a permanent establishment), to avoid double taxation.",
+   "source_ref": "Section C.3/C.5/C.9; ITA ss 95, 96",
+   "tags": [
+    "credits",
+    "s 95",
+    "s 96"
+   ]
+  },
+  {
+   "qid": 993,
+   "qref": "TT-000993",
+   "id": "itcwithholding-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A withholding agent engaging a non-resident artiste or entertainer to perform in Zimbabwe must withhold what, and with what character?",
+   "options": {
+    "A": "30%, as a final tax",
+    "B": "15%, as an advance retained until the artiste's income tax for the year is assessed",
+    "C": "Nothing, because entertainers are exempt"
+   },
+   "correct": "B",
+   "explanation": "A withholding agent must withhold 15% of each amount payable to a non-resident artiste/entertainer, remit it by the 10th of the following month, and the Commissioner retains it until the artiste's income tax is assessed - so it operates as an advance, not an automatically final tax.",
+   "source_ref": "Section C.8; non-resident artiste withholding",
+   "tags": [
+    "artiste",
+    "15%",
+    "advance"
+   ]
+  },
+  {
+   "qid": 994,
+   "qref": "TT-000994",
+   "id": "itcwithholding-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are local inter-company dividends generally exempt (Third Schedule)?",
+   "options": {
+    "A": "To encourage companies to delist",
+    "B": "To prevent cascading - taxing the same profit again at every corporate tier",
+    "C": "Because companies never pay dividends"
+   },
+   "correct": "B",
+   "explanation": "Distributions between resident companies are generally exempt to avoid taxing the same profit at every tier (cascading): a holding company receiving a dividend from its Zimbabwean subsidiary is not taxed again. Distributions ultimately reaching resident individuals do bear RST.",
+   "source_ref": "Section A/C.2; Third Schedule",
+   "tags": [
+    "inter-company dividend",
+    "cascading"
+   ]
+  },
+  {
+   "qid": 995,
+   "qref": "TT-000995",
+   "id": "itcwithholding-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "ZimOps pays its foreign parent a US$200,000 technical/management fee. What is the non-residents' tax on fees withheld, and the net amount remitted (ignore any DTA)?",
+   "options": {
+    "A": "Withhold US$30,000; net US$170,000",
+    "B": "Withhold US$20,000; net US$180,000",
+    "C": "Withhold US$60,000; net US$140,000"
+   },
+   "correct": "A",
+   "explanation": "Non-residents' tax on fees at 15%: 200,000 x 15% = 30,000 withheld and remitted; net to parent = 170,000. 10% would give 20,000; 30% (the contract rate, not applicable here) would give 60,000.",
+   "source_ref": "Section D.3; ITA s 30",
+   "tags": [
+    "calculation",
+    "NR fees"
+   ]
+  },
+  {
+   "qid": 996,
+   "qref": "TT-000996",
+   "id": "itcwithholding-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "ZimOps pays its foreign parent a US$400,000 dividend on UNLISTED shares. What NRST is withheld?",
+   "options": {
+    "A": "US$40,000",
+    "B": "US$60,000",
+    "C": "US$20,000"
+   },
+   "correct": "B",
+   "explanation": "An unlisted private-company dividend is 'any other dividend', taxed at 15% NRST: 400,000 x 15% = 60,000. US$40,000 wrongly applies 10% (the listed rate); US$20,000 wrongly applies 5% (the VFEX rate).",
+   "source_ref": "Section D.3; ITA s 26; FA s 15",
+   "tags": [
+    "calculation",
+    "NRST",
+    "unlisted"
+   ]
+  },
+  {
+   "qid": 997,
+   "qref": "TT-000997",
+   "id": "itcwithholding-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "ZimOps' US$200,000 management fee exceeds the section 16(1)(r) cap by US$120,000, which is disallowed and paid outside Zimbabwe. What deemed-dividend NRST arises on that excess under section 26(2)?",
+   "options": {
+    "A": "US$18,000",
+    "B": "US$30,000",
+    "C": "US$12,000"
+   },
+   "correct": "A",
+   "explanation": "The disallowed excess of US$120,000 paid outside Zimbabwe is deemed a dividend under s 26(2), bearing NRST at 15%: 120,000 x 15% = 18,000 - on top of the 15% fees withholding already taken on the fee. US$30,000 is the fees withholding on the whole fee; US$12,000 wrongly applies 10%.",
+   "source_ref": "Section D.3; ITA s 26(2); s 16(1)(r)",
+   "tags": [
+    "calculation",
+    "deemed dividend"
+   ]
+  },
+  {
+   "qid": 998,
+   "qref": "TT-000998",
+   "id": "itcwithholding-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tariro earns US$2,000 interest on a 180-day fixed deposit and US$600 on an ordinary call account. What total residents' tax on interest is withheld?",
+   "options": {
+    "A": "US$190",
+    "B": "US$130",
+    "C": "US$390"
+   },
+   "correct": "A",
+   "explanation": "180-day deposit (>=90 days) at 5%: 2,000 x 5% = 100. Call account (every other case) at 15%: 600 x 15% = 90. Total = 190. US$130 wrongly applies 5% to both; US$390 wrongly applies 15% to both.",
+   "source_ref": "Section D.1; ITA s 34",
+   "tags": [
+    "calculation",
+    "residents' interest"
+   ]
+  },
+  {
+   "qid": 999,
+   "qref": "TT-000999",
+   "id": "itcwithholding-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A resident individual earns US$3,000 interest on a 120-day fixed deposit and US$1,200 on an ordinary savings account. Compute the total residents' tax on interest withheld.",
+   "options": {
+    "A": "US$330",
+    "B": "US$210",
+    "C": "US$630"
+   },
+   "correct": "A",
+   "explanation": "120-day deposit (>=90 days) at 5%: 3,000 x 5% = 150. Savings account at 15%: 1,200 x 15% = 180. Total = 330. US$210 wrongly applies 5% to both; US$630 wrongly applies 15% to both.",
+   "source_ref": "Section G/H Q2 & Answer 2; ITA s 34",
+   "tags": [
+    "calculation",
+    "residents' interest"
+   ]
+  },
+  {
+   "qid": 1000,
+   "qref": "TT-001000",
+   "id": "itcwithholding-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A parastatal pays a US$120,000 contract to a supplier who cannot produce a tax clearance certificate. How much is withheld under section 80, and what is the net paid?",
+   "options": {
+    "A": "Withhold US$36,000; net US$84,000",
+    "B": "Withhold US$18,000; net US$102,000",
+    "C": "Withhold US$0; net US$120,000"
+   },
+   "correct": "A",
+   "explanation": "With no ITF 263, section 80 withholds 30%: 120,000 x 30% = 36,000 (remitted by the 10th of the next month); net = 84,000. The US$36,000 is an advance creditable on assessment. Had a valid ITF 263 been furnished, nothing would have been withheld.",
+   "source_ref": "Section G/H Q4 & Answer 4; ITA s 80",
+   "tags": [
+    "calculation",
+    "contract withholding"
+   ]
+  },
+  {
+   "qid": 1001,
+   "qref": "TT-001001",
+   "id": "itcwithholding-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A Harare company pays a UK firm US$80,000 for technical engineering advice delivered and used in Zimbabwe, and US$20,000 to repair a machine at the firm's UK workshop. Ignoring any DTA, what withholding applies to each?",
+   "options": {
+    "A": "Both bear 15% non-residents' tax on fees",
+    "B": "The US$80,000 bears 15% NR fees tax (US$12,000); the US$20,000 repair abroad is excluded from 'fees' - no withholding",
+    "C": "Neither is subject to withholding"
+   },
+   "correct": "B",
+   "explanation": "The US$80,000 is a Zimbabwe-sourced fee for technical/consultative services - 15% = US$12,000 withheld (net US$68,000). The US$20,000 machine repair performed in the UK is expressly excluded from 'fees' (repair of goods outside Zimbabwe), so no NR fees tax applies. This shows how the exclusions and source test govern the charge.",
+   "source_ref": "Section G/H Q1 & Answer 1; ITA s 30; Seventeenth Sch",
+   "tags": [
+    "scenario",
+    "fees",
+    "exclusion"
+   ]
+  },
+  {
+   "qid": 1002,
+   "qref": "TT-001002",
+   "id": "itcwithholding-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A non-resident IP owner licenses a brand to a Zimbabwean company for US$150,000 (Zimbabwe-sourced royalty). What royalty withholding applies, and what further treatment can attach to any disallowed excess?",
+   "options": {
+    "A": "15% NR royalties tax (US$22,500); and the disallowed excess over the s 16(1)(t) cap can be deemed a dividend bearing shareholders' tax",
+    "B": "5% royalties tax only, with no further treatment",
+    "C": "No withholding because royalties are exempt"
+   },
+   "correct": "A",
+   "explanation": "Section 32 charges 15% on the Zimbabwe-sourced royalty: 150,000 x 15% = 22,500. The royalty is hit on multiple layers: the payer's deduction is capped under s 16(1)(t) (lower of 1.5% of turnover or the 35th-Schedule value), the receipt bears 15% withholding, and the disallowed excess can be deemed a dividend under s 26(2)/28(2). A deliberate brake on royalty-based profit shifting.",
+   "source_ref": "Section C.5; ITA s 32; s 16(1)(t); ss 26(2)/28(2)",
+   "tags": [
+    "scenario",
+    "royalties",
+    "layered treatment"
+   ]
+  },
+  {
+   "qid": 1003,
+   "qref": "TT-001003",
+   "id": "itcwithholding-q31",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What distinguishes the Additional Profits Tax in section 33 from the other charges in the section 26-34 sequence?",
+   "options": {
+    "A": "It is a payment-withholding like NRST",
+    "B": "It is a profits tax on special mining lease areas (Twenty-Third Schedule), not a payment-withholding - included only because of its section number",
+    "C": "It applies to all companies at 30%"
+   },
+   "correct": "B",
+   "explanation": "Section 33 imposes Additional Profits Tax on special mining lease areas, computed under the Twenty-Third Schedule by reference to accumulated net cash position. It is a profits tax, not a payment-withholding, and SML holders are jointly and severally liable (s 33(3)). It sits in the sequence only because of its section number.",
+   "source_ref": "Section C.7; ITA s 33; Twenty-Third Sch",
+   "tags": [
+    "APT",
+    "section 33",
+    "mining"
+   ]
+  },
+  {
+   "qid": 1004,
+   "qref": "TT-001004",
+   "id": "itcwithholding-q32",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why is a dividend on an unlisted private-company share taxed more heavily (15%) than a ZSE-listed (10%) or VFEX-listed (5%) share?",
+   "options": {
+    "A": "Because unlisted companies are usually loss-making",
+    "B": "Because the rate falls as transparency and capital-market participation rise - listing brings disclosure, liquidity and regulation, which the law rewards with a lower dividend tax",
+    "C": "Because listed shares are owned only by non-residents"
+   },
+   "correct": "B",
+   "explanation": "The policy is that the rate falls as transparency and capital-market participation rise: listing brings disclosure, liquidity and a regulated market, rewarded with a lower dividend tax (10%), and a VFEX listing most of all (5%). The unlisted private company, with the least transparency, bears the full 15%.",
+   "source_ref": "Section H Answer 5; dividend rate policy",
+   "tags": [
+    "dividend rates",
+    "policy"
+   ]
+  }
+ ]
+}

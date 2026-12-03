@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmseagreement",
+ "module": "TaRMS Essentials",
+ "lesson_title": "E-Agreements",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3779,
+   "qref": "TT-003779",
+   "id": "tarmseagreement-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within the Tax Return Management module, the E-Agreement page is the SSP's home for which of the three families of instruments a taxpayer lodges with ZIMRA?",
+   "options": {
+    "A": "Declarations — one-sided statements of facts and figures, such as returns",
+    "B": "Applications — requests for an exercise of the Commissioner's discretion, such as registrations and refunds",
+    "C": "Agreements — instruments where both the taxpayer and the Commissioner commit"
+   },
+   "correct": "C",
+   "explanation": "The lesson classifies everything lodged with ZIMRA into declarations (one-sided figures, e.g. returns), applications (requests for discretion), and agreements (mutual commitments). E-Agreement is the returns module's home for the third and rarest family. A and B describe the other two families, which live elsewhere in the portal.",
+   "source_ref": "Section A (agreements as the third instrument); Section C.1",
+   "tags": [
+    "e-agreement",
+    "instrument families",
+    "classification"
+   ]
+  },
+  {
+   "qid": 3780,
+   "qref": "TT-003780",
+   "id": "tarmseagreement-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision empowers the Commissioner to prescribe the form of a 'user agreement' to be entered between ZIMRA and registered users?",
+   "options": {
+    "A": "Section 80E of the Income Tax Act [Chapter 23:06]",
+    "B": "Section 71(1) of the Income Tax Act [Chapter 23:06]",
+    "C": "Section 65 of the VAT Act [Chapter 23:12]"
+   },
+   "correct": "A",
+   "explanation": "s 80E is the platform-layer provision that lets the Commissioner prescribe the user agreement regulating communication through the s 80D computer system. s 71(1) is the instalment-arrangement power and VAT s 65 is the compromise of offences — both are substantive agreements, not the platform user agreement.",
+   "source_ref": "Section B.1; ITA s 80E",
+   "tags": [
+    "s 80E",
+    "user agreement",
+    "Part VIIIA"
+   ]
+  },
+  {
+   "qid": 3781,
+   "qref": "TT-003781",
+   "id": "tarmseagreement-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A corporate tax-risk review wants to know which clause of the s 80E user agreement most companies are unknowingly exposed on. Which is it?",
+   "options": {
+    "A": "The allocation of a digital signature by the Commissioner",
+    "B": "ZIMRA's reasonable access to the registered user's own computer system for verification and audit purposes",
+    "C": "The manner and period of keeping electronic records"
+   },
+   "correct": "B",
+   "explanation": "The lesson singles out the audit-access clause: a contractual right for ZIMRA to reach into the user's *own* systems for verification and audit, a term most users (and their IT functions) have never read. Signature allocation (A) and record-keeping (C) are also mandatory s 80E(2) contents but are not flagged as the hidden exposure.",
+   "source_ref": "Sections B.1, D.3, H(1); ITA s 80E(2)(c)",
+   "tags": [
+    "s 80E",
+    "audit access",
+    "corporate exposure"
+   ]
+  },
+  {
+   "qid": 3782,
+   "qref": "TT-003782",
+   "id": "tarmseagreement-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80F(2), when is the completed user agreement furnished to ZIMRA?",
+   "options": {
+    "A": "It is completed and submitted only on the SSP E-Agreement page after the user's first return",
+    "B": "It accompanies the application for registration as a registered user",
+    "C": "It is executed annually at the renewal of the taxpayer's ITF 263 clearance"
+   },
+   "correct": "B",
+   "explanation": "s 80F(2) requires the application for registration as a registered user to be accompanied by the user agreement completed by the applicant — so it is executed at the threshold of the relationship. Whether the E-Agreement page also handles renewal/variation is a screen-level specific the source folder does not document (flagged [VERIFY]); A overstates it. There is no annual ITF 263-linked execution (C).",
+   "source_ref": "Section B.1; ITA s 80F(2)",
+   "tags": [
+    "s 80F(2)",
+    "registration",
+    "timing"
+   ]
+  },
+  {
+   "qid": 3783,
+   "qref": "TT-003783",
+   "id": "tarmseagreement-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 80G, the digital signature allocated to a registered user must be:",
+   "options": {
+    "A": "shared across the finance team so any authorised member can sign",
+    "B": "unique to the user, under the user's sole control, verifiable, and linked to the record so any change is detectable",
+    "C": "re-issued by ZIMRA for every individual e-agreement"
+   },
+   "correct": "B",
+   "explanation": "s 80G requires the allocated digital signature to be unique, under the user's sole control, verifiable and integrity-linked (any change detectable), and for corporates allocated per nominated employee (s 80G(2)). Sharing it (A) breaches the sole-control requirement and destroys the rebuttal evidence in an attribution dispute. There is no per-agreement re-issue (C).",
+   "source_ref": "Section B.1; ITA s 80G, s 80G(2)",
+   "tags": [
+    "s 80G",
+    "digital signature",
+    "sole control"
+   ]
+  },
+  {
+   "qid": 3784,
+   "qref": "TT-003784",
+   "id": "tarmseagreement-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An e-agreement is concluded under a user's credential. Under s 80J(3), what does the Act presume about that signature?",
+   "options": {
+    "A": "That it was used with the user's consent or authority, unless the contrary is proved",
+    "B": "That it is invalid until ZIMRA independently confirms the signer's identity",
+    "C": "That it binds only the individual employee personally, never the taxpayer"
+   },
+   "correct": "A",
+   "explanation": "s 80J(3) presumes the digital signature was used with the user's consent or authority unless the contrary is proved. The rebuttal burden therefore sits on the taxpayer, met (or not) by credential hygiene. B reverses the presumption; C ignores that the credential is the taxpayer's registered-user instrument — the agreement binds the taxpayer, executed under the user's credential.",
+   "source_ref": "Sections B.1, C.4; ITA s 80J(3)",
+   "tags": [
+    "s 80J(3)",
+    "attribution",
+    "presumption"
+   ]
+  },
+  {
+   "qid": 3785,
+   "qref": "TT-003785",
+   "id": "tarmseagreement-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is cited for the proposition that electronic records are admissible and carry due evidential weight (s 80C)?",
+   "options": {
+    "A": "Mayor Logistics (Pvt) Ltd v ZIMRA 14-CC-007",
+    "B": "PPC v ZIMRA 19-HH-755",
+    "C": "PIL (Pvt) Ltd v ZIMRA 17-HH-213"
+   },
+   "correct": "C",
+   "explanation": "PIL 17-HH-213 supports s 80C admissibility — the evidential floor under every e-agreement. Mayor Logistics 14-CC-007 is the constitutional setting of the payment/recovery machinery; PPC 19-HH-755 is the s 45(2) non-delegability authority.",
+   "source_ref": "Sections B.1, E; s 80C; PIL 17-HH-213",
+   "tags": [
+    "s 80C",
+    "PIL",
+    "case law"
+   ]
+  },
+  {
+   "qid": 3786,
+   "qref": "TT-003786",
+   "id": "tarmseagreement-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the s 80I timing rules, when is an electronic communication (such as an e-agreement) treated as received by ZIMRA?",
+   "options": {
+    "A": "When the taxpayer clicks submit, regardless of where the message then goes",
+    "B": "When it enters ZIMRA's computer system",
+    "C": "Only once a ZIMRA officer manually opens and reads it"
+   },
+   "correct": "B",
+   "explanation": "Under s 80I(4)–(5), a communication is lodged when it leaves the originator's control and received on entry into ZIMRA's computer — this is the timing code that dates an e-agreement's conclusion. A describes lodgement, not receipt; C imports a manual-reading requirement the Act does not impose.",
+   "source_ref": "Section B.1; ITA s 80I(4)–(5)",
+   "tags": [
+    "s 80I",
+    "timing",
+    "receipt"
+   ]
+  },
+  {
+   "qid": 3787,
+   "qref": "TT-003787",
+   "id": "tarmseagreement-q09",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "The SSP portal is down on the day a compromise agreement must be executed and its first payment made. What does the law require and permit?",
+   "options": {
+    "A": "The deadline is automatically suspended and no action is needed until the portal returns",
+    "B": "s 80K's paper fallback applies — communication is made in writing in the prescribed manner; downtime is no defence to a missed date",
+    "C": "The agreement lapses and must be renegotiated from scratch once the system is restored"
+   },
+   "correct": "B",
+   "explanation": "s 80K supplies the paper fallback: where the electronic system is inoperative, communication is made in writing, so the execution and undertaking do not lapse with the portal and downtime excuses nothing. A wrongly treats downtime as an automatic extension; C wrongly treats it as terminating the agreement.",
+   "source_ref": "Sections B.1, C.4, H(5); ITA s 80K",
+   "tags": [
+    "s 80K",
+    "downtime",
+    "paper fallback"
+   ]
+  },
+  {
+   "qid": 3788,
+   "qref": "TT-003788",
+   "id": "tarmseagreement-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision authorises instalment arrangements, allowing tax to be paid 'in instalments of equal or varying amounts' within the Commissioner's discretion?",
+   "options": {
+    "A": "ITA s 71(1)",
+    "B": "ITA s 45(2)",
+    "C": "ITA s 46(7)"
+   },
+   "correct": "A",
+   "explanation": "s 71(1) is the instalment-arrangement power. s 45(2) is the agreed assessment of taxable income; s 46(7) is the agreed (final) additional tax. Note that an instalment plan reschedules payment only — s 71(2) interest keeps running.",
+   "source_ref": "Section B.2(1); ITA s 71(1)–(2)",
+   "tags": [
+    "s 71(1)",
+    "instalment",
+    "discretion"
+   ]
+  },
+  {
+   "qid": 3789,
+   "qref": "TT-003789",
+   "id": "tarmseagreement-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An instalment arrangement under s 71(1) is in good standing. Which statement is correct about what the plan does and does not change?",
+   "options": {
+    "A": "It reschedules payment but never the liability, and s 71(2) interest keeps running",
+    "B": "It freezes both the liability and all interest until the final instalment",
+    "C": "It extinguishes a proportion of the principal in exchange for the payment commitment"
+   },
+   "correct": "A",
+   "explanation": "The lesson stresses that a plan reschedules payment, never the liability: s 71(2) interest keeps running, though a plan in good standing preserves the ITF 263 position. B is wrong because interest is not frozen; C is wrong because no principal is forgiven — an instalment plan settles nothing of the debt itself.",
+   "source_ref": "Sections B.2(1), I; ITA s 71(1)–(2)",
+   "tags": [
+    "s 71",
+    "interest",
+    "liability"
+   ]
+  },
+  {
+   "qid": 3790,
+   "qref": "TT-003790",
+   "id": "tarmseagreement-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under a s 45(2) agreed assessment (where a person 'is unable from any cause to furnish an accurate return'), what does the taxpayer surrender, and what can re-open it?",
+   "options": {
+    "A": "Surrenders nothing; it can be re-opened freely on either side",
+    "B": "Surrenders objection and appeal on the agreed amount; re-opened only where the taxpayer withheld information (proviso, subject to s 47)",
+    "C": "Surrenders the principal tax; re-opened automatically each tax year"
+   },
+   "correct": "B",
+   "explanation": "Under s 45(2) the agreed taxable income/assessed loss is not subject to objection and appeal, but the proviso re-opens it where the taxpayer withheld information (subject to s 47). The agreement is also void in substance if concluded without the Commissioner's authority (PPC). A understates the waiver; C is wrong — the tax on the agreed figure survives, and there is no automatic annual re-opening.",
+   "source_ref": "Sections B.2(2), H(2); ITA s 45(2); PPC 19-HH-755",
+   "tags": [
+    "s 45(2)",
+    "agreed assessment",
+    "objection"
+   ]
+  },
+  {
+   "qid": 3791,
+   "qref": "TT-003791",
+   "id": "tarmseagreement-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "PPC v ZIMRA 19-HH-755 adds which gloss to the s 45(2) agreement power?",
+   "options": {
+    "A": "That the power is the Commissioner's and is not delegable to junior officers — an 'agreement' with an unauthorised officer is no agreement",
+    "B": "That agreed assessments may always be re-opened by the taxpayer on appeal",
+    "C": "That electronic records are inadmissible unless printed and certified"
+   },
+   "correct": "A",
+   "explanation": "PPC establishes that the s 45(2) power is non-delegable; authority on ZIMRA's side matters, so an agreement concluded with an officer lacking authority does not bind. B contradicts s 45(2)'s non-objectionable nature; C is the opposite of the s 80C/PIL admissibility position.",
+   "source_ref": "Sections B.2(2), E; PPC 19-HH-755; ITA s 45(2)",
+   "tags": [
+    "PPC",
+    "s 45(2)",
+    "authority"
+   ]
+  },
+  {
+   "qid": 3792,
+   "qref": "TT-003792",
+   "id": "tarmseagreement-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An additional-tax amount is agreed with the taxpayer under s 46(7). What is its status?",
+   "options": {
+    "A": "Provisional — it may be objected to within 30 days",
+    "B": "Final and conclusive — not subject to objection, with nothing re-opening it",
+    "C": "Final only if the Prosecutor-General approves it"
+   },
+   "correct": "B",
+   "explanation": "s 46(7) makes an agreed additional-tax amount final and conclusive and not objectionable, with nothing re-opening it — hence the negotiating maxim that the number you agree is the number you keep. A treats it like an ordinary assessment; the PG approval requirement (C) belongs to the VAT s 65 compromise, not s 46(7).",
+   "source_ref": "Sections B.2(3), B.2 comparative; ITA s 46(7)",
+   "tags": [
+    "s 46(7)",
+    "agreed additional tax",
+    "final"
+   ]
+  },
+  {
+   "qid": 3793,
+   "qref": "TT-003793",
+   "id": "tarmseagreement-q15",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Regarding the VAT s 65 compromise of an offence, which combination of effects is correct?",
+   "options": {
+    "A": "It is a conviction, exempts the tax, and bars further prosecution",
+    "B": "It is not a conviction, bars prosecution for that offence, but never exempts the tax itself (s 65(5)); once proceedings are instituted the Prosecutor-General's approval is required",
+    "C": "It exempts both the fine and the tax, with no PG involvement at any stage"
+   },
+   "correct": "B",
+   "explanation": "VAT s 65 lets proceedings be compromised on payment of an agreed fine not exceeding the maximum; it is not a conviction (s 65(4)) and bars prosecution for that offence, but s 65(5) says it never exempts the tax itself, and once proceedings are instituted the PG's approval is required (Act 5 of 2014 proviso). A wrongly calls it a conviction and exempts the tax; C wrongly removes both the tax liability and PG involvement.",
+   "source_ref": "Sections B.2(4), H(2); VAT s 65, s 65(4), s 65(5)",
+   "tags": [
+    "VAT s 65",
+    "compromise",
+    "prosecution"
+   ]
+  },
+  {
+   "qid": 3794,
+   "qref": "TT-003794",
+   "id": "tarmseagreement-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The VDA01 voluntary disclosure includes a Part D payment plan. What happens if the taxpayer misses an instalment?",
+   "options": {
+    "A": "Nothing — the disclosure relief is unconditional once granted",
+    "B": "Only the missed instalment attracts a late-payment penalty; the relief stands",
+    "C": "The missed instalment invalidates the disclosure's relief, reviving the full exposure"
+   },
+   "correct": "C",
+   "explanation": "The VDA01 Part D schedule is a condition subsequent: a missed instalment invalidates the disclosure's relief (penalty waiver, interest relief, immunity), reviving everything it settled — the lesson calls it the sharpest illustration of an agreement whose breach revives what it settled. A and B understate the consequence; the principal was never waived to begin with.",
+   "source_ref": "Sections B.2(5), H(2); VDA01 Part D",
+   "tags": [
+    "VDA01",
+    "Part D",
+    "condition subsequent"
+   ]
+  },
+  {
+   "qid": 3795,
+   "qref": "TT-003795",
+   "id": "tarmseagreement-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson teaches reading any e-agreement through three questions. Which set is it?",
+   "options": {
+    "A": "Who drafted it; how long it runs; which currency it uses",
+    "B": "What rights it waives; what survives it (tax, interest, duties); what re-opens or invalidates it",
+    "C": "Whether it is electronic; whether it is signed; whether it is dated"
+   },
+   "correct": "B",
+   "explanation": "The comparative anatomy in B.2 reduces every statutory agreement to: (i) what the taxpayer gives up, (ii) what survives regardless, and (iii) what re-opens or invalidates it. Reading an e-agreement against those three questions is the lesson's core professional skill. A and C list incidental features that do not capture the waiver/survival/re-opening analysis.",
+   "source_ref": "Sections B.2 (comparative anatomy), C.2, I",
+   "tags": [
+    "three questions",
+    "waiver analysis",
+    "method"
+   ]
+  },
+  {
+   "qid": 3796,
+   "qref": "TT-003796",
+   "id": "tarmseagreement-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tariro Distributors owes USD 11,200 and is choosing between (A) no agreement and (B) a six-month s 71(1) instalment e-agreement. Without a plan the dead ITF 263 causes registered payers to withhold 30% under s 80 on USD 7,500/month of receipts. What is the monthly working-capital amount withheld that a plan in good standing switches off?",
+   "options": {
+    "A": "USD 1,867 per month",
+    "B": "USD 2,250 per month",
+    "C": "USD 280 per month"
+   },
+   "correct": "B",
+   "explanation": "30% × USD 7,500 = USD 2,250 per month withheld while the ITF 263 is dead. USD 1,867 (A) is the instalment amount (11,200 ÷ 6 ≈ 1,867), and USD 280 (C) is the approximate total s 71(2) interest carrying cost over the half-year — neither is the monthly withholding.",
+   "source_ref": "Section D.1; s 80 (30% withholding); s 71",
+   "tags": [
+    "calculation",
+    "s 80 withholding",
+    "instalment"
+   ]
+  },
+  {
+   "qid": 3797,
+   "qref": "TT-003797",
+   "id": "tarmseagreement-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Continuing Tariro Distributors: the six-month instalment e-agreement carries roughly USD 280 of s 71(2) interest, while restoring the clearance protects about USD 2,250/month of withheld receipts for six months. Roughly what saving-to-cost ratio does the lesson use to show the agreement is worthwhile?",
+   "options": {
+    "A": "About 48:1 (≈ USD 13,500 of retained cash protected against ≈ USD 280 of interest)",
+    "B": "About 2:1 (≈ USD 560 protected against ≈ USD 280 of interest)",
+    "C": "About 1:1 — the interest roughly cancels the benefit"
+   },
+   "correct": "A",
+   "explanation": "Protected cash ≈ USD 2,250/month × 6 ≈ USD 13,500; carrying cost ≈ USD 280; 13,500 ÷ 280 ≈ 48:1. The lesson uses this ~48:1 ratio to show the arithmetic 'is not close'. B and C grossly understate the protected working capital.",
+   "source_ref": "Sections D.1, H(4); s 80, s 71(2)",
+   "tags": [
+    "calculation",
+    "ratio",
+    "compliance grid"
+   ]
+  },
+  {
+   "qid": 3798,
+   "qref": "TT-003798",
+   "id": "tarmseagreement-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Retail is offered additional tax at 40% of the shortfall (in place of the statutory 100%) under s 46(7). The finance team asks what agreeing achieves. Which statement is correct?",
+   "options": {
+    "A": "Agreeing makes the 40% figure final — no objection, no appeal, no second bite even if a court later softens the law — but does not touch the principal or s 71 interest",
+    "B": "Agreeing leaves both the 40% figure and the 100% exposure open to later objection",
+    "C": "Agreeing also waives the principal tax, since the penalty was negotiated down"
+   },
+   "correct": "A",
+   "explanation": "Under s 46(7) the agreed figure is final — no objection or appeal, no later relief even if the law changes — while the principal (always payable) and s 71 interest survive untouched. Refusing keeps remedies alive but keeps the 100% exposure alive too. B contradicts the finality of s 46(7); C wrongly waives the principal.",
+   "source_ref": "Section D.2; ITA s 46(7), s 71",
+   "tags": [
+    "scenario",
+    "s 46(7)",
+    "penalty negotiation"
+   ]
+  },
+  {
+   "qid": 3799,
+   "qref": "TT-003799",
+   "id": "tarmseagreement-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A finance director denies her company ever concluded an instalment e-agreement ZIMRA is enforcing; it was submitted under the credentials of a bookkeeper who left the next month. Which evidence does ZIMRA primarily rely on, and where does the rebuttal burden sit?",
+   "options": {
+    "A": "ZIMRA must first prove the bookkeeper had express written authority; otherwise the agreement fails",
+    "B": "ZIMRA relies on the submission metadata, the credential and the s 80J(3) presumption of authority; the company bears the burden of proving absence of authority",
+    "C": "The agreement is automatically void because the signer has since left the company"
+   },
+   "correct": "B",
+   "explanation": "s 80J(3) presumes the credentialled signature was used with consent or authority unless the contrary is proved; the bookkeeper's credential was the company's registered-user instrument (s 80G(2)) under a user agreement obliging the company to secure it. ZIMRA leans on the metadata, credential and presumption; the company must rebut with role-scoping records, grant history, any s 80J(1) notice and incident minutes. A reverses the burden; C invents an automatic-voiding rule that does not exist.",
+   "source_ref": "Sections C.4, H(3); ITA s 80J(3), s 80J(1), s 80G(2)",
+   "tags": [
+    "scenario",
+    "dispute",
+    "s 80J(3)"
+   ]
+  },
+  {
+   "qid": 3800,
+   "qref": "TT-003800",
+   "id": "tarmseagreement-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A bookkeeper holding only a submitter login wants to execute a s 71(1) instalment e-agreement. What does the lesson's pre-signature protocol indicate about authority?",
+   "options": {
+    "A": "Any submitter login is sufficient, since the page only 'submits' documents",
+    "B": "Agreements belong with payment-authoriser-grade roles — an agreement is closer to a payment than to a return — so the signer should hold a role scoped for agreements",
+    "C": "Only ZIMRA can decide who signs; internal role scoping is irrelevant"
+   },
+   "correct": "B",
+   "explanation": "The protocol says to verify authority on both sides; internally the signer should hold a role scoped for agreements (payment-authoriser grade), because an agreement is closer to a payment than to a return. A ignores the door-closing nature of agreements; C wrongly dismisses internal role design, which is exactly the s 80J(3) rebuttal evidence.",
+   "source_ref": "Sections C.2, F(7); ITA s 80J",
+   "tags": [
+    "scenario",
+    "roles",
+    "authority"
+   ]
+  },
+  {
+   "qid": 3801,
+   "qref": "TT-003801",
+   "id": "tarmseagreement-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the lesson's governing discipline for approaching any e-agreement?",
+   "options": {
+    "A": "Read an e-agreement as a waiver document before signing it as a convenience document",
+    "B": "Treat an e-agreement as softer and more easily undone than a paper one",
+    "C": "Sign quickly to end the conversation, then verify the figures afterwards"
+   },
+   "correct": "A",
+   "explanation": "Because agreements close doors, the lesson's discipline is to read an e-agreement as a waiver document first and a convenience document second, agreeing only figures and schedules you can honour. B is a pitfall — ss 80C/80G/80I/80J make electronic execution fully binding; C is the 'agreeing to end the conversation' pitfall, dangerous because s 45(2)/s 46(7) figures are final.",
+   "source_ref": "Sections (Executive Summary), F(2)–(3)",
+   "tags": [
+    "discipline",
+    "waiver",
+    "method"
+   ]
+  },
+  {
+   "qid": 3802,
+   "qref": "TT-003802",
+   "id": "tarmseagreement-q24",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "According to the lesson, is there any reported case law construing the SSP E-Agreement page or a TaRMS e-agreement?",
+   "options": {
+    "A": "Yes — several Constitutional Court cases directly govern the page",
+    "B": "No — stated honestly, no reported case addresses the page or construes a TaRMS e-agreement; supporting authorities (PIL, PPC, Mayor Logistics) carry the law",
+    "C": "Yes — PIL 17-HH-213 was decided specifically about the E-Agreement page"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid: no reported Zimbabwean case addresses the E-Agreement page or construes a TaRMS e-agreement, and the Part VIIIA agreement provisions are essentially unlitigated; PIL (s 80C admissibility), PPC (s 45(2) authority) and Mayor Logistics (payment machinery) carry the law by analogy. A and C overstate the case law — PIL is about electronic-record admissibility generally, not the page.",
+   "source_ref": "Section E; Section I (honest record)",
+   "tags": [
+    "case law",
+    "candour",
+    "PIL"
+   ]
+  },
+  {
+   "qid": 3803,
+   "qref": "TT-003803",
+   "id": "tarmseagreement-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which item from the lesson's catalogue is described as a strictly unilateral discretion rather than a true agreement, even though it is practically a negotiated undertaking?",
+   "options": {
+    "A": "The s 28(3)/s 37A(4) extensions of time",
+    "B": "The s 46(7) agreed additional tax",
+    "C": "The VAT s 65 compromise"
+   },
+   "correct": "A",
+   "explanation": "The s 28(3)/s 37A(4) extensions are strictly unilateral discretions — the Commissioner extends and the taxpayer commits to the extended date — rather than mutual agreements, though they feel negotiated. s 46(7) (B) and VAT s 65 (C) are genuine statutory agreements with mutual commitment.",
+   "source_ref": "Section B.2(6)",
+   "tags": [
+    "s 28(3)",
+    "extensions",
+    "discretion"
+   ]
+  },
+  {
+   "qid": 3804,
+   "qref": "TT-003804",
+   "id": "tarmseagreement-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Across the statutory agreements compared, which liability the lesson says 'survives regardless' of almost every agreement (the State never gives it up)?",
+   "options": {
+    "A": "The principal tax itself — VAT s 65(5) says so expressly, and no agreement waives the tax",
+    "B": "The taxpayer's objection and appeal rights",
+    "C": "The risk of criminal prosecution for the compromised offence"
+   },
+   "correct": "A",
+   "explanation": "The comparative anatomy stresses that the tax always survives — VAT s 65(5) says it expressly, and interest survives almost always (s 71(2)). Objection rights (B) are precisely what s 45(2)/s 46(7) agreements give up; prosecution risk (C) is what a VAT s 65 compromise removes for that offence.",
+   "source_ref": "Sections B.2 (comparative), F(5), I; VAT s 65(5); ITA s 71(2)",
+   "tags": [
+    "survival",
+    "principal tax",
+    "s 65(5)"
+   ]
+  },
+  {
+   "qid": 3805,
+   "qref": "TT-003805",
+   "id": "tarmseagreement-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say is honestly documented in the source folder about the SSP E-Agreement page itself?",
+   "options": {
+    "A": "A full inventory of agreement types, form fields and approval workflow",
+    "B": "Only a single sentence — 'manage e-agreements submitted on behalf of the taxpayer; complete and submit new e-agreements' — with the page's inventory and workflow flagged for verification",
+    "C": "Nothing at all — the page is not mentioned in any source"
+   },
+   "correct": "B",
+   "explanation": "The only procedural source is the local guide's single sentence ('manage … complete and submit new e-agreements'); the page's inventory of agreement types, fields and workflow are not documented and are flagged [VERIFY] against the SSP help (unreachable this run). A overstates the source; C is wrong because the one-sentence description does exist.",
+   "source_ref": "Sections (Executive Summary), A, C.1, I; [VERIFY] notes",
+   "tags": [
+    "candour",
+    "source",
+    "VERIFY"
+   ]
+  },
+  {
+   "qid": 3806,
+   "qref": "TT-003806",
+   "id": "tarmseagreement-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A scheduled instalment payment will be missed next week. What does the lesson say is the right move, and why?",
+   "options": {
+    "A": "Stay silent and pay late — ZIMRA only acts on formal default notices",
+    "B": "Approach ZIMRA before the date to renegotiate — silence converts a cash problem into a breach with condition-subsequent consequences",
+    "C": "Cancel the agreement entirely and start a fresh application after the missed date"
+   },
+   "correct": "B",
+   "explanation": "The 'living with an agreement' discipline and pitfall (7)/(6) say a payment that will be missed is renegotiated *before* its date — the same pre-due-date receptivity logic applies to variations — because breaching by silence turns a cash problem into a breach (acceleration, collapsed clearance, or VDA invalidation). A (silence) and C (cancel-and-restart) both invite the breach consequences the lesson warns against.",
+   "source_ref": "Sections C.3, F(6); ITA s 71",
+   "tags": [
+    "scenario",
+    "renegotiation",
+    "breach"
+   ]
+  },
+  {
+   "qid": 3807,
+   "qref": "TT-003807",
+   "id": "tarmseagreement-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson notes that the substantive agreement powers are old, but something changed with Part VIIIA (FA 12 of 2006) and TaRMS. What changed?",
+   "options": {
+    "A": "The agreement powers themselves were repealed and re-enacted with new figures",
+    "B": "Execution and evidence — agreements are now completed electronically, time-stamped on receipt, retained electronically, admissible, and attributed to the signing credential",
+    "C": "The Commissioner lost the discretion to refuse instalment arrangements"
+   },
+   "correct": "B",
+   "explanation": "Section B.3 explains the substantive powers (s 45(2), s 71(1)) are classical; what Part VIIIA changed is execution and evidence — electronic completion, s 80I(5) time-stamping on receipt, s 80H retention, s 80C admissibility, s 80J(3) attribution. A and C invent changes the lesson does not describe; the Commissioner's discretion remains.",
+   "source_ref": "Section B.3; ITA Part VIIIA (FA 12/2006)",
+   "tags": [
+    "old vs new",
+    "Part VIIIA",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 3808,
+   "qref": "TT-003808",
+   "id": "tarmseagreement-q30",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Khanyisa Group's board asks 'what did we sign when our users registered?' Why does the lesson treat the s 80E user agreement as the most important e-agreement the company ever concluded?",
+   "options": {
+    "A": "Because it is the only agreement that can be objected to and appealed",
+    "B": "Because it is the constitutional document of the taxpayer–TaRMS relationship — every submission happens inside its terms, including the audit-access clause performed by IT and payroll people who have never read it",
+    "C": "Because it waives the company's principal tax liability for all future periods"
+   },
+   "correct": "B",
+   "explanation": "The lesson calls the s 80E user agreement the relationship's constitutional document: every submission the course teaches happens inside its terms, and its clauses (equipment, signature security, ZIMRA audit access to the company's own systems, record-keeping) are corporate undertakings often unread by those who perform them — 'the first e-agreement any taxpayer ever concluded governs everything else it does in TaRMS.' A and C invent effects the user agreement does not have.",
+   "source_ref": "Sections B.1, D.3, I; ITA s 80E",
+   "tags": [
+    "scenario",
+    "user agreement",
+    "governance"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "lesson_slug": "inttax-dtas",
+ "module": "International Tax & DTAs",
+ "lesson_title": "Double Tax Agreements & Treaty Relief (Income Tax Act [Chapter 23:06]; DTA Articles 6–25)",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6385,
+   "qref": "TT-006385",
+   "id": "inttax-dtas-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the fundamental nature of a Double Taxation Agreement (DTA) in relation to a country's domestic tax law?",
+   "options": {
+    "A": "It allocates and limits taxing rights but cannot itself create or increase a tax that domestic law has not imposed",
+    "B": "It imposes a new layer of treaty tax in addition to the domestic charge",
+    "C": "It replaces domestic law entirely so that only treaty rates ever apply"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The lesson's single most important framing rule is that a DTA is 'relieving, not charging' — it allocates and limits taxing rights and can reduce or remove Zimbabwe's right, but never creates or increases a tax domestic law has not imposed. B is wrong: a treaty never imposes tax (Pitfall 1); the domestic charge must exist first. C is wrong: the treaty only modifies the domestic charge to the extent it allocates a right away or caps a rate; domestic law otherwise still governs.",
+   "source_ref": "Section A (What a DTA can and cannot do); Section B.1; ITA [Chapter 23:06]",
+   "tags": [
+    "treaty-override",
+    "relieving-not-charging"
+   ]
+  },
+  {
+   "qid": 6386,
+   "qref": "TT-006386",
+   "id": "inttax-dtas-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A DTA is described as preventing two things. Which pair does the lesson identify?",
+   "options": {
+    "A": "The same income being taxed twice, and fiscal evasion",
+    "B": "Currency conversion losses, and customs duty on imports",
+    "C": "Domestic tax avoidance, and the imposition of withholding tax"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): A DTA prevents the same income being taxed twice (once by source, once by residence) and prevents fiscal evasion through information exchange and anti-abuse rules. B is wrong: DTAs address income tax double taxation, not currency or customs duty. C is wrong: a DTA does not abolish withholding tax — it caps the source rate; and it counters cross-border, not purely domestic, avoidance.",
+   "source_ref": "Executive Summary; Section A",
+   "tags": [
+    "dta-purpose"
+   ]
+  },
+  {
+   "qid": 6387,
+   "qref": "TT-006387",
+   "id": "inttax-dtas-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the lesson's allocation taxonomy, dividends, interest and royalties fall into which of the three patterns?",
+   "options": {
+    "A": "Shared, source-capped (both states may tax, source rate limited, residence state relieves)",
+    "B": "Residence-state only (the source state gives up its claim)",
+    "C": "Source/situs only (taxed solely where the payer is resident)"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Dividends (Art 10), interest (Art 11) and royalties (Art 12) are the 'shared, source-capped' pattern — both may tax, the source rate is capped, and the residence state gives relief. B is wrong: that pattern fits PE-less business profits, not passive income. C is wrong: source/situs-only fits immovable property (Art 6) and PE profits; passive income remains taxable in residence with relief, not source-only.",
+   "source_ref": "Section C.1; Section B.3; Table 1",
+   "tags": [
+    "allocation-patterns"
+   ]
+  },
+  {
+   "qid": 6388,
+   "qref": "TT-006388",
+   "id": "inttax-dtas-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Article 6, income from immovable property is taxable in which state?",
+   "options": {
+    "A": "The state where the property is situated",
+    "B": "The state where the owner is resident, exclusively",
+    "C": "Neither state, because immovable property income is exempt under DTAs"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Article 6 allocates immovable-property income to the source/situs state — where the property is located. B is wrong: the situs state, not the residence state alone, has the primary taxing right. C is wrong: immovable-property income is not exempt; it is taxed where the property sits, under domestic law without a treaty cap.",
+   "source_ref": "Section B.3; Table 1; DTA Article 6",
+   "tags": [
+    "immovable-property",
+    "article-6"
+   ]
+  },
+  {
+   "qid": 6389,
+   "qref": "TT-006389",
+   "id": "inttax-dtas-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Article 7, when may the source state tax the business profits of a foreign enterprise?",
+   "options": {
+    "A": "Only if the enterprise has a permanent establishment (PE) in the source state, and then only on attributable profits",
+    "B": "Always, on the enterprise's worldwide profits",
+    "C": "Never, because business profits are taxable only in the residence state in all cases"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Article 7 makes business profits taxable only in the residence state unless a PE exists in the source state, in which case the source state taxes the attributable profits. B is wrong: there is no worldwide source-state right and only attributable profits are taxed. C is wrong: the residence-only rule has an exception — a PE triggers source taxation.",
+   "source_ref": "Section B.3; Section C.1; DTA Articles 5 and 7",
+   "tags": [
+    "business-profits",
+    "permanent-establishment",
+    "article-7"
+   ]
+  },
+  {
+   "qid": 6390,
+   "qref": "TT-006390",
+   "id": "inttax-dtas-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the treaty restrict the reduced source-state rates on dividends, interest and royalties to the 'beneficial owner'?",
+   "options": {
+    "A": "It is an anti-conduit gate that denies treaty rates to interposed agents, nominees or letterbox companies used for treaty shopping",
+    "B": "It limits relief to taxpayers who physically reside in the source state",
+    "C": "It ensures only the paying company, not the recipient, can claim the reduced rate"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Beneficial ownership means the real economic entitlement to the income, not a conduit/agent/nominee; the condition is a deliberate anti-conduit gate against treaty shopping. B is wrong: the recipient must be resident of the OTHER state, not the source state. C is wrong: it is the recipient (not the payer) who must be the beneficial owner to access the reduced rate.",
+   "source_ref": "Section B.4; Section C.3",
+   "tags": [
+    "beneficial-ownership",
+    "anti-abuse"
+   ]
+  },
+  {
+   "qid": 6391,
+   "qref": "TT-006391",
+   "id": "inttax-dtas-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A Zimbabwean payer cannot obtain a certificate of residence (or confirmation of beneficial ownership) for a foreign recipient. What rate applies to the payment?",
+   "options": {
+    "A": "The domestic (higher) withholding rate, leaving the recipient to claim relief",
+    "B": "The treaty-reduced rate, because the treaty automatically overrides domestic law",
+    "C": "A zero rate, because the income is treated as exempt until proof is provided"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The reduced rate is conditional on the recipient being a resident beneficial owner evidenced by a certificate of residence; without proof the domestic rate applies and the recipient must claim relief (Pitfall 2). B is wrong: the treaty rate is not automatic — it is conditional. C is wrong: no exemption arises; the higher domestic rate applies in the absence of proof.",
+   "source_ref": "Section B.4; Section F (Pitfall 2)",
+   "tags": [
+    "certificate-of-residence",
+    "beneficial-ownership"
+   ]
+  },
+  {
+   "qid": 6392,
+   "qref": "TT-006392",
+   "id": "inttax-dtas-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the credit method of relief, the total combined tax burden on the income equals:",
+   "options": {
+    "A": "The higher of the source-state and residence-state effective rates",
+    "B": "The sum of the source-state and residence-state rates added together",
+    "C": "The lower of the two states' rates only"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The credit method preserves the residence state's worldwide tax but subtracts the foreign tax (capped at residence-state tax on that income), so the total equals the higher of the two rates. B is wrong: the source tax is credited, not stacked on top — that error overstates the burden. C is wrong: the credit caps relief at residence-state tax, producing the higher, not the lower, rate.",
+   "source_ref": "Section C.4; Section B.5",
+   "tags": [
+    "credit-method",
+    "relief"
+   ]
+  },
+  {
+   "qid": 6393,
+   "qref": "TT-006393",
+   "id": "inttax-dtas-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the exemption method differ from the credit method in its effect on the taxpayer's combined burden?",
+   "options": {
+    "A": "The exemption method removes the foreign income from the residence base, so the burden equals the source-state rate",
+    "B": "The exemption method adds the source tax to the residence tax, doubling the charge",
+    "C": "The exemption method gives a credit capped at the residence-state tax on that income"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Under exemption the residence state removes the foreign income from its base (sometimes preserving progression), so the burden equals the source-state rate. B is wrong: exemption avoids double taxation, it does not double it. C is wrong: a credit capped at residence tax is the credit method, not exemption — the lesson contrasts the two.",
+   "source_ref": "Section C.4; Section B.5",
+   "tags": [
+    "exemption-method",
+    "credit-method",
+    "relief"
+   ]
+  },
+  {
+   "qid": 6394,
+   "qref": "TT-006394",
+   "id": "inttax-dtas-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "After ZIMRA makes an Article 9 transfer-pricing adjustment increasing a Zimbabwean entity's profit, which treaty mechanism prevents the same profit being taxed in both states?",
+   "options": {
+    "A": "A corresponding adjustment by the other state, with the Mutual Agreement Procedure (MAP) available if it is not made",
+    "B": "The exchange-of-information article, which reduces the tax automatically",
+    "C": "The non-discrimination article, which exempts the related-party profit"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The other state should make a corresponding adjustment (reducing the affiliate's profit); if it does not, the taxpayer invokes MAP and the competent authorities resolve the economic double taxation. B is wrong: exchange of information supports enforcement, it does not adjust profits. C is wrong: non-discrimination addresses discriminatory treatment, not corresponding adjustments.",
+   "source_ref": "Section B.6; Section C.5; DTA Article 9 and MAP article",
+   "tags": [
+    "MAP",
+    "transfer-pricing",
+    "corresponding-adjustment"
+   ]
+  },
+  {
+   "qid": 6395,
+   "qref": "TT-006395",
+   "id": "inttax-dtas-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the Zimbabwe–South Africa DTA, how is interest paid to the South African government or central bank treated at source?",
+   "options": {
+    "A": "Typically exempt (0%) under Art 11(3), not merely capped",
+    "B": "Capped at the standard 5% beneficial-owner rate like all other interest",
+    "C": "Taxed at the full domestic withholding rate because governments are not beneficial owners"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Government/central-bank interest is typically exempt under Art 11(3) — a 0% cap, distinct from the ordinary 5% beneficial-owner cap. B is wrong: government interest is exempt, not merely capped at 5% (Pitfall 4). C is wrong: it is exempt, not taxed at the domestic rate.",
+   "source_ref": "Section B.3; Section D.3; Table 2; DTA Article 11(3)",
+   "tags": [
+    "interest",
+    "government-exemption",
+    "article-11"
+   ]
+  },
+  {
+   "qid": 6396,
+   "qref": "TT-006396",
+   "id": "inttax-dtas-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A treaty allocates PE business profits and immovable-property income to the source state. What does this mean for Zimbabwe's domestic taxing power over those amounts?",
+   "options": {
+    "A": "Zimbabwe taxes them under domestic law without a treaty cap, because the treaty allocates them to the source state",
+    "B": "Zimbabwe must apply a 5% cap, as it does for dividends and interest",
+    "C": "Zimbabwe cannot tax them at all, because the treaty overrides the domestic charge"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Where the treaty allocates an income type to the source state (PE profits, immovable property), Zimbabwe (as source) taxes under domestic law with no cap (Pitfall 10). B is wrong: the 5% cap is a feature of the shared, source-capped passive-income articles, not situs/PE income. C is wrong: the treaty does not remove a charge it allocates TO the source state — it confirms it.",
+   "source_ref": "Section F (Pitfall 10); Section C.1; DTA Articles 6 and 7",
+   "tags": [
+    "allocation-patterns",
+    "source-situs",
+    "treaty-override"
+   ]
+  },
+  {
+   "qid": 6397,
+   "qref": "TT-006397",
+   "id": "inttax-dtas-q13",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does correctly classifying a cross-border payment (e.g. royalty versus service fee) matter under a DTA?",
+   "options": {
+    "A": "Each distributive article has its own rule, so misclassification changes both the governing article and the applicable rate",
+    "B": "Classification only affects which currency the tax is paid in",
+    "C": "All passive payments share one article, so classification has no effect on the rate"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Each article has its own allocation rule; classifying a royalty as a service fee (or vice-versa) changes the rate and the article (Pitfall 9). B is wrong: classification governs the legal treatment, not currency. C is wrong: passive income types do NOT share one article — dividends, interest and royalties each have distinct articles (10, 11, 12).",
+   "source_ref": "Section F (Pitfall 9); Section B.3",
+   "tags": [
+    "income-classification",
+    "distributive-articles"
+   ]
+  },
+  {
+   "qid": 6398,
+   "qref": "TT-006398",
+   "id": "inttax-dtas-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tendai Holdings (Pvt) Ltd, a Zimbabwean company, pays a dividend to its South African parent, which directly holds 30% of Tendai's capital and is the beneficial owner. Under the Zimbabwe–South Africa DTA, what source cap applies?",
+   "options": {
+    "A": "5%, because the beneficial owner is a company holding directly at least 25% of the payer's capital",
+    "B": "10%, the general dividend cap, because all dividends are capped at 10%",
+    "C": "15%, the assumed domestic rate, because the treaty does not reduce dividend tax"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Art 10(2)(a) gives the 5% cap where the beneficial owner is a company holding directly at least 25% — the 30% holding qualifies. B is wrong: 10% (Art 10(2)(b)) applies only when the 5% conditions are NOT met (Pitfall 3). C is wrong: the treaty caps the rate at 5% here, overriding the higher 15% domestic rate (Pitfall 1 on applying domestic rate instead of the cap).",
+   "source_ref": "Section B.3; Section D.1; Table 2; DTA Article 10(2)(a)",
+   "tags": [
+    "dividends",
+    "scenario",
+    "article-10"
+   ]
+  },
+  {
+   "qid": 6399,
+   "qref": "TT-006399",
+   "id": "inttax-dtas-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Nomvula, a South African resident and beneficial owner, holds 4% of a Zimbabwean company that pays her a dividend. Under the Zimbabwe–South Africa DTA, which source cap applies?",
+   "options": {
+    "A": "10%, because the 5% rate requires a direct corporate holding of at least 25%",
+    "B": "5%, because she is a beneficial owner resident in the other state",
+    "C": "0%, because portfolio dividends are exempt under the treaty"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The 5% rate needs a direct corporate holding of at least 25%; a 4% portfolio stake fails that test, so the 10% cap (Art 10(2)(b)) applies. B is wrong: beneficial ownership alone is insufficient for 5% — the 25% direct corporate holding is also required (Pitfall 3). C is wrong: there is no portfolio-dividend exemption; the 10% cap applies.",
+   "source_ref": "Section B.3; Section D.2; Table 2; DTA Article 10(2)(b)",
+   "tags": [
+    "dividends",
+    "scenario",
+    "article-10"
+   ]
+  },
+  {
+   "qid": 6400,
+   "qref": "TT-006400",
+   "id": "inttax-dtas-q16",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mukuru Logistics, a Zimbabwean borrower, pays interest to a South African bank that is the beneficial owner. Under the Zimbabwe–South Africa DTA, the source cap is:",
+   "options": {
+    "A": "5% for a beneficial owner (Art 11(2))",
+    "B": "10%, the same cap as portfolio dividends",
+    "C": "15%, the assumed domestic withholding rate, because interest has no treaty cap"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Interest to a beneficial owner is capped at 5% under Art 11(2) of the Zimbabwe–South Africa DTA. B is wrong: 10% is the non-qualifying dividend cap, not the interest cap. C is wrong: the treaty does cap interest at 5%, overriding the higher assumed 15% domestic rate (Pitfall 1).",
+   "source_ref": "Section B.3; Section D.3; Table 2; DTA Article 11(2)",
+   "tags": [
+    "interest",
+    "scenario",
+    "article-11"
+   ]
+  },
+  {
+   "qid": 6401,
+   "qref": "TT-006401",
+   "id": "inttax-dtas-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Instead of a bank, the same Zimbabwean borrower pays the interest to the South African government. Under the Zimbabwe–South Africa DTA, the source tax is:",
+   "options": {
+    "A": "US$0 — government/central-bank interest is typically exempt under Art 11(3)",
+    "B": "5%, the standard beneficial-owner cap, because all interest is capped at 5%",
+    "C": "15%, the domestic rate, because exemptions never apply to interest"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Art 11(3) typically exempts government/central-bank interest entirely, giving US$0 source tax. B is wrong: government interest is exempt, not merely capped at the 5% beneficial-owner rate (Pitfall 4). C is wrong: the domestic rate does not apply — the treaty exempts this interest.",
+   "source_ref": "Section D.3; Table 2; DTA Article 11(3)",
+   "tags": [
+    "interest",
+    "government-exemption",
+    "scenario",
+    "article-11"
+   ]
+  },
+  {
+   "qid": 6402,
+   "qref": "TT-006402",
+   "id": "inttax-dtas-q18",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A Zimbabwean company pays a US$1,000,000 dividend to its South African parent, which directly holds 30% and is the beneficial owner. Using the Zimbabwe–South Africa DTA cap, what is the Zimbabwean source tax?",
+   "options": {
+    "A": "US$50,000",
+    "B": "US$150,000",
+    "C": "US$100,000"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The 5% cap applies (direct ≥25% corporate beneficial owner): 1,000,000 × 5% = US$50,000. B is wrong: US$150,000 applies the 15% domestic rate, the classic 'domestic rate instead of treaty cap' error (Pitfall 1). C is wrong: US$100,000 is the saving (150,000 − 50,000), not the tax due.",
+   "source_ref": "Section D.1; DTA Article 10(2)(a)",
+   "tags": [
+    "dividends",
+    "calculation",
+    "treaty-cap"
+   ]
+  },
+  {
+   "qid": 6403,
+   "qref": "TT-006403",
+   "id": "inttax-dtas-q19",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "For the US$1,000,000 dividend to the 30% South African parent (domestic rate 15%, treaty cap 5%), what is the saving from applying the treaty?",
+   "options": {
+    "A": "US$100,000",
+    "B": "US$50,000",
+    "C": "US$150,000"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Domestic 1,000,000 × 15% = 150,000; treaty 1,000,000 × 5% = 50,000; saving = 150,000 − 50,000 = US$100,000. B is wrong: US$50,000 is the treaty tax payable, not the saving. C is wrong: US$150,000 is the full domestic tax, not the saving.",
+   "source_ref": "Section D.1; DTA Article 10(2)(a)",
+   "tags": [
+    "dividends",
+    "calculation",
+    "treaty-cap"
+   ]
+  },
+  {
+   "qid": 6404,
+   "qref": "TT-006404",
+   "id": "inttax-dtas-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Zimbabwean company pays a US$2,000,000 dividend to its South African parent (direct 40% holding, beneficial owner; domestic WHT 15%). What is the DTA tax and the saving versus domestic law?",
+   "options": {
+    "A": "DTA tax US$100,000; saving US$200,000",
+    "B": "DTA tax US$300,000; saving US$0",
+    "C": "DTA tax US$200,000; saving US$100,000"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The 40% direct corporate holding qualifies for the 5% cap: 2,000,000 × 5% = US$100,000. Domestic = 2,000,000 × 15% = US$300,000, so saving = 300,000 − 100,000 = US$200,000. B is wrong: US$300,000 is the domestic charge (15%), not the DTA tax, giving a false zero saving. C is wrong: it miscomputes both figures — US$100,000 is the DTA tax, not the saving.",
+   "source_ref": "Section G (Q2); Section H (Answer 2); DTA Article 10(2)(a)",
+   "tags": [
+    "dividends",
+    "calculation",
+    "treaty-cap"
+   ]
+  },
+  {
+   "qid": 6405,
+   "qref": "TT-006405",
+   "id": "inttax-dtas-q21",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A Zimbabwean borrower pays US$500,000 interest to a South African bank (beneficial owner). At the Zimbabwe–South Africa DTA 5% cap, the source tax is:",
+   "options": {
+    "A": "US$25,000",
+    "B": "US$75,000",
+    "C": "US$50,000"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): 500,000 × 5% = US$25,000. B is wrong: US$75,000 applies the 15% domestic rate instead of the treaty cap (Pitfall 1). C is wrong: US$50,000 is the saving (75,000 − 25,000), not the tax due.",
+   "source_ref": "Section D.3; DTA Article 11(2)",
+   "tags": [
+    "interest",
+    "calculation",
+    "treaty-cap"
+   ]
+  },
+  {
+   "qid": 6406,
+   "qref": "TT-006406",
+   "id": "inttax-dtas-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A South African resident earns US$100,000 of Zimbabwean-source royalty income. Zimbabwe taxes it at a 10% treaty cap (US$10,000); South Africa (credit method) taxes at 27% (US$27,000). What is the SA tax after credit and the total tax?",
+   "options": {
+    "A": "SA tax after credit US$17,000; total US$27,000",
+    "B": "SA tax after credit US$27,000; total US$37,000",
+    "C": "SA tax after credit US$10,000; total US$20,000"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): SA tax 27,000 − credit 10,000 = US$17,000; total = 10,000 (ZW) + 17,000 (SA) = US$27,000, i.e. the higher (residence) rate with no double tax. B is wrong: it omits the credit, stacking the full SA tax on top of the ZW tax (Pitfall 6 — ignoring relief). C is wrong: it miscredits and produces a total below the residence rate.",
+   "source_ref": "Section D.5; Section C.4; DTA elimination-of-double-taxation article",
+   "tags": [
+    "credit-method",
+    "relief",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6407,
+   "qref": "TT-006407",
+   "id": "inttax-dtas-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An SA resident earns US$150,000 of Zimbabwean-source royalties taxed by Zimbabwe at a 10% treaty cap; SA (credit method) taxes at 27%. What are the Zimbabwean tax, the SA tax after credit, and the total?",
+   "options": {
+    "A": "ZW US$15,000; SA after credit US$25,500; total US$40,500",
+    "B": "ZW US$15,000; SA after credit US$40,500; total US$55,500",
+    "C": "ZW US$40,500; SA after credit US$15,000; total US$55,500"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): ZW 150,000 × 10% = 15,000; SA 150,000 × 27% = 40,500, less 15,000 credit = 25,500; total = 15,000 + 25,500 = US$40,500, equal to the higher residence rate. B is wrong: it adds the full SA tax to the ZW tax without applying the credit (Pitfall 6). C is wrong: it swaps the rates, taxing ZW at 27% and SA at 10%.",
+   "source_ref": "Section G (Q4); Section H (Answer 4); DTA elimination-of-double-taxation article",
+   "tags": [
+    "credit-method",
+    "relief",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6408,
+   "qref": "TT-006408",
+   "id": "inttax-dtas-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company in a high-tax third country routes a Zimbabwean royalty through a letterbox entity in a favourable-treaty state, with no substance there, to claim the low treaty rate. What is the outcome?",
+   "options": {
+    "A": "The reduced rate is denied because the letterbox is not the beneficial owner and the principal purpose is the treaty benefit; the domestic rate applies",
+    "B": "The reduced rate is granted because the letterbox is resident in a treaty state",
+    "C": "The income becomes wholly exempt because it has been routed through two treaties"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The letterbox is not the beneficial owner and the arrangement's principal purpose is the treaty benefit, so the reduced rate is denied (beneficial ownership/PPT/MLI) and the domestic rate applies. B is wrong: mere residence does not satisfy the beneficial-ownership/PPT gate (Pitfall 8). C is wrong: routing income does not create an exemption — abuse triggers denial of benefits, not exemption.",
+   "source_ref": "Section D.6; Section C.6; Section F (Pitfall 8)",
+   "tags": [
+    "treaty-shopping",
+    "anti-abuse",
+    "PPT",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 6409,
+   "qref": "TT-006409",
+   "id": "inttax-dtas-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson warn against reading the Zimbabwe–South Africa DTA's rates into a different treaty?",
+   "options": {
+    "A": "Caps, the royalties rate and the relief method differ by treaty, so each DTA must be read individually",
+    "B": "All Zimbabwean DTAs use identical rates, so cross-reading is always safe",
+    "C": "Other treaties never contain dividend or interest articles"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Rates, thresholds and the relief method differ by treaty; each DTA must be read individually (Pitfall 5). B is wrong: the lesson stresses the opposite — caps and methods vary. C is wrong: other treaties do contain these articles; what varies is the rate, not their existence.",
+   "source_ref": "Section F (Pitfall 5); Section I; Executive Summary",
+   "tags": [
+    "treaty-specificity"
+   ]
+  },
+  {
+   "qid": 6410,
+   "qref": "TT-006410",
+   "id": "inttax-dtas-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Given limited Zimbabwean reported authority on DTA articles, how does the lesson say treaty provisions should be interpreted?",
+   "options": {
+    "A": "From the treaty text read with the OECD/UN Model Commentaries as persuasive, non-binding aids, consistent with the Vienna Convention",
+    "B": "By treating UK and Canadian beneficial-ownership decisions as binding precedent in Zimbabwe",
+    "C": "By inventing the missing rates from comparable domestic withholding provisions"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The analysis proceeds from the treaty text read with the OECD/UN Model Commentaries as persuasive, non-binding aids, consistent with the Vienna Convention (good faith, context, object and purpose). B is wrong: foreign jurisprudence is persuasive but must be labelled non-binding in Zimbabwe. C is wrong: the lesson expressly warns against inventing rates or authority.",
+   "source_ref": "Section E; References (Vienna Convention; OECD/UN Model)",
+   "tags": [
+    "interpretation",
+    "case-law",
+    "vienna-convention"
+   ]
+  },
+  {
+   "qid": 6411,
+   "qref": "TT-006411",
+   "id": "inttax-dtas-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the lesson's full cross-border method, what is the correct first step before applying any treaty rule?",
+   "options": {
+    "A": "Determine the domestic charge (source/residence), since the treaty only modifies an existing domestic tax",
+    "B": "Apply the capped source rate immediately, before checking domestic law",
+    "C": "Grant relief in the residence state before establishing whether any tax is due"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Step 1 is the domestic charge; the treaty then modifies it. The framing rule is always determine the domestic charge first, then apply the treaty. B is wrong: the capped source rate is step 3, applied only after the domestic charge and the distributive article. C is wrong: relief (step 4) comes last, after a charge and a capped source tax are established.",
+   "source_ref": "Section C.7; Section A; Diagram",
+   "tags": [
+    "cross-border-method",
+    "sequencing"
+   ]
+  },
+  {
+   "qid": 6412,
+   "qref": "TT-006412",
+   "id": "inttax-dtas-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A South African enterprise carries on business through a permanent establishment in Zimbabwe. The treaty allocates the attributable PE profits to Zimbabwe. How does Zimbabwe tax those profits?",
+   "options": {
+    "A": "Under domestic law without a treaty rate cap, because the treaty allocates PE profits to the source state",
+    "B": "At a capped 5% rate, the same as dividends to a 25% corporate holder",
+    "C": "Not at all, because the treaty exempts all business profits from source taxation"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): Where the treaty allocates an income type (PE profits) to the source state, Zimbabwe taxes under domestic law with no cap (Pitfall 10; Art 7). B is wrong: the 5% cap belongs to the shared, source-capped passive-income articles, not PE business profits. C is wrong: business profits are exempt at source only when there is NO PE; a PE triggers source taxation.",
+   "source_ref": "Section F (Pitfall 10); Section B.3; DTA Article 7",
+   "tags": [
+    "permanent-establishment",
+    "business-profits",
+    "scenario",
+    "article-7"
+   ]
+  },
+  {
+   "qid": 6413,
+   "qref": "TT-006413",
+   "id": "inttax-dtas-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Once given effect in Zimbabwe, to what extent does a DTA prevail over inconsistent domestic charging provisions?",
+   "options": {
+    "A": "Only to the extent it allocates a right away from Zimbabwe or caps the Zimbabwean rate",
+    "B": "Entirely, so all domestic charging provisions cease to apply",
+    "C": "Not at all, because domestic law always overrides a treaty"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The treaty prevails over inconsistent domestic provisions only to the extent it allocates a right away from Zimbabwe or caps a rate. B is wrong: the treaty modifies, it does not wholesale displace, domestic law. C is wrong: a DTA in force does prevail over inconsistent domestic charging provisions to that limited extent.",
+   "source_ref": "Section B.1; Executive Summary; ITA [Chapter 23:06]",
+   "tags": [
+    "treaty-override",
+    "domestic-effect"
+   ]
+  },
+  {
+   "qid": 6414,
+   "qref": "TT-006414",
+   "id": "inttax-dtas-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the elimination-of-double-taxation article, which state is obliged to relieve double tax on income the source state may tax?",
+   "options": {
+    "A": "The residence state",
+    "B": "The source state",
+    "C": "Whichever state has the higher tax rate"
+   },
+   "correct": "A",
+   "explanation": "Correct (A): The relief article obliges the residence state to relieve double tax (by credit or exemption) on income the source state is entitled to tax. B is wrong: the source state imposes the capped tax; it is not the one giving relief. C is wrong: the obligation falls on the residence state by role, not on whichever rate is higher.",
+   "source_ref": "Section B.5; Section C.4; DTA elimination-of-double-taxation article",
+   "tags": [
+    "relief",
+    "residence-state"
+   ]
+  }
+ ]
+}

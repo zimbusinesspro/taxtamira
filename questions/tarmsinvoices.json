@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsinvoices",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Invoices in TaRMS — Fiscalisation, FDMS, and the Invoice Management Module",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3929,
+   "qref": "TT-003929",
+   "id": "tarmsinvoices-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the Schedule to the VAT Act define a 'tax invoice'?",
+   "options": {
+    "A": "Any invoice issued by a registered operator, fiscalised or not",
+    "B": "A fiscal tax invoice provided by a registered operator and printed by a fiscalised electronic register or fiscal memory device for the purposes of section 20",
+    "C": "A hand-written or electronic invoice bearing the supplier's VAT number"
+   },
+   "correct": "B",
+   "explanation": "The Schedule defines a tax invoice as a fiscal tax invoice provided by a registered operator and printed by a fiscalised electronic register or fiscal memory device — collapsing 'tax invoice' and 'fiscal tax invoice' into the same thing. A document not printed by an approved fiscalised device is not a tax invoice in law, so A and C are wrong.",
+   "source_ref": "Executive Summary; Sections B1, H(1); VAT Act Schedule definition",
+   "tags": [
+    "tax invoice",
+    "fiscalisation",
+    "definition"
+   ]
+  },
+  {
+   "qid": 3930,
+   "qref": "TT-003930",
+   "id": "tarmsinvoices-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 20(1), within what time must a registered operator provide a tax invoice for a taxable supply?",
+   "options": {
+    "A": "Within 30 days from the date of supply",
+    "B": "Within 12 months",
+    "C": "Within 7 days"
+   },
+   "correct": "A",
+   "explanation": "s 20(1) requires a tax invoice to be provided to the recipient within 30 days from the date of supply (other than a s 7(9) deemed supply). 12 months (B) is the maximum window for holding an invoice to claim input tax under s 15(2)(a); 7 days (C) is not the rule.",
+   "source_ref": "Section B2; VAT Act s 20(1)",
+   "tags": [
+    "s 20(1)",
+    "30 days",
+    "tax invoice"
+   ]
+  },
+  {
+   "qid": 3931,
+   "qref": "TT-003931",
+   "id": "tarmsinvoices-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which phrase must appear in a prominent place on a fiscal tax invoice as the first s 20(4) particular (since Finance Act 7/2021)?",
+   "options": {
+    "A": "'VAT Invoice'",
+    "B": "'Fiscal Tax Invoice'",
+    "C": "'Original Tax Document'"
+   },
+   "correct": "B",
+   "explanation": "Since Finance Act 7/2021 (w.e.f. 1 January 2022), s 20(4)(a) requires the words 'Fiscal Tax Invoice' in a prominent place. A and C are not the statutory wording.",
+   "source_ref": "Executive Summary; Section B2; VAT Act s 20(4)(a)",
+   "tags": [
+    "s 20(4)(a)",
+    "Fiscal Tax Invoice",
+    "FA 7/2021"
+   ]
+  },
+  {
+   "qid": 3932,
+   "qref": "TT-003932",
+   "id": "tarmsinvoices-q04",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the input-tax gate in section 15(2)(a) operate as a fiscalisation gate?",
+   "options": {
+    "A": "Because s 15(2)(a) requires a tax invoice under s 20, and s 20's definition requires fiscalisation — so without a fiscal invoice there is no deduction",
+    "B": "Because s 15(2)(a) requires payment of the supplier before any claim",
+    "C": "Because s 15(2)(a) only applies to imports"
+   },
+   "correct": "A",
+   "explanation": "s 15(2)(a) allows an input-tax deduction only if a tax invoice under s 20 (or s 21 note) is held; because s 20's definition requires fiscalisation, the input-tax gate is a fiscalisation gate — no fiscal invoice, no input tax. B invents a payment precondition; C wrongly limits it to imports.",
+   "source_ref": "Sections B3, H(1); VAT Act s 15(2)(a)",
+   "tags": [
+    "s 15(2)(a)",
+    "input tax",
+    "fiscalisation gate"
+   ]
+  },
+  {
+   "qid": 3933,
+   "qref": "TT-003933",
+   "id": "tarmsinvoices-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 15(2)(a), what is the maximum window for holding a tax invoice to support an input-tax claim?",
+   "options": {
+    "A": "The return period or 12 months, whichever is longer",
+    "B": "6 years",
+    "C": "30 days"
+   },
+   "correct": "A",
+   "explanation": "s 15(2)(a) requires the tax invoice to be provided within the return period or 12 months, whichever is longer, and held when the return is furnished — the limit litigated in PIL 17-HH-213. 6 years (B) is the general record-retention rule (s 57); 30 days (C) is the s 20 provision timing.",
+   "source_ref": "Sections B3, E; VAT Act s 15(2)(a); PIL 17-HH-213",
+   "tags": [
+    "s 15(2)(a)",
+    "12 months",
+    "PIL"
+   ]
+  },
+  {
+   "qid": 3934,
+   "qref": "TT-003934",
+   "id": "tarmsinvoices-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the section 15 register-acquisition allowance provide?",
+   "options": {
+    "A": "An input credit equal to 50% of the cost of acquiring a fiscalised electronic register",
+    "B": "A full refund of the device cost",
+    "C": "A 25% reduction in output tax"
+   },
+   "correct": "A",
+   "explanation": "s 15 allows a deduction (input credit) equal to 50% of the cost of acquiring a fiscalised electronic register — a deliberate subsidy to encourage hardware purchase. B and C overstate or misstate the allowance.",
+   "source_ref": "Sections B5, D, H(2); VAT Act s 15 (Act 3/2010, re-sub Act 1/2014)",
+   "tags": [
+    "s 15",
+    "50% allowance",
+    "FER"
+   ]
+  },
+  {
+   "qid": 3935,
+   "qref": "TT-003935",
+   "id": "tarmsinvoices-q07",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Borrowdale Foods buys a fiscalised electronic register for US$1,500 and in the same VAT period has output tax US$8,000 and otherwise-valid input tax US$5,200. What is the VAT payable, taking the register-acquisition allowance into account?",
+   "options": {
+    "A": "US$2,800",
+    "B": "US$2,050",
+    "C": "US$1,300"
+   },
+   "correct": "B",
+   "explanation": "Register allowance = 50% × 1,500 = US$750; total input tax = 5,200 + 750 = US$5,950; VAT payable = output 8,000 − input 5,950 = US$2,050. A ignores the allowance (8,000 − 5,200 = 2,800); C wrongly deducts the full 1,500 (8,000 − 6,700).",
+   "source_ref": "Sections B5, H(2); VAT Act s 15",
+   "tags": [
+    "calculation",
+    "50% allowance",
+    "VAT payable"
+   ]
+  },
+  {
+   "qid": 3936,
+   "qref": "TT-003936",
+   "id": "tarmsinvoices-q08",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai's Hardware buys a fiscalised electronic register for US$1,200. What input credit can it claim, and what is the net hardware cost after the allowance?",
+   "options": {
+    "A": "Credit US$600; net cost US$600",
+    "B": "Credit US$1,200; net cost US$0",
+    "C": "Credit US$300; net cost US$900"
+   },
+   "correct": "A",
+   "explanation": "The s 15 allowance is 50% of cost: 50% × 1,200 = US$600 input credit, leaving a net hardware cost of US$600 (subject to holding the supplier's fiscal tax invoice). B claims the full cost; C uses the wrong percentage.",
+   "source_ref": "Section D (worked example); VAT Act s 15",
+   "tags": [
+    "calculation",
+    "register allowance",
+    "net cost"
+   ]
+  },
+  {
+   "qid": 3937,
+   "qref": "TT-003937",
+   "id": "tarmsinvoices-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does FDMS stand for, and what does it do?",
+   "options": {
+    "A": "Fiscal Device Marketing Service — it sells approved tills",
+    "B": "Fiscalisation Data Management System — ZIMRA's back-end that receives the real-time transaction stream from interfaced devices and exposes a public validation portal",
+    "C": "Financial Document Management Server — a private archive for taxpayers"
+   },
+   "correct": "B",
+   "explanation": "FDMS is the Fiscalisation Data Management System — ZIMRA's back-end that receives every fiscal invoice/CN/DN in real time and exposes the validation portal at fdms.zimra.co.zw (a clean invoice returns 'VALID'). A and C misexpand and misdescribe it.",
+   "source_ref": "Executive Summary; Sections A, C Layer 2",
+   "tags": [
+    "FDMS",
+    "validation portal",
+    "real-time"
+   ]
+  },
+  {
+   "qid": 3938,
+   "qref": "TT-003938",
+   "id": "tarmsinvoices-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the purpose of the TaRMS Invoice Management module's 'Invoices' page?",
+   "options": {
+    "A": "To issue new fiscal invoices to customers",
+    "B": "To search, identify and claim the input-tax invoices FDMS holds under your TIN — reconciling ZIMRA's record against your purchase ledger BEFORE lodging the VAT 7",
+    "C": "To pay the VAT liability"
+   },
+   "correct": "B",
+   "explanation": "The Invoices page lets a VAT operator view the input-tax invoices FDMS holds under its TIN for a period and confirm which to claim — match first, file second. Invoices are issued at the device (A), and payment is a separate step (C).",
+   "source_ref": "Sections C Layer 3, C step-by-step; SSP External Guide",
+   "tags": [
+    "Invoice Management",
+    "reconciliation",
+    "match first"
+   ]
+  },
+  {
+   "qid": 3939,
+   "qref": "TT-003939",
+   "id": "tarmsinvoices-q11",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Acme Cables' ledger shows input tax of US$3,000 across 40 invoices, but Invoice Management shows FDMS holds only 38 (US$2,820) under its TIN; two suppliers issued non-fiscalised invoices worth US$180 of input tax. What is the correct move?",
+   "options": {
+    "A": "Claim the full US$3,000 — the purchases were genuine",
+    "B": "Claim US$2,820 now, and chase the two suppliers to re-issue fiscal invoices so the US$180 can be claimed in a later period within the 12-month window",
+    "C": "Claim nothing until all 40 are fiscalised"
+   },
+   "correct": "B",
+   "explanation": "The two non-fiscalised invoices are not valid tax invoices, so s 15(2)(a) denies the US$180 now; claim the valid US$2,820 and chase the suppliers to re-issue fiscal invoices, then claim the US$180 once it appears under the TIN (within 12 months). A creates a VAT 7-vs-FDMS variance and audit flag; C needlessly forfeits the valid US$2,820 this period.",
+   "source_ref": "Section D (SME worked example); VAT Act s 15(2)(a)",
+   "tags": [
+    "scenario",
+    "input tax",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3940,
+   "qref": "TT-003940",
+   "id": "tarmsinvoices-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 63A (Finance Act 13/2023), what is the penalty for failing to issue or retain a fiscal tax invoice/receipt?",
+   "options": {
+    "A": "Level 14 / up to 5 years' imprisonment",
+    "B": "Level 7 / up to 6 months' imprisonment (or both)",
+    "C": "A US$50 fixed fine only"
+   },
+   "correct": "B",
+   "explanation": "s 63A(2)(a) puts failure to issue (or retain a copy for 24 months) a fiscal tax invoice at level 7 / up to 6 months (a housekeeping-tier offence). Level 14 / 5 years (A) is reserved for dealing in unapproved devices or tampering. C understates it.",
+   "source_ref": "Sections B6, H(5), Table 2; VAT Act s 63A(2)(a)",
+   "tags": [
+    "s 63A",
+    "level 7",
+    "issue/retain"
+   ]
+  },
+  {
+   "qid": 3941,
+   "qref": "TT-003941",
+   "id": "tarmsinvoices-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 63A, which conduct attracts the heavier level-14 / 5-year sanction?",
+   "options": {
+    "A": "Failing to produce a fiscal invoice within 12 months of demand",
+    "B": "Dealing in unapproved fiscal memory devices, or deliberately tampering with a fiscal device",
+    "C": "Issuing an invoice one day late"
+   },
+   "correct": "B",
+   "explanation": "s 63A(2)(c) (dealing in unapproved devices) and (d) (deliberate tampering) carry level 14 / up to 5 years, because they attack the integrity of the fiscalisation system. Failure to produce (A) is a level-7 housekeeping offence; a late invoice (C) is not a level-14 matter.",
+   "source_ref": "Sections B6, H(5); VAT Act s 63A(2)(c)-(d)",
+   "tags": [
+    "s 63A",
+    "level 14",
+    "tampering"
+   ]
+  },
+  {
+   "qid": 3942,
+   "qref": "TT-003942",
+   "id": "tarmsinvoices-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "ZIMRA serves Kuwadzana Spares a Schedule para 2(2) civil-penalty order (fail to acquire/install a device) on Day 0; it does nothing. The 96-hour window expires end of Day 4 and the US$25/day runs from Day 5. Roughly what is the penalty position at Day 20?",
+   "options": {
+    "A": "About US$1,400 — the US$1,000 fixed penalty plus 16 days × US$25 = US$400",
+    "B": "US$400 — daily penalty only, no fixed penalty",
+    "C": "US$25 — a single day's penalty"
+   },
+   "correct": "A",
+   "explanation": "Para 2(2) carries a US$1,000 fixed penalty plus US$25/day (≤90 days). Daily charge runs Day 5 through Day 20 = 16 days × US$25 = US$400; plus the US$1,000 fixed ≈ US$1,400 (the exact day-count convention should be verified against the served order). B omits the fixed penalty; C ignores the accrual.",
+   "source_ref": "Sections B7, H(4), Table 2; VAT Act Schedule para 2(2)",
+   "tags": [
+    "calculation",
+    "civil penalty",
+    "para 2(2)"
+   ]
+  },
+  {
+   "qid": 3943,
+   "qref": "TT-003943",
+   "id": "tarmsinvoices-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What two windows precede a Schedule civil-penalty order biting in full?",
+   "options": {
+    "A": "A 48-hour show-cause window and a 96-hour remediation window",
+    "B": "A 30-day objection window and a 90-day appeal window",
+    "C": "A 7-day notice and a 14-day cure period"
+   },
+   "correct": "A",
+   "explanation": "Each Schedule para 2 order carries a 48-hour show-cause suspension (to prove it was issued in error) and a 96-hour remediation window before the penalty bites. B and C state windows from other regimes (objections; unrelated cure periods).",
+   "source_ref": "Sections B7, F(5), H(4); VAT Act Schedule para 2",
+   "tags": [
+    "48-hour show-cause",
+    "96-hour remediation",
+    "civil penalty"
+   ]
+  },
+  {
+   "qid": 3944,
+   "qref": "TT-003944",
+   "id": "tarmsinvoices-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Are the criminal (s 63A) and civil (Schedule) fiscalisation penalty tracks mutually exclusive?",
+   "options": {
+    "A": "Yes — only one can ever apply",
+    "B": "No — they are expressly cumulative; para 2(1) lets the Commissioner impose the civil penalty 'in addition to, and without derogating from' any criminal penalty",
+    "C": "Yes — the civil penalty replaces the criminal one once paid"
+   },
+   "correct": "B",
+   "explanation": "Para 2(1) makes the civil penalty applicable 'in addition to, and without derogating from' any criminal penalty, so the two tracks are cumulative. A and C wrongly treat them as exclusive or substitutional.",
+   "source_ref": "Sections B7, Table 2; VAT Act Schedule para 2(1)",
+   "tags": [
+    "cumulative",
+    "civil vs criminal",
+    "para 2(1)"
+   ]
+  },
+  {
+   "qid": 3945,
+   "qref": "TT-003945",
+   "id": "tarmsinvoices-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the statutory hook for the Virtual Fiscalisation System (the API-based route)?",
+   "options": {
+    "A": "Section 68CC (inserted by the Finance (No. 2) Act 10 of 2022), with s 68D allowing a prescribed user agreement",
+    "B": "Section 20(2) recipient-created tax invoices",
+    "C": "Section 63A offences"
+   },
+   "correct": "A",
+   "explanation": "s 68CC (Finance (No. 2) Act 10/2022) authorises the Virtual Fiscalisation System — an electronic platform for recording transactions — and s 68D lets the Commissioner prescribe a user agreement; this is the door for the API/virtual route. s 20(2) (B) covers RCTIs; s 63A (C) is the offences section.",
+   "source_ref": "Sections B8, C Layer 1; VAT Act ss 68CC, 68D",
+   "tags": [
+    "s 68CC",
+    "virtual fiscalisation",
+    "API"
+   ]
+  },
+  {
+   "qid": 3946,
+   "qref": "TT-003946",
+   "id": "tarmsinvoices-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Since the 31 May 2025 mandate, what buyer details must a fiscal tax invoice transmit?",
+   "options": {
+    "A": "Only the buyer's name",
+    "B": "The buyer's name, address, TIN, contact details and VAT number where applicable",
+    "C": "The buyer's bank account and national ID"
+   },
+   "correct": "B",
+   "explanation": "Per Public Notice 30 of 2025 (building on PN 80/2024 and 50/2023), every fiscal tax invoice must transmit the buyer's name, address, TIN, contact details and VAT number where applicable, with a hard compliance date of 31 May 2025. A is incomplete; C lists items the mandate does not require.",
+   "source_ref": "Executive Summary; Sections C Layer 2, F(3); Public Notice 30/2025",
+   "tags": [
+    "buyer details",
+    "31 May 2025",
+    "PN 30/2025"
+   ]
+  },
+  {
+   "qid": 3947,
+   "qref": "TT-003947",
+   "id": "tarmsinvoices-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A supplier's fiscal tax invoice returns an error (not 'VALID') when you scan its QR code at fdms.zimra.co.zw, but you need the input credit this period. What is the correct sequence?",
+   "options": {
+    "A": "Claim it now — a genuine purchase justifies the credit regardless of validation",
+    "B": "Do not claim yet; check Invoice Management for the period, contact the supplier to fix/re-issue a compliant fiscal invoice (using a s 21 CN if needed), and claim once it validates under your TIN within the 12-month window",
+    "C": "Report the supplier to the police immediately and claim the credit"
+   },
+   "correct": "B",
+   "explanation": "An invoice that does not return 'VALID' is not reliably on FDMS under your TIN, so don't claim yet: check Invoice Management, have the supplier re-issue a compliant fiscal invoice (reversing the defective one via a s 21 CN if needed), then claim once it validates within 12 months. Claiming anyway (A) creates a VAT 7-vs-FDMS variance, audit flag, disallowance, s 39 penalty and s 71 interest. C is not the prescribed remedy.",
+   "source_ref": "Sections C, H(3), Diagram; VAT Act ss 15(2)(a), 21, 39, 71",
+   "tags": [
+    "scenario",
+    "validation",
+    "QR code"
+   ]
+  },
+  {
+   "qid": 3948,
+   "qref": "TT-003948",
+   "id": "tarmsinvoices-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the section 20(1) proviso, how many tax invoices may lawfully be issued per taxable supply, and how are corrections made?",
+   "options": {
+    "A": "As many as needed; corrections are by re-issuing invoices",
+    "B": "Only one tax invoice per supply; corrections are made by a s 21 fiscal credit/debit note, and a lost original is replaced only by a copy clearly marked 'copy'",
+    "C": "Two — an original and a duplicate for the buyer"
+   },
+   "correct": "B",
+   "explanation": "s 20(1) proviso (a) makes it unlawful to issue more than one tax invoice per supply (the 'one invoice rule'); corrections run through s 21 credit/debit notes, and a lost original is replaced only by a copy marked 'copy' (proviso (b)). A and C invite double-claim risk the proviso is designed to prevent.",
+   "source_ref": "Sections B2, B4, F(4); VAT Act ss 20(1), 21",
+   "tags": [
+    "one invoice rule",
+    "s 20(1)",
+    "credit/debit note"
+   ]
+  },
+  {
+   "qid": 3949,
+   "qref": "TT-003949",
+   "id": "tarmsinvoices-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 20(5), what is the de minimis below which a full tax invoice need not be provided (though a fiscal receipt still issues)?",
+   "options": {
+    "A": "US$10 (or the prescribed ZWL/ZiG amount)",
+    "B": "US$100",
+    "C": "There is no de minimis — every sale needs a full invoice"
+   },
+   "correct": "A",
+   "explanation": "s 20(5) sets a de minimis of US$10 (or the prescribed local-currency figure) below which a full s 20(4) invoice is not compelled — but a fiscalised receipt still issues and the sale still streams to FDMS. B states the wrong figure; C ignores the de minimis (but note 'no invoice required' never means 'no fiscalisation required').",
+   "source_ref": "Sections B2, F(10); VAT Act s 20(5)",
+   "tags": [
+    "s 20(5)",
+    "de minimis",
+    "US$10"
+   ]
+  },
+  {
+   "qid": 3950,
+   "qref": "TT-003950",
+   "id": "tarmsinvoices-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A supplier hands a buyer a neat hand-written invoice on letterhead showing VAT separately. Can the buyer claim the input tax?",
+   "options": {
+    "A": "Yes — it shows the VAT and the supplier's details, so it qualifies",
+    "B": "No — a non-fiscalised document is not a tax invoice under the Schedule definition and s 20, so s 15(2)(a) denies the input-tax claim regardless of how genuine the purchase is",
+    "C": "Yes, but only up to 50% of the VAT shown"
+   },
+   "correct": "B",
+   "explanation": "Because the Schedule defines a tax invoice as a fiscalised document, a hand-written invoice is not a tax invoice in law, and s 15(2)(a) denies the deduction however genuine the underlying purchase. A treats appearance as sufficient; C invents a 50% rule (that 50% figure is the unrelated register-acquisition allowance).",
+   "source_ref": "Sections A, F(1), H(1); VAT Act Schedule definition, ss 20, 15(2)(a)",
+   "tags": [
+    "scenario",
+    "non-fiscalised",
+    "input tax denied"
+   ]
+  },
+  {
+   "qid": 3951,
+   "qref": "TT-003951",
+   "id": "tarmsinvoices-q23",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson describes 'three layers that must agree'. What are they?",
+   "options": {
+    "A": "The invoice you issue (the device), the record ZIMRA holds (FDMS), and the figure you put on the VAT 7 (TaRMS Invoice Management) — all identical",
+    "B": "The supplier, the buyer and the bank",
+    "C": "Output tax, input tax and the AIDS Levy"
+   },
+   "correct": "A",
+   "explanation": "Layer 1 is the device (where the fiscal invoice is born), Layer 2 is FDMS (ZIMRA's record + validation portal), and Layer 3 is TaRMS Invoice Management (where you reconcile before filing the VAT 7) — and the issued invoice, the FDMS record and the VAT 7 figure must be identical. B and C are not the three layers.",
+   "source_ref": "Section C (the three layers, joined up)",
+   "tags": [
+    "three layers",
+    "device/FDMS/TaRMS",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3952,
+   "qref": "TT-003952",
+   "id": "tarmsinvoices-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does ZIMRA's public validation portal at https://fdms.zimra.co.zw return for a clean, properly transmitted fiscal tax invoice?",
+   "options": {
+    "A": "The word 'VALID', confirming the printed details match what was transmitted",
+    "B": "A refund authorisation",
+    "C": "The supplier's bank balance"
+   },
+   "correct": "A",
+   "explanation": "Entering the verification code or scanning the QR code at fdms.zimra.co.zw returns 'VALID' for a clean invoice and shows the printed details match the transmitted record (including, post-31 May 2025, buyer details). B and C are not portal functions.",
+   "source_ref": "Executive Summary; Section C Layer 2",
+   "tags": [
+    "fdms.zimra.co.zw",
+    "VALID",
+    "QR code"
+   ]
+  },
+  {
+   "qid": 3953,
+   "qref": "TT-003953",
+   "id": "tarmsinvoices-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 20(2), when may a recipient-created tax invoice (RCTI / self-billing) be treated as the supplier's tax invoice?",
+   "options": {
+    "A": "Whenever the recipient prefers to invoice itself",
+    "B": "Only with prior Commissioner approval, a supplier-recipient agreement that the supplier will not also invoice, and copy-retention",
+    "C": "Only for supplies under US$10"
+   },
+   "correct": "B",
+   "explanation": "s 20(2) allows a registered-operator recipient to create the document (deemed the supplier's tax invoice) only with prior Commissioner approval, an agreement that the supplier will not also invoice, and copy-retention. A ignores the approval/agreement conditions; C confuses it with the de minimis.",
+   "source_ref": "Section B2; VAT Act s 20(2)",
+   "tags": [
+    "s 20(2)",
+    "RCTI",
+    "self-billing"
+   ]
+  },
+  {
+   "qid": 3954,
+   "qref": "TT-003954",
+   "id": "tarmsinvoices-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A sole trader is below the US$25,000 VAT-registration threshold. What is their fiscalisation position?",
+   "options": {
+    "A": "They are not a registered operator, so they have no fiscalisation obligation and no input-tax claim — VAT is simply a cost",
+    "B": "They must fiscalise immediately even while below the threshold",
+    "C": "They may claim input tax without registering"
+   },
+   "correct": "A",
+   "explanation": "Below the threshold and not a registered operator, the trader has no fiscalisation obligation and no input-tax claim — VAT is a cost. But the moment turnover crosses the threshold (or on voluntary registration) they become 'required to be registered' and s 63A/Schedule penalties attach. B and C misstate the position.",
+   "source_ref": "Section D (individuals and micro-traders)",
+   "tags": [
+    "threshold",
+    "registered operator",
+    "fiscalisation obligation"
+   ]
+  },
+  {
+   "qid": 3955,
+   "qref": "TT-003955",
+   "id": "tarmsinvoices-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the lesson say there is almost no decided case law directly on fiscalisation?",
+   "options": {
+    "A": "Because the courts have ruled fiscalisation unconstitutional",
+    "B": "Because the regime is recent (s 63A from Dec 2023, s 68CC from Dec 2022, buyer-detail mandate from 2025) and is governed by statute and public notices rather than litigation — PIL and IAB are the nearest invoice-related authorities",
+    "C": "Because fiscalisation disputes are decided in secret"
+   },
+   "correct": "B",
+   "explanation": "Fiscalisation and FDMS are recent statutory creations, so there is almost no case law directly on them; the nearest authorities are PIL 17-HH-213 (12-month window) and IAB 22-HH-032 (invoice-content particular), and the area is governed by statute and public notice. A and C are incorrect.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "PIL/IAB"
+   ]
+  },
+  {
+   "qid": 3956,
+   "qref": "TT-003956",
+   "id": "tarmsinvoices-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "ZIMRA's administrative position is that only certain invoices will be accepted for input-tax claims. Which?",
+   "options": {
+    "A": "Any invoice within 12 months of the supply",
+    "B": "Only compliant fiscal invoices bearing buyer details and a verifiable QR code",
+    "C": "Only invoices over US$100"
+   },
+   "correct": "B",
+   "explanation": "Per the 2024-2025 public notices, ZIMRA's stated position is that only compliant invoices bearing buyer details and a verifiable QR code will be accepted for input-tax claims — tightening the statutory s 15(2)(a)/s 20 gate. A omits the fiscalisation/buyer-detail overlay; C invents a value threshold.",
+   "source_ref": "Executive Summary; Sections B3, F(2)-(3)",
+   "tags": [
+    "input tax acceptance",
+    "QR code",
+    "buyer details"
+   ]
+  },
+  {
+   "qid": 3957,
+   "qref": "TT-003957",
+   "id": "tarmsinvoices-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "By what date must the VAT 7 return and payment be lodged (as carried into this lesson)?",
+   "options": {
+    "A": "The 25th of the following month",
+    "B": "The 15th of the following month (shortened from the 25th by Finance (No. 2) Act 7/2024)",
+    "C": "The 10th of the following month"
+   },
+   "correct": "B",
+   "explanation": "The reconciliation walkthrough notes the VAT 7 and payment are due by the 15th, the VAT Act s 28(1) deadline shortened from the 25th by Finance (No. 2) Act 7/2024 (w.e.f. 1 Jan 2025). The 10th (C) is the PAYE/P2 deadline.",
+   "source_ref": "Section C step-by-step; VAT Act s 28(1)",
+   "tags": [
+    "VAT 7",
+    "15th",
+    "s 28(1)"
+   ]
+  },
+  {
+   "qid": 3958,
+   "qref": "TT-003958",
+   "id": "tarmsinvoices-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the correct view of the de minimis under s 20(5) for a sale below US$10?",
+   "options": {
+    "A": "No invoice and no fiscalisation are required",
+    "B": "A full s 20(4) invoice is not compelled, but a fiscal receipt still issues and the sale still streams to FDMS",
+    "C": "The sale is exempt from VAT entirely"
+   },
+   "correct": "B",
+   "explanation": "Below the de minimis a full s 20(4) invoice is not compelled, but a fiscalised receipt still issues and the transaction still streams to FDMS — 'no invoice required' never means 'no fiscalisation required'. A makes that exact mistake; C wrongly treats the supply as exempt.",
+   "source_ref": "Sections B2, F(10); VAT Act s 20(5)",
+   "tags": [
+    "de minimis",
+    "fiscal receipt",
+    "FDMS"
+   ]
+  }
+ ]
+}

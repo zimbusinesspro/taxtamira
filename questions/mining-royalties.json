@@ -1,0 +1,665 @@
+{
+ "lesson_slug": "mining-royalties",
+ "module": "Mining Taxation",
+ "lesson_title": "Mining Royalties by Mineral",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6717,
+   "qref": "TT-006717",
+   "id": "mining-royalties-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Conceptually, a mining royalty is best described as:",
+   "options": {
+    "A": "A tax on the miner's profit, payable only in profitable years",
+    "B": "The price the nation charges for parting with its mineral, charged on the value disposed of and payable even in a loss year",
+    "C": "A levy on the miner's capital expenditure"
+   },
+   "correct": "B",
+   "explanation": "Because the dominium in minerals vests in the President, the royalty is the price for the resource — charged on the gross value of what is extracted and disposed of, regardless of profitability. Income tax (not royalty) is the charge on profit, and royalty is unrelated to capital expenditure.",
+   "source_ref": "Executive Summary; Section A; Mines and Minerals Act; Finance Act s 22Q",
+   "tags": [
+    "royalty",
+    "price",
+    "value",
+    "notprofit"
+   ]
+  },
+  {
+   "qid": 6718,
+   "qref": "TT-006718",
+   "id": "mining-royalties-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 244 of the Mines and Minerals Act imposes royalty on minerals that are:",
+   "options": {
+    "A": "Merely extracted from the ground, whether sold or not",
+    "B": "Won from a registered location and disposed of (within or outside Zimbabwe)",
+    "C": "Refined to international purity standards"
+   },
+   "correct": "B",
+   "explanation": "Section 244(1) charges royalty on minerals won from a registered location and DISPOSED of — so the taxable event is disposal, not extraction, and both export and domestic disposal are caught. Ore on a stockpile has not yet triggered royalty, and refining is not the trigger.",
+   "source_ref": "Section B; Section C; Mines and Minerals Act s 244",
+   "tags": [
+    "s244",
+    "imposition",
+    "disposal"
+   ]
+  },
+  {
+   "qid": 6719,
+   "qref": "TT-006719",
+   "id": "mining-royalties-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 245 of the Mines and Minerals Act, the RATE of royalty is fixed in:",
+   "options": {
+    "A": "The Schedule to Chapter VII of the Finance Act",
+    "B": "The Fifth Schedule to the Income Tax Act",
+    "C": "A regulation made by the Chamber of Mines"
+   },
+   "correct": "A",
+   "explanation": "Section 245 hands rate-setting to Parliament in the Schedule to Chapter VII of the Finance Act, so rates can be re-set annually through the Budget. The Fifth Schedule deals with capital redemption allowances, and the Chamber of Mines only makes representations.",
+   "source_ref": "Section B; Mines and Minerals Act s 245; Finance Act Chapter VII",
+   "tags": [
+    "s245",
+    "rate",
+    "FinanceAct"
+   ]
+  },
+  {
+   "qid": 6720,
+   "qref": "TT-006720",
+   "id": "mining-royalties-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In computing the gross fair market value on which royalty is charged, section 37(9) of the Finance Act provides that:",
+   "options": {
+    "A": "Smelting, refining and transport costs are deducted before applying the rate",
+    "B": "No deduction shall be made of beneficiation, processing or other costs whatsoever",
+    "C": "Only marketing costs may be deducted"
+   },
+   "correct": "B",
+   "explanation": "Section 37(9) (and the proviso to para 2(3) of the Thirty-Seventh Schedule) require GFMV to be computed BEFORE any costs — 'no deduction of beneficiation, processing or other costs whatsoever'. A miner who nets off processing costs under-declares the royalty.",
+   "source_ref": "Section B; Section C; Finance Act s 37(9)",
+   "tags": [
+    "grossmeansgross",
+    "s37(9)",
+    "nodeduction"
+   ]
+  },
+  {
+   "qid": 6721,
+   "qref": "TT-006721",
+   "id": "mining-royalties-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For platinum-group metals, the gross fair market value base is computed as:",
+   "options": {
+    "A": "85% of the refined international (LME) price for concentrate, and 90% for matte",
+    "B": "100% of the refined LME price in all cases",
+    "C": "The miner's net-back value after refining costs"
+   },
+   "correct": "A",
+   "explanation": "Because PGMs are exported unrefined, GFMV is a percentage of the refined LME price: 85% for concentrate and 90% for matte (on the transaction date). These haircuts are valuation conventions for downstream processing, NOT cost deductions, and net-back is forbidden.",
+   "source_ref": "Section C; Table 2; Thirty-Seventh Schedule para 2",
+   "tags": [
+    "PGM",
+    "85percent",
+    "90percent",
+    "LME"
+   ]
+  },
+  {
+   "qid": 6722,
+   "qref": "TT-006722",
+   "id": "mining-royalties-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The gross fair market value for GOLD is determined by:",
+   "options": {
+    "A": "The London Metal Exchange",
+    "B": "Fidelity Gold Refinery (Private) Limited",
+    "C": "The Minerals Marketing Corporation of Zimbabwe"
+   },
+   "correct": "B",
+   "explanation": "For gold, GFMV is as determined by Fidelity Gold Refinery — the State refiner through which gold is delivered. The LME is the reference for PGMs, and the MMCZ values diamonds and all other minerals.",
+   "source_ref": "Section C; Table 2; Thirty-Seventh Schedule para 2",
+   "tags": [
+    "gold",
+    "Fidelity",
+    "GFMV"
+   ]
+  },
+  {
+   "qid": 6723,
+   "qref": "TT-006723",
+   "id": "mining-royalties-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For diamonds and all other minerals, the gross fair market value is the value of MMCZ contracts, taken as:",
+   "options": {
+    "A": "The value on the contract date only",
+    "B": "The higher of the value on the sales-contract date or the date the purchaser takes possession",
+    "C": "The lower of contract-date or possession-date value"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 2(3) deems GFMV to be the value on the contract date or the possession date, whichever is HIGHER, per MMCZ contracts. It is not limited to the contract date, and it is the higher (not lower) of the two.",
+   "source_ref": "Section C; Table 2; Thirty-Seventh Schedule para 2(3)",
+   "tags": [
+    "diamonds",
+    "MMCZ",
+    "higherof"
+   ]
+  },
+  {
+   "qid": 6724,
+   "qref": "TT-006724",
+   "id": "mining-royalties-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The royalty rate on diamonds is:",
+   "options": {
+    "A": "10%",
+    "B": "2%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "Diamonds are charged at 10% (substituted from 15% from 1 Jan 2020), with a carve-out for diamonds sold to a local manufacturer at a royalty-equivalent discount. 2% is the bulk-commodity tier and 5% is chrome.",
+   "source_ref": "Section B; Table 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "royaltyrate",
+    "diamonds",
+    "10percent"
+   ]
+  },
+  {
+   "qid": 6725,
+   "qref": "TT-006725",
+   "id": "mining-royalties-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The platinum royalty rate is currently:",
+   "options": {
+    "A": "2.5%",
+    "B": "7% (raised from 2.5% with effect from 1 January 2023)",
+    "C": "10%"
+   },
+   "correct": "B",
+   "explanation": "Platinum is charged at 7%, raised from 2.5% by the Finance Act 8/2022 with effect from 1 Jan 2023. The 2.5% figure is the old rate, and 10% is the diamond tier.",
+   "source_ref": "Section B; Table 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "royaltyrate",
+    "platinum",
+    "7percent"
+   ]
+  },
+  {
+   "qid": 6726,
+   "qref": "TT-006726",
+   "id": "mining-royalties-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The royalty rate on lithium is:",
+   "options": {
+    "A": "7%",
+    "B": "2%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "Lithium was introduced at 7% with effect from 1 Jan 2023 (Finance Act 8/2022). It is not a 2% bulk commodity, and 5% is the chrome rate.",
+   "source_ref": "Section B; Table 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "royaltyrate",
+    "lithium",
+    "7percent"
+   ]
+  },
+  {
+   "qid": 6727,
+   "qref": "TT-006727",
+   "id": "mining-royalties-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The royalty rate on chrome is:",
+   "options": {
+    "A": "5% (raised from 2% with effect from 1 September 2015)",
+    "B": "2%",
+    "C": "7%"
+   },
+   "correct": "A",
+   "explanation": "Chrome is charged at 5%, raised from 2% by the Finance Act 8/2015 from 1 Sep 2015 — distinct from the 2% applying to other base metals. 7% is platinum/lithium.",
+   "source_ref": "Section B; Table 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "royaltyrate",
+    "chrome",
+    "5percent"
+   ]
+  },
+  {
+   "qid": 6728,
+   "qref": "TT-006728",
+   "id": "mining-royalties-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For an ordinary (not small-scale) gold producer, the royalty rate is:",
+   "options": {
+    "A": "Always 5%",
+    "B": "3% if sold when the price is below US$1,200/oz, and 5% if at or above US$1,200/oz, measured at the time of sale",
+    "C": "1% on the first 0.5 kg and 2% on the excess"
+   },
+   "correct": "B",
+   "explanation": "Ordinary gold flips between 3% (below US$1,200/oz) and 5% (at/above US$1,200/oz), measured at the time of sale — so the same mine can pay 3% on one parcel and 5% on another. The 1%/2% tiers are the small-scale rates.",
+   "source_ref": "Section C; Section D Examples 1-2; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "gold",
+    "3-5percent",
+    "priceflex"
+   ]
+  },
+  {
+   "qid": 6729,
+   "qref": "TT-006729",
+   "id": "mining-royalties-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Base metals (other than chrome), all types of coal, coalbed methane, industrial metals, black granite and quarry stones are charged royalty at:",
+   "options": {
+    "A": "2%",
+    "B": "5%",
+    "C": "7%"
+   },
+   "correct": "A",
+   "explanation": "These bulk commodities are all charged at 2% — the lowest tier. Chrome (5%) is the exception among base metals, and 7% applies to platinum/lithium.",
+   "source_ref": "Section B; Table 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "royaltyrate",
+    "basemetals",
+    "coal",
+    "2percent"
+   ]
+  },
+  {
+   "qid": 6730,
+   "qref": "TT-006730",
+   "id": "mining-royalties-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under SI 83/2021, small-scale gold royalty is charged at:",
+   "options": {
+    "A": "A flat 5% on all deliveries",
+    "B": "1% on the first 0.5 kg delivered to a gold-dealing-licence holder in a calendar month, and 2% on the excess over 0.5 kg",
+    "C": "10% on all deliveries"
+   },
+   "correct": "B",
+   "explanation": "SI 83/2021 sets graduated small-scale tiers: 1% on the first 0.5 kg/month and 2% on the excess, to incentivise formal delivery rather than smuggling. It is neither a flat 5% nor 10%.",
+   "source_ref": "Section C; Section D Example 3; SI 83/2021",
+   "tags": [
+    "smallscalegold",
+    "tiers",
+    "SI83"
+   ]
+  },
+  {
+   "qid": 6731,
+   "qref": "TT-006731",
+   "id": "mining-royalties-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Royalty is largely an agent-withheld tax: the MMCZ and financial institutions deduct it at source and must remit it to ZIMRA by:",
+   "options": {
+    "A": "The end of the year of assessment",
+    "B": "The 10th day of the month following disposal",
+    "C": "The 25th day of the same month"
+   },
+   "correct": "B",
+   "explanation": "Section 37(2)-(3) makes the MMCZ and financial institutions source-deduction agents who deduct on the face value of the invoice and remit by the 10th of the following month. It is monthly, not annual.",
+   "source_ref": "Section B; Section C; Finance Act s 37(2)-(3)",
+   "tags": [
+    "sourcededuction",
+    "10th",
+    "remittance"
+   ]
+  },
+  {
+   "qid": 6732,
+   "qref": "TT-006732",
+   "id": "mining-royalties-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Late remittance of royalty by a collection agent attracts, under section 37(5), a primary civil penalty of:",
+   "options": {
+    "A": "10% of the royalty",
+    "B": "Double the royalty",
+    "C": "A fixed US$200 fine"
+   },
+   "correct": "B",
+   "explanation": "Section 37(5) imposes a primary civil penalty of double the royalty for late remittance, plus interest and secondary penalties — and paragraph 5 of the Thirty-Seventh Schedule adds an additional royalty on default. It is far more than 10% or a fixed fine.",
+   "source_ref": "Section B; Section C; Finance Act s 37(5)",
+   "tags": [
+    "penalty",
+    "doubleroyalty",
+    "s37(5)"
+   ]
+  },
+  {
+   "qid": 6733,
+   "qref": "TT-006733",
+   "id": "mining-royalties-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where royalty is taken in kind, section 37C lets the Minister designate which agents to collect it?",
+   "options": {
+    "A": "The MMCZ, the Reserve Bank of Zimbabwe, or Fidelity Printers and Refiners",
+    "B": "Any commercial bank chosen by the miner",
+    "C": "The Chamber of Mines"
+   },
+   "correct": "A",
+   "explanation": "Section 37C (inserted by Finance Act 13/2023) lets the Minister appoint the MMCZ, the RBZ or Fidelity Printers and Refiners to collect royalties payable in kind — physical metal the State retains. Commercial banks of the miner's choosing and the Chamber of Mines are not the designated agents.",
+   "source_ref": "Section B; Section C; Finance Act s 37C",
+   "tags": [
+    "inkind",
+    "s37C",
+    "agents"
+   ]
+  },
+  {
+   "qid": 6734,
+   "qref": "TT-006734",
+   "id": "mining-royalties-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 244(3) of the Mines and Minerals Act, where the monthly assessed royalty does not exceed US$200:",
+   "options": {
+    "A": "A full rebate applies (no royalty payable)",
+    "B": "Double the royalty is charged",
+    "C": "A flat US$200 is payable"
+   },
+   "correct": "A",
+   "explanation": "Section 244(3)(a) gives a full rebate where the monthly assessed royalty is US$200 or less, with a taper between US$200 and US$300 — shielding very small producers from token charges. It does not double the charge or impose a flat US$200.",
+   "source_ref": "Section B; Section D Example 7; Mines and Minerals Act s 244(3)",
+   "tags": [
+    "rebate",
+    "s244(3)",
+    "smallvalue"
+   ]
+  },
+  {
+   "qid": 6735,
+   "qref": "TT-006735",
+   "id": "mining-royalties-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 244(4) of the Mines and Minerals Act gives a full rebate where the mineral is:",
+   "options": {
+    "A": "Exported to a related company",
+    "B": "Used wholly within Zimbabwe",
+    "C": "Sold below cost"
+   },
+   "correct": "B",
+   "explanation": "Section 244(4) gives a full rebate for minerals used wholly within Zimbabwe (encouraging domestic use/beneficiation). Exports to related parties and below-cost sales do not qualify.",
+   "source_ref": "Section B; Mines and Minerals Act s 244(4)",
+   "tags": [
+    "rebate",
+    "domesticuse",
+    "s244(4)"
+   ]
+  },
+  {
+   "qid": 6736,
+   "qref": "TT-006736",
+   "id": "mining-royalties-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The diamond royalty carve-out provides that no royalty is payable where rough diamonds are:",
+   "options": {
+    "A": "Sold to any foreign buyer at full price",
+    "B": "Sold to a local diamond manufacturer at a discount equivalent to the royalty otherwise payable",
+    "C": "Held in stock for more than a year"
+   },
+   "correct": "B",
+   "explanation": "The Schedule waives the royalty where diamonds are sold to a local manufacturer at a discount equal to the royalty otherwise payable — a beneficiation incentive to keep cutting/polishing value onshore. Foreign sales at full price and stockpiling do not qualify.",
+   "source_ref": "Section C; Section D Example 5; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "diamonds",
+    "localmanufacturer",
+    "beneficiation"
+   ]
+  },
+  {
+   "qid": 6737,
+   "qref": "TT-006737",
+   "id": "mining-royalties-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The deductibility of mining royalty paid against income tax (s 15(2)(f)(iii)) over time has been:",
+   "options": {
+    "A": "Always deductible",
+    "B": "Deductible to 2013, NOT deductible 2014-2019, and deductible again from 1 January 2020",
+    "C": "Never deductible"
+   },
+   "correct": "B",
+   "explanation": "Section 15(2)(f)(iii) was inserted in 2003, repealed by Act 1/2014 from 1 Jan 2014, and re-inserted from 1 Jan 2020. The year of assessment decides whether the royalty is an income-tax deduction or a pure cost.",
+   "source_ref": "Section B; Section D Example 8; ITA s 15(2)(f)(iii)",
+   "tags": [
+    "deductibility",
+    "timeline",
+    "s15(2)(f)(iii)"
+   ]
+  },
+  {
+   "qid": 6738,
+   "qref": "TT-006738",
+   "id": "mining-royalties-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Zimra v Murowa Diamonds (Pvt) Ltd (23-SC-085), the Supreme Court held that the 2014 repeal of the express royalty deduction:",
+   "options": {
+    "A": "Made royalties permanently non-deductible in all respects",
+    "B": "Did not affect the general formula for deducting revenue expenditure (s 15(2)(a))",
+    "C": "Increased the royalty rates"
+   },
+   "correct": "B",
+   "explanation": "Murowa confirms that repealing the SPECIFIC royalty-deduction head did not displace the general revenue-expenditure deduction in s 15(2)(a) — so even in 2014-2019 a general-deduction argument might survive (subject to s 16). It did not bar all deductibility or change rates.",
+   "source_ref": "Section E; Zimra v Murowa Diamonds 23-SC-085",
+   "tags": [
+    "caselaw",
+    "Murowa",
+    "generaldeduction"
+   ]
+  },
+  {
+   "qid": 6739,
+   "qref": "TT-006739",
+   "id": "mining-royalties-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Afrochine Smelting (Pvt) Ltd v ZIMRA (24-HH-083), the principle anchored is that:",
+   "options": {
+    "A": "A smelter may deduct smelting costs before computing royalty",
+    "B": "'Gross means gross' — a smelter cannot reduce the royalty base by the cost of smelting or processing",
+    "C": "Royalty is payable only on refined metal"
+   },
+   "correct": "B",
+   "explanation": "Afrochine applied section 37(9) against a smelter: the royalty base is gross fair market value with no deduction of processing costs. It does not permit cost deductions, and royalty attaches to mineral-bearing products (concentrate, matte), not only refined metal.",
+   "source_ref": "Section E; Section F; Afrochine Smelting v ZIMRA 24-HH-083",
+   "tags": [
+    "caselaw",
+    "Afrochine",
+    "grossbase"
+   ]
+  },
+  {
+   "qid": 6740,
+   "qref": "TT-006740",
+   "id": "mining-royalties-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Golden Reef delivers gold to Fidelity with a GFMV of US$2,400,000 in a month when the spot price at sale is US$1,150/oz. The royalty is:",
+   "options": {
+    "A": "US$72,000",
+    "B": "US$120,000",
+    "C": "US$240,000"
+   },
+   "correct": "A",
+   "explanation": "US$1,150/oz is below US$1,200/oz, so the ordinary gold rate is 3%: 2,400,000 x 3% = US$72,000 (no cost deduction). US$120,000 wrongly uses 5%; US$240,000 uses the 10% diamond rate.",
+   "source_ref": "Section D Example 1; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "calculation",
+    "gold",
+    "below"
+   ]
+  },
+  {
+   "qid": 6741,
+   "qref": "TT-006741",
+   "id": "mining-royalties-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "The same mine delivers gold with a GFMV of US$2,400,000 when the spot price at sale is US$1,300/oz. The royalty is:",
+   "options": {
+    "A": "US$72,000",
+    "B": "US$120,000",
+    "C": "US$48,000"
+   },
+   "correct": "B",
+   "explanation": "US$1,300/oz is above US$1,200/oz, so the rate is 5%: 2,400,000 x 5% = US$120,000. Identical value, but the price-triggered rate lifts the royalty from the 3% (US$72,000) figure; US$48,000 understates it.",
+   "source_ref": "Section D Example 2; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "calculation",
+    "gold",
+    "above"
+   ]
+  },
+  {
+   "qid": 6742,
+   "qref": "TT-006742",
+   "id": "mining-royalties-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A small-scale miner delivers 0.8 kg of gold valued at US$60,000/kg in a calendar month (first 0.5 kg at 1%, excess at 2%). The royalty is:",
+   "options": {
+    "A": "US$660",
+    "B": "US$480",
+    "C": "US$960"
+   },
+   "correct": "A",
+   "explanation": "First 0.5 kg: 0.5 x 60,000 = 30,000 x 1% = 300; excess 0.3 kg: 0.3 x 60,000 = 18,000 x 2% = 360; total = US$660 (blended 1.375%). US$480 charges all at 1%; US$960 charges all at 2%.",
+   "source_ref": "Section D Example 3; SI 83/2021",
+   "tags": [
+    "calculation",
+    "smallscalegold",
+    "tiers"
+   ]
+  },
+  {
+   "qid": 6743,
+   "qref": "TT-006743",
+   "id": "mining-royalties-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Selous Platinum exports PGM concentrate; the LME refined value of the contained platinum is US$5,000,000. With concentrate valued at 85% and platinum at 7%, the royalty is:",
+   "options": {
+    "A": "US$297,500",
+    "B": "US$350,000",
+    "C": "US$315,000"
+   },
+   "correct": "A",
+   "explanation": "GFMV = 85% x 5,000,000 = 4,250,000; royalty = 7% x 4,250,000 = US$297,500. US$350,000 wrongly applies 7% to the full 5,000,000 (ignoring the 85% concentrate haircut); US$315,000 is the matte (90%) figure.",
+   "source_ref": "Section D Example 4; Thirty-Seventh Schedule para 2",
+   "tags": [
+    "calculation",
+    "platinum",
+    "concentrate",
+    "85percent"
+   ]
+  },
+  {
+   "qid": 6744,
+   "qref": "TT-006744",
+   "id": "mining-royalties-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A producer exports platinum MATTE; the LME refined value of the contained platinum is US$8,000,000. With matte valued at 90% and platinum at 7%, the royalty is:",
+   "options": {
+    "A": "US$504,000",
+    "B": "US$476,000",
+    "C": "US$560,000"
+   },
+   "correct": "A",
+   "explanation": "GFMV = 90% x 8,000,000 = 7,200,000; royalty = 7% x 7,200,000 = US$504,000. US$476,000 wrongly uses the 85% concentrate haircut; US$560,000 applies 7% to the full 8,000,000.",
+   "source_ref": "Section G/H Answer 2; Thirty-Seventh Schedule para 2",
+   "tags": [
+    "calculation",
+    "platinum",
+    "matte",
+    "90percent"
+   ]
+  },
+  {
+   "qid": 6745,
+   "qref": "TT-006745",
+   "id": "mining-royalties-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A producer disposes of rough diamonds (GFMV US$10,000,000) to a LOCAL diamond manufacturer at a discount equal to the royalty otherwise payable. The royalty payable is:",
+   "options": {
+    "A": "US$1,000,000",
+    "B": "US$0 — the local-manufacturer carve-out waives the royalty",
+    "C": "US$100,000"
+   },
+   "correct": "B",
+   "explanation": "Diamonds are charged at 10% (US$1,000,000 otherwise), but the Schedule waives the royalty for diamonds sold to a local manufacturer at a royalty-equivalent discount — so royalty payable is US$0. The State forgoes the US$1m to keep beneficiation onshore.",
+   "source_ref": "Section D Example 5; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "scenario",
+    "diamonds",
+    "carveout",
+    "zero"
+   ]
+  },
+  {
+   "qid": 6746,
+   "qref": "TT-006746",
+   "id": "mining-royalties-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A producer disposes of lithium with a GFMV (per MMCZ contract) of US$4,000,000. The royalty is:",
+   "options": {
+    "A": "US$280,000",
+    "B": "US$80,000",
+    "C": "US$200,000"
+   },
+   "correct": "A",
+   "explanation": "Lithium is charged at 7%: 4,000,000 x 7% = US$280,000. US$80,000 wrongly uses the 2% bulk rate; US$200,000 uses 5%. Identical revenue carries far more royalty in lithium than in a 2% base metal.",
+   "source_ref": "Section D Example 6; Finance Act Schedule to Chapter VII",
+   "tags": [
+    "calculation",
+    "lithium",
+    "7percent"
+   ]
+  },
+  {
+   "qid": 6747,
+   "qref": "TT-006747",
+   "id": "mining-royalties-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A tributor's assessed monthly royalty on a small base-metal disposal is US$260 (in the US$200-US$300 band). Under section 244(3)(b), royalty payable = 3 x (assessed - 200). The amount payable is:",
+   "options": {
+    "A": "US$180",
+    "B": "US$260",
+    "C": "US$0"
+   },
+   "correct": "A",
+   "explanation": "In the US$200-300 band the charge is 3 x (260 - 200) = 3 x 60 = US$180. Had the assessed royalty been US$200 or less, a full rebate (US$0) would apply; US$260 ignores the taper relief.",
+   "source_ref": "Section D Example 7; Mines and Minerals Act s 244(3)(b)",
+   "tags": [
+    "calculation",
+    "rebate",
+    "taper"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "lesson_slug": "tarmspitfalls",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Common TaRMS Pitfalls",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4199,
+   "qref": "TT-004199",
+   "id": "tarmspitfalls-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By which day of the month following the tax period must the VAT 7 return and its payment now be furnished?",
+   "options": {
+    "A": "The 25th",
+    "B": "The 15th",
+    "C": "The 10th"
+   },
+   "correct": "B",
+   "explanation": "Section 28(1) of the VAT Act now sets the VAT 7 (return and payment) deadline at the 15th day of the month after the tax period, after the move from the 25th back to the 15th by the Finance (No. 2) Act 7 of 2024. A (the 25th) is the outdated figure still printed in ZIMRA's VAT 7 guide and the Compliance Calendar. C (the 10th) is the PAYE P2 deadline, a different tax.",
+   "source_ref": "Sections B and I; VAT Act s 28(1)",
+   "tags": [
+    "vat-7",
+    "deadline",
+    "s28(1)",
+    "15th"
+   ]
+  },
+  {
+   "qid": 4200,
+   "qref": "TT-004200",
+   "id": "tarmspitfalls-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which instrument shortened the VAT 7 deadline to the 15th, and from when?",
+   "options": {
+    "A": "The Finance (No. 2) Act 7 of 2024, section 33, with effect from 1 January 2025",
+    "B": "The Finance Act 13 of 2023, with effect from 1 January 2024",
+    "C": "ZIMRA's Comprehensive Guide to the VAT 7, §2.2"
+   },
+   "correct": "A",
+   "explanation": "The final move (25th back to the 15th) was made by the Finance (No. 2) Act 7 of 2024, section 33, with effect from 1 January 2025. B is the instrument that raised the VAT registration threshold, not the deadline. C is only an administrative guide — and §2.2 still prints the outdated 25th; a guide cannot change a statutory deadline, the Act governs.",
+   "source_ref": "Section B; VAT Act s 28(1); Finance (No. 2) Act 7/2024 s 33",
+   "tags": [
+    "s28(1)",
+    "finance-act",
+    "amendment",
+    "1-jan-2025"
+   ]
+  },
+  {
+   "qid": 4201,
+   "qref": "TT-004201",
+   "id": "tarmspitfalls-q03",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An SME bookkeeper says she filed every 2025 VAT 7 \"on the 25th, exactly as the ZIMRA guide says\". Is the company compliant?",
+   "options": {
+    "A": "Yes — following ZIMRA's published guide is a complete defence",
+    "B": "No — it is ten days late every period; the Act's 15th deadline prevails over the outdated guide",
+    "C": "Yes, provided the payment cleared by month-end"
+   },
+   "correct": "B",
+   "explanation": "Filing on the 25th for any 2025 period is a late submission and late payment by ten days, attracting civil penalties and interest and breaking tax clearance. The guide (§2.2) and the Calendar still print the 25th but are outdated; the legislation (s 28(1) as amended) prevails. A and C wrongly treat an outdated guide, or month-end, as the controlling date.",
+   "source_ref": "Sections C.3, G/H Q1; VAT Act s 28(1)",
+   "tags": [
+    "scenario",
+    "late-filing",
+    "s28(1)",
+    "outdated-guide"
+   ]
+  },
+  {
+   "qid": 4202,
+   "qref": "TT-004202",
+   "id": "tarmspitfalls-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By which day is the employer's PAYE Form P2 remittance due, and under which provision?",
+   "options": {
+    "A": "The 15th, under VAT Act s 28(1)",
+    "B": "The 10th, under the Thirteenth Schedule, paragraph 3 of the Income Tax Act",
+    "C": "The 25th, under the Compliance Calendar"
+   },
+   "correct": "B",
+   "explanation": "The P2 is due by the 10th of the month following the month of payment under the Thirteenth Schedule, paragraph 3. A confuses it with the VAT 7's 15th, and a common pitfall is exactly that conflation; C cites a non-statutory calendar that is also outdated.",
+   "source_ref": "Sections B and C.3; ITA Thirteenth Schedule para 3",
+   "tags": [
+    "paye",
+    "p2",
+    "deadline",
+    "10th",
+    "thirteenth-schedule"
+   ]
+  },
+  {
+   "qid": 4203,
+   "qref": "TT-004203",
+   "id": "tarmspitfalls-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A registered operator has nothing to declare for a VAT period. What must it do?",
+   "options": {
+    "A": "Nothing — \"nothing to declare\" means nothing to file",
+    "B": "Render a nil VAT 7 return, because s 28(2) makes it mandatory",
+    "C": "Email ZIMRA to ask for an exemption from filing"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) of the VAT Act requires a return even where no tax is payable, confirmed in Packers International (16-SC-028). A is the \"skipped nil return\" pitfall — an unfiled nil return is a default that breaks tax clearance. C invents a procedure the law does not provide.",
+   "source_ref": "Sections B, C.3, E; VAT Act s 28(2); Packers International 16-SC-028",
+   "tags": [
+    "nil-return",
+    "s28(2)",
+    "packers-international"
+   ]
+  },
+  {
+   "qid": 4204,
+   "qref": "TT-004204",
+   "id": "tarmspitfalls-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On the SSP filing flow, a taxpayer completes the return and clicks \"Save Draft\" but not \"Submit\". How does the system treat the obligation?",
+   "options": {
+    "A": "As filed, because the work was done",
+    "B": "As outstanding/unfiled — a draft is not a return",
+    "C": "As filed but unpaid"
+   },
+   "correct": "B",
+   "explanation": "A draft is not a return; the system shows the obligation as outstanding, the deadline passes, and the taxpayer is treated as a non-filer. The fix is to confirm the status flips to Submitted/Filed and keep the acknowledgement. A and C assume a draft carries filing effect, which it does not.",
+   "source_ref": "Section C.3; SSP filing flow (VAT 7 guide §9)",
+   "tags": [
+    "save-draft",
+    "submit",
+    "ssp",
+    "unfiled"
+   ]
+  },
+  {
+   "qid": 4205,
+   "qref": "TT-004205",
+   "id": "tarmspitfalls-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the VAT 7's Part I, what is the relationship between the TIN and the VAT registration number?",
+   "options": {
+    "A": "They are the same number shown twice",
+    "B": "They are different identifiers — the TIN anchors the Single Account; the VAT number is the additional registration identifier",
+    "C": "The TIN replaced the VAT number under TaRMS"
+   },
+   "correct": "B",
+   "explanation": "Every taxpayer has a single TIN anchoring the Single Account; a VAT-registered operator additionally has a VAT registration number, and both appear as different identifiers on Part I. Quoting the TIN where the VAT number is required (on invoices/returns) can get customers' input-tax claims challenged and the operator's return mismatched. A and C collapse two distinct numbers.",
+   "source_ref": "Section C.1; VAT 7 Part I",
+   "tags": [
+    "tin",
+    "vat-number",
+    "identity",
+    "part-i"
+   ]
+  },
+  {
+   "qid": 4206,
+   "qref": "TT-004206",
+   "id": "tarmspitfalls-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The AIDS Levy on a P2 is charged at 3% of which base?",
+   "options": {
+    "A": "3% of total remuneration (the payroll)",
+    "B": "3% of the PAYE (the tax figure)",
+    "C": "3% of remuneration including benefits"
+   },
+   "correct": "B",
+   "explanation": "The AIDS Levy is 3% of the tax — the PAYE figure (P2 Part B line 4 = 3% of line 3) — under the NAC framework [Ch 15:14] as read with the Finance Act. Charging it on remuneration (A or C) over-states the remittance by an order of magnitude and is an instant audit flag.",
+   "source_ref": "Sections B, C.4, I; NAC framework [Ch 15:14]",
+   "tags": [
+    "aids-levy",
+    "base",
+    "p2",
+    "3-percent"
+   ]
+  },
+  {
+   "qid": 4207,
+   "qref": "TT-004207",
+   "id": "tarmspitfalls-q09",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai Ltd's January 2026 USD payroll has total remuneration of USD 9,000 and produces PAYE of USD 2,100 before the levy. What is the AIDS Levy?",
+   "options": {
+    "A": "USD 63.00",
+    "B": "USD 270.00",
+    "C": "USD 2,163.00"
+   },
+   "correct": "A",
+   "explanation": "The levy is 3% of the PAYE: 3% × USD 2,100 = USD 63.00. B (USD 270.00) is the classic error — 3% of the USD 9,000 remuneration. C (USD 2,163.00) is the total P2 remittance (PAYE + levy), not the levy itself.",
+   "source_ref": "Sections C.4, H Q2; AIDS Levy 3% of tax",
+   "tags": [
+    "calculation",
+    "aids-levy",
+    "usd",
+    "base-error"
+   ]
+  },
+  {
+   "qid": 4208,
+   "qref": "TT-004208",
+   "id": "tarmspitfalls-q10",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Pamberi Logistics' USD payroll gives total remuneration of USD 6,000 and PAYE of USD 1,405. What is the total USD P2 remittance (PAYE + AIDS Levy)?",
+   "options": {
+    "A": "USD 1,447.15",
+    "B": "USD 1,405.00",
+    "C": "USD 1,585.00"
+   },
+   "correct": "A",
+   "explanation": "Levy = 3% × 1,405 = 42.15; total = 1,405 + 42.15 = USD 1,447.15. B forgets the levy entirely. C wrongly charges the levy on remuneration (3% × 6,000 = 180; 1,405 + 180 = 1,585) — the base error the lesson warns against.",
+   "source_ref": "Section D (Pamberi Logistics); AIDS Levy 3% of PAYE",
+   "tags": [
+    "calculation",
+    "p2",
+    "total-remittance",
+    "usd"
+   ]
+  },
+  {
+   "qid": 4209,
+   "qref": "TT-004209",
+   "id": "tarmspitfalls-q11",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "Pamberi's ZiG payroll has remuneration of ZiG 46,000 and PAYE of ZiG 7,920. What is the AIDS Levy on the ZiG P2?",
+   "options": {
+    "A": "ZiG 237.60",
+    "B": "ZiG 1,380.00",
+    "C": "ZiG 1,617.60"
+   },
+   "correct": "A",
+   "explanation": "Levy = 3% × PAYE = 3% × 7,920 = ZiG 237.60. B is 3% of the ZiG 46,000 remuneration (1,380.00) — the wrong base. C adds that wrong levy to the right one. The levy is always 3% of the tax.",
+   "source_ref": "Section D (Pamberi Logistics); AIDS Levy 3% of PAYE",
+   "tags": [
+    "calculation",
+    "aids-levy",
+    "zig",
+    "base-error"
+   ]
+  },
+  {
+   "qid": 4210,
+   "qref": "TT-004210",
+   "id": "tarmspitfalls-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme Cables' USD VAT stream for a clean month shows output tax USD 30,000, input tax USD 27,000 and a section 50A VAT-withheld credit of USD 1,800. What is the net USD VAT payable?",
+   "options": {
+    "A": "USD 1,200",
+    "B": "USD 3,000",
+    "C": "USD 4,800"
+   },
+   "correct": "A",
+   "explanation": "Net = output − input − s 50A WHT credit = 30,000 − 27,000 − 1,800 = USD 1,200. B (3,000) forgets the s 50A withholding credit in Part IV. C (4,800) adds the credit instead of subtracting it.",
+   "source_ref": "Section D (Acme Cables); VAT 7 Part IV; s 50A",
+   "tags": [
+    "calculation",
+    "vat",
+    "usd",
+    "s50A",
+    "net-payable"
+   ]
+  },
+  {
+   "qid": 4211,
+   "qref": "TT-004211",
+   "id": "tarmspitfalls-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme Cables' ZiG VAT stream shows output tax ZiG 810,000, input tax ZiG 510,000 and a section 50A VAT-withheld credit of ZiG 48,000. What is the net ZiG VAT payable?",
+   "options": {
+    "A": "ZiG 252,000",
+    "B": "ZiG 300,000",
+    "C": "ZiG 762,000"
+   },
+   "correct": "A",
+   "explanation": "Net = 810,000 − 510,000 − 48,000 = ZiG 252,000, paid separately from the USD stream by 15 February 2026. B (300,000) omits the s 50A withholding credit. C (762,000) subtracts only the credit and forgets the input tax.",
+   "source_ref": "Section D (Acme Cables); VAT 7 Part IV/V; s 50A; s 38",
+   "tags": [
+    "calculation",
+    "vat",
+    "zig",
+    "net-payable",
+    "currency-split"
+   ]
+  },
+  {
+   "qid": 4212,
+   "qref": "TT-004212",
+   "id": "tarmspitfalls-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A VAT operator nets its USD and ZiG positions into a single blended VAT figure. What does this breach, and what is the exposure?",
+   "options": {
+    "A": "Nothing — netting currencies is allowed if the total is correct",
+    "B": "It breaches s 38 (currencies are never netted) and exposes the operator to the s 38A civil penalty in the currency concerned",
+    "C": "It breaches only the PAYE rules in s 37AA"
+   },
+   "correct": "B",
+   "explanation": "Output and input tax must be accounted for, and the net paid, per currency; USD and ZiG streams are never netted (s 38). Section 38A imposes a double-tax civil penalty in the currency concerned (plus a level-10 offence) for discharging a VAT liability in the wrong currency. A denies the rule; C misattributes the breach to the PAYE provision.",
+   "source_ref": "Sections B, C.4; VAT Act s 38, s 38A",
+   "tags": [
+    "currency",
+    "netting",
+    "s38",
+    "s38A",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 4213,
+   "qref": "TT-004213",
+   "id": "tarmspitfalls-q15",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An employer pays staff in both USD and ZiG. Under section 37AA, how many P2s and payments are required?",
+   "options": {
+    "A": "One blended P2 and one payment",
+    "B": "Two P2s and two payments — one per currency",
+    "C": "Two P2s but a single combined payment"
+   },
+   "correct": "B",
+   "explanation": "Section 37AA taxes USD remuneration on the USD table (USD P2) and ZiG remuneration on the ZiG table (ZiG P2): two P2s and two separate payments. A blends the currencies (the pitfall); C correctly splits the returns but wrongly combines the payment.",
+   "source_ref": "Sections B, C.4, D; ITA s 37AA",
+   "tags": [
+    "paye",
+    "currency",
+    "s37AA",
+    "two-p2s"
+   ]
+  },
+  {
+   "qid": 4214,
+   "qref": "TT-004214",
+   "id": "tarmspitfalls-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which line is described as the VAT 7's \"single most-missed line\", and which provision governs it?",
+   "options": {
+    "A": "Imported services, under section 13 (subject to the s 13(5)(a) carve-out)",
+    "B": "The section 50A withholding credit, under Part IV",
+    "C": "The currency split in Part V"
+   },
+   "correct": "A",
+   "explanation": "Where a Zimbabwean recipient imports services for non-taxable use, section 13 may require it to account for output VAT — the VAT 7 guide's \"single most-missed line\", subject to the s 13(5)(a) carve-out. Cross-border software, consultancy and licences are the usual culprits. B and C are real VAT 7 features but are not the \"most-missed line\" the lesson identifies.",
+   "source_ref": "Sections B, C.4; VAT Act s 13, s 13(5)(a)",
+   "tags": [
+    "imported-services",
+    "s13",
+    "reverse-charge",
+    "most-missed"
+   ]
+  },
+  {
+   "qid": 4215,
+   "qref": "TT-004215",
+   "id": "tarmspitfalls-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 16 (read with section 12), input tax is deductible only against what?",
+   "options": {
+    "A": "Any commercial invoice showing VAT",
+    "B": "A valid fiscal tax invoice (or, on imports, a bill of entry), subject to the s 16(2) denials and s 16(3) apportionment",
+    "C": "A bank statement evidencing payment"
+   },
+   "correct": "B",
+   "explanation": "Input tax requires a valid fiscal tax invoice (or a bill of entry on imports under s 12); s 16(2) denies certain items (entertainment, certain passenger vehicles) and s 16(3) requires apportionment for mixed taxable/exempt use. A non-fiscal invoice (A) will not support the claim, and a bank statement (C) is not a tax invoice.",
+   "source_ref": "Sections B, C.4; VAT Act s 16, s 16(2), s 16(3), s 12",
+   "tags": [
+    "input-tax",
+    "s16",
+    "fiscal-invoice",
+    "apportionment",
+    "denials"
+   ]
+  },
+  {
+   "qid": 4216,
+   "qref": "TT-004216",
+   "id": "tarmspitfalls-q18",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within how many days of an assessment notice must an objection be lodged, for VAT and income tax?",
+   "options": {
+    "A": "30 days (VAT s 32; Income Tax s 62)",
+    "B": "14 days (VAT s 32; Income Tax s 62)",
+    "C": "60 days (VAT s 32; Income Tax s 62)"
+   },
+   "correct": "A",
+   "explanation": "An objection must be lodged within 30 days of the assessment notice — VAT section 32 and Income Tax section 62. Miss it and the assessment becomes effectively final (Trek 17-SC-056). B (14 days) is the s 25B(4) change-of-particulars notice period; C (60 days) is the mandatory income-tax refund-interest period (s 48).",
+   "source_ref": "Sections B, C.6; VAT Act s 32; ITA s 62",
+   "tags": [
+    "objection",
+    "30-days",
+    "s32",
+    "s62"
+   ]
+  },
+  {
+   "qid": 4217,
+   "qref": "TT-004217",
+   "id": "tarmspitfalls-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "ZIMRA notifies an estimated assessment by SSP on 3 March, but the company only opens it on 10 April because its profile email was out of date. What is the position?",
+   "options": {
+    "A": "The clock starts only when the notice is actually opened, so the company is still in time",
+    "B": "The 30-day objection window (s 62) ran from the 3 March notice; it has lapsed, the assessment is effectively final, and the stale-email excuse does not stop the clock",
+    "C": "The assessment is automatically void because the email was stale"
+   },
+   "correct": "B",
+   "explanation": "The objection clock runs from the notice (3 March), not from when it is read; by 10 April the 30-day s 62 window is gone and the assessment is effectively final (Trek 17-SC-056). The notice was validly issued to the address ZIMRA held — keeping profile details current is the taxpayer's duty — so A and C are wrong; staleness neither pauses the clock nor voids the assessment.",
+   "source_ref": "Sections C.1, C.6, H Q4; ITA s 62; Trek 17-SC-056",
+   "tags": [
+    "scenario",
+    "stale-profile",
+    "objection",
+    "finality",
+    "trek"
+   ]
+  },
+  {
+   "qid": 4218,
+   "qref": "TT-004218",
+   "id": "tarmspitfalls-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which statement best describes tax clearance under section 80A / the ITF 263?",
+   "options": {
+    "A": "A certificate earned once that remains valid indefinitely",
+    "B": "A live status that is on only while every tax head is compliant, so one default anywhere switches it off across all heads",
+    "C": "A status that applies separately to each tax head, so a VAT default leaves PAYE clearance intact"
+   },
+   "correct": "B",
+   "explanation": "Clearance is a status, granted automatically only when all heads are compliant; one default (e.g. a late P2 or an unfiled nil VAT 7) disables it across all taxes at once. A treats it as a permanent certificate (the pitfall); C wrongly assumes head-by-head clearance.",
+   "source_ref": "Sections B, C.6, I; ITA s 80A; ITF 263",
+   "tags": [
+    "tax-clearance",
+    "status",
+    "s80A",
+    "itf-263"
+   ]
+  },
+  {
+   "qid": 4219,
+   "qref": "TT-004219",
+   "id": "tarmspitfalls-q21",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What did the Finance Act 2024 (gazetted 28 October 2024) add via section 80A(4)–(5)?",
+   "options": {
+    "A": "It abolished the ITF 263 tax-clearance system",
+    "B": "It extended clearance-gating to professional and ZINARA-type contexts and required a clearance no older than 30 days fresh",
+    "C": "It made tax clearance permanent once first issued"
+   },
+   "correct": "B",
+   "explanation": "Section 80A(4)–(5), inserted by the Finance Act 2024 (gazetted 28 October 2024), widened the situations that require a fresh clearance (no older than 30 days) and extended gating to professional/ZINARA-type contexts. A and C are the opposite of what the amendment did — it broadened, not abolished, and clearance remains a continuously monitored status.",
+   "source_ref": "Sections B, C.6; ITA s 80A(4)–(5); Finance Act 2024",
+   "tags": [
+    "s80A",
+    "finance-act-2024",
+    "30-day-fresh",
+    "clearance-gating"
+   ]
+  },
+  {
+   "qid": 4220,
+   "qref": "TT-004220",
+   "id": "tarmspitfalls-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does VAT refund interest differ from income-tax refund interest?",
+   "options": {
+    "A": "Both are mandatory within 60 days",
+    "B": "VAT refund interest is discretionary (s 45 — \"the Minister may direct\"); income-tax refund interest is mandatory within 60 days (s 48; Delta 16-HH-378)",
+    "C": "VAT refund interest is mandatory; income-tax refund interest is discretionary"
+   },
+   "correct": "B",
+   "explanation": "VAT refund interest under s 45 is discretionary, whereas income-tax refund interest under s 48 is mandatory within 60 days (Delta Beverages 16-HH-378). Expecting automatic VAT-refund interest is the pitfall. A and C invert or flatten the distinction.",
+   "source_ref": "Sections B, E; VAT Act s 45; ITA s 48; Delta 16-HH-378",
+   "tags": [
+    "refund-interest",
+    "s45",
+    "s48",
+    "delta",
+    "discretionary-vs-mandatory"
+   ]
+  },
+  {
+   "qid": 4221,
+   "qref": "TT-004221",
+   "id": "tarmspitfalls-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For how long must records be retained, and what penalty attaches under ITA s 37B?",
+   "options": {
+    "A": "Six years; penalty is the greater of a level-7 fine or 10% of taxable income",
+    "B": "Three years; penalty is a fixed level-3 fine",
+    "C": "Ten years; penalty is 200% additional tax"
+   },
+   "correct": "A",
+   "explanation": "Both ITA s 37B and VAT s 57 require six years of records (including systems documentation under s 57(1)(c)); the s 37B penalty is the greater of a level-7 fine or 10% of taxable income (for up to three months). B understates the period and penalty; C confuses retention with the additional-tax ceiling (VAT s 66's up-to-200%).",
+   "source_ref": "Sections B, C.7; ITA s 37B; VAT Act s 57",
+   "tags": [
+    "records",
+    "six-years",
+    "s37B",
+    "s57",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 4222,
+   "qref": "TT-004222",
+   "id": "tarmspitfalls-q24",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A genuine contractor without a tax-clearance is engaged. How should the payment be treated?",
+   "options": {
+    "A": "Run through the payroll and taxed via PAYE on a P2",
+    "B": "Subject to 30% withholding on a REV 5 under section 80 — not PAYE on a P2",
+    "C": "Exempt from any withholding because the contractor is not an employee"
+   },
+   "correct": "B",
+   "explanation": "A contractor without a clearance is subject to 30% withholding on a REV 5 under section 80, not PAYE; the P2's Part B line 2 counts employees excluding s 80 contractors. A runs the contractor through payroll (a pitfall that mis-states both the P2 and the withholding); C wrongly assumes no withholding applies.",
+   "source_ref": "Sections C.4, F; ITA s 80 (REV 5, 30% withholding)",
+   "tags": [
+    "contractor",
+    "s80",
+    "rev-5",
+    "30-percent-withholding"
+   ]
+  },
+  {
+   "qid": 4223,
+   "qref": "TT-004223",
+   "id": "tarmspitfalls-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A group imports management software from its foreign parent and pays a ZiG VAT liability for the month using its USD balance. Which two pitfalls are engaged?",
+   "options": {
+    "A": "Imported services not accounted for (s 13) and wrong-currency payment (s 38 / s 38A penalty in the currency concerned)",
+    "B": "Skipped nil return (s 28(2)) and over-permissioned access (s 80J)",
+    "C": "Invalid input tax (s 16) and under-retained records (s 37B)"
+   },
+   "correct": "A",
+   "explanation": "Importing software/management services engages s 13 (account for output VAT on the imported service, subject to s 13(5)(a)); discharging a ZiG liability from a USD balance breaches the per-currency rule in s 38 and triggers the s 38A civil penalty in the currency concerned. B and C name real pitfalls, but neither matches the two facts in the scenario.",
+   "source_ref": "Sections C.4, H Q5; VAT Act s 13, s 38, s 38A",
+   "tags": [
+    "scenario",
+    "imported-services",
+    "wrong-currency",
+    "s13",
+    "s38A"
+   ]
+  },
+  {
+   "qid": 4224,
+   "qref": "TT-004224",
+   "id": "tarmspitfalls-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the VAT registration threshold of taxable turnover per twelve months?",
+   "options": {
+    "A": "US$25,000 (raised by Finance Act 13/2023)",
+    "B": "US$60,000",
+    "C": "US$1,200"
+   },
+   "correct": "A",
+   "explanation": "The VAT threshold is US$25,000 of taxable turnover per twelve months (raised by Finance Act 13/2023); trading over it without registering is an offence and invites assessment for VAT never charged. B is not the figure in the lesson; C (US$1,200) is the 2025 PAYE tax-free threshold, a different concept.",
+   "source_ref": "Section C.1; Finance Act 13/2023 (VAT threshold)",
+   "tags": [
+    "vat-threshold",
+    "25000",
+    "registration",
+    "finance-act-13-2023"
+   ]
+  },
+  {
+   "qid": 4225,
+   "qref": "TT-004225",
+   "id": "tarmspitfalls-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the VAT 7, how is the Part IV net figure computed?",
+   "options": {
+    "A": "Output tax minus input tax only",
+    "B": "Output tax minus input tax minus the section 50A VAT-withheld credit, plus or minus the section 44 carry-forward",
+    "C": "Input tax minus output tax, ignoring withholding"
+   },
+   "correct": "B",
+   "explanation": "Part IV net = output − input − the s 50A VAT-withholding credit ± the s 44 carry-forward. A forgets the s 50A withholding credit (a common Part IV pitfall) and the s 44 carry-forward; C inverts the output/input subtraction.",
+   "source_ref": "Section C.3; VAT 7 Part IV; s 50A, s 44",
+   "tags": [
+    "vat-7",
+    "part-iv",
+    "net",
+    "s50A",
+    "s44"
+   ]
+  },
+  {
+   "qid": 4226,
+   "qref": "TT-004226",
+   "id": "tarmspitfalls-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is over-permissioning an agent or staff member on the SSP a liability rather than a convenience?",
+   "options": {
+    "A": "Because delegated actions are ignored unless the taxpayer re-confirms them",
+    "B": "Because section 80J presumes the validity of credentials used, so an action taken under delegated credentials is treated as the taxpayer's own",
+    "C": "Because agents are personally liable for any error, not the taxpayer"
+   },
+   "correct": "B",
+   "explanation": "Lodgments carry a credential-validity presumption under s 80J, so a delegated action binds the taxpayer as if taken personally — excess rights are an unmonitored liability. The fix is least privilege and withdrawing access on exit. A denies the binding effect; C wrongly shifts liability to the agent.",
+   "source_ref": "Sections C.2, D, F; ITA s 80J",
+   "tags": [
+    "agents",
+    "least-privilege",
+    "s80J",
+    "credential-presumption"
+   ]
+  },
+  {
+   "qid": 4227,
+   "qref": "TT-004227",
+   "id": "tarmspitfalls-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In this lesson, what is the VAT rate and the fraction used to extract tax from a tax-inclusive amount?",
+   "options": {
+    "A": "15%, fraction 15/115",
+    "B": "14%, fraction 14/114",
+    "C": "5%, fraction 5/105"
+   },
+   "correct": "A",
+   "explanation": "The lesson states VAT is 15% and the tax fraction for extracting tax from a tax-inclusive amount is 15/115 (Finance Act, Schedule, Chapter VI) — used, for example, in the bad-debt adjustment 230,000 × 15/115. B and C are not the rate/fraction the lesson uses.",
+   "source_ref": "Section B; Finance Act Schedule Ch VI (15% / 15/115)",
+   "tags": [
+    "vat-rate",
+    "tax-fraction",
+    "15/115"
+   ]
+  },
+  {
+   "qid": 4228,
+   "qref": "TT-004228",
+   "id": "tarmspitfalls-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employer omits taxable benefits from P2 Part B line 1 (total remuneration). What is the consequence?",
+   "options": {
+    "A": "Nothing — benefits are taxed only in the employee's own return",
+    "B": "PAYE is under-deducted, and because the employer is the withholding agent it becomes personally liable for the under-deducted tax",
+    "C": "The employee is fined but the employer is unaffected"
+   },
+   "correct": "B",
+   "explanation": "P2 Part B line 1 is total remuneration including taxable benefits; omitting them under-deducts PAYE, and the employer (the withholding agent) becomes personally liable for the under-deducted tax and generally cannot recover it from the employee where the employer was at fault. A and C wrongly shift the burden off the employer.",
+   "source_ref": "Section C.4; ITA Thirteenth Schedule (benefit valuation); P2 Part B line 1",
+   "tags": [
+    "scenario",
+    "benefits",
+    "employer-liability",
+    "paye",
+    "withholding-agent"
+   ]
+  },
+  {
+   "qid": 4229,
+   "qref": "TT-004229",
+   "id": "tarmspitfalls-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case stands for the principle that an assessment becomes effectively final once the objection window lapses?",
+   "options": {
+    "A": "Packers International (16-SC-028)",
+    "B": "Trek Petroleum (17-SC-056)",
+    "C": "Delta Beverages (16-HH-378)"
+   },
+   "correct": "B",
+   "explanation": "Trek Petroleum (17-SC-056) goes to the finality of an assessment once the 30-day objection window closes — the consequence of the \"ignored notice\" pitfall. Packers International (A) concerns the duty to render even a nil return; Delta Beverages (C) concerns mandatory 60-day income-tax refund interest.",
+   "source_ref": "Section E; Trek Petroleum 17-SC-056",
+   "tags": [
+    "case-law",
+    "trek",
+    "finality",
+    "objection"
+   ]
+  },
+  {
+   "qid": 4230,
+   "qref": "TT-004230",
+   "id": "tarmspitfalls-q32",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme's ZiG input tax includes a bad-debt adjustment on a tax-inclusive amount of ZiG 230,000. Using the lesson's tax fraction, what is the adjustment?",
+   "options": {
+    "A": "ZiG 30,000",
+    "B": "ZiG 34,500",
+    "C": "ZiG 30,866"
+   },
+   "correct": "A",
+   "explanation": "Using the lesson's fraction 15/115: 230,000 × 15/115 = ZiG 30,000. B (34,500) wrongly applies 15% to the gross figure instead of the tax fraction. C (30,866) wrongly uses a 15.5/115.5 fraction, which is not the rate this lesson uses.",
+   "source_ref": "Section D (Acme Cables); tax fraction 15/115",
+   "tags": [
+    "calculation",
+    "bad-debt",
+    "tax-fraction",
+    "15/115"
+   ]
+  }
+ ]
+}

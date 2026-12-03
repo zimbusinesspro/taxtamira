@@ -1,0 +1,616 @@
+{
+ "lesson_slug": "tarmspayeworkflow",
+ "module": "TaRMS Essentials",
+ "lesson_title": "The End-to-End PAYE Workflow in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4170,
+   "qref": "TT-004170",
+   "id": "tarmspayeworkflow-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the end-to-end PAYE workflow in TaRMS chain together?",
+   "options": {
+    "A": "Register as employer → load/maintain employees → deduct PAYE → file the P2 → pay in the right currency → reconcile on the ITF 16 → stay cleared",
+    "B": "A single annual return filed once after year-end",
+    "C": "Only the computation of one employee's tax on one payslip"
+   },
+   "correct": "A",
+   "explanation": "PAYE is a recurring machine, not a single form: the employer's monthly cycle runs from employer registration through loading employees, deduction, the P2, payment, and the year-end ITF 16 reconciliation, while staying tax-cleared. It is neither a once-a-year return nor a single payslip computation.",
+   "source_ref": "Executive Summary; Section C",
+   "tags": [
+    "workflow",
+    "cycle",
+    "overview"
+   ]
+  },
+  {
+   "qid": 4171,
+   "qref": "TT-004171",
+   "id": "tarmspayeworkflow-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By when are the Form P2 and its payment due?",
+   "options": {
+    "A": "On or before the 10th day of the month following the payroll month",
+    "B": "On or before the 15th day of the month following the payroll month",
+    "C": "Within 30 days after the end of the payroll month"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3 of the Thirteenth Schedule sets the 10th-day deadline (January payroll → 10 February). The 15th is the VAT deadline (s 28(1)) — conflating the two makes the P2 late every month.",
+   "source_ref": "Section B point 3; Section F; para 3",
+   "tags": [
+    "deadline",
+    "10th",
+    "para3"
+   ]
+  },
+  {
+   "qid": 4172,
+   "qref": "TT-004172",
+   "id": "tarmspayeworkflow-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the AIDS Levy on the P2 computed?",
+   "options": {
+    "A": "3% of the tax (Gross PAYE, Line 3)",
+    "B": "3% of total remuneration (Line 1)",
+    "C": "3% of the total tax due (Line 5)"
+   },
+   "correct": "A",
+   "explanation": "The AIDS Levy is 3% of the tax — Line 4 = Line 3 × 3% — confirmed on the annual tables ('AIDS Levy is 3% of the Individuals' Tax payable'). Computing it on remuneration (Line 1) or on the already-levy-inclusive Line 5 is wrong.",
+   "source_ref": "Section B point 7; Section C Stage 4; tables",
+   "tags": [
+    "aids-levy",
+    "rate",
+    "line4"
+   ]
+  },
+  {
+   "qid": 4173,
+   "qref": "TT-004173",
+   "id": "tarmspayeworkflow-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which schedule of the Income Tax Act [Chapter 23:06] governs PAYE?",
+   "options": {
+    "A": "The Thirteenth Schedule",
+    "B": "The Third Schedule",
+    "C": "The Fourth Schedule"
+   },
+   "correct": "A",
+   "explanation": "The Thirteenth Schedule ('the PAYE Schedule') is the governing law for employees' tax. The Third Schedule deals with exemptions (e.g. the bonus exemption para 4(o)), and the Fourth Schedule with capital allowances.",
+   "source_ref": "Section B; Thirteenth Schedule",
+   "tags": [
+    "legislative",
+    "thirteenth-schedule"
+   ]
+  },
+  {
+   "qid": 4174,
+   "qref": "TT-004174",
+   "id": "tarmspayeworkflow-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is a 'nil month' for an active employer's P2?",
+   "options": {
+    "A": "Still a filing month — an active employer files the P2 even when no tax is due",
+    "B": "A month the employer may skip filing entirely",
+    "C": "A month in which the employer deregisters automatically"
+   },
+   "correct": "A",
+   "explanation": "A nil month is still a filing month: an active employer must file the pending P2 even where no tax is due. Skipping it creates an expected-return gap.",
+   "source_ref": "Executive Summary; Section F",
+   "tags": [
+    "nil-return",
+    "filing",
+    "active-employer"
+   ]
+  },
+  {
+   "qid": 4175,
+   "qref": "TT-004175",
+   "id": "tarmspayeworkflow-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the 2025 annual tax-free threshold that helps define an 'employee' for PAYE?",
+   "options": {
+    "A": "ZiG 33,600 / USD 1,200 under Finance Act s 14(2)(a)",
+    "B": "ZiG 100,800 / USD 3,600",
+    "C": "ZiG 10,000 / USD 500"
+   },
+   "correct": "A",
+   "explanation": "For 2025 the annual tax-free amount is ZiG 33,600 / USD 1,200 under Finance Act s 14(2)(a). The ZiG 100,800 / USD 3,600 figures are the next band's ceilings, not the tax-free threshold.",
+   "source_ref": "Section B point 1; s 14(2)(a)",
+   "tags": [
+    "threshold",
+    "employee-definition",
+    "s14"
+   ]
+  },
+  {
+   "qid": 4176,
+   "qref": "TT-004176",
+   "id": "tarmspayeworkflow-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the ITF 16 (formerly Form P.6)?",
+   "options": {
+    "A": "The year-end employees' tax certificate the employer issues to each employee, which must reconcile to the twelve P2s",
+    "B": "The monthly remittance return for PAYE",
+    "C": "The 30% contractor-withholding return"
+   },
+   "correct": "A",
+   "explanation": "The ITF 16 is the year-end certificate of annual remuneration, PAYE and AIDS Levy issued to each employee; Σ(12 P2s) must reconcile to Σ(ITF 16s). The monthly remittance return is the P2; the contractor-withholding return is the REV 5.",
+   "source_ref": "Section B point 10; Section C Stage 8",
+   "tags": [
+    "itf16",
+    "reconciliation",
+    "certificate"
+   ]
+  },
+  {
+   "qid": 4177,
+   "qref": "TT-004177",
+   "id": "tarmspayeworkflow-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An employer pays some staff in USD and some in ZiG. How must it file under s 37AA?",
+   "options": {
+    "A": "Two separate P2s and two separate payments — one per currency — never netted across currencies",
+    "B": "One combined P2 after converting all pay into USD",
+    "C": "One P2 in whichever currency has the larger total"
+   },
+   "correct": "A",
+   "explanation": "Section 37AA requires separate currency streams: a USD P2 on the USD tables and a ZiG P2 on the ZiG tables, each paid in its own currency. A mixed-currency employer files two P2s and makes two payments, never netted.",
+   "source_ref": "Section B point 9; Section C Stage 6; s 37AA",
+   "tags": [
+    "currency",
+    "s37aa",
+    "two-p2"
+   ]
+  },
+  {
+   "qid": 4178,
+   "qref": "TT-004178",
+   "id": "tarmspayeworkflow-q09",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Murefu Holdings pays January 2026 salaries on 31 January and plans to file and pay the P2 on 15 February, 'the same day as VAT.' Is the P2 on time?",
+   "options": {
+    "A": "No — the P2 was due 10 February (para 3); 15 February is five days late and attracts penalty and s 71 interest",
+    "B": "Yes — the 15th is the universal monthly remittance date",
+    "C": "Yes — the P2 follows the VAT calendar because both are monthly"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3 fixes the PAYE deadline at the 10th of the following month — 10 February for January payroll. The 15th is the VAT deadline (s 28(1)); using it leaves the P2 five days late with late-rendition penalty and s 71 interest.",
+   "source_ref": "Section G Q1; Section H Q1; para 3; s 71",
+   "tags": [
+    "deadline",
+    "scenario",
+    "vat-confusion"
+   ]
+  },
+  {
+   "qid": 4179,
+   "qref": "TT-004179",
+   "id": "tarmspayeworkflow-q10",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Chipo employs a gardener at her home (USD 600/month) and a part-time consultant with no tax-clearance certificate (USD 1,500/month). Which payment goes on the P2?",
+   "options": {
+    "A": "The gardener's USD 600 goes on the P2 (contract of service); the consultant suffers 30% s 80 withholding on the REV 5, not PAYE",
+    "B": "Both go on the P2 because both are paid monthly",
+    "C": "Neither — a household is not an 'employer' for PAYE"
+   },
+   "correct": "A",
+   "explanation": "The gardener is engaged under a contract of service, so Chipo (an 'employer' even as a household) runs PAYE on the P2. The consultant is on a contract for services and, lacking clearance, suffers 30% withholding under s 80 on the REV 5 — not PAYE. A household IS an employer under paragraph 1.",
+   "source_ref": "Section G Q3; Section H Q3; para 1; s 80",
+   "tags": [
+    "contractor",
+    "employee",
+    "rev5"
+   ]
+  },
+  {
+   "qid": 4180,
+   "qref": "TT-004180",
+   "id": "tarmspayeworkflow-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must taxable benefits (company car, housing, school fees, low-interest loans) be valued and included in remuneration?",
+   "options": {
+    "A": "They are remuneration under paragraph 1; omitting them under-deducts and makes the employer personally liable for the shortfall",
+    "B": "They are exempt and therefore excluded from PAYE entirely",
+    "C": "They are taxed only on the employee's own return, never via PAYE"
+   },
+   "correct": "A",
+   "explanation": "Remuneration under paragraph 1 includes taxable benefits in cash or in kind. Omitting them is the deepest PAYE error because it under-deducts and leaves the employer personally liable for the shortfall. They are not exempt, and PAYE is the collection mechanism for them.",
+   "source_ref": "Section C Stage 2; Section F; para 1",
+   "tags": [
+    "benefits",
+    "remuneration",
+    "personal-liability"
+   ]
+  },
+  {
+   "qid": 4181,
+   "qref": "TT-004181",
+   "id": "tarmspayeworkflow-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On failure to deduct or remit PAYE, what does the Thirteenth Schedule (Act numbering) charge?",
+   "options": {
+    "A": "An additional amount equal to the tax (100%) under paragraph 10, with remission under paragraph 11, plus s 71 interest",
+    "B": "A fixed flat fine of US$30 regardless of the tax involved",
+    "C": "Nothing, provided the employee later pays their own assessment"
+   },
+   "correct": "A",
+   "explanation": "The Act places the penalty machinery at paragraph 10 — an 'amount equal to' the tax (100%) — with remission at paragraph 11 (Endeavour Foundation) and s 71 interest. The P2 guide's 'paragraph 4' is a numbering divergence. There is no flat US$30 fine, and the employer's collection failure does not disappear because the employee is assessed.",
+   "source_ref": "Section B point 4; Section C Stage 9; para 10; para 11; s 71",
+   "tags": [
+    "penalty",
+    "para10",
+    "personal-liability"
+   ]
+  },
+  {
+   "qid": 4182,
+   "qref": "TT-004182",
+   "id": "tarmspayeworkflow-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does a defaulted or unpaid P2 month do to the employer's tax clearance?",
+   "options": {
+    "A": "It breaks automatic tax clearance (ITF 263 under ITA s 80A), risking 30% withholding on the employer's own receipts",
+    "B": "It has no effect on tax clearance, which depends only on VAT",
+    "C": "It permanently cancels the employer's TIN"
+   },
+   "correct": "A",
+   "explanation": "A filed-and-paid P2 keeps the employer green on the ITF 263 clearance engine (s 80A); a defaulted/unpaid PAYE month is among the fastest routes to losing automatic clearance, which can freeze the employer's ability to be paid without 30% withholding. It does not cancel the TIN, and clearance is not VAT-only.",
+   "source_ref": "Section C Stage 7; Section A; s 80A",
+   "tags": [
+    "clearance",
+    "itf263",
+    "cross-head"
+   ]
+  },
+  {
+   "qid": 4183,
+   "qref": "TT-004183",
+   "id": "tarmspayeworkflow-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where the standard PAYE table over- or under-deducts for an employee in unusual circumstances, what must the employer apply?",
+   "options": {
+    "A": "A ZIMRA tax-deduction directive (Form NP4A), kept on file for six years",
+    "B": "Its own discretionary adjustment without ZIMRA involvement",
+    "C": "The REV 5 contractor rate of 30%"
+   },
+   "correct": "A",
+   "explanation": "ZIMRA issues a tax-deduction directive (Form NP4A) that the employer must apply in place of the standard table; it is kept on file (six years). The employer cannot self-adjust the table, and 30% is the s 80 contractor rate, not a PAYE override.",
+   "source_ref": "Section C Stage 2; Section F; NP4A",
+   "tags": [
+    "np4a",
+    "directive",
+    "records"
+   ]
+  },
+  {
+   "qid": 4184,
+   "qref": "TT-004184",
+   "id": "tarmspayeworkflow-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which persons are excluded from the 'Number of Employees' line (Line 2) of the P2?",
+   "options": {
+    "A": "Independent contractors subject to the s 80 30% withholding",
+    "B": "Contract employees on standard PAYE",
+    "C": "Employees who received taxable benefits but no cash"
+   },
+   "correct": "A",
+   "explanation": "Line 2 counts the headcount on standard PAYE, including contract employees, but excludes s 80 independent contractors (declared on the REV 5). Employees on PAYE — including those receiving benefits — are counted.",
+   "source_ref": "Section C Stage 4; Table 1; s 80",
+   "tags": [
+    "headcount",
+    "contractors",
+    "line2"
+   ]
+  },
+  {
+   "qid": 4185,
+   "qref": "TT-004185",
+   "id": "tarmspayeworkflow-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A year-end ITF 16 reconciliation shows the employer over-deducted PAYE for an employee. How is this settled?",
+   "options": {
+    "A": "On the employee's own return (ITF 1, or ITF 12C if on self-assessment) — the employer cannot reclaim it from ZIMRA on the P2",
+    "B": "By the employer claiming a refund on the next P2",
+    "C": "By netting the excess against the employer's VAT liability"
+   },
+   "correct": "A",
+   "explanation": "An over-deduction is the employee's credit, settled on the employee's ITF 1 / ITF 12C; the employer cannot reclaim it on the P2. An under-payment, by contrast, is cured by an additional/amended P2 plus s 71 interest. VAT netting is not available.",
+   "source_ref": "Section C Stage 8; Section F; ITF 1 / ITF 12C",
+   "tags": [
+    "reconciliation",
+    "over-deduction",
+    "itf16"
+   ]
+  },
+  {
+   "qid": 4186,
+   "qref": "TT-004186",
+   "id": "tarmspayeworkflow-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The P2 guide cites the bonus exemption as 'Third Schedule paragraph 4(p).' What is the correct position?",
+   "options": {
+    "A": "Follow the Act: the bonus exemption is Third Schedule paragraph 4(o), US$700 aggregate (Finance Act 2024)",
+    "B": "Use the guide's 4(p) because the guide is ZIMRA's own document",
+    "C": "There is no bonus exemption in Zimbabwean PAYE"
+   },
+   "correct": "A",
+   "explanation": "Where the guide and the Act diverge, the Act prevails: the bonus exemption is Third Schedule paragraph 4(o), an aggregate US$700 (Finance Act 2024). The guide's '4(p)' is a numbering divergence, and the amount can change by Finance Act each year, so the current Act figure must be applied.",
+   "source_ref": "Section B point 6; Section H Q4; Third Schedule para 4(o)",
+   "tags": [
+    "bonus-exemption",
+    "4o",
+    "source-conflict"
+   ]
+  },
+  {
+   "qid": 4187,
+   "qref": "TT-004187",
+   "id": "tarmspayeworkflow-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a group of companies, how is the P2 filed?",
+   "options": {
+    "A": "Each employing entity files its own P2 — there is no group PAYE return",
+    "B": "The holding company files one consolidated P2 for the whole group",
+    "C": "Only the largest subsidiary files; the others are exempt"
+   },
+   "correct": "A",
+   "explanation": "PAYE is computed and filed per employing entity; there is no group PAYE return. Each entity files its own monthly P2 across its currency streams and carries its own ITF 16 reconciliation.",
+   "source_ref": "Section D; Section C",
+   "tags": [
+    "group",
+    "per-entity",
+    "filing"
+   ]
+  },
+  {
+   "qid": 4188,
+   "qref": "TT-004188",
+   "id": "tarmspayeworkflow-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme Cables pays two staff at USD 1,800 each (table tax 455 each) and three at USD 800 each (table tax 165 each) for January 2026. What is the Total Tax Due (Line 5) on the USD P2?",
+   "options": {
+    "A": "USD 1,447.15",
+    "B": "USD 1,405.00",
+    "C": "USD 1,489.30"
+   },
+   "correct": "A",
+   "explanation": "Gross PAYE (Line 3) = (2 × 455) + (3 × 165) = 910 + 495 = 1,405.00. AIDS Levy (Line 4) = 1,405.00 × 3% = 42.15. Total Tax Due (Line 5) = 1,405.00 + 42.15 = USD 1,447.15. USD 1,405.00 omits the levy; USD 1,489.30 double-counts or mis-adds it.",
+   "source_ref": "Section D Acme Cables; 2025 USD table points",
+   "tags": [
+    "calculation",
+    "usd",
+    "total-tax-due"
+   ]
+  },
+  {
+   "qid": 4189,
+   "qref": "TT-004189",
+   "id": "tarmspayeworkflow-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Acme Hardware pays two staff at ZiG 18,000 (table tax 3,520 each) and two at ZiG 5,000 (table tax 440 each). What is the Total Tax Due (Line 5) on the ZiG P2?",
+   "options": {
+    "A": "ZiG 8,157.60",
+    "B": "ZiG 7,920.00",
+    "C": "ZiG 8,395.20"
+   },
+   "correct": "A",
+   "explanation": "Gross PAYE (Line 3) = (2 × 3,520) + (2 × 440) = 7,040 + 880 = 7,920.00. AIDS Levy (Line 4) = 7,920.00 × 3% = 237.60. Total Tax Due (Line 5) = 7,920.00 + 237.60 = ZiG 8,157.60. ZiG 7,920.00 omits the levy; ZiG 8,395.20 mis-adds it.",
+   "source_ref": "Section D Acme Hardware; 2025 ZiG table points",
+   "tags": [
+    "calculation",
+    "zig",
+    "total-tax-due"
+   ]
+  },
+  {
+   "qid": 4190,
+   "qref": "TT-004190",
+   "id": "tarmspayeworkflow-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A ZiG-payroll employer has two employees at ZiG 18,000 (table tax 3,520 each) and one at ZiG 5,000 (table tax 440). Compute Total Remuneration (Line 1) and Total Tax Due (Line 5).",
+   "options": {
+    "A": "Line 1 = ZiG 41,000; Line 5 = ZiG 7,704.40",
+    "B": "Line 1 = ZiG 41,000; Line 5 = ZiG 7,480.00",
+    "C": "Line 1 = ZiG 46,000; Line 5 = ZiG 8,157.60"
+   },
+   "correct": "A",
+   "explanation": "Line 1 = (2 × 18,000) + (1 × 5,000) = 41,000. Gross PAYE (Line 3) = (2 × 3,520) + 440 = 7,480.00. AIDS Levy = 7,480.00 × 3% = 224.40. Line 5 = 7,480.00 + 224.40 = ZiG 7,704.40. Option B omits the levy; option C uses the four-employee Acme Hardware figures, not this three-employee payroll.",
+   "source_ref": "Section G Q5; Section H Q5",
+   "tags": [
+    "calculation",
+    "zig",
+    "multi-line"
+   ]
+  },
+  {
+   "qid": 4191,
+   "qref": "TT-004191",
+   "id": "tarmspayeworkflow-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "For one USD employee the employer computes Gross PAYE of USD 420 and remits exactly USD 420. What was missed and what is the correct total for that employee?",
+   "options": {
+    "A": "The AIDS Levy (3% of the tax) was missed: 420 × 3% = USD 12.60, so the correct total is USD 432.60",
+    "B": "Nothing was missed; USD 420 is correct because the levy is part of the table tax",
+    "C": "The levy is 3% of remuneration, so an unknown amount was missed"
+   },
+   "correct": "A",
+   "explanation": "The AIDS Levy is 3% of the tax (Gross PAYE), not part of the table tax and not 3% of pay: 420 × 3% = USD 12.60, giving a correct total of USD 432.60. Stopping at USD 420 under-remits every such employee.",
+   "source_ref": "Section G Q2; Section H Q2; tables",
+   "tags": [
+    "calculation",
+    "aids-levy",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 4192,
+   "qref": "TT-004192",
+   "id": "tarmspayeworkflow-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employer under-deducted PAYE because it paid staff gross and omitted PAYE entirely. What is the consequence under the Thirteenth Schedule?",
+   "options": {
+    "A": "The employer is personally liable for the under-deducted tax (recoverable from the employee only where the employer was not at fault), plus a 100% 'equal amount' charge (para 10) and s 71 interest",
+    "B": "The employee alone bears the tax; the employer has no exposure",
+    "C": "The employer pays only the tax, with no penalty or interest"
+   },
+   "correct": "A",
+   "explanation": "Under-deduction triggers personal liability for the tax — recoverable from the employee only where the employer was not at fault — plus the 100% 'equal amount' charge (paragraph 10, Act numbering) and s 71 interest, with remission of the charge only under paragraph 11. The exposure does not pass entirely to the employee, nor is it penalty-free.",
+   "source_ref": "Section A; Section B point 4; Section C Stage 9; para 10; s 71",
+   "tags": [
+    "personal-liability",
+    "penalty",
+    "under-deduction"
+   ]
+  },
+  {
+   "qid": 4193,
+   "qref": "TT-004193",
+   "id": "tarmspayeworkflow-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A single employee receives USD 800 (table tax 165) and ZiG 5,000 (table tax 440) in the same month. How is PAYE handled?",
+   "options": {
+    "A": "Apply the USD table to the USD 800 and the ZiG table to the ZiG 5,000 — two streams, two P2s, two payments",
+    "B": "Convert the ZiG 5,000 into USD and apply the USD table to the combined amount on one P2",
+    "C": "Apply only the higher table (ZiG) to the combined value and file one ZiG P2"
+   },
+   "correct": "A",
+   "explanation": "Section 37AA requires separate determination: the USD table applies to the USD 800 (tax 165) and the ZiG table to the ZiG 5,000 (tax 440), producing two P2s and two payments — never netted or converted.",
+   "source_ref": "Section D mixed-currency; s 37AA",
+   "tags": [
+    "currency",
+    "mixed",
+    "two-p2"
+   ]
+  },
+  {
+   "qid": 4194,
+   "qref": "TT-004194",
+   "id": "tarmspayeworkflow-q25",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Which authority is the leading case on remission of the PAYE penalty (the 'equal amount' charge)?",
+   "options": {
+    "A": "Endeavour Foundation & Anor v COT (95-SC-095), on the Commissioner's power to waive for reasonable cause (paragraph 11)",
+    "B": "Nestlé v COT, on the currency of remittance",
+    "C": "Hilmax v ZIMRA, on benefit valuation"
+   },
+   "correct": "A",
+   "explanation": "Endeavour Foundation (95-SC-095, SC) is the leading authority on remission of the PAYE penalty under paragraph 11 — the Commissioner's power to waive for reasonable cause. The PAYE workflow area is otherwise statute- and table-driven with sparse case law.",
+   "source_ref": "Section E; Section C Stage 9; para 11",
+   "tags": [
+    "case-law",
+    "endeavour-foundation",
+    "remission"
+   ]
+  },
+  {
+   "qid": 4195,
+   "qref": "TT-004195",
+   "id": "tarmspayeworkflow-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How are PAYE and VAT correctly distinguished on deadline and currency rules?",
+   "options": {
+    "A": "PAYE is due the 10th under s 37AA's separate USD/ZiG P2s; VAT is due the 15th with s 38's separate USD/ZiG streams — different head, different date",
+    "B": "Both are due the 15th and both allow a single blended-currency return",
+    "C": "Both are due the 10th and the currency rules are identical and interchangeable"
+   },
+   "correct": "A",
+   "explanation": "PAYE (P2) is due the 10th of the following month with separate currency P2s under s 37AA; VAT (VAT 7) is due the 15th with separate streams under s 38. They are different heads with different dates — conflating them makes the P2 late, and neither permits a blended-currency return.",
+   "source_ref": "Table 2; Section B; Section F; para 3; s 37AA",
+   "tags": [
+    "paye-vs-vat",
+    "deadline",
+    "currency"
+   ]
+  },
+  {
+   "qid": 4196,
+   "qref": "TT-004196",
+   "id": "tarmspayeworkflow-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In TaRMS, how does an employer obtain the monthly P2 return to file?",
+   "options": {
+    "A": "The portal auto-generates a pending P2 slot each month; the employer claims/opens it from Pending Tax Returns",
+    "B": "The employer creates a brand-new P2 from scratch each month",
+    "C": "The employer emails ZIMRA to request a P2 be issued"
+   },
+   "correct": "A",
+   "explanation": "Once the PAYE head is live, the portal auto-generates a P2 return slot each month; the employer claims the pending P2 (Tax Return Management → Pending Tax Returns) — it does not create the return or request it by email.",
+   "source_ref": "Section C Stage 0; Stage 3",
+   "tags": [
+    "tarms",
+    "pending-returns",
+    "filing"
+   ]
+  },
+  {
+   "qid": 4197,
+   "qref": "TT-004197",
+   "id": "tarmspayeworkflow-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An employer correctly computes Gross PAYE but forgets the AIDS Levy every month. What is the cumulative effect?",
+   "options": {
+    "A": "It under-remits every month, building a paragraph 10 exposure plus s 71 interest until corrected",
+    "B": "It over-remits, creating a refund the employer can claim on the next P2",
+    "C": "It has no effect because the levy is optional"
+   },
+   "correct": "A",
+   "explanation": "Omitting Line 4 (AIDS Levy = 3% of the tax) under-remits every month; the shortfall compounds into a paragraph 10 exposure with s 71 interest. The levy is mandatory, so this is an under-remittance, not an over-remittance.",
+   "source_ref": "Section A; Section F; para 10; s 71",
+   "tags": [
+    "aids-levy",
+    "under-remittance",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 4198,
+   "qref": "TT-004198",
+   "id": "tarmspayeworkflow-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What records must a PAYE employer keep, and for how long?",
+   "options": {
+    "A": "Payroll registers, ITF 16s, NP4A directives and payment receipts — for six years (s 37B)",
+    "B": "Only the current month's payslips, discarded at year-end",
+    "C": "Records for three years, after which they may be destroyed"
+   },
+   "correct": "A",
+   "explanation": "Section 37B / the record-keeping rule requires payroll registers, ITF 16s, NP4A directives and payment receipts to be kept for six years. Three-year retention and current-month-only retention both fall short.",
+   "source_ref": "Section B point 12; s 37B",
+   "tags": [
+    "records",
+    "six-years",
+    "s37b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "lesson_slug": "vatspeciallevies",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "Special VAT Charges and Statutory Levies",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1642,
+   "qref": "TT-001642",
+   "id": "vatspeciallevies-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The special charges and statutory surcharges in this lesson are collected under which range of VAT Act sections?",
+   "options": {
+    "A": "Sections 12 to 12H",
+    "B": "Sections 15 to 23",
+    "C": "Sections 40 to 49"
+   },
+   "correct": "A",
+   "explanation": "The family of special charges lives in sections 12 to 12H of the VAT Act, read with the rate-fixing provisions of the Finance Act. Sections 15/23 and 40s concern net tax and administration, not these charges.",
+   "source_ref": "Executive Summary; Section B; VAT Act ss 12-12H",
+   "tags": [
+    "framework",
+    "ss12-12H"
+   ]
+  },
+  {
+   "qid": 1643,
+   "qref": "TT-001643",
+   "id": "vatspeciallevies-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the single most important conceptual point about the section 12B-12H charges?",
+   "options": {
+    "A": "They are ordinary VAT and generate input tax credits",
+    "B": "They are surcharges/special taxes for the Consolidated Revenue Fund — no input credit and not netted in the section 15(3) computation",
+    "C": "They are exemptions from VAT"
+   },
+   "correct": "B",
+   "explanation": "These charges are special taxes 'for the benefit of the Consolidated Revenue Fund' — they yield no input tax credit, are not netted in the s 15(3) net-tax computation, and several carry their own returns. They are neither ordinary input/output VAT nor exemptions.",
+   "source_ref": "Executive Summary; Section A; Section F pitfall 1; VAT Act ss 12B-12H, s 15(3)",
+   "tags": [
+    "no input credit",
+    "CRF",
+    "surcharge"
+   ]
+  },
+  {
+   "qid": 1644,
+   "qref": "TT-001644",
+   "id": "vatspeciallevies-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12(2), the value on importation of goods for VAT purposes is:",
+   "options": {
+    "A": "The supplier's invoice price only",
+    "B": "The value for customs duty purposes, plus any duty levied (excluding surtax)",
+    "C": "The customs value minus duty"
+   },
+   "correct": "B",
+   "explanation": "Section 12(2) sets the import-VAT base as the customs value PLUS duty (excluding surtax) — a duty-inclusive base, so VAT is charged on the duty too. It is neither the bare invoice price nor a duty-exclusive figure.",
+   "source_ref": "Section B.2 (s 12(2)); Section C.1; Section F pitfall 10; VAT Act s 12(2)",
+   "tags": [
+    "s12",
+    "import VAT",
+    "valuation"
+   ]
+  },
+  {
+   "qid": 1645,
+   "qref": "TT-001645",
+   "id": "vatspeciallevies-q04",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An importer brings in machinery with a customs value of USD 100,000 on which customs duty of USD 10,000 is assessed (no surtax). Compute the import VAT at the 2026 rate of 15.5%.",
+   "options": {
+    "A": "USD 15,500",
+    "B": "USD 17,050",
+    "C": "USD 15,000"
+   },
+   "correct": "B",
+   "explanation": "Base = customs value + duty = 100,000 + 10,000 = USD 110,000; VAT = 110,000 × 15.5% = USD 17,050. USD 15,500 wrongly omits the duty from the base; USD 15,000 also uses the wrong base/rate.",
+   "source_ref": "Section C.1 worked illustration; VAT Act s 12(2); rate 15.5% (2026)",
+   "tags": [
+    "calculation",
+    "import VAT",
+    "duty-inclusive"
+   ]
+  },
+  {
+   "qid": 1646,
+   "qref": "TT-001646",
+   "id": "vatspeciallevies-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 12A (deferment of VAT on capital goods) is best described as:",
+   "options": {
+    "A": "A permanent forgiveness of the import VAT",
+    "B": "A timing relief — a cash-flow bridge that defers, but does not reduce, the import VAT ultimately payable",
+    "C": "A zero-rating of capital goods"
+   },
+   "correct": "B",
+   "explanation": "Section 12A defers the import VAT (up to 180 days, or 2-3 years for large investments) but does not reduce it — the tax is still paid by the due date. It is a cash-flow bridge, not forgiveness or zero-rating.",
+   "source_ref": "Section B.3; Section C.2; Section F pitfall 8; VAT Act s 12A",
+   "tags": [
+    "s12A",
+    "deferment",
+    "timing relief"
+   ]
+  },
+  {
+   "qid": 1647,
+   "qref": "TT-001647",
+   "id": "vatspeciallevies-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the default maximum deferment period the Commissioner may authorise under section 12A(1)?",
+   "options": {
+    "A": "Not exceeding 180 days from the deemed-import date",
+    "B": "Exactly 12 months",
+    "C": "Indefinitely"
+   },
+   "correct": "A",
+   "explanation": "Section 12A(1) authorises deferment for a prescribed period not exceeding 180 days from the deemed-import date. Larger qualifying investments may get 2-3 years under s 12A(1b), but the default cap is 180 days — not 12 months or indefinite.",
+   "source_ref": "Section B.3 (s 12A(1)); Section C.2; VAT Act s 12A(1)",
+   "tags": [
+    "s12A",
+    "180 days"
+   ]
+  },
+  {
+   "qid": 1648,
+   "qref": "TT-001648",
+   "id": "vatspeciallevies-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which industry was newly added to the section 12A(4) capital-goods deferment list with effect from 1 January 2025?",
+   "options": {
+    "A": "Energy-generation equipment for energy-generation projects",
+    "B": "Retail and hospitality",
+    "C": "Financial services"
+   },
+   "correct": "A",
+   "explanation": "Section 12A(4)(f) added energy-generation equipment for energy-generation projects, inserted by the Finance (No. 2) Act 7 of 2024 w.e.f. 1 January 2025, alongside mining, manufacturing, agriculture, aviation and medical. Retail/hospitality and financial services are not on the list.",
+   "source_ref": "Executive Summary; Section B.3 (s 12A(4)(f)); VAT Act s 12A(4)(f)",
+   "tags": [
+    "s12A(4)",
+    "energy generation",
+    "2025"
+   ]
+  },
+  {
+   "qid": 1649,
+   "qref": "TT-001649",
+   "id": "vatspeciallevies-q08",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A factory imports qualifying plant with a VAT base of USD 500,000, obtains a 180-day deferment under section 12A, then sells the plant unused after three months. What is the consequence?",
+   "options": {
+    "A": "Nothing — deferment becomes a permanent saving once granted",
+    "B": "A clawback: an additional amount of tax equal to the deferred tax (USD 77,500) plus interest under section 46, waivable only if the Commissioner is satisfied there was no intent to evade",
+    "C": "Only a fixed administrative penalty of USD 30"
+   },
+   "correct": "B",
+   "explanation": "Section 12A(2) triggers a clawback on disposal/misuse: additional tax equal to the deferred tax (500,000 × 15.5% = USD 77,500) plus s 46 interest. The Commissioner may waive it only if satisfied there was no intent to evade. Deferment is timing, not forgiveness.",
+   "source_ref": "Section C.2; Section D.2; Section H Answer 4; VAT Act s 12A(2), s 46",
+   "tags": [
+    "s12A(2)",
+    "clawback",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 1650,
+   "qref": "TT-001650",
+   "id": "vatspeciallevies-q09",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why do the export taxes in sections 12B-12F open with the words 'notwithstanding section ten(1)'?",
+   "options": {
+    "A": "To confirm the exports remain zero-rated",
+    "B": "To override the zero-rating that exports would otherwise enjoy under section 10, turning the raw export into a taxed event to discourage exporting unbeneficiated resources",
+    "C": "Because section 10 has been repealed"
+   },
+   "correct": "B",
+   "explanation": "A normal export is zero-rated under s 10 (destination principle). The phrase 'notwithstanding section ten(1)' deliberately overrides that, imposing a positive tax on raw-commodity exports to push producers to beneficiate inside Zimbabwe. It does not preserve zero-rating, and s 10 is not repealed.",
+   "source_ref": "Executive Summary; Section C.3; Section H Answer 2; VAT Act ss 12B-12F, s 10",
+   "tags": [
+    "export tax",
+    "notwithstanding s10",
+    "beneficiation"
+   ]
+  },
+  {
+   "qid": 1651,
+   "qref": "TT-001651",
+   "id": "vatspeciallevies-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the common valuation rule for the export taxes in sections 12B-12F?",
+   "options": {
+    "A": "The lower of market value or bill-of-entry value",
+    "B": "The higher of (a) market value on the export date and (b) the bill-of-entry value under section 54 of the Customs Act",
+    "C": "Always the invoice price agreed with the foreign buyer"
+   },
+   "correct": "B",
+   "explanation": "Each export tax takes the HIGHER of market value or the s 54 bill-of-entry value — an anti-avoidance design that stops exporters understating the export price. Taking the lower figure or simply the invoice price would defeat that purpose.",
+   "source_ref": "Section B.4; Section C.3; Section H Answer 2; Section F pitfall 9; VAT Act ss 12B-12F",
+   "tags": [
+    "export tax",
+    "valuation",
+    "higher of"
+   ]
+  },
+  {
+   "qid": 1652,
+   "qref": "TT-001652",
+   "id": "vatspeciallevies-q11",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the export-tax rate on unbeneficiated lithium under section 12B?",
+   "options": {
+    "A": "5% on the gross fair market value",
+    "B": "15% on the gross fair market value",
+    "C": "0.75% per kilogram"
+   },
+   "correct": "A",
+   "explanation": "Section 12B imposes 5% on the gross fair market value of unbeneficiated lithium exported. The 15% and US$0.75/kg figures belong to the hides tax (s 12C), not lithium.",
+   "source_ref": "Section B.4 (s 12B); Table 1; VAT Act s 12B",
+   "tags": [
+    "s12B",
+    "lithium",
+    "5%"
+   ]
+  },
+  {
+   "qid": 1653,
+   "qref": "TT-001653",
+   "id": "vatspeciallevies-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12C, the export tax on unbeneficiated hides is:",
+   "options": {
+    "A": "US$0.75 per kg only",
+    "B": "US$0.75 per kg, or 15% of the export consignment, whichever yields the higher tax",
+    "C": "A flat 5% of fair market value"
+   },
+   "correct": "B",
+   "explanation": "Section 12C charges US$0.75 per kg of unbeneficiated hides OR 15% of the export consignment, whichever yields the higher tax. It is not the per-kg figure alone, nor the 5% lithium rate.",
+   "source_ref": "Section B.4 (s 12C); Table 1; VAT Act s 12C",
+   "tags": [
+    "s12C",
+    "hides",
+    "higher of"
+   ]
+  },
+  {
+   "qid": 1654,
+   "qref": "TT-001654",
+   "id": "vatspeciallevies-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A platinum producer exports unbeneficiated platinum valued at USD 40,000,000 in a year when section 12D is in force. It has built a concentrate plant and a smelter to matte (but no refinery). What is the section 12D export tax?",
+   "options": {
+    "A": "USD 2,000,000 (5%)",
+    "B": "USD 1,000,000 (2.5%)",
+    "C": "USD 400,000 (1%)"
+   },
+   "correct": "B",
+   "explanation": "The s 12D ladder: 5% (concentrate plant), 2.5% (additionally smelter to matte), 1% (additionally base-metal refinery), 0% (precious-metal refinery). With a concentrate plant AND smelter to matte the rate is 2.5%: 40,000,000 × 2.5% = USD 1,000,000. 5% ignores the smelter; 1% assumes a refinery it does not have.",
+   "source_ref": "Section B.4 (s 12D); Section D.3; Section H Answer 3; VAT Act s 12D",
+   "tags": [
+    "s12D",
+    "platinum",
+    "beneficiation ladder",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 1655,
+   "qref": "TT-001655",
+   "id": "vatspeciallevies-q14",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What practical caveat applies specifically to applying the section 12D platinum export tax?",
+   "options": {
+    "A": "It always applies at 5% regardless of beneficiation",
+    "B": "Its commencement has been repeatedly suspended (e.g. suspended for 2023-2024), so you must confirm it is in force for the relevant period",
+    "C": "It can never be reduced below 5%"
+   },
+   "correct": "B",
+   "explanation": "Section 12D has been suspended and revived several times (most recently suspended for 1 Jan 2023 to 31 Dec 2024), so the practitioner must check whether it is in force before applying any rate. It is also beneficiation-tiered down to 0%, not fixed at 5%.",
+   "source_ref": "Section B.4 (s 12D); Section C.3; Section F pitfall 5; VAT Act s 12D",
+   "tags": [
+    "s12D",
+    "suspended",
+    "in force"
+   ]
+  },
+  {
+   "qid": 1656,
+   "qref": "TT-001656",
+   "id": "vatspeciallevies-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12E, the export tax on cut dimensional stone is 2.5% — but no tax is payable if:",
+   "options": {
+    "A": "The stone is exported within 30 days",
+    "B": "The cut sheets are smoothed at the edges and polished in Zimbabwe",
+    "C": "The exporter is a registered operator"
+   },
+   "correct": "B",
+   "explanation": "The proviso to s 12E(1) makes the tax nil if the cut sheets are smoothed at the edges and polished in Zimbabwe — finishing the stone domestically eliminates the tax, reflecting the beneficiation incentive. Speed of export or registration status is irrelevant.",
+   "source_ref": "Section B.4 (s 12E); Section C.3; Section D.3; VAT Act s 12E",
+   "tags": [
+    "s12E",
+    "dimensional stone",
+    "polishing relief"
+   ]
+  },
+  {
+   "qid": 1657,
+   "qref": "TT-001657",
+   "id": "vatspeciallevies-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mutoko Granite exports cut black-granite sheets with a gross fair market value of USD 1,000,000, NOT edge-smoothed or polished in Zimbabwe. What is the section 12E export tax?",
+   "options": {
+    "A": "USD 50,000 (5%)",
+    "B": "USD 25,000 (2.5%)",
+    "C": "USD 0"
+   },
+   "correct": "B",
+   "explanation": "Cut dimensional stone is taxed at 2.5%: 1,000,000 × 2.5% = USD 25,000. The 5% rate is for UNCUT stone; USD 0 would apply only if the sheets were smoothed and polished in Zimbabwe (which they are not).",
+   "source_ref": "Section D.3 worked example; VAT Act s 12E",
+   "tags": [
+    "s12E",
+    "calculation",
+    "cut stone"
+   ]
+  },
+  {
+   "qid": 1658,
+   "qref": "TT-001658",
+   "id": "vatspeciallevies-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12F, the export tax on dried medicinal-cannabis flowers is:",
+   "options": {
+    "A": "10%",
+    "B": "20%",
+    "C": "5%"
+   },
+   "correct": "B",
+   "explanation": "Section 12F sets 10% on finished packaged oils, 15% on bulk extracted oils requiring further processing, and 20% on dried medicinal-cannabis flowers. The dried flowers attract the top 20% rate; 10% is the finished-oil rate and 5% is not a 12F rate.",
+   "source_ref": "Section B.4 (s 12F); Table 1; VAT Act s 12F",
+   "tags": [
+    "s12F",
+    "cannabis",
+    "20%"
+   ]
+  },
+  {
+   "qid": 1659,
+   "qref": "TT-001659",
+   "id": "vatspeciallevies-q18",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the rate of the fast-food surcharge, and where is it fixed?",
+   "options": {
+    "A": "1%, fixed by Finance Act section 22R",
+    "B": "15.5%, fixed by the VAT Schedule",
+    "C": "20%, fixed by Finance Act section 22S"
+   },
+   "correct": "A",
+   "explanation": "The fast-food surcharge is 1%, the rate fixed by Finance Act section 22R (the VAT Act s 12G provides the charging machinery). 20%/s 22S is the plastic-bag surcharge; 15.5% is the standard VAT rate.",
+   "source_ref": "Section B.5; Section B.6 (FA s 22R); Section C.4; VAT Act s 12G; FA s 22R",
+   "tags": [
+    "s12G",
+    "fast food",
+    "1%"
+   ]
+  },
+  {
+   "qid": 1660,
+   "qref": "TT-001660",
+   "id": "vatspeciallevies-q19",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "For a registered operator, the 1% fast-food surcharge is computed on what base?",
+   "options": {
+    "A": "The VAT-exclusive sale value",
+    "B": "The sale value INCLUSIVE of VAT",
+    "C": "Profit margin on the sale"
+   },
+   "correct": "B",
+   "explanation": "Finance Act s 22R levies the 1% on the sale value inclusive of VAT where the seller is a registered operator — so the surcharge sits on top of a VAT-inclusive price. Computing it on the tax-exclusive figure (or on margin) under-declares the surcharge (pitfall 3).",
+   "source_ref": "Section B.6 (FA s 22R); Section C.4; Section F pitfall 3; FA s 22R",
+   "tags": [
+    "fast food",
+    "VAT-inclusive base"
+   ]
+  },
+  {
+   "qid": 1661,
+   "qref": "TT-001661",
+   "id": "vatspeciallevies-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is a 'specified fast food' for the surcharge, per Finance Act section 22R?",
+   "options": {
+    "A": "Fresh unprocessed vegetables sold at a market stall",
+    "B": "Pizza, burger, hot dog, shawarma, tacos, French fries, chicken or doughnut sold by a fast food operator",
+    "C": "Bulk grain sold to a miller"
+   },
+   "correct": "B",
+   "explanation": "Section 22R lists pizza, burger, hot dog, shawarma (a 'wrap'), tacos, French fries, chicken, doughnut, or similar prescribed food, sold by a restaurant/take-away/supermarket/retail outlet/hotel/lodge. Raw vegetables and bulk grain are not specified fast foods.",
+   "source_ref": "Section B.6 (FA s 22R); Section C.4; FA s 22R",
+   "tags": [
+    "specified fast food",
+    "definition"
+   ]
+  },
+  {
+   "qid": 1662,
+   "qref": "TT-001662",
+   "id": "vatspeciallevies-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When must a fast-food operator render the surcharge return and pay the surcharge?",
+   "options": {
+    "A": "Return by the 5th and payment by the 10th of the month following the month of sale",
+    "B": "Both by the 25th of the same month",
+    "C": "On the same VAT 7 cycle as ordinary VAT"
+   },
+   "correct": "A",
+   "explanation": "Section 12G(2) requires the return by the 5th and payment by the 10th of the month after the month of sale — earlier than and separate from the VAT 7 cycle. Diarising only the VAT 7 dates guarantees a late surcharge (pitfall 2).",
+   "source_ref": "Section B.5 (s 12G(2)); Section C.4; Section F pitfall 2; VAT Act s 12G(2)",
+   "tags": [
+    "s12G",
+    "deadlines",
+    "5th/10th"
+   ]
+  },
+  {
+   "qid": 1663,
+   "qref": "TT-001663",
+   "id": "vatspeciallevies-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Bulawayo Bites (a registered operator) sells specified fast food for a VAT-inclusive total of USD 30,000 in January 2026. What is the fast-food surcharge?",
+   "options": {
+    "A": "USD 259.74",
+    "B": "USD 300.00",
+    "C": "USD 4,025.97"
+   },
+   "correct": "B",
+   "explanation": "The 1% surcharge is on the VAT-inclusive sale value: 1% × USD 30,000 = USD 300.00. USD 259.74 wrongly applies 1% to the tax-exclusive value (30,000 × 100/115.5); USD 4,025.97 is the embedded output VAT (30,000 × 15.5/115.5), a different charge.",
+   "source_ref": "Section G Q1; Section H Answer 1; FA s 22R; rate 15.5%",
+   "tags": [
+    "calculation",
+    "fast food",
+    "surcharge"
+   ]
+  },
+  {
+   "qid": 1664,
+   "qref": "TT-001664",
+   "id": "vatspeciallevies-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the rate of the disposable plastic-bag surcharge under section 12H / Finance Act section 22S?",
+   "options": {
+    "A": "1%",
+    "B": "20%",
+    "C": "15.5%"
+   },
+   "correct": "B",
+   "explanation": "The plastic-bag surcharge is 20% (Finance Act s 22S) on the sale value (manufacturer) or 20% of the CIF value (importer). 1% is the fast-food rate; 15.5% is the standard VAT rate.",
+   "source_ref": "Section B.5; Section B.6 (FA s 22S); Table 1; VAT Act s 12H; FA s 22S",
+   "tags": [
+    "s12H",
+    "plastic bags",
+    "20%"
+   ]
+  },
+  {
+   "qid": 1665,
+   "qref": "TT-001665",
+   "id": "vatspeciallevies-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kadoma Wholesale imports a consignment of disposable plastic carrier bags with a CIF value of USD 8,000. What is the plastic-bag surcharge, and when is it payable?",
+   "options": {
+    "A": "USD 1,600, payable on submission of the bill of entry",
+    "B": "USD 80, payable by the 10th of the next month",
+    "C": "USD 1,600, payable on the VAT 7 return"
+   },
+   "correct": "A",
+   "explanation": "For an importer, the surcharge is 20% of CIF: 20% × 8,000 = USD 1,600, payable on submission of the bill of entry (s 12H(2)(b)). The manufacturer's 5th/10th cycle does not apply to importers, and it is not reported on the VAT 7.",
+   "source_ref": "Section B.5; Section D.2 worked example; VAT Act s 12H(2)(b); FA s 22S",
+   "tags": [
+    "s12H",
+    "importer",
+    "CIF",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 1666,
+   "qref": "TT-001666",
+   "id": "vatspeciallevies-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Harare Polybags manufactures and sells disposable plastic carrier bags for a total sale value of USD 50,000 in a month. What is the plastic-bag surcharge?",
+   "options": {
+    "A": "USD 10,000",
+    "B": "USD 7,750",
+    "C": "USD 500"
+   },
+   "correct": "A",
+   "explanation": "Manufacturer surcharge = 20% of sale value = 20% × 50,000 = USD 10,000, a separate charge to the Consolidated Revenue Fund (not VAT, not creditable). USD 7,750 wrongly applies 15.5%; USD 500 wrongly applies 1%.",
+   "source_ref": "Section D.2 worked example; VAT Act s 12H; FA s 22S",
+   "tags": [
+    "s12H",
+    "manufacturer",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 1667,
+   "qref": "TT-001667",
+   "id": "vatspeciallevies-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson flags a cross-reference numbering mismatch. What is the correct position?",
+   "options": {
+    "A": "Finance Act s 22R/22S cite VAT Act ss 12F/12G, but the live numbers are s 12G (fast food) and s 12H (plastic bags) — the Finance Act references are one section behind",
+    "B": "The VAT Act numbers are wrong and the Finance Act numbers govern",
+    "C": "There is no mismatch; all numbers align perfectly"
+   },
+   "correct": "A",
+   "explanation": "Finance Act s 22R says 'section 12F' and s 22S says 'section 12G', but in the VAT Act 12F is medicinal cannabis, 12G is fast food and 12H is plastic bags. The cannabis insertion (12F) shifted the later sections down by one, so the Finance Act cross-references lag by one. Read the substance (fast food 1%, plastic bags 20%).",
+   "source_ref": "Executive Summary; Section B.7; Section H Answer 5; Section F pitfall 7; VAT Act ss 12F-12H; FA ss 22R-22S",
+   "tags": [
+    "cross-reference mismatch",
+    "12G",
+    "12H"
+   ]
+  },
+  {
+   "qid": 1668,
+   "qref": "TT-001668",
+   "id": "vatspeciallevies-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A takeaway owner says: 'I already account for VAT on my fast-food sales, so the surcharge is covered.' Is he right?",
+   "options": {
+    "A": "Yes — VAT and the surcharge are the same obligation",
+    "B": "No — the surcharge is a wholly separate return and payment (by the 5th/10th); filing only a VAT 7 does not discharge it",
+    "C": "Yes, provided he is a registered operator"
+   },
+   "correct": "B",
+   "explanation": "The fast-food surcharge is not output tax and is not on the VAT 7; it has its own return (by the 5th) and payment (by the 10th) and is not offset by input tax. Filing only a VAT 7 leaves the surcharge undischarged — the commonest real-world failure (pitfall 1).",
+   "source_ref": "Section D.1; Section F pitfalls 1-2; VAT Act s 12G",
+   "tags": [
+    "separate return",
+    "fast food",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 1669,
+   "qref": "TT-001669",
+   "id": "vatspeciallevies-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Sandawana Lithium exports unbeneficiated lithium with a gross fair market value of USD 5,000,000 (no SEZ relief). What is the section 12B export tax, and can the company zero-rate the export?",
+   "options": {
+    "A": "USD 250,000; and it cannot zero-rate, because the tax is imposed 'notwithstanding section 10(1)'",
+    "B": "USD 0; the export is zero-rated under section 10",
+    "C": "USD 750,000; and it may still recover input tax as a zero-rated supply"
+   },
+   "correct": "A",
+   "explanation": "Section 12B tax = 5% × 5,000,000 = USD 250,000. Because it is imposed 'notwithstanding section 10(1)', the raw lithium export does NOT enjoy zero-rating — it is a taxed event, not a 0% supply recovering input tax (pitfall 4).",
+   "source_ref": "Section D.3 worked example; Section F pitfall 4; VAT Act s 12B, s 10",
+   "tags": [
+    "s12B",
+    "lithium",
+    "calculation",
+    "no zero-rating"
+   ]
+  },
+  {
+   "qid": 1670,
+   "qref": "TT-001670",
+   "id": "vatspeciallevies-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A platinum miner claims the 1% section 12D tier (base-metal refinery) but cannot document that it has built the refinery. On audit, what is the likely outcome and why?",
+   "options": {
+    "A": "The 1% tier stands automatically once claimed",
+    "B": "The claim is reversed with penalties, because the burden of proof is on the taxpayer to justify a lower tier",
+    "C": "ZIMRA must prove the refinery does not exist before adjusting"
+   },
+   "correct": "B",
+   "explanation": "Sections 12D/12E reward in-country beneficiation, but the burden of proof is on the taxpayer (Packers International). Claiming the 1% (or 0%) tier without the refinery it presupposes will be reversed on audit with penalties — concessional treatment requires the statutory conditions to be met (pitfall 6).",
+   "source_ref": "Section E (case law); Section F pitfall 6; VAT Act s 12D",
+   "tags": [
+    "s12D",
+    "burden of proof",
+    "PIL"
+   ]
+  },
+  {
+   "qid": 1671,
+   "qref": "TT-001671",
+   "id": "vatspeciallevies-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act section 30, if the Minister amends the VAT rate by statutory instrument, the change is void unless:",
+   "options": {
+    "A": "It is confirmed by a Bill passing its second reading within 28 sitting days and becoming law within 6 months (s 30(2)), with refunds under s 31 if not confirmed",
+    "B": "The Minister publishes a press statement",
+    "C": "It is approved by ZIMRA's board"
+   },
+   "correct": "A",
+   "explanation": "Finance Act s 30(2) voids a ministerial rate change unless confirmed by a Bill (second reading within 28 sitting days, law within 6 months); s 31 provides refunds/adjustments if Parliament declines. This reflects the constitutional reservation of rate-setting to Parliament (Mlilo, Gonese). A press statement or board approval is insufficient.",
+   "source_ref": "Section B.6; Section E (Mlilo, Gonese); FA ss 30-31",
+   "tags": [
+    "FA s30",
+    "delegated taxation",
+    "Parliament"
+   ]
+  },
+  {
+   "qid": 1672,
+   "qref": "TT-001672",
+   "id": "vatspeciallevies-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Do the section 12B-12H export taxes and surcharges generate any input tax credit?",
+   "options": {
+    "A": "Yes — they are fully creditable like ordinary VAT",
+    "B": "No — they generate no input tax and are a final cost",
+    "C": "Only the fast-food surcharge is creditable"
+   },
+   "correct": "B",
+   "explanation": "None of the export taxes or surcharges generates an input tax credit; they are stand-alone final costs to the Consolidated Revenue Fund and are not netted in the s 15(3) computation. Treating them as creditable VAT is the costliest error (pitfall 1).",
+   "source_ref": "Section A; Section C.5 step 6; Table 2; Section F pitfall 1; VAT Act ss 12B-12H",
+   "tags": [
+    "no input credit",
+    "final cost"
+   ]
+  },
+  {
+   "qid": 1673,
+   "qref": "TT-001673",
+   "id": "vatspeciallevies-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 12(1), goods sitting in a bonded warehouse are treated how for import-VAT purposes?",
+   "options": {
+    "A": "They are taxed immediately on arrival at the warehouse",
+    "B": "They are not yet 'imported' for VAT until entered for home consumption, and a supply of warehoused goods before entry is disregarded",
+    "C": "They are permanently exempt from import VAT"
+   },
+   "correct": "B",
+   "explanation": "Section 12(1) deems goods imported on entry for home consumption; goods in a bonded warehouse are not yet imported for VAT, and a supply of such goods before entry is disregarded — preventing a VAT charge on warehouse-to-warehouse dealings before the goods enter the economy. They are neither taxed on arrival nor permanently exempt.",
+   "source_ref": "Section B.2 (s 12(1)); Section C.1; VAT Act s 12(1)",
+   "tags": [
+    "s12(1)",
+    "bonded warehouse",
+    "deemed import"
+   ]
+  },
+  {
+   "qid": 1674,
+   "qref": "TT-001674",
+   "id": "vatspeciallevies-q33",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The standard VAT rate is relevant to which charge in this family, and why?",
+   "options": {
+    "A": "To the fast-food surcharge, because its 1% base is VAT-inclusive where the seller is a registered operator",
+    "B": "To the platinum export tax, which is charged at the VAT rate",
+    "C": "To none — the standard rate is irrelevant throughout"
+   },
+   "correct": "A",
+   "explanation": "The standard rate (15% / 15.5% from 2026) matters at one junction: the 1% fast-food surcharge sits on a VAT-inclusive base for registered operators, so it is computed on top of a VAT-inclusive price. The export taxes use their own statutory bases, not the VAT rate.",
+   "source_ref": "Executive Summary; Section C.4; Section I; FA s 22R; rate 15.5%",
+   "tags": [
+    "standard rate",
+    "VAT-inclusive",
+    "fast food"
+   ]
+  },
+  {
+   "qid": 1675,
+   "qref": "TT-001675",
+   "id": "vatspeciallevies-q34",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Classify each correctly: (i) deferring import VAT on a new factory's plant, and (ii) a supermarket selling chicken and chips. Which sections apply?",
+   "options": {
+    "A": "(i) section 12A deferment; (ii) section 12G fast-food surcharge",
+    "B": "(i) section 12B export tax; (ii) section 12H plastic-bag surcharge",
+    "C": "(i) section 12 import VAT only; (ii) ordinary VAT only, no surcharge"
+   },
+   "correct": "A",
+   "explanation": "Deferring import VAT on qualifying capital plant is the section 12A deferment relief; a supermarket selling specified fast food (chicken and chips) attracts the section 12G fast-food surcharge (1%). Section 12B is an export tax and 12H is plastic bags — neither fits these facts.",
+   "source_ref": "Section C.5 classify-step; Section D; VAT Act ss 12A, 12G",
+   "tags": [
+    "classification",
+    "s12A",
+    "s12G"
+   ]
+  }
+ ]
+}

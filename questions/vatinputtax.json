@@ -1,0 +1,720 @@
+{
+ "lesson_slug": "vatinputtax",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "Input Tax Deductions",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 1424,
+   "qref": "TT-001424",
+   "id": "vatinputtax-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the input tax credit achieve in the VAT system?",
+   "options": {
+    "A": "It taxes gross turnover at every stage",
+    "B": "It makes VAT a tax on value added, so a registered operator remits output tax minus input tax and does not bear VAT on its inputs",
+    "C": "It exempts registered operators from VAT entirely"
+   },
+   "correct": "B",
+   "explanation": "The input tax deduction is the clawback that makes VAT non-cumulative: an operator remits output tax minus input tax (s 15(3)) and is tax-transparent on its purchases. A describes a cascading turnover tax; operators are not exempt (C).",
+   "source_ref": "Section A / I; VAT Act s 15(3)",
+   "tags": [
+    "input tax",
+    "value added",
+    "credit"
+   ]
+  },
+  {
+   "qid": 1425,
+   "qref": "TT-001425",
+   "id": "vatinputtax-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of the following is NOT one of the species of 'input tax' defined in section 2?",
+   "options": {
+    "A": "Actual tax charged under section 6 by a supplier or on importation",
+    "B": "Notional input tax on second-hand fixed property and on repossessed instalment-credit goods",
+    "C": "A deduction for the operator's own salary costs"
+   },
+   "correct": "C",
+   "explanation": "Section 2 defines input tax as (a) actual tax charged under s 6 (incl. imported goods/services) and (b)/(c) two notional credits (second-hand fixed property; repossessed goods). Salaries (C) carry no VAT and are not input tax.",
+   "source_ref": "Section B.1; VAT Act s 2 'input tax'",
+   "tags": [
+    "input tax",
+    "definition",
+    "notional"
+   ]
+  },
+  {
+   "qid": 1426,
+   "qref": "TT-001426",
+   "id": "vatinputtax-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 15(2), what must a registered operator hold to deduct input tax on a normal local purchase?",
+   "options": {
+    "A": "A valid fiscal tax invoice",
+    "B": "A signed delivery note",
+    "C": "A bank statement showing payment"
+   },
+   "correct": "A",
+   "explanation": "Section 15(2) prohibits a deduction unless a valid tax invoice (now a fiscal tax invoice under the s 2 definition), bill of entry, or prescribed record is held. A delivery note (B) or bank statement (C) is not a tax invoice.",
+   "source_ref": "Section B.2 / C.2 / F.1; VAT Act s 15(2), s 2 'tax invoice'",
+   "tags": [
+    "documentary gate",
+    "fiscal tax invoice",
+    "s15(2)"
+   ]
+  },
+  {
+   "qid": 1427,
+   "qref": "TT-001427",
+   "id": "vatinputtax-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within what maximum period must input tax be claimed under section 15(2)(a)?",
+   "options": {
+    "A": "The return period or 12 months, whichever is longer",
+    "B": "Six years",
+    "C": "No time limit applies"
+   },
+   "correct": "A",
+   "explanation": "Section 15(2)(a) requires the document to be held and the deduction made within the return period or 12 months, whichever is longer (PIL (Pvt) Ltd v ZIMRA). Six years (B) is the record-retention period; there is a limit (C).",
+   "source_ref": "Section B.2 / C.2; VAT Act s 15(2)(a); PIL (Pvt) Ltd v ZIMRA 17-HH-213",
+   "tags": [
+    "12-month window",
+    "time limit",
+    "PIL"
+   ]
+  },
+  {
+   "qid": 1428,
+   "qref": "TT-001428",
+   "id": "vatinputtax-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Input tax on which acquisition is blocked outright by section 16(2)(d)?",
+   "options": {
+    "A": "A delivery truck used to carry stock",
+    "B": "A passenger motor vehicle (e.g. a saloon car for a director)",
+    "C": "Trading stock acquired for resale"
+   },
+   "correct": "B",
+   "explanation": "Section 16(2)(d) blocks input tax on passenger motor vehicles (Regulation 18 -> Fourth Schedule para 14(2), Income Tax Act). A goods/delivery vehicle (A) is not a passenger motor vehicle; trading stock (C) is fully recoverable.",
+   "source_ref": "Section B.3 / C.4; VAT Act s 16(2)(d); Reg 18",
+   "tags": [
+    "blocked",
+    "passenger motor vehicle",
+    "s16(2)(d)"
+   ]
+  },
+  {
+   "qid": 1429,
+   "qref": "TT-001429",
+   "id": "vatinputtax-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Input tax on which of the following is denied as 'entertainment' under section 16(2)(a)?",
+   "options": {
+    "A": "A client lunch / corporate hospitality",
+    "B": "Raw materials for manufacturing",
+    "C": "Electricity for the factory"
+   },
+   "correct": "A",
+   "explanation": "Section 16(2)(a) blocks input tax on entertainment (food, beverages, hospitality of any kind), which sweeps up client lunches. Raw materials (B) and factory electricity (C) are ordinary taxable-use inputs.",
+   "source_ref": "Section B.3 / C.3; VAT Act s 16(2)(a); s 2 'entertainment'",
+   "tags": [
+    "blocked",
+    "entertainment",
+    "s16(2)(a)"
+   ]
+  },
+  {
+   "qid": 1430,
+   "qref": "TT-001430",
+   "id": "vatinputtax-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the proviso to section 16(1), if taxable intended use is at least 90% of total use, the operator may:",
+   "options": {
+    "A": "claim nothing",
+    "B": "treat the acquisition as wholly taxable and recover 100%",
+    "C": "claim exactly 90%"
+   },
+   "correct": "B",
+   "explanation": "The 90% de minimis proviso (a) to s 16(1) lets a purchase with >=90% taxable use be treated as wholly taxable (full recovery, no apportionment). It does not cap recovery at 90% (C).",
+   "source_ref": "Section B.3 / C.5; VAT Act s 16(1) proviso (a)",
+   "tags": [
+    "de minimis",
+    "90%",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1431,
+   "qref": "TT-001431",
+   "id": "vatinputtax-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Regulation 21, apportionment of input tax under section 16 must be based on:",
+   "options": {
+    "A": "floor area",
+    "B": "turnover (unless the Commissioner approves another method)",
+    "C": "headcount"
+   },
+   "correct": "B",
+   "explanation": "Regulation 21 requires apportionment on a turnover basis; any other method (floor area, headcount, transaction count) needs the Commissioner's prior approval. So A and C are only permissible with approval.",
+   "source_ref": "Section B.4 / C.5; SI 273/2003 Reg 21",
+   "tags": [
+    "apportionment",
+    "turnover",
+    "Reg 21"
+   ]
+  },
+  {
+   "qid": 1432,
+   "qref": "TT-001432",
+   "id": "vatinputtax-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "At the 15.5% standard rate, the tax fraction used to extract VAT from a VAT-inclusive amount is:",
+   "options": {
+    "A": "15/115",
+    "B": "15.5/115.5",
+    "C": "15.5/100"
+   },
+   "correct": "B",
+   "explanation": "The tax fraction is r/(100+r); at 15.5% it is 15.5/115.5 (approx 0.13420). 15/115 (A) applies to 2025 supplies; 15.5/100 (C) is the rate over 100, not the fraction.",
+   "source_ref": "Section B.4 / Table 3; VAT Act s 2 'tax fraction'",
+   "tags": [
+    "tax fraction",
+    "15.5/115.5"
+   ]
+  },
+  {
+   "qid": 1433,
+   "qref": "TT-001433",
+   "id": "vatinputtax-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 15(3)(j), an operator may deduct what amount in respect of a fiscalised electronic register?",
+   "options": {
+    "A": "100% of its cost",
+    "B": "50% of the cost of acquiring it",
+    "C": "Nothing — it is capital"
+   },
+   "correct": "B",
+   "explanation": "Section 15(3)(j) allows a deduction equal to 50% of the cost of acquiring a fiscalised electronic register — an unusual capital-cost credit inside the input-tax machinery. Neither 100% (A) nor nil (C) is correct.",
+   "source_ref": "Section B.2 / D.3 / I; VAT Act s 15(3)(j)",
+   "tags": [
+    "fiscalisation",
+    "50% credit",
+    "s15(3)(j)"
+   ]
+  },
+  {
+   "qid": 1434,
+   "qref": "TT-001434",
+   "id": "vatinputtax-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why can a zero-rated supplier recover input tax in full while an exempt supplier generally cannot, though both charge no output tax?",
+   "options": {
+    "A": "Because zero-rated supplies are not taxable supplies",
+    "B": "Because a zero-rated supply IS a taxable supply (taxed at 0%), satisfying the taxable-use nexus, whereas an exempt supply is not a taxable supply, so its input tax fails the nexus",
+    "C": "Because exempt suppliers are unregistered"
+   },
+   "correct": "B",
+   "explanation": "Input tax is recoverable only to the extent of taxable use. Zero-rated supplies (s 10) are taxable supplies at 0% — full recovery (often a refund); exempt supplies (s 11) are not taxable, so attributable input tax is irrecoverable (s 16(1)). A inverts the rule; exempt suppliers can be registered (C).",
+   "source_ref": "Section A / G/H (Answer 1); VAT Act s 2 'input tax', s 10, s 11, s 16(1)",
+   "tags": [
+    "zero-rated",
+    "exempt",
+    "taxable-use nexus"
+   ]
+  },
+  {
+   "qid": 1435,
+   "qref": "TT-001435",
+   "id": "vatinputtax-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A supplier who is not registered (or who made an exempt supply) writes 'VAT' on the invoice. Can the registered recipient recover it as input tax?",
+   "options": {
+    "A": "Yes, because the invoice states a VAT amount",
+    "B": "No — no section 6 tax was lawfully chargeable, so the amount is not 'input tax' regardless of what the invoice says",
+    "C": "Yes, but only 50%"
+   },
+   "correct": "B",
+   "explanation": "Paragraph (a) of the s 2 definition requires tax charged under s 6 and payable under it; if the supply was exempt/zero-rated or the supplier unregistered, no s 6 tax was payable and the labelled 'VAT' is not input tax. The words on the invoice (A) and a 50% rule (C) are irrelevant.",
+   "source_ref": "Section C.1 / F.6; VAT Act s 2 'input tax' para (a)",
+   "tags": [
+    "unregistered supplier",
+    "not input tax",
+    "s6"
+   ]
+  },
+  {
+   "qid": 1436,
+   "qref": "TT-001436",
+   "id": "vatinputtax-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The notional input tax on a second-hand fixed property bought from a resident non-registered seller is computed as the tax fraction of the lesser of consideration or open market value, and is:",
+   "options": {
+    "A": "uncapped",
+    "B": "capped at the amount of stamp duty payable on the acquisition",
+    "C": "capped at 50% of the price"
+   },
+   "correct": "B",
+   "explanation": "Paragraph (b) of the s 2 definition allows a notional credit (tax fraction of the lesser of consideration or OMV) but the proviso caps it at the stamp duty that is or would be payable. It is not uncapped (A) or capped at 50% (C).",
+   "source_ref": "Section B.1 / C.1; VAT Act s 2 'input tax' para (b)",
+   "tags": [
+    "notional input tax",
+    "fixed property",
+    "stamp duty cap"
+   ]
+  },
+  {
+   "qid": 1437,
+   "qref": "TT-001437",
+   "id": "vatinputtax-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Paragraph (c) of the section 2 'input tax' definition provides a notional input tax to a financier on:",
+   "options": {
+    "A": "any business asset purchase",
+    "B": "goods repossessed under an instalment credit agreement (the section 9(13) deemed consideration)",
+    "C": "employee travel reimbursements"
+   },
+   "correct": "B",
+   "explanation": "Paragraph (c) gives a notional credit equal to the tax fraction of the s 9(13) deemed consideration for goods repossessed under an instalment credit agreement, compensating the financier for the value taken back. A and C are not within the paragraph.",
+   "source_ref": "Section B.1; VAT Act s 2 'input tax' para (c), s 9(13)",
+   "tags": [
+    "notional input tax",
+    "repossession",
+    "s9(13)"
+   ]
+  },
+  {
+   "qid": 1438,
+   "qref": "TT-001438",
+   "id": "vatinputtax-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "VAT self-accounted on imported services under section 13 is recoverable as input tax (para (a)(iii)):",
+   "options": {
+    "A": "always, in full",
+    "B": "only to the extent the imported service is used in making taxable supplies",
+    "C": "never"
+   },
+   "correct": "B",
+   "explanation": "Paragraph (a)(iii) (inserted by FA 13/2019) allows input-tax recovery on imported services, but only subject to the taxable-use nexus — so an exempt business obtains no offset and bears the reverse charge as a real cost. It is neither always recoverable (A) nor never (C).",
+   "source_ref": "Section B.1 / D.3 / F.7; VAT Act s 2 'input tax' para (a)(iii), s 13",
+   "tags": [
+    "imported services",
+    "reverse charge",
+    "taxable use"
+   ]
+  },
+  {
+   "qid": 1439,
+   "qref": "TT-001439",
+   "id": "vatinputtax-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The section 16(2)(d) motor-vehicle denial blocks input tax on:",
+   "options": {
+    "A": "all commercial vehicles",
+    "B": "passenger motor vehicles (per Reg 18 -> Fourth Schedule para 14(2) of the Income Tax Act), not goods vehicles",
+    "C": "only imported vehicles"
+   },
+   "correct": "B",
+   "explanation": "The block is on passenger motor vehicles as defined by the income-tax cross-reference; a goods vehicle (delivery van, truck) escapes it. A is over-broad; the denial is not limited to imports (C).",
+   "source_ref": "Section B.3 / C.4 / F.4; VAT Act s 16(2)(d); Reg 18",
+   "tags": [
+    "motor vehicle",
+    "passenger vs goods",
+    "s16(2)(d)"
+   ]
+  },
+  {
+   "qid": 1440,
+   "qref": "TT-001440",
+   "id": "vatinputtax-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Input tax on a vehicle is recoverable despite section 16(2)(d) where it is acquired:",
+   "options": {
+    "A": "by a motor dealer in the ordinary course of trade (incl. demonstration/temporary-use vehicles)",
+    "B": "as any director's company car",
+    "C": "for occasional private weekend use"
+   },
+   "correct": "A",
+   "explanation": "The s 16(2)(d) provisos preserve recovery where the vehicle is acquired exclusively for the trade and of a specified type, or by a motor dealer in the ordinary course (demonstration/temporary-use vehicles deemed exclusively taxable). A director's passenger car (B) and private use (C) remain blocked.",
+   "source_ref": "Section B.3 / C.4; VAT Act s 16(2)(d) provisos",
+   "tags": [
+    "motor dealer",
+    "exception",
+    "s16(2)(d)"
+   ]
+  },
+  {
+   "qid": 1441,
+   "qref": "TT-001441",
+   "id": "vatinputtax-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Input tax on subscriptions to which body is blocked by section 16(2)(b)?",
+   "options": {
+    "A": "A professional accounting body required for the trade",
+    "B": "A club, association or society of a sporting, social or recreational nature",
+    "C": "A trade association directly connected to the business"
+   },
+   "correct": "B",
+   "explanation": "Section 16(2)(b) blocks fees/subscriptions for membership of a sporting, social or recreational club, association or society (e.g. a golf club) even if used to court clients. It does not target professional/trade memberships necessary for the business.",
+   "source_ref": "Section B.3 / C.3; VAT Act s 16(2)(b)",
+   "tags": [
+    "club subscriptions",
+    "blocked",
+    "s16(2)(b)"
+   ]
+  },
+  {
+   "qid": 1442,
+   "qref": "TT-001442",
+   "id": "vatinputtax-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Regulations 27-28, a new registrant may claim pre-registration input tax on stocks and consumables on hand where tax was paid and the stock was acquired:",
+   "options": {
+    "A": "at any time before registration",
+    "B": "not more than 6 months before registration",
+    "C": "within the same week as registration"
+   },
+   "correct": "B",
+   "explanation": "Regulations 27-28 allow a new-registrant credit on stocks/consumables on hand, on proof tax was actually paid, provided the stock was acquired no more than 6 months before registration. A (any time) and C (one week) are wrong.",
+   "source_ref": "Section B.4 / F.9; SI 273/2003 Regs 27-28",
+   "tags": [
+    "pre-registration",
+    "stock",
+    "6 months"
+   ]
+  },
+  {
+   "qid": 1443,
+   "qref": "TT-001443",
+   "id": "vatinputtax-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An operator who was entitled to deduct input tax but did not claim it may carry the deduction forward under section 15(4)(a):",
+   "options": {
+    "A": "indefinitely",
+    "B": "but not later than the end of the 12-month 'longer period' in section 15(2)(a)",
+    "C": "only into the very next period"
+   },
+   "correct": "B",
+   "explanation": "Section 15(4)(a) permits carry-forward but caps it at the same 12-month window as s 15(2)(a) (PIL). It is not indefinite (A) and is not limited to the next period only (C).",
+   "source_ref": "Section B.2 / C.2 / F.2; VAT Act s 15(4)(a), s 15(2)(a)",
+   "tags": [
+    "carry-forward",
+    "12 months",
+    "s15(4)"
+   ]
+  },
+  {
+   "qid": 1444,
+   "qref": "TT-001444",
+   "id": "vatinputtax-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An operator wishes to apportion mixed-use input tax on a floor-area basis instead of turnover. What is required?",
+   "options": {
+    "A": "Nothing — any reasonable method is allowed",
+    "B": "The Commissioner's prior approval under Regulation 21(2)",
+    "C": "A ruling from the Fiscal Appeal Court"
+   },
+   "correct": "B",
+   "explanation": "Regulation 21 mandates a turnover basis; any other method requires the Commissioner's prior approval (Reg 21(2)). Adopting a non-turnover method without approval risks recomputation on audit. A is wrong; no FAC ruling (C) is needed.",
+   "source_ref": "Section B.4 / C.5 / F.5; SI 273/2003 Reg 21(2)",
+   "tags": [
+    "apportionment",
+    "Commissioner approval",
+    "method"
+   ]
+  },
+  {
+   "qid": 1445,
+   "qref": "TT-001445",
+   "id": "vatinputtax-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is the 90% de minimis rule in section 16(1) symmetrical (i.e. does a <=10% taxable use force 0% recovery)?",
+   "options": {
+    "A": "Yes — <=10% taxable use means no recovery",
+    "B": "No — it is a one-way simplification: >=90% taxable use gives full recovery, but a low taxable use does not force nil; it is apportioned",
+    "C": "Yes, and it also caps recovery at 90%"
+   },
+   "correct": "B",
+   "explanation": "The proviso is a one-way simplification: at >=90% taxable use, treat as wholly taxable. It does not operate in reverse to deny all recovery at low taxable use — that is dealt with by ordinary apportionment. A and C misstate the rule.",
+   "source_ref": "Section C.5; VAT Act s 16(1) proviso (a)",
+   "tags": [
+    "de minimis",
+    "one-way",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1446,
+   "qref": "TT-001446",
+   "id": "vatinputtax-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For apportionment under section 16(1), the measure of use is:",
+   "options": {
+    "A": "actual use over the asset's whole life",
+    "B": "the intended use at acquisition (with later divergence handled by the section 17 change-of-use adjustment)",
+    "C": "whichever use gives the higher recovery"
+   },
+   "correct": "B",
+   "explanation": "Section 16(1) apportions by reference to intended use at acquisition; material divergence between intended and actual use is recalibrated later by the s 17 change-of-use adjustment. A and C are not the statutory measure.",
+   "source_ref": "Section C.5; VAT Act s 16(1), s 17",
+   "tags": [
+    "apportionment",
+    "intended use",
+    "change of use"
+   ]
+  },
+  {
+   "qid": 1447,
+   "qref": "TT-001447",
+   "id": "vatinputtax-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where an amount of input tax qualifies for deduction under more than one provision, section 16(4) provides that it:",
+   "options": {
+    "A": "may be deducted under each provision",
+    "B": "may be deducted only once",
+    "C": "is automatically denied"
+   },
+   "correct": "B",
+   "explanation": "Section 16(4) is the no-double-deduction rule: an amount qualifying under more than one provision may be deducted only once. A would double-count; C wrongly denies a valid single deduction.",
+   "source_ref": "Section B.3; VAT Act s 16(4)",
+   "tags": [
+    "no double deduction",
+    "s16(4)"
+   ]
+  },
+  {
+   "qid": 1448,
+   "qref": "TT-001448",
+   "id": "vatinputtax-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Input tax on the export taxes paid on unbeneficiated lithium, hides, platinum, dimensional stone or medicinal cannabis (ss 12B-12F) is:",
+   "options": {
+    "A": "fully recoverable as input tax",
+    "B": "blocked by section 16(2)(e)",
+    "C": "recoverable at 50%"
+   },
+   "correct": "B",
+   "explanation": "Section 16(2)(e) blocks input tax in respect of the mineral export taxes under ss 12B-12F. It is neither fully (A) nor partly (C) recoverable.",
+   "source_ref": "Section B.3; VAT Act s 16(2)(e), ss 12B-12F",
+   "tags": [
+    "blocked",
+    "mineral export taxes",
+    "s16(2)(e)"
+   ]
+  },
+  {
+   "qid": 1449,
+   "qref": "TT-001449",
+   "id": "vatinputtax-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tarisai (registered, 2026) buys a laptop for USD 1,150 (VAT-inclusive) used 80% for client work and 20% privately, on a valid fiscal tax invoice. How much input tax is recoverable?",
+   "options": {
+    "A": "USD 154.33",
+    "B": "USD 123.46",
+    "C": "USD 30.87"
+   },
+   "correct": "B",
+   "explanation": "VAT = 1,150 x 15.5/115.5 = USD 154.33. Taxable use is 80% (below the 90% de minimis), so apportion: 154.33 x 80% = USD 123.46. A is the full unapportioned VAT; C is an unrelated figure.",
+   "source_ref": "Section D.1 (worked example); VAT Act s 16(1); tax fraction 15.5/115.5",
+   "tags": [
+    "calculation",
+    "apportionment",
+    "laptop"
+   ]
+  },
+  {
+   "qid": 1450,
+   "qref": "TT-001450",
+   "id": "vatinputtax-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "In the same 2026 period Tarisai also incurs office internet USD 230 (90% business), a client lunch USD 92, and fuel USD 200 for her saloon car, all VAT-inclusive. Adding the laptop's recoverable USD 123.46, what is her total recoverable input tax?",
+   "options": {
+    "A": "USD 154.33",
+    "B": "USD 193.55",
+    "C": "USD 167.20"
+   },
+   "correct": "A",
+   "explanation": "Internet (90% taxable) qualifies for the de minimis -> full USD 30.87 (230 x 15.5/115.5). The lunch is blocked entertainment (s 16(2)(a)) and the saloon-car fuel is blocked (s 16(2)(d)) -> nil each. Total = 123.46 + 30.87 = USD 154.33. B and C wrongly include the blocked lunch and/or fuel VAT.",
+   "source_ref": "Section D.1 (worked example); VAT Act ss 16(1), 16(2)(a), 16(2)(d)",
+   "tags": [
+    "calculation",
+    "blocked",
+    "de minimis"
+   ]
+  },
+  {
+   "qid": 1451,
+   "qref": "TT-001451",
+   "id": "vatinputtax-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mhuka Traders (2026) has taxable retail turnover USD 180,000 and exempt rental USD 20,000. Directly attributable input tax: USD 9,000 (stock, taxable) and USD 300 (flat repairs, exempt). Overhead input tax (not directly attributable) is USD 1,500. What is total recoverable input tax?",
+   "options": {
+    "A": "USD 10,500",
+    "B": "USD 10,650",
+    "C": "USD 10,275"
+   },
+   "correct": "A",
+   "explanation": "Stock USD 9,000 fully recoverable; flat repairs USD 300 fully denied (exempt). Overhead: taxable ratio = 180,000/200,000 = 90%, which meets the de minimis, so the full USD 1,500 is recoverable. Total = 9,000 + 1,500 = USD 10,500. B wrongly adds the exempt repairs; C apportions the overhead despite the de minimis.",
+   "source_ref": "Section D.2 (worked example); VAT Act s 16(1) proviso (a); Reg 21",
+   "tags": [
+    "calculation",
+    "apportionment",
+    "de minimis"
+   ]
+  },
+  {
+   "qid": 1452,
+   "qref": "TT-001452",
+   "id": "vatinputtax-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Chitungwiza Mills (2026) makes taxable supplies of USD 760,000 and exempt supplies of USD 40,000, with USD 2,000 of overhead input tax not directly attributable. How much overhead input tax is recoverable?",
+   "options": {
+    "A": "USD 2,000 in full",
+    "B": "USD 1,900",
+    "C": "USD 100"
+   },
+   "correct": "A",
+   "explanation": "Taxable ratio = 760,000/800,000 = 95%, which is >=90%, so the de minimis proviso treats the overhead as wholly taxable -> recover USD 2,000 in full. B is the apportioned figure that ignores the de minimis; C is the difference, not the recovery.",
+   "source_ref": "Section G/H (Answer 2); VAT Act s 16(1) proviso (a)",
+   "tags": [
+    "calculation",
+    "de minimis",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1453,
+   "qref": "TT-001453",
+   "id": "vatinputtax-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "In December 2025 an operator receives a valid fiscal tax invoice for USD 4,600 (VAT-inclusive) of taxable-use stock but first claims it in its November 2026 return. How much input tax is involved and is the claim valid?",
+   "options": {
+    "A": "USD 600 at 15/115; valid, because the purchase is genuine",
+    "B": "USD 600 at 15/115; invalid, because it is claimed beyond the 12-month window (s 15(2)(a)/15(4)(a); PIL)",
+    "C": "USD 617.32 at 15.5/115.5; valid"
+   },
+   "correct": "B",
+   "explanation": "The supply is a December 2025 supply, so the fraction is fixed at 15/115: 4,600 x 15/115 = USD 600. But a first claim in November 2026 is beyond the 12-month limit and is time-barred (s 15(2)(a)/15(4)(a); PIL) regardless of genuineness. A ignores the time bar; C uses the wrong 2026 fraction.",
+   "source_ref": "Section G/H (Answer 4); VAT Act s 15(2)(a), s 15(4)(a); PIL (Pvt) Ltd v ZIMRA 17-HH-213",
+   "tags": [
+    "calculation",
+    "tax fraction",
+    "time bar"
+   ]
+  },
+  {
+   "qid": 1454,
+   "qref": "TT-001454",
+   "id": "vatinputtax-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Zimbabwean medical-aid society (exempt supplier) pays a UK firm USD 50,000 for actuarial services consumed in Zimbabwe in a 2026 period. What is the net VAT cost?",
+   "options": {
+    "A": "Nil — the reverse charge and input credit cancel",
+    "B": "USD 7,750 — reverse-charge VAT with no input offset because the use is exempt",
+    "C": "USD 3,875 — half the reverse charge"
+   },
+   "correct": "B",
+   "explanation": "The society self-accounts for reverse-charge VAT of 50,000 x 15.5% = USD 7,750 (s 13). Because its supplies are exempt, the taxable-use nexus fails and no input credit arises (s 16(1)) — a pure cost of USD 7,750. A is the fully-taxable outcome; C halves it without basis.",
+   "source_ref": "Section G/H (Answer 5) / D.3; VAT Act s 13, s 2 'input tax' para (a)(iii), s 16(1)",
+   "tags": [
+    "imported services",
+    "reverse charge",
+    "exempt cost"
+   ]
+  },
+  {
+   "qid": 1455,
+   "qref": "TT-001455",
+   "id": "vatinputtax-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "ZimCo (a fully taxable manufacturer) pays an offshore parent USD 100,000 for management services consumed in Zimbabwe in 2026. What is the net VAT effect?",
+   "options": {
+    "A": "A net cost of USD 15,500",
+    "B": "Nil — the USD 15,500 reverse charge (s 13) is matched by an equal input credit because the services feed wholly taxable output",
+    "C": "A refund of USD 15,500"
+   },
+   "correct": "B",
+   "explanation": "ZimCo self-accounts for 100,000 x 15.5% = USD 15,500 under s 13, and because the services support taxable manufacturing it claims the same USD 15,500 as input tax (para (a)(iii)) — net nil. The cost outcome (A) is the exempt-business case; there is no refund (C).",
+   "source_ref": "Section D.3 (worked example); VAT Act s 13, s 2 'input tax' para (a)(iii)",
+   "tags": [
+    "imported services",
+    "cash-neutral",
+    "fully taxable"
+   ]
+  },
+  {
+   "qid": 1456,
+   "qref": "TT-001456",
+   "id": "vatinputtax-q33",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A registered architecture firm buys, all on valid fiscal tax invoices, (i) a double-cab classified as a passenger motor vehicle for a partner, (ii) lunch for a prospective client, and (iii) a goods van for site equipment. On how many can it recover input tax?",
+   "options": {
+    "A": "All three",
+    "B": "Only the goods van — (i) is blocked under s 16(2)(d) and (ii) under s 16(2)(a)",
+    "C": "Only the double-cab and the van"
+   },
+   "correct": "B",
+   "explanation": "The passenger motor vehicle is blocked (s 16(2)(d)) and the client lunch is blocked entertainment (s 16(2)(a)); only the goods van is recoverable (not a passenger vehicle, taxable use, documented). A and C wrongly allow the blocked items.",
+   "source_ref": "Section G/H (Answer 3); VAT Act ss 16(2)(a), 16(2)(d), 15(3)(a)",
+   "tags": [
+    "blocked",
+    "motor vehicle",
+    "entertainment"
+   ]
+  },
+  {
+   "qid": 1457,
+   "qref": "TT-001457",
+   "id": "vatinputtax-q34",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "When extracting VAT or computing notional input tax for a supply deemed to occur on 20 December 2025, which tax fraction applies?",
+   "options": {
+    "A": "15.5/115.5, the fraction current when the return is filed in 2026",
+    "B": "15/115, the fraction in force at the deemed time of supply",
+    "C": "A blend of 15/115 and 15.5/115.5"
+   },
+   "correct": "B",
+   "explanation": "The fraction is fixed at the deemed time of supply, not the filing date — a December 2025 supply uses 15/115; only supplies from 1 January 2026 use 15.5/115.5. A uses the wrong date; a blend (C) is not provided for (straddling periods are split, not averaged).",
+   "source_ref": "Section B.4 / F.8; VAT Act s 2 'tax fraction'",
+   "tags": [
+    "tax fraction",
+    "time of supply",
+    "rate change"
+   ]
+  }
+ ]
+}

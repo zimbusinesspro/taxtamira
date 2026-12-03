@@ -1,0 +1,664 @@
+{
+ "lesson_slug": "vatadjustments",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "VAT Adjustments and Change-in-Use",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 1069,
+   "qref": "TT-001069",
+   "id": "vatadjustments-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision of the VAT Act is the governing provision for change-in-use adjustments, titled simply 'Adjustments'?",
+   "options": {
+    "A": "Section 15",
+    "B": "Section 17",
+    "C": "Section 21"
+   },
+   "correct": "B",
+   "explanation": "Section 17 of the VAT Act [Chapter 23:12], titled 'Adjustments', governs change-in-use. Section 15 (A) is the input-tax deduction engine that adjustments correct, and section 21 (C) deals with transaction-level credit and debit notes, not use-level adjustments.",
+   "source_ref": "Section B; VAT Act s 17",
+   "tags": [
+    "section17",
+    "framework"
+   ]
+  },
+  {
+   "qid": 1070,
+   "qref": "TT-001070",
+   "id": "vatadjustments-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The adjustment machinery runs in both directions. When the extent of TAXABLE use of goods falls after acquisition, what kind of adjustment arises?",
+   "options": {
+    "A": "A clawback - a deemed output supply that reverses the earlier input deduction",
+    "B": "A further input deduction in the operator's favour",
+    "C": "No adjustment, because the original deduction is final"
+   },
+   "correct": "A",
+   "explanation": "When taxable use falls, the earlier deduction was too generous, so section 17 deems a taxable (output) supply that claws back the benefit. A further deduction (B) is the opposite limb, applied when taxable use rises (ss 17(4)/(5)); the deduction is never final (C) - that is the whole point of section 17.",
+   "source_ref": "Sections A, C.1, I; VAT Act s 17",
+   "tags": [
+    "symmetry",
+    "clawback"
+   ]
+  },
+  {
+   "qid": 1071,
+   "qref": "TT-001071",
+   "id": "vatadjustments-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 17(1), where goods acquired wholly for taxable use are subsequently applied WHOLLY to a non-taxable purpose, what happens?",
+   "options": {
+    "A": "A proportionate annual adjustment is spread over 12 months",
+    "B": "A single, complete deemed taxable supply of the whole item arises",
+    "C": "Nothing, provided the operator keeps the goods in the business"
+   },
+   "correct": "B",
+   "explanation": "Section 17(1) is the full clawback: a wholly changed use triggers a single, complete deemed taxable supply reversing the entire deduction at once. The proportionate, annual treatment (A) is for partial changes in capital items under s 17(2)/(5); merely keeping the goods (C) does not avoid the charge once use has wholly changed.",
+   "source_ref": "Sections B.2, C.2; VAT Act s 17(1)",
+   "tags": [
+    "section17-1",
+    "full-change"
+   ]
+  },
+  {
+   "qid": 1072,
+   "qref": "TT-001072",
+   "id": "vatadjustments-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On what value is a section 17 deemed-supply adjustment generally based?",
+   "options": {
+    "A": "Always the original cost, including tax",
+    "B": "Always the current open-market value",
+    "C": "The lesser of cost (including tax) or open-market value"
+   },
+   "correct": "C",
+   "explanation": "The adjustment value/base ('B') is the lesser of cost (including tax) or open-market value, fixed by section 9. The law takes the lower figure so the operator cannot claim or be charged on an inflated value. Always-cost (A) or always-market (B) misstate the rule.",
+   "source_ref": "Sections B.1, C.3, F; VAT Act s 9",
+   "tags": [
+    "valuation",
+    "lesser-of"
+   ]
+  },
+  {
+   "qid": 1073,
+   "qref": "TT-001073",
+   "id": "vatadjustments-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the section 17(4)/(5) deduction formula A x B x C, what does 'A' represent?",
+   "options": {
+    "A": "The tax fraction (15.5/115.5 for current periods)",
+    "B": "The lesser of cost or open-market value",
+    "C": "The percentage of taxable use"
+   },
+   "correct": "A",
+   "explanation": "'A' is the tax fraction (15.5/115.5 for 2026 periods), which converts a VAT-inclusive value into the tax embedded in it. 'B' (B) is the lesser of cost or open-market value, and 'C' (C) is the taxable-use percentage. Each letter has a distinct role in the formula.",
+   "source_ref": "Sections B.5, C.3; VAT Act s 17(4)",
+   "tags": [
+    "formula",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 1074,
+   "qref": "TT-001074",
+   "id": "vatadjustments-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 7(2), what happens when a person ceases to be a registered operator?",
+   "options": {
+    "A": "All input tax previously claimed is automatically refunded",
+    "B": "Goods and assignable rights forming part of the assets of the trade are deemed supplied immediately before cessation - an exit charge",
+    "C": "The operator simply stops charging VAT, with no further consequence"
+   },
+   "correct": "B",
+   "explanation": "Section 7(2) imposes an exit charge: every good and assignable right forming part of the trade's assets is deemed supplied immediately before cessation, producing a final output-tax liability. There is no refund of prior input tax (A), and deregistration is not consequence-free (C) - that is the trap the lesson warns about.",
+   "source_ref": "Sections B.8, C.5; VAT Act s 7(2)",
+   "tags": [
+    "deregistration",
+    "exit-charge",
+    "section7-2"
+   ]
+  },
+  {
+   "qid": 1075,
+   "qref": "TT-001075",
+   "id": "vatadjustments-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The sale of a going concern between registered operators is zero-rated under section 10(1)(e). Which provision then corrects matters if the buyer uses it partly for non-taxable purposes?",
+   "options": {
+    "A": "Section 21",
+    "B": "Section 18",
+    "C": "Section 55"
+   },
+   "correct": "B",
+   "explanation": "Section 18 deems a taxable (output) supply by the buyer on the non-taxable share of a zero-rated going concern, recouping the VAT that zero-rating deferred. Section 21 (A) handles credit/debit notes, and section 55 (C) is the successor rule that disapplies the deregistration exit charge.",
+   "source_ref": "Sections B.9, D.3; VAT Act ss 18, 10(1)(e)",
+   "tags": [
+    "going-concern",
+    "section18"
+   ]
+  },
+  {
+   "qid": 1076,
+   "qref": "TT-001076",
+   "id": "vatadjustments-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 17(3) deems which of the following to be a taxable supply made by the operator in the course of trade?",
+   "options": {
+    "A": "The grant of an employee fringe benefit consisting of a supply of goods or services",
+    "B": "Any dividend paid to shareholders",
+    "C": "The mere holding of trading stock at year-end"
+   },
+   "correct": "A",
+   "explanation": "Section 17(3) deems the grant of an employee benefit consisting of goods or services (a Thirteenth-Schedule fringe benefit) to be a supply in the course of trade, carrying an output-VAT consequence. Dividends (B) and merely holding stock (C) are not deemed supplies under s 17(3).",
+   "source_ref": "Sections B.4, D.3; VAT Act s 17(3)",
+   "tags": [
+    "fringe-benefit",
+    "section17-3"
+   ]
+  },
+  {
+   "qid": 1077,
+   "qref": "TT-001077",
+   "id": "vatadjustments-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which rate and tax fraction apply to an adjustment whose deemed-supply date falls on or after 1 January 2026?",
+   "options": {
+    "A": "15%, fraction 15/115",
+    "B": "15.5%, fraction 15.5/115.5",
+    "C": "10%, fraction 10/110"
+   },
+   "correct": "B",
+   "explanation": "The Finance Act, 2025 raised the standard rate to 15.5% from 1 January 2026, so adjustments deemed in 2026 use 15.5% and the tax fraction 15.5/115.5. The 15% / 15/115 figures (A) apply only up to 31 December 2025; 10% (C) is not a Zimbabwean VAT rate.",
+   "source_ref": "Sections B.11, I, F; Finance Act 2025",
+   "tags": [
+    "rate",
+    "tax-fraction",
+    "2026"
+   ]
+  },
+  {
+   "qid": 1078,
+   "qref": "TT-001078",
+   "id": "vatadjustments-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are CAPITAL goods singled out for the separate, annual, proportionate adjustment treatment of sections 17(2)/(5) rather than the full-change model of section 17(1)?",
+   "options": {
+    "A": "Because capital goods are always denied input tax under section 16(2)",
+    "B": "Because their use is enduring and divisible - used across many periods in shifting proportions - so a single full clawback would be too blunt",
+    "C": "Because capital goods are exempt supplies"
+   },
+   "correct": "B",
+   "explanation": "Capital items are used over many periods in shifting proportions (enduring and divisible), so the law uses a proportionate, annual true-up rather than a one-off full clawback. Consumables, used up at once, fit the full-change model of s 17(1). Capital goods are not categorically denied input tax (A) nor exempt supplies (C).",
+   "source_ref": "Sections C.2, H Answer 2; VAT Act s 17(2)",
+   "tags": [
+    "capital-goods",
+    "rationale"
+   ]
+  },
+  {
+   "qid": 1079,
+   "qref": "TT-001079",
+   "id": "vatadjustments-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Goods on which input tax was DENIED under section 16(2) (e.g. entertainment, passenger motor vehicles) are treated how under the section 17(1) clawback and the section 7(2) exit charge?",
+   "options": {
+    "A": "They are excluded, because there is no deduction to reverse",
+    "B": "They attract a double clawback",
+    "C": "They are valued at twice their open-market value"
+   },
+   "correct": "A",
+   "explanation": "Both section 17(1) and section 7(2) exclude goods on which input tax was denied under s 16(2): you cannot claw back a deduction that was never available. There is no double clawback (B) and no doubled valuation (C); the exclusion simply prevents charging output tax where no input credit was ever enjoyed.",
+   "source_ref": "Sections B.2, B.8; VAT Act ss 17(1), 16(2), 7(2)",
+   "tags": [
+    "section16-2",
+    "exclusion"
+   ]
+  },
+  {
+   "qid": 1080,
+   "qref": "TT-001080",
+   "id": "vatadjustments-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 17(6), when is a reduction or increase in the extent of taxable use of capital goods deemed to occur for an income-tax payer?",
+   "options": {
+    "A": "On the date the use physically changes",
+    "B": "On the last day of the operator's year of assessment",
+    "C": "On the first day of the next tax period"
+   },
+   "correct": "B",
+   "explanation": "Section 17(6) deems the change to occur on the last day of the operator's year of assessment (for a non-income-tax payer, the last day of December, or its financial-year-end). The physical date of change (A) is not the deemed date, and there is no 'first day of next period' rule (C). This makes capital-use adjustments an annual true-up.",
+   "source_ref": "Sections B.6, D.2; VAT Act s 17(6)",
+   "tags": [
+    "timing",
+    "section17-6",
+    "year-end"
+   ]
+  },
+  {
+   "qid": 1081,
+   "qref": "TT-001081",
+   "id": "vatadjustments-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does section 17 (use-level adjustments) differ from section 21 (credit and debit notes)?",
+   "options": {
+    "A": "They are identical mechanisms with different names",
+    "B": "Section 17 corrects a change in how goods are USED; section 21 corrects a specific supply that is cancelled, varied in nature, re-priced, or returned",
+    "C": "Section 21 applies only to capital goods and section 17 only to consumables"
+   },
+   "correct": "B",
+   "explanation": "Section 17 is a use-level adjustment (the percentage of taxable use changes), while section 21 is a transaction-level adjustment for a specific supply that is cancelled, fundamentally varied, re-priced, or returned. They are different mechanisms with different triggers; conflating them causes double-counting or omission. C invents a capital/consumable split that does not exist.",
+   "source_ref": "Sections B.10, F; VAT Act ss 17, 21",
+   "tags": [
+    "section21",
+    "distinction"
+   ]
+  },
+  {
+   "qid": 1082,
+   "qref": "TT-001082",
+   "id": "vatadjustments-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company acquires a zero-rated going concern but uses it partly for exempt supplies, and treats the whole acquisition as input-free and adjustment-free. What is wrong with this?",
+   "options": {
+    "A": "Nothing - a zero-rated going concern never requires any adjustment",
+    "B": "It must make a section 18 output adjustment on the non-taxable share (unless intended taxable use is at least 90%)",
+    "C": "It must instead reverse the seller's zero-rating"
+   },
+   "correct": "B",
+   "explanation": "Where a zero-rated going concern is used partly for non-taxable purposes, section 18 requires a proportionate output adjustment on the non-taxable share; the 90% proviso treats it as wholly taxable only if intended taxable use is at least 90%. Treating it as adjustment-free (A) understates VAT, and the buyer cannot reverse the seller's zero-rating (C) - this is a use-level adjustment, not a credit-note matter.",
+   "source_ref": "Sections B.9, D.3, F; VAT Act s 18",
+   "tags": [
+    "going-concern",
+    "section18",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 1083,
+   "qref": "TT-001083",
+   "id": "vatadjustments-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where capital goods are acquired BELOW market value between connected persons, how is the adjustment base 'B' affected?",
+   "options": {
+    "A": "It is reduced to the price actually paid",
+    "B": "It is lifted to the open-market value under section 9(4)",
+    "C": "It is ignored, and no adjustment can be made"
+   },
+   "correct": "B",
+   "explanation": "Under section 9(4) a below-market related-party acquisition cannot suppress the base: 'B' is lifted to the open-market value so the adjustment is computed on a proper figure. Using the suppressed price (A) is exactly what the rule prevents, and the adjustment is still required (C).",
+   "source_ref": "Sections B.5, C.3, E; VAT Act s 9(4)",
+   "tags": [
+    "connected-persons",
+    "open-market-value",
+    "section9-4"
+   ]
+  },
+  {
+   "qid": 1084,
+   "qref": "TT-001084",
+   "id": "vatadjustments-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 7(2)'s deregistration exit charge does NOT apply in which circumstance?",
+   "options": {
+    "A": "Where the trade is continued by a section 55 successor (e.g. a deceased's executor or insolvent's trustee deemed a registered operator)",
+    "B": "Where the operator simply wishes to keep the assets",
+    "C": "Where the assets have appreciated in value"
+   },
+   "correct": "A",
+   "explanation": "The exit charge does not apply where the trade is continued by a section 55 successor, because the assets stay inside the VAT net. Merely wishing to keep the assets (B) is precisely when the charge bites, and appreciation (C) is irrelevant to whether the charge applies.",
+   "source_ref": "Sections B.8, C.5, H Answer 4; VAT Act ss 7(2), 55",
+   "tags": [
+    "deregistration",
+    "section55",
+    "exclusion"
+   ]
+  },
+  {
+   "qid": 1085,
+   "qref": "TT-001085",
+   "id": "vatadjustments-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 17(8) corrects a notional input previously deducted on second-hand goods in which situation?",
+   "options": {
+    "A": "Where the second-hand goods simply fall in value over time",
+    "B": "Where the underlying sale is cancelled, fundamentally varied, the consideration reduced, or the goods returned",
+    "C": "Where the goods are used to make further taxable supplies"
+   },
+   "correct": "B",
+   "explanation": "Section 17(8) corrects the second-hand-goods notional input where the sale is cancelled, fundamentally varied, the consideration reduced, or the goods returned - the excess input is deemed tax charged (an output adjustment). A mere fall in value (A) is not a trigger, and using goods for further taxable supplies (C) would, if anything, support a credit, not a reversal.",
+   "source_ref": "Sections B.7; VAT Act s 17(8)",
+   "tags": [
+    "second-hand-goods",
+    "section17-8"
+   ]
+  },
+  {
+   "qid": 1086,
+   "qref": "TT-001086",
+   "id": "vatadjustments-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An employer correctly accounts for the PAYE/Thirteenth-Schedule side of a benefit in kind but does nothing else for VAT. What has it likely overlooked?",
+   "options": {
+    "A": "The section 17(3) output-VAT consequence where the benefit is a supply of goods or services",
+    "B": "Nothing - benefits in kind never carry VAT",
+    "C": "A section 18 going-concern adjustment"
+   },
+   "correct": "A",
+   "explanation": "Section 17(3) deems a fringe benefit consisting of goods or services to be an output supply, so the employer must also account for output VAT (subject to the exclusions for exempt/zero-rated/entertainment benefits). Benefits in kind can carry VAT (B), and a going-concern adjustment (C) is unrelated to fringe benefits.",
+   "source_ref": "Sections B.4, F; VAT Act s 17(3)",
+   "tags": [
+    "fringe-benefit",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 1087,
+   "qref": "TT-001087",
+   "id": "vatadjustments-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the A x B x C formula, what is the effect of the rounding rule where taxable use is 90% or more?",
+   "options": {
+    "A": "Taxable use is rounded down to 0%",
+    "B": "Taxable use of at least 90% is treated as 100% (wholly taxable)",
+    "C": "The whole adjustment is disallowed"
+   },
+   "correct": "B",
+   "explanation": "Where taxable use is 90% or more, it is rounded up to 100% so near-total taxable use is treated as total. This same 90% logic appears in the section 18 going-concern proviso. Rounding down to 0% (A) or disallowing the adjustment (C) are not the rule.",
+   "source_ref": "Sections B.5, C.3, Table 2; VAT Act s 17(4)",
+   "tags": [
+    "rounding",
+    "90-percent"
+   ]
+  },
+  {
+   "qid": 1088,
+   "qref": "TT-001088",
+   "id": "vatadjustments-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A registered operator quietly diverts a depreciating asset (on which input tax was claimed) to private use and volunteers no output adjustment. How is this typically detected?",
+   "options": {
+    "A": "It is undetectable, so no risk arises",
+    "B": "ZIMRA reconciles the original input claim against the asset's later use, aided by the Fiscalisation Data Management System (FDMS)",
+    "C": "Only if the operator confesses"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA auditors look directly for unmade adjustments, reconciling the original input claim and asset register to later use, with FDMS making the match easy. So the diversion is far from undetectable (A) and does not depend on a confession (C). The fix is a standing year-end review of asset use.",
+   "source_ref": "Sections A, F; VAT Act s 17",
+   "tags": [
+    "audit",
+    "fdms",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 1089,
+   "qref": "TT-001089",
+   "id": "vatadjustments-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A proviso to section 17 disapplies the clawback where taxable supplies become exempt 'by virtue of an amendment of the Act'. What is the policy rationale?",
+   "options": {
+    "A": "A policy change by the legislature should not trigger a taxpayer clawback",
+    "B": "Amendments always increase the clawback",
+    "C": "The proviso only applies to second-hand goods"
+   },
+   "correct": "A",
+   "explanation": "The proviso protects taxpayers: a supply becoming exempt because the legislature amended the Act is not a taxpayer-driven change in use, so it should not trigger a clawback. The proviso does not increase the clawback (B) and is not limited to second-hand goods (C).",
+   "source_ref": "Sections B.2, B.11; VAT Act s 17(1) proviso",
+   "tags": [
+    "proviso",
+    "amendment-exemption"
+   ]
+  },
+  {
+   "qid": 1090,
+   "qref": "TT-001090",
+   "id": "vatadjustments-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 17(4) (conversion to taxable use) is described as the 'taxpayer-favourable' limb. Why?",
+   "options": {
+    "A": "Because it imposes an extra output charge on the taxpayer",
+    "B": "Because it allows a fresh input deduction the operator was previously denied, when goods move into taxable use",
+    "C": "Because it cancels the operator's registration"
+   },
+   "correct": "B",
+   "explanation": "Section 17(4) is taxpayer-favourable because it grants a fresh deduction (A x B x C) for goods originally acquired for a non-taxable purpose (no input claimed) that are later applied to taxable supplies. It does not impose an output charge (A) - that is the clawback limb - and it does not affect registration (C).",
+   "source_ref": "Sections A, B.5, C.1; VAT Act s 17(4)",
+   "tags": [
+    "conversion",
+    "deduction-limb"
+   ]
+  },
+  {
+   "qid": 1091,
+   "qref": "TT-001091",
+   "id": "vatadjustments-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rumbi deregisters keeping a delivery van (input tax previously claimed). Its open-market value at cessation is USD 12,000 (VAT-inclusive), below cost. What output tax arises on the section 7(2) exit charge (2026, fraction 15.5/115.5)?",
+   "options": {
+    "A": "USD 1,610.39",
+    "B": "USD 1,860.00",
+    "C": "USD 0, because she keeps the van"
+   },
+   "correct": "A",
+   "explanation": "The deemed value is the lesser of cost or OMV = USD 12,000 (inclusive). Output tax = 12,000 x 15.5/115.5 = USD 1,610.39. Option B wrongly applies 15.5% to the inclusive value (12,000 x 15.5% = 1,860) instead of extracting the embedded tax via the fraction; keeping the van (C) is exactly when the exit charge applies.",
+   "source_ref": "Section D.1; VAT Act ss 7(2), 9",
+   "tags": [
+    "calculation",
+    "deregistration",
+    "exit-charge"
+   ]
+  },
+  {
+   "qid": 1092,
+   "qref": "TT-001092",
+   "id": "vatadjustments-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Gwanzura Properties deducted full input tax on a commercial building costing USD 231,000 (VAT-inclusive, 100% taxable). Taxable use later falls to 60%. What is the section 17(2) clawback (output adjustment) at the 15.5/115.5 fraction?",
+   "options": {
+    "A": "USD 12,400.00",
+    "B": "USD 31,000.00",
+    "C": "USD 18,600.00"
+   },
+   "correct": "A",
+   "explanation": "The reduction is 100% - 60% = 40%. Value of deemed supply = 231,000 x 40% = USD 92,400. Output adjustment = 92,400 x 15.5/115.5 = USD 12,400. Option B (31,000) reverses the FULL input tax as if 100% were diverted; option C applies the reduction to the tax differently (and uses 15.5% on the inclusive base). Only the 40% reduction is clawed back.",
+   "source_ref": "Section D.2; VAT Act s 17(2)",
+   "tags": [
+    "calculation",
+    "clawback",
+    "capital-goods"
+   ]
+  },
+  {
+   "qid": 1093,
+   "qref": "TT-001093",
+   "id": "vatadjustments-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For the same USD 231,000 (incl.) building, taxable use later RISES from 60% to 85%. Using A x B x C at 15.5/115.5, what is the section 17(5) deduction (credit) adjustment?",
+   "options": {
+    "A": "USD 7,750.00",
+    "B": "USD 26,350.00",
+    "C": "USD 11,400.00"
+   },
+   "correct": "A",
+   "explanation": "The increase (C - D) is 85% - 60% = 25%. Value of deemed input supply = 231,000 x 25% = USD 57,750. Deduction = 57,750 x 15.5/115.5 = USD 7,750. Option B applies the full 85% (231,000 x 85% x fraction); option C applies 85% - some other figure. Only the 25% increase is credited.",
+   "source_ref": "Section D.2; VAT Act s 17(5)",
+   "tags": [
+    "calculation",
+    "credit",
+    "capital-goods"
+   ]
+  },
+  {
+   "qid": 1094,
+   "qref": "TT-001094",
+   "id": "vatadjustments-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Hwange acquires a going concern (zero-rated) for USD 4,000,000, intending 70% taxable and 30% exempt use. What is the section 18 output adjustment at 15.5%?",
+   "options": {
+    "A": "USD 186,000.00",
+    "B": "USD 434,000.00",
+    "C": "USD 620,000.00"
+   },
+   "correct": "A",
+   "explanation": "Section 18(2) charges the non-taxable share: 100% - 70% = 30%. Value of deemed supply = 4,000,000 x 30% = USD 1,200,000. Output adjustment = 1,200,000 x 15.5% = USD 186,000. Option B charges the 70% taxable share (4,000,000 x 70% x 15.5%); option C charges the whole 4,000,000 x 15.5%. Only the 30% non-taxable share is adjusted.",
+   "source_ref": "Section D.3; VAT Act s 18(2)",
+   "tags": [
+    "calculation",
+    "going-concern",
+    "section18"
+   ]
+  },
+  {
+   "qid": 1095,
+   "qref": "TT-001095",
+   "id": "vatadjustments-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Goods acquired for an exempt activity (no input deducted; cost USD 46,200 incl. VAT; open-market value at conversion USD 50,000 incl. VAT) are later applied 80% to taxable supplies. Using A x B x C at 15.5%, what deduction adjustment is allowed under section 17(4)?",
+   "options": {
+    "A": "USD 4,960.00",
+    "B": "USD 5,368.00",
+    "C": "USD 6,200.00"
+   },
+   "correct": "A",
+   "explanation": "'B' is the lesser of cost (46,200) and OMV (50,000) = 46,200. A x B = (15.5/115.5) x 46,200 = 6,200. 'C' = 80% (below 90%, no rounding). 6,200 x 0.80 = USD 4,960. Option B wrongly uses the higher OMV (50,000 x fraction x 80%); option C omits the 80% scaling. The formula takes the lower base to prevent over-claiming.",
+   "source_ref": "Section H Answer 3; VAT Act s 17(4)",
+   "tags": [
+    "calculation",
+    "conversion",
+    "formula"
+   ]
+  },
+  {
+   "qid": 1096,
+   "qref": "TT-001096",
+   "id": "vatadjustments-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A going concern is acquired zero-rated for USD 2,000,000, intended 65% for taxable use. What is the section 18 output adjustment at 15.5%, and what would the 90% proviso have done had intended taxable use been 92%?",
+   "options": {
+    "A": "USD 108,500; and at 92% the proviso would treat the acquisition as wholly taxable, so no section 18 charge",
+    "B": "USD 201,500; and at 92% a larger charge would arise",
+    "C": "USD 70,000; and at 92% the charge would double"
+   },
+   "correct": "A",
+   "explanation": "Non-taxable share = 100% - 65% = 35%. Value = 2,000,000 x 35% = USD 700,000. Adjustment = 700,000 x 15.5% = USD 108,500. Had intended taxable use been 92% (>= 90%), the section 18 proviso would deem the going concern wholly taxable, so no adjustment arises. Options B and C miscompute the share and misstate the proviso (which removes, not increases, the charge).",
+   "source_ref": "Section H Answer 5; VAT Act s 18",
+   "tags": [
+    "calculation",
+    "going-concern",
+    "90-percent-proviso"
+   ]
+  },
+  {
+   "qid": 1097,
+   "qref": "TT-001097",
+   "id": "vatadjustments-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator's capital-asset use changes part-way through the year. Under sections 17(6)-(7), how is the adjustment timed and measured?",
+   "options": {
+    "A": "Immediately, transaction by transaction, on the date use changes",
+    "B": "Deemed to occur on the year-end (s 17(6)) and measured over the 12-month period ending on that day (s 17(7)) - an annual true-up",
+    "C": "Only at the end of the asset's useful life"
+   },
+   "correct": "B",
+   "explanation": "Section 17(6) deems the change to occur on the operator's year-end date, and section 17(7) measures the extent of taxable use over the 12-month period ending on that day (pro-rated for part-year acquisition). So capital-use adjustments are an annual true-up, not a mid-year, item-by-item exercise (A), nor deferred to end of useful life (C).",
+   "source_ref": "Sections B.6, D.2, F; VAT Act ss 17(6), 17(7)",
+   "tags": [
+    "timing",
+    "measurement",
+    "capital-goods"
+   ]
+  },
+  {
+   "qid": 1098,
+   "qref": "TT-001098",
+   "id": "vatadjustments-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator's capital adjustment falls due at a year-end of 31 December 2025, while another falls due at a year-end of 31 December 2026. Which rate/fraction applies to each?",
+   "options": {
+    "A": "Both at 15.5% (15.5/115.5)",
+    "B": "The 2025 year-end uses 15% (15/115); the 2026 year-end uses 15.5% (15.5/115.5)",
+    "C": "Both at 15% (15/115)"
+   },
+   "correct": "B",
+   "explanation": "Because adjustments are deemed at the year-end (s 17(6)), the rate is the one in force on that deemed-supply date: a 31 December 2025 deemed supply uses 15% (15/115); a 31 December 2026 deemed supply uses 15.5% (15.5/115.5) under the Finance Act, 2025. Applying one rate to both (A or C) ignores the rate change.",
+   "source_ref": "Sections B.11, F; Finance Act 2025; VAT Act s 17(6)",
+   "tags": [
+    "rate-transition",
+    "timing",
+    "year-end"
+   ]
+  },
+  {
+   "qid": 1099,
+   "qref": "TT-001099",
+   "id": "vatadjustments-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson likens the section 17 clawback to which income-tax concept, while noting section 17 also has a limb that concept lacks?",
+   "options": {
+    "A": "Recoupment - but section 17 additionally allows a fresh deduction when taxable use increases",
+    "B": "Capital allowances - and section 17 has no extra limb",
+    "C": "Withholding tax - with no further difference"
+   },
+   "correct": "A",
+   "explanation": "Section 17's clawback is the VAT analogue of income-tax recoupment (a claw-back of a benefit previously allowed when the justifying facts change), but it also has a taxpayer-favourable limb absent from a pure recoupment - a fresh deduction when taxable use rises. Capital allowances (B) and withholding tax (C) are not the analogy the lesson draws.",
+   "source_ref": "Section A; VAT Act s 17",
+   "tags": [
+    "concept",
+    "recoupment-analogy"
+   ]
+  },
+  {
+   "qid": 1100,
+   "qref": "TT-001100",
+   "id": "vatadjustments-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Under the Triangle/Hippo Valley line of authority annotated to section 9, how is the VAT in a deemed-supply adjustment value treated?",
+   "options": {
+    "A": "The tax is added on top of the adjustment value",
+    "B": "The tax is extracted FROM the value using the tax fraction, not added to it",
+    "C": "The tax is ignored where the parties are connected"
+   },
+   "correct": "B",
+   "explanation": "Triangle Ltd & Hippo Valley Estates v ZIMRA (20-HMA-028, on appeal 21-SC-082), annotated to section 9, confirms the tax is extracted FROM the value using the tax fraction (e.g. 15.5/115.5), not added to it. Adding tax on top (A) misapplies the fraction; connected-person status (C) lifts the base to open-market value but never makes the tax disappear.",
+   "source_ref": "Section E; Triangle/Hippo Valley 20-HMA-028 (21-SC-082); VAT Act s 9",
+   "tags": [
+    "case-law",
+    "tax-fraction",
+    "valuation"
+   ]
+  }
+ ]
+}

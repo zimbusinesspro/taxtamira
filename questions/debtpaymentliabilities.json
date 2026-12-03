@@ -1,0 +1,753 @@
+{
+ "lesson_slug": "debtpaymentliabilities",
+ "module": "Tax Debt Management",
+ "lesson_title": "Payment of Tax Liabilities",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3161,
+   "qref": "TT-003161",
+   "id": "debtpaymentliabilities-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section is the \"master payment provision\" for income tax?",
+   "options": {
+    "A": "Section 77 — Recovery of tax",
+    "B": "Section 71 — Appointment of day and place for payment of tax",
+    "C": "Section 46 — Additional tax in event of default"
+   },
+   "correct": "B",
+   "explanation": "Section 71 is the master payment provision: it fixes when (the prescribed date), where (the prescribed place), how much at a time (one sum or instalments), and arms the due date with interest (s 71(2)). A (s 77) converts an unpaid liability into a debt but does not set the payment mechanics; C (s 46) deals with additional tax for default.",
+   "source_ref": "Section B1; s 71 ITA",
+   "tags": [
+    "section-71",
+    "payment",
+    "master-provision"
+   ]
+  },
+  {
+   "qid": 3162,
+   "qref": "TT-003162",
+   "id": "debtpaymentliabilities-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the proviso to s 71(2) allow, and what did MR Bank Ltd v ZIMRA 19-HH-779 hold about its limits?",
+   "options": {
+    "A": "The Commissioner may extend time for payment WITHOUT charging interest in special circumstances; deliberate misapplication of funds is NOT a special circumstance",
+    "B": "The taxpayer may unilaterally defer payment for 90 days interest-free",
+    "C": "Interest is automatically waived whenever an objection is lodged"
+   },
+   "correct": "A",
+   "explanation": "The proviso to s 71(2) lets the Commissioner extend time without charging interest in special circumstances — a de facto interest remission. MR Bank 19-HH-779 held a deliberate misapplication of funds (using tax money for other purposes) is NOT a special circumstance. B invents a unilateral deferral; C confuses this with pay-now-argue-later (which does not waive interest).",
+   "source_ref": "Section B1; s 71(2) proviso; MR Bank 19-HH-779",
+   "tags": [
+    "interest-relief",
+    "special-circumstances",
+    "section-71-2",
+    "MR-Bank"
+   ]
+  },
+  {
+   "qid": 3163,
+   "qref": "TT-003163",
+   "id": "debtpaymentliabilities-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 72(7), on what dates are the four Quarterly Payment Dates (QPDs) due?",
+   "options": {
+    "A": "31 March, 30 June, 30 September and 31 December",
+    "B": "25 March, 25 June, 25 September and 20 December",
+    "C": "10 March, 10 June, 10 September and 10 December"
+   },
+   "correct": "B",
+   "explanation": "Section 72(7) fixes the QPDs on or before 25 March, 25 June, 25 September and 20 December (note the December date is the 20th, not the 25th). A and C state incorrect dates.",
+   "source_ref": "Section B2; s 72(7)",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "dates",
+    "section-72-7"
+   ]
+  },
+  {
+   "qid": 3164,
+   "qref": "TT-003164",
+   "id": "debtpaymentliabilities-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In what proportions are the four QPD instalments payable under s 72(7)?",
+   "options": {
+    "A": "25%, 25%, 25%, 25%",
+    "B": "10%, 25%, 30%, 35%",
+    "C": "10%, 25%, 55%, 90% cumulative"
+   },
+   "correct": "B",
+   "explanation": "Section 72(7) sets the instalments at 10%, 25%, 30% and 35% of the provisional tax, summing to 100% by 20 December. A (equal quarters) is wrong. C states the compliance-calendar figures (10/25/55/90 cumulative) which the lesson flags as conflicting with the statute — the legislation's 10/25/30/35 prevails.",
+   "source_ref": "Section B2; s 72(7)",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "proportions",
+    "section-72-7"
+   ]
+  },
+  {
+   "qid": 3165,
+   "qref": "TT-003165",
+   "id": "debtpaymentliabilities-q05",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A provisional taxpayer's estimated 2025 annual tax is USD 40,000. What are the four QPD amounts under s 72(7)?",
+   "options": {
+    "A": "USD 4,000 / 10,000 / 12,000 / 14,000",
+    "B": "USD 10,000 / 10,000 / 10,000 / 10,000",
+    "C": "USD 4,000 / 10,000 / 22,000 / 36,000"
+   },
+   "correct": "A",
+   "explanation": "Applying 10/25/30/35% to USD 40,000: 1st 10% = 4,000; 2nd 25% = 10,000; 3rd 30% = 12,000; 4th 35% = 14,000 (total 40,000). B applies equal quarters. C states cumulative running totals, not the individual instalment amounts.",
+   "source_ref": "Section H (Answer 3); s 72(7)",
+   "tags": [
+    "calculation",
+    "QPD",
+    "provisional-tax",
+    "section-72-7"
+   ]
+  },
+  {
+   "qid": 3166,
+   "qref": "TT-003166",
+   "id": "debtpaymentliabilities-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(10), what happens to a short-paid provisional-tax instalment?",
+   "options": {
+    "A": "It is ignored until the year-end ITF 12C is filed",
+    "B": "The deficit is deemed to be an amount of provisional tax remaining unpaid, attracting s 71(2) interest from the quarter date",
+    "C": "It triggers an automatic 100% penalty like late VAT"
+   },
+   "correct": "B",
+   "explanation": "Section 72(10) deems a deficit on a quarterly instalment to be provisional tax remaining unpaid, so s 71(2) interest runs on it from the QPD due date until paid. A is wrong: the deficit is not deferred to year-end. C is wrong: the 100% penalty is a VAT (s 39) mechanism, not the provisional-tax rule.",
+   "source_ref": "Section B2; s 72(9)-(10)",
+   "tags": [
+    "provisional-tax",
+    "deficit",
+    "section-72-10",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3167,
+   "qref": "TT-003167",
+   "id": "debtpaymentliabilities-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(11), on what grounds may the Commissioner waive interest on a provisional-tax shortfall?",
+   "options": {
+    "A": "Only where the taxpayer pays the full year's tax by the first QPD",
+    "B": "Where special circumstances prevented payment, OR the taxpayer underestimated by not more than 10%, or there was a rate increase or other sufficient cause",
+    "C": "Never — provisional-tax interest is non-waivable"
+   },
+   "correct": "B",
+   "explanation": "Section 72(11) lets the Commissioner waive interest where the taxpayer was, through special circumstances, unable to pay (SZ 20-HH-142), or underestimated by not more than 10%, or because of a rate increase or other sufficient cause — but the taxpayer must apply and justify it. A invents a precondition; C is wrong because the waiver exists.",
+   "source_ref": "Section B2; s 72(11); SZ 20-HH-142",
+   "tags": [
+    "provisional-tax",
+    "interest-waiver",
+    "section-72-11",
+    "10-percent"
+   ]
+  },
+  {
+   "qid": 3168,
+   "qref": "TT-003168",
+   "id": "debtpaymentliabilities-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the allocation rule in s 72(8) provide, and what risk does it create?",
+   "options": {
+    "A": "Provisional tax is ring-fenced to the year it was paid for and cannot be applied elsewhere",
+    "B": "Provisional tax is set off successively against the tax due and then any other tax or amount due and payable, with the balance refunded — creating the misallocation risk that a payment is swept onto another liability",
+    "C": "Provisional tax is always refunded in full at year-end regardless of other debts"
+   },
+   "correct": "B",
+   "explanation": "Section 72(8) sets off provisional tax successively against (i) the tax due and (ii) any other tax or amount due and payable, refunding any balance — the statutory blueprint for the Single Account oldest-first allocation and the source of the misallocation trap. A and C wrongly assume the payment is ring-fenced or automatically refunded; it can be swept onto other live liabilities.",
+   "source_ref": "Sections B2 and H (Answer 2); s 72(8)",
+   "tags": [
+    "allocation",
+    "set-off",
+    "section-72-8",
+    "misallocation"
+   ]
+  },
+  {
+   "qid": 3169,
+   "qref": "TT-003169",
+   "id": "debtpaymentliabilities-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "By when must PAYE be paid, and what is its character?",
+   "options": {
+    "A": "By the 15th of the following month; it is the employee's own filing obligation",
+    "B": "By the 10th of the following month on Form P2 (s 73); it is a trust-type liability — the employer holds the employee's tax for the State",
+    "C": "Within 30 days of year-end; it is a civil penalty"
+   },
+   "correct": "B",
+   "explanation": "PAYE is paid by the employer on Form P2 by the 10th of the month following the remuneration (s 73; 13th Schedule); it is a trust-type liability — the employer collects and holds the employee's tax for the State, so non-remittance is treated with particular severity. A states the VAT deadline and wrongly assigns the obligation to the employee. C invents an unrelated rule.",
+   "source_ref": "Section B3; s 73",
+   "tags": [
+    "PAYE",
+    "section-73",
+    "10th",
+    "trust-liability"
+   ]
+  },
+  {
+   "qid": 3170,
+   "qref": "TT-003170",
+   "id": "debtpaymentliabilities-q10",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An employer withholds PAYE but remits it late. Who bears the interest exposure, and is the employee prejudiced?",
+   "options": {
+    "A": "The employee bears the interest and loses credit for the tax withheld",
+    "B": "The employer bears s 73(3) interest (and non-remittance penalties); the employee is protected and gets credit for tax withheld whether or not the employer remitted",
+    "C": "Neither — late PAYE carries no interest"
+   },
+   "correct": "B",
+   "explanation": "PAYE is the employee's money held in trust; late remittance exposes the EMPLOYER to s 73(3) interest and, for non-remittance, to penalties. The employee is protected — she gets credit for tax withheld whether or not the employer remitted. A wrongly shifts the burden to the employee; C wrongly denies any interest.",
+   "source_ref": "Sections B3 and D1; s 73(3)",
+   "tags": [
+    "scenario",
+    "PAYE",
+    "employer-liability",
+    "employee-protected"
+   ]
+  },
+  {
+   "qid": 3171,
+   "qref": "TT-003171",
+   "id": "debtpaymentliabilities-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the current statutory VAT payment deadline, and what changed it?",
+   "options": {
+    "A": "The 25th of the following month, unchanged since 2012",
+    "B": "The 15th of the following month, shortened from the 25th by s 33 of the Finance (No. 2) Act 7 of 2024 with effect from 1 January 2025",
+    "C": "The 10th of the following month, aligned with PAYE"
+   },
+   "correct": "B",
+   "explanation": "Section 28(1) now requires VAT returns and payment by the 15th day of the month following the tax period, shortened from the 25th by s 33 of the Finance (No. 2) Act 7 of 2024 w.e.f. 1 January 2025. A is the old (pre-2025) deadline still shown in the compliance calendar but superseded. C is the PAYE deadline, not VAT.",
+   "source_ref": "Section B6; s 28(1); Act 7 of 2024",
+   "tags": [
+    "VAT",
+    "deadline",
+    "15th",
+    "section-28-1"
+   ]
+  },
+  {
+   "qid": 3172,
+   "qref": "TT-003172",
+   "id": "debtpaymentliabilities-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 28(2) and ZIMRA v Packers International 16-SC-028, is a return required where no tax is payable?",
+   "options": {
+    "A": "No — a nil balance excuses filing",
+    "B": "Yes — a return must be filed whether or not tax is payable; the nil return is itself an obligation",
+    "C": "Only if the Commissioner specifically requests it"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) requires a return whether or not tax is payable, and Packers 16-SC-028 confirms the nil return is itself an obligation — a zero balance does not excuse non-filing. A and C wrongly treat filing as optional where no tax is due.",
+   "source_ref": "Section B6; s 28(2); Packers 16-SC-028",
+   "tags": [
+    "VAT",
+    "nil-return",
+    "section-28-2",
+    "Packers"
+   ]
+  },
+  {
+   "qid": 3173,
+   "qref": "TT-003173",
+   "id": "debtpaymentliabilities-q13",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under the s 38(4a) currency-of-payment rule, how must VAT collected in foreign currency be paid?",
+   "options": {
+    "A": "It may be paid in local legal tender at the prevailing exchange rate",
+    "B": "It must be paid to ZIMRA in that foreign currency; only where the price was paid in local tender may the operator choose local tender or foreign currency",
+    "C": "It must always be converted to ZiG before payment"
+   },
+   "correct": "B",
+   "explanation": "Section 38(4a) provides that if the price was paid in foreign currency the operator SHALL pay the tax in that foreign currency; if paid in local legal tender the operator MAY pay in that tender or in foreign currency (Delta Beverages; Inamo; Prosperous Days). A and C both wrongly permit or require local-currency settlement of a foreign-currency liability.",
+   "source_ref": "Section B7; s 38(4)/(4a); Delta 23-HH-577",
+   "tags": [
+    "VAT",
+    "currency-of-payment",
+    "section-38-4a",
+    "foreign-currency"
+   ]
+  },
+  {
+   "qid": 3174,
+   "qref": "TT-003174",
+   "id": "debtpaymentliabilities-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Borrowdale Bakers collects USD 9,000 of VAT from customers in USD but pays it to ZIMRA in ZiG, breaching s 38(4a). After the 7-day right of reply, what is the s 38A primary civil penalty, and does the ZiG payment discharge the USD debt?",
+   "options": {
+    "A": "Penalty USD 9,000 (100%); the ZiG payment discharges the debt",
+    "B": "Penalty USD 18,000 (double the tax in USD); the ZiG payment does NOT discharge the USD liability",
+    "C": "Penalty USD 4,500 (50%); the ZiG payment partly discharges the debt"
+   },
+   "correct": "B",
+   "explanation": "Section 38A imposes a primary civil penalty of double the foreign-currency tax (2 × 9,000 = USD 18,000), assessed under s 31 in USD, and the wrong-currency ZiG payment does NOT discharge the USD liability (currency segregation) — total exposure USD 27,000. A understates the penalty as 100% and wrongly assumes discharge; C invents a 50% figure.",
+   "source_ref": "Sections B8 and D5; s 38A; s 38(4a)",
+   "tags": [
+    "calculation",
+    "section-38A",
+    "double-penalty",
+    "currency"
+   ]
+  },
+  {
+   "qid": 3175,
+   "qref": "TT-003175",
+   "id": "debtpaymentliabilities-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 39(2)(a), what does an operator pay in addition to the tax for late VAT payment?",
+   "options": {
+    "A": "A penalty equal to 100% of the tax, plus interest at the prescribed rate for each month or part of a month",
+    "B": "A fixed US$30 penalty plus daily interest",
+    "C": "Only interest, with no penalty"
+   },
+   "correct": "A",
+   "explanation": "Section 39(2)(a)(i) imposes a penalty equal to the tax (100%) and s 39(2)(a)(ii) adds interest at the prescribed rate for each month or part of a month from the first day of the month following the period. B invents a fixed penalty; C omits the automatic 100% penalty.",
+   "source_ref": "Section B9; s 39(2)(a)",
+   "tags": [
+    "VAT",
+    "penalty",
+    "interest",
+    "section-39"
+   ]
+  },
+  {
+   "qid": 3176,
+   "qref": "TT-003176",
+   "id": "debtpaymentliabilities-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 39(5), on what tripartite test may VAT penalty or interest be remitted?",
+   "options": {
+    "A": "No financial loss to the State, no financial benefit to the operator, and no intent to avoid or postpone the tax",
+    "B": "Only that the operator eventually paid the principal",
+    "C": "Only that the operator relied on professional advice"
+   },
+   "correct": "A",
+   "explanation": "Section 39(5) lets the Commissioner remit penalty or interest where the default caused no financial loss to the State, gave the operator no financial benefit, and was not due to an intent to avoid or postpone the tax (VSL; E.J; R; G). B and C state insufficient or irrelevant grounds; the principal is never remitted.",
+   "source_ref": "Section B9; s 39(5); VSL 19-HH-023",
+   "tags": [
+    "VAT",
+    "remission",
+    "section-39-5",
+    "tripartite-test"
+   ]
+  },
+  {
+   "qid": 3177,
+   "qref": "TT-003177",
+   "id": "debtpaymentliabilities-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act s 4B, what obligation falls on an approved financial intermediary, and who bears the timing risk?",
+   "options": {
+    "A": "The intermediary must credit the Consolidated Revenue Fund within 24 hours; if it delays, the INTERMEDIARY (not the taxpayer) pays interest",
+    "B": "The taxpayer must follow up daily until the bank remits, bearing all interest risk",
+    "C": "The intermediary has 30 days to remit with no interest consequence"
+   },
+   "correct": "A",
+   "explanation": "Section 4B obliges an approved financial intermediary to credit the CRF within 24 hours (shortened from 48 by Act 7 of 2024); if it delays without valid reason, the intermediary itself pays interest (15% USD / policy+5% ZWL). So the date the taxpayer pays the bank is what counts, and the remittance-timing risk shifts to the intermediary. B and C misstate both the timeframe and where the risk falls.",
+   "source_ref": "Section B11; Finance Act s 4B",
+   "tags": [
+    "payment-channel",
+    "intermediary",
+    "section-4B",
+    "24-hours"
+   ]
+  },
+  {
+   "qid": 3178,
+   "qref": "TT-003178",
+   "id": "debtpaymentliabilities-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the practical effect of the Single Account's oldest-debt-first allocation?",
+   "options": {
+    "A": "The taxpayer fully controls which assessment each payment clears",
+    "B": "A payment intended for a current head (e.g. VAT) can be swept onto an older arrear (e.g. PAYE), leaving the intended head unpaid and accruing penalties",
+    "C": "Payments are split equally across every open liability"
+   },
+   "correct": "B",
+   "explanation": "Under the Single Account, money is allocated oldest-debt-first within a tax type, then by tax-type priority, so a payment 'for VAT' can settle an older PAYE shortfall and leave the VAT live and accruing the 100% penalty plus interest — the misallocation trap. A is wrong: the taxpayer's intention does not control allocation. C misstates the rule.",
+   "source_ref": "Sections C3 and F (pitfall 3); s 72(8) / Single Account",
+   "tags": [
+    "single-account",
+    "oldest-first",
+    "misallocation",
+    "allocation"
+   ]
+  },
+  {
+   "qid": 3179,
+   "qref": "TT-003179",
+   "id": "debtpaymentliabilities-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the USD and ZiG columns of the Single Account interact?",
+   "options": {
+    "A": "They are fully fungible — a ZiG credit can discharge a USD debt",
+    "B": "They are non-fungible — a USD-stream liability cannot be discharged from a ZiG credit, and vice versa",
+    "C": "They are netted automatically at month-end into a single USD balance"
+   },
+   "correct": "B",
+   "explanation": "The Single Account holds two non-fungible columns: a USD-stream liability cannot be discharged from a ZiG credit, and vice versa (flowing from the currency-of-payment rule). A taxpayer with a ZiG refund credit but owing USD VAT is still a USD debtor. A and C wrongly assume the currencies net.",
+   "source_ref": "Sections C4 and F (pitfall 8); s 38(4a)",
+   "tags": [
+    "currency-segregation",
+    "single-account",
+    "no-netting",
+    "USD-ZiG"
+   ]
+  },
+  {
+   "qid": 3180,
+   "qref": "TT-003180",
+   "id": "debtpaymentliabilities-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under pay-now-argue-later (s 69 ITA / s 36 VAT), does a dispute stop the interest clock?",
+   "options": {
+    "A": "Yes — lodging an objection automatically suspends payment and interest",
+    "B": "No — the obligation to pay is not suspended unless the Commissioner directs, so interest keeps running throughout the dispute",
+    "C": "Only the penalty is suspended; interest stops"
+   },
+   "correct": "B",
+   "explanation": "Sections 69 (ITA) and 36 (VAT) provide the obligation to pay is not suspended by objection/appeal unless the Commissioner directs (Mayor Logistics 14-CC-007); a dispute never stops the interest clock. A wrongly assumes automatic suspension; C wrongly halts interest.",
+   "source_ref": "Sections B5, B10 and E; s 69; s 36; Mayor Logistics 14-CC-007",
+   "tags": [
+    "pay-now-argue-later",
+    "section-69",
+    "section-36",
+    "interest-clock"
+   ]
+  },
+  {
+   "qid": 3181,
+   "qref": "TT-003181",
+   "id": "debtpaymentliabilities-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chenai's company collects USD VAT of USD 15,000 for the May 2025 period but, short of USD, pays it in ZiG on 14 June 2025. Setting aside accruing s 39 charges, what is the s 38A exposure and does the ZiG payment discharge the debt?",
+   "options": {
+    "A": "No s 38A exposure because payment was within time; the ZiG payment discharges the debt",
+    "B": "A s 38A primary civil penalty of USD 30,000 (double the tax in USD), and the ZiG payment does NOT discharge the USD liability, which remains outstanding",
+    "C": "A s 39 100% penalty only, because the date (14 June) was missed"
+   },
+   "correct": "B",
+   "explanation": "Although 14 June is within the 15 June deadline (so no lateness penalty yet), paying USD-collected VAT in ZiG breaches s 38(4a) and exposes Chenai to the s 38A primary civil penalty of double the tax in USD = USD 30,000; the ZiG payment does not discharge the USD liability, so from 16 June s 39 charges begin on the still-outstanding USD 15,000. A wrongly assumes discharge; C wrongly says the date was missed.",
+   "source_ref": "Section H (Answer 1); s 38(4a); s 38A; s 28(1)",
+   "tags": [
+    "scenario",
+    "wrong-currency",
+    "section-38A",
+    "VAT"
+   ]
+  },
+  {
+   "qid": 3182,
+   "qref": "TT-003182",
+   "id": "debtpaymentliabilities-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is VAT interest described as \"part-month-rounded\"?",
+   "options": {
+    "A": "Because it is calculated to the exact day from the due date",
+    "B": "Because s 39 charges interest for each month or part of a month, so one day into a new month counts as a whole month",
+    "C": "Because interest only begins after three full months"
+   },
+   "correct": "B",
+   "explanation": "Section 39(2)(a)(ii) charges interest for each month or part of a month, so a VAT debt paid on the 2nd of a month is charged the same as one paid on the 30th — one day into a new month is a full month's interest. If a deadline has slipped, pay before month-end to avoid tipping into another whole month-unit. A and C misstate the part-month rule.",
+   "source_ref": "Sections C6 and F (pitfall 5); s 39(2)(a)(ii)",
+   "tags": [
+    "VAT",
+    "interest",
+    "part-month",
+    "section-39"
+   ]
+  },
+  {
+   "qid": 3183,
+   "qref": "TT-003183",
+   "id": "debtpaymentliabilities-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the VAT tax-period categories in s 27, which category has one-month tax periods?",
+   "options": {
+    "A": "Category A",
+    "B": "Category C",
+    "C": "Category B"
+   },
+   "correct": "B",
+   "explanation": "Section 27 gives Category C operators one-month tax periods; Categories A and B have two-month periods (A ending Jan/Mar/May/Jul/Sep/Nov; B ending Feb/Apr/Jun/Aug/Oct/Dec) and Category D has customised periods. A and C are the two-month categories.",
+   "source_ref": "Section B6; s 27",
+   "tags": [
+    "VAT",
+    "tax-periods",
+    "category-C",
+    "section-27"
+   ]
+  },
+  {
+   "qid": 3184,
+   "qref": "TT-003184",
+   "id": "debtpaymentliabilities-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Sadza Foods owes net VAT of USD 11,000 (USD-denominated supplies) and pays late. Under s 39(2)(a)(i), what is the penalty component (ignoring interest)?",
+   "options": {
+    "A": "USD 1,100",
+    "B": "USD 11,000",
+    "C": "USD 5,500"
+   },
+   "correct": "B",
+   "explanation": "Section 39(2)(a)(i) imposes a penalty equal to the tax = USD 11,000 (100%). The principal effectively doubles the instant payment slips past the due date. A applies a 10% figure; C halves the penalty.",
+   "source_ref": "Section D4; s 39(2)(a)(i)",
+   "tags": [
+    "calculation",
+    "VAT",
+    "penalty",
+    "100-percent"
+   ]
+  },
+  {
+   "qid": 3185,
+   "qref": "TT-003185",
+   "id": "debtpaymentliabilities-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 38(2)-(3), what option exists where a VAT liability genuinely cannot be quantified in time?",
+   "options": {
+    "A": "The operator may simply file late with no consequence",
+    "B": "The Commissioner may accept a deposit equal to the estimated tax, treated as a provisional payment, stopping the clock on the estimated principal while the exact figure is settled",
+    "C": "The liability is automatically waived until the audit concludes"
+   },
+   "correct": "B",
+   "explanation": "Section 38(2) allows a deposit of the estimated tax where, due to circumstances beyond the operator's control, the amount cannot be accurately calculated in time; s 38(3) treats it as a provisional payment with later top-up or refund — a legitimate way to stop the clock on the estimated principal (the VAT analogue of the s 71(1) instalment power). A and C wrongly assume no consequence or automatic waiver.",
+   "source_ref": "Sections B7 and C7; s 38(2)-(3)",
+   "tags": [
+    "VAT",
+    "deposit",
+    "provisional-payment",
+    "section-38-2"
+   ]
+  },
+  {
+   "qid": 3186,
+   "qref": "TT-003186",
+   "id": "debtpaymentliabilities-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the \"five questions\" every correct tax payment must answer?",
+   "options": {
+    "A": "Who, what, why, where and how much",
+    "B": "How much, when, through what channel, in what currency, and against what liability",
+    "C": "Charge, assessment, due date, objection and appeal"
+   },
+   "correct": "B",
+   "explanation": "A correct payment simultaneously answers: how much (the amount), when (the due date), where/through what channel (s 71(1) place / SSP / intermediary), in what currency (currency of the underlying transaction), and against what liability (Single Account allocation). The lesson stresses currency and allocation are the ones practitioners forget. A and C list unrelated frameworks.",
+   "source_ref": "Section C1; five questions",
+   "tags": [
+    "payment",
+    "five-questions",
+    "framework"
+   ]
+  },
+  {
+   "qid": 3187,
+   "qref": "TT-003187",
+   "id": "debtpaymentliabilities-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(14), what cash-flow option is available to a qualifying small or medium enterprise for provisional tax?",
+   "options": {
+    "A": "It may defer all provisional tax to year-end",
+    "B": "It may pay provisional tax monthly, one month in advance, smoothing the burden into twelve smaller payments",
+    "C": "It is exempt from provisional tax entirely"
+   },
+   "correct": "B",
+   "explanation": "Section 72(14) (inserted by the Finance Act 2017) lets a qualifying SME pay provisional tax monthly, one month in advance — a cash-flow tool that smooths the lumpy 30%/35% QPDs and keeps the SME current, avoiding the s 72(10) deficit-interest trap. A and C misstate the relief as deferral or exemption.",
+   "source_ref": "Sections B2 and D7; s 72(14)",
+   "tags": [
+    "provisional-tax",
+    "SME",
+    "monthly",
+    "section-72-14"
+   ]
+  },
+  {
+   "qid": 3188,
+   "qref": "TT-003188",
+   "id": "debtpaymentliabilities-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the s 76 de minimis rules, when is no further income tax payable by an individual?",
+   "options": {
+    "A": "Where the year's liability exceeds the PAYE credit by less than US$250 (or the fixed amount)",
+    "B": "Where the individual earns less than US$36,000",
+    "C": "Where the individual files after the due date"
+   },
+   "correct": "A",
+   "explanation": "Section 76(2) relieves an individual of further income tax where the year's liability exceeds the PAYE credit by less than US$250 (or the amount fixed); s 76(1) also provides no tax is payable where the liability is less than US$0.50. B states an unrelated bracket figure; C is irrelevant to the de minimis rule.",
+   "source_ref": "Section B4; s 76",
+   "tags": [
+    "de-minimis",
+    "section-76",
+    "PAYE-credit",
+    "individuals"
+   ]
+  },
+  {
+   "qid": 3189,
+   "qref": "TT-003189",
+   "id": "debtpaymentliabilities-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tendai files his ITF 12C; his final 2025 tax is determined at USD 19,200 but he paid USD 20,000 of provisional tax. He also owes an older VAT balance. Under s 72(8), what happens to the USD 800 excess?",
+   "options": {
+    "A": "It is automatically refunded to Tendai regardless of the VAT arrear",
+    "B": "It is set off first against the USD 19,200 final tax, then the USD 800 excess can be swept onto the older VAT balance under the 'any other tax or amount due' limb",
+    "C": "It is forfeited to the State"
+   },
+   "correct": "B",
+   "explanation": "Section 72(8) sets off provisional tax successively against (i) the final tax (USD 19,200) and then (ii) any other tax or amount due and payable — so the USD 800 excess, instead of being refunded, can be swept onto Tendai's older VAT arrear (the statutory misallocation trap). A wrongly assumes an unconditional refund; C is wrong — the excess is applied, not forfeited.",
+   "source_ref": "Section D2; s 72(8)",
+   "tags": [
+    "scenario",
+    "set-off",
+    "section-72-8",
+    "refund"
+   ]
+  },
+  {
+   "qid": 3190,
+   "qref": "TT-003190",
+   "id": "debtpaymentliabilities-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does Redan Petroleum (Pvt) Ltd v ZIMRA 23-HH-637 confirm about provisional tax under s 72?",
+   "options": {
+    "A": "That provisional tax may be paid as a single lump sum at year-end",
+    "B": "That provisional tax is paid in quarterly instalments DURING the year, not bunched at year-end",
+    "C": "That provisional tax only applies to companies, not sole traders"
+   },
+   "correct": "B",
+   "explanation": "Redan Petroleum 23-HH-637 confirms provisional tax under s 72 is paid in quarterly instalments during the year, not at year-end — the QPD calendar is mandatory and time-specific. A contradicts the holding; C is wrong because any person with non-PAYE taxable income (including sole traders) is a provisional taxpayer.",
+   "source_ref": "Sections B2 and E; s 72(2); Redan 23-HH-637",
+   "tags": [
+    "provisional-tax",
+    "case-law",
+    "Redan",
+    "quarterly"
+   ]
+  },
+  {
+   "qid": 3191,
+   "qref": "TT-003191",
+   "id": "debtpaymentliabilities-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case line establishes that VAT on a foreign-currency supply must be paid to ZIMRA in that foreign currency?",
+   "options": {
+    "A": "Mayor Logistics 14-CC-007",
+    "B": "Delta Beverages 23-HH-577; Inamo Investments 22-HH-672 / 23-SC-096; Prosperous Days 21-HH-024",
+    "C": "Packers International 16-SC-028"
+   },
+   "correct": "B",
+   "explanation": "The currency-of-payment line under s 38(4)/(4a) is Delta Beverages 23-HH-577, Inamo Investments 22-HH-672 (on appeal 23-SC-096) and Prosperous Days 21-HH-024 — paying in local tender does not discharge a foreign-currency liability. A (Mayor Logistics) anchors pay-now-argue-later; C (Packers) concerns the nil-return obligation.",
+   "source_ref": "Sections B7 and E; s 38(4a); Delta/Inamo/Prosperous Days",
+   "tags": [
+    "VAT",
+    "currency",
+    "case-law",
+    "section-38-4a"
+   ]
+  },
+  {
+   "qid": 3192,
+   "qref": "TT-003192",
+   "id": "debtpaymentliabilities-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 77(1) mean by tax being payable \"in the manner and at the place prescribed\"?",
+   "options": {
+    "A": "That recovery is tied back to the payment rules in ss 71-73 — paying in the prescribed manner and place is what discharges the deemed debt",
+    "B": "That ZIMRA may choose any manner and place after a judgment",
+    "C": "That the taxpayer may pay in any currency at any bank"
+   },
+   "correct": "A",
+   "explanation": "Section 77(1) deems unpaid tax a debt due to the State 'payable to the Commissioner in the manner and at the place prescribed', tying recovery back to the payment rules in ss 71-73 — paying in the prescribed manner and place is precisely what discharges the deemed debt. B and C misread the phrase as giving open-ended discretion or unrestricted currency/place choice.",
+   "source_ref": "Section B4; s 77(1)",
+   "tags": [
+    "section-77-1",
+    "deemed-debt",
+    "manner-and-place"
+   ]
+  },
+  {
+   "qid": 3193,
+   "qref": "TT-003193",
+   "id": "debtpaymentliabilities-q33",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Zambezi Holdings pays a large multi-head tax bill through an approved financial intermediary while carrying an older arrear on one head. What are its two main risks?",
+   "options": {
+    "A": "That the bank keeps the money, and that the taxpayer is criminally liable for the bank's delay",
+    "B": "Misallocation under s 72(8)/Single Account (a payment swept onto the older arrear, leaving a current head unpaid and accruing the VAT 100% penalty), and the pay-now-argue-later rule meaning a disputed head must still be paid",
+    "C": "That the currencies will be netted and that interest stops during any dispute"
+   },
+   "correct": "B",
+   "explanation": "Two main risks: (1) misallocation — under s 72(8)/the Single Account, a payment can be swept onto an older arrear first, leaving a current head (e.g. VAT) materially unpaid and accruing the 100% penalty, so the group must reconcile and lodge re-allocation requests; and (2) pay-now-argue-later (s 36) — a disputed VAT head must still be paid or interest runs. A misstates the s 4B risk (the bank, not the taxpayer, bears delay interest); C is the opposite of the no-netting and interest-clock rules.",
+   "source_ref": "Section D6; s 72(8); s 36; s 4B",
+   "tags": [
+    "scenario",
+    "large-corporate",
+    "misallocation",
+    "pay-now-argue-later"
+   ]
+  },
+  {
+   "qid": 3194,
+   "qref": "TT-003194",
+   "id": "debtpaymentliabilities-q34",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the lesson say paying on time is the only reliable way to keep a debt to its principal alone?",
+   "options": {
+    "A": "Because the principal can always be remitted later",
+    "B": "Because every secondary charge (interest, penalty, civil penalty) is a tax on delay or error, and only those secondary charges are ever remissible — the principal is immovable",
+    "C": "Because late payment converts the principal into a refund"
+   },
+   "correct": "B",
+   "explanation": "Every day of delay converts a clean principal liability into a layered debt; only the secondary layers (interest, penalty, civil penalty) are ever remissible, while the principal is immovable. So paying correctly and on time is the only reliable way to ensure you never owe more than the tax itself. A inverts the rule (the principal is not remissible); C is nonsensical.",
+   "source_ref": "Sections A and I; four-component anatomy",
+   "tags": [
+    "principal",
+    "secondary-charges",
+    "timely-payment",
+    "remission"
+   ]
+  }
+ ]
+}

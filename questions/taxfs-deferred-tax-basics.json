@@ -1,0 +1,679 @@
+{
+ "lesson_slug": "taxfs-deferred-tax-basics",
+ "module": "Tax in Financial Statements",
+ "lesson_title": "Deferred Tax — Temporary Differences and the Balance-Sheet Method",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6589,
+   "qref": "TT-006589",
+   "id": "taxfs-deferred-tax-basics-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which method does IAS 12 mandate for computing deferred tax?",
+   "options": {
+    "A": "The income-statement (deferral) method, comparing income and expense items",
+    "B": "The balance-sheet liability method, comparing each asset's and liability's carrying amount with its tax base",
+    "C": "The cash-flow method, comparing tax paid with tax accrued"
+   },
+   "correct": "B",
+   "explanation": "IAS 12 mandates the balance-sheet liability (temporary-difference) method: compare the carrying amount of every asset and liability with its tax base. The older income-statement/timing-difference approach was abandoned, and there is no cash-flow method for deferred tax.",
+   "source_ref": "Section C.1; Executive Summary; IAS 12",
+   "tags": [
+    "method",
+    "balancesheet",
+    "temporarydifference"
+   ]
+  },
+  {
+   "qid": 6590,
+   "qref": "TT-006590",
+   "id": "taxfs-deferred-tax-basics-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 5 defines a 'temporary difference' as:",
+   "options": {
+    "A": "Any difference between accounting profit and taxable profit for the year",
+    "B": "The difference between the carrying amount of an asset or liability and its tax base",
+    "C": "An item that never enters the other measure of profit"
+   },
+   "correct": "B",
+   "explanation": "Para 5 defines a temporary difference as the difference between the carrying amount of an asset or liability in the SOFP and its tax base. Option A describes the broader book-tax gap (which includes permanent items); Option C describes a permanent difference, which carries no deferred tax.",
+   "source_ref": "Section B; IAS 12 para 5",
+   "tags": [
+    "para5",
+    "definition",
+    "temporary"
+   ]
+  },
+  {
+   "qid": 6591,
+   "qref": "TT-006591",
+   "id": "taxfs-deferred-tax-basics-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 7, the tax base of an ASSET is:",
+   "options": {
+    "A": "The amount that will be deductible for tax against future taxable benefits when the asset's carrying amount is recovered (or the carrying amount, if those benefits are not taxable)",
+    "B": "Always equal to the asset's accounting carrying amount",
+    "C": "The original cost of the asset, ignoring allowances"
+   },
+   "correct": "A",
+   "explanation": "Para 7 defines the tax base of an asset as the future tax-deductible amount against the taxable benefits on recovery — equal to the carrying amount only where those benefits are not taxable. It is generally NOT the carrying amount, nor the gross original cost.",
+   "source_ref": "Section B; Section C.3; IAS 12 para 7",
+   "tags": [
+    "para7",
+    "taxbase",
+    "asset"
+   ]
+  },
+  {
+   "qid": 6592,
+   "qref": "TT-006592",
+   "id": "taxfs-deferred-tax-basics-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 8, the tax base of a LIABILITY is:",
+   "options": {
+    "A": "Its carrying amount plus any future taxable amount",
+    "B": "Its carrying amount, less any amount that will be deductible for tax in respect of that liability in future periods",
+    "C": "Always nil"
+   },
+   "correct": "B",
+   "explanation": "Para 8 defines the tax base of a liability as its carrying amount less any future-deductible amount. It is often (but not always) nil — e.g. for an accrual deductible only on payment, the future-deductible amount equals the carrying amount, giving nil.",
+   "source_ref": "Section B; Section C.3; IAS 12 para 8",
+   "tags": [
+    "para8",
+    "taxbase",
+    "liability"
+   ]
+  },
+  {
+   "qid": 6593,
+   "qref": "TT-006593",
+   "id": "taxfs-deferred-tax-basics-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A taxable temporary difference produces ___, and a deductible temporary difference produces ___:",
+   "options": {
+    "A": "A deferred tax asset; a deferred tax liability",
+    "B": "A deferred tax liability; a deferred tax asset",
+    "C": "No deferred tax in either case"
+   },
+   "correct": "B",
+   "explanation": "A taxable temporary difference (taxable amounts on reversal) produces a deferred tax LIABILITY; a deductible temporary difference (deductible amounts on reversal) produces a deferred tax ASSET. Option A reverses them.",
+   "source_ref": "Section C.4; Table 1; IAS 12 para 5",
+   "tags": [
+    "DTL",
+    "DTA",
+    "classification"
+   ]
+  },
+  {
+   "qid": 6594,
+   "qref": "TT-006594",
+   "id": "taxfs-deferred-tax-basics-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does IAS 12 treat recognition of DTLs versus DTAs?",
+   "options": {
+    "A": "Both are recognised only to the extent probable",
+    "B": "A DTL is recognised for ALL taxable temporary differences (para 15); a DTA only to the extent probable that taxable profit will be available (para 24)",
+    "C": "Both are recognised in full without condition"
+   },
+   "correct": "B",
+   "explanation": "Recognition is asymmetric: para 15 recognises a DTL for all taxable temporary differences (bar goodwill/initial-recognition exemptions), while para 24 recognises a DTA only to the extent it is probable that future taxable profit is available. Prudence requires full liabilities but conditional assets.",
+   "source_ref": "Section C.5; IAS 12 paras 15, 24",
+   "tags": [
+    "recognition",
+    "asymmetry",
+    "para15",
+    "para24"
+   ]
+  },
+  {
+   "qid": 6595,
+   "qref": "TT-006595",
+   "id": "taxfs-deferred-tax-basics-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "However distant the reversal, IAS 12 paragraph 53 requires that a deferred tax balance be:",
+   "options": {
+    "A": "Discounted to present value",
+    "B": "Carried undiscounted — deferred tax shall not be discounted",
+    "C": "Written off if reversal exceeds ten years"
+   },
+   "correct": "B",
+   "explanation": "Para 53 prohibits discounting deferred tax absolutely; the balance is the full undiscounted temporary difference times the rate. Discounting is one of the most penalised errors in Zimbabwean financial statements.",
+   "source_ref": "Section C.6; Section F Pitfall 3; IAS 12 para 53",
+   "tags": [
+    "nodiscounting",
+    "para53"
+   ]
+  },
+  {
+   "qid": 6596,
+   "qref": "TT-006596",
+   "id": "taxfs-deferred-tax-basics-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 47 measures deferred tax at:",
+   "options": {
+    "A": "The current year's enacted rate, always",
+    "B": "The rate expected to apply when the difference reverses, based on rates enacted or substantively enacted at the reporting date",
+    "C": "The average rate of the last three years"
+   },
+   "correct": "B",
+   "explanation": "Para 47 uses the rate expected on reversal, drawn from enacted/substantively enacted law at the reporting date — generally 25% (Finance Act s 14(2)(c)) for an ordinary company, or a special s 14(3) rate where it applies on reversal. It is not automatically the current rate, nor a historical average.",
+   "source_ref": "Section B; Section C.6; IAS 12 para 47; Finance Act s 14(2)(c)",
+   "tags": [
+    "para47",
+    "measurement",
+    "reversalrate"
+   ]
+  },
+  {
+   "qid": 6597,
+   "qref": "TT-006597",
+   "id": "taxfs-deferred-tax-basics-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why do permanent differences (e.g. income tax under s 16(1)(d), exempt dividends, non-deductible fines) carry no deferred tax?",
+   "options": {
+    "A": "Because they are always immaterial",
+    "B": "Because they never enter the other measure of profit in a later period, so there is no future reversal to defer",
+    "C": "Because IAS 12 exempts them from recognition by election"
+   },
+   "correct": "B",
+   "explanation": "Deferred tax accounts for timing — the future reversal of temporary differences. A permanent difference never enters the other measure of profit, so it never reverses and there is nothing to defer. It is not a materiality or election matter.",
+   "source_ref": "Section A; Section F Pitfall 2; Table 2",
+   "tags": [
+    "permanent",
+    "nodeferredtax",
+    "reversal"
+   ]
+  },
+  {
+   "qid": 6598,
+   "qref": "TT-006598",
+   "id": "taxfs-deferred-tax-basics-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The classic Zimbabwean driver of a deferred tax liability is the gap between:",
+   "options": {
+    "A": "Accelerated Fourth Schedule capital allowances (SIA + wear-and-tear) and straight-line IAS 16 accounting depreciation",
+    "B": "Gross income and exempt income",
+    "C": "Output tax and input tax"
+   },
+   "correct": "A",
+   "explanation": "Because the Act front-loads relief via the special initial allowance while IFRS spreads depreciation evenly, the tax written-down value falls faster than the carrying amount, so carrying amount exceeds tax base — a taxable temporary difference and a DTL. The other options describe income-tax exemptions and VAT, not deferred tax drivers.",
+   "source_ref": "Section A; Executive Summary; ITA Fourth Schedule; IAS 16",
+   "tags": [
+    "capitalallowances",
+    "depreciation",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6599,
+   "qref": "TT-006599",
+   "id": "taxfs-deferred-tax-basics-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the carrying amount of an ASSET exceeds its tax base, the temporary difference is:",
+   "options": {
+    "A": "Deductible, giving a DTA",
+    "B": "Taxable, giving a DTL",
+    "C": "Permanent, giving no deferred tax"
+   },
+   "correct": "B",
+   "explanation": "An asset whose carrying amount exceeds its tax base will produce taxable amounts on recovery (the future deduction is smaller than the value recovered) — a taxable temporary difference giving a DTL. A deductible difference on an asset arises when carrying amount is LESS than tax base.",
+   "source_ref": "Section C.4; Table 1",
+   "tags": [
+    "asset",
+    "taxable",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6600,
+   "qref": "TT-006600",
+   "id": "taxfs-deferred-tax-basics-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the carrying amount of a LIABILITY exceeds its tax base (e.g. a provision deductible only when paid), the temporary difference is:",
+   "options": {
+    "A": "Taxable, giving a DTL",
+    "B": "Deductible, giving a DTA",
+    "C": "None, because liabilities never create deferred tax"
+   },
+   "correct": "B",
+   "explanation": "A liability whose settlement yields a future deduction (carrying amount > tax base) is a deductible temporary difference giving a DTA — the future deduction will reduce future tax. Liabilities can and do create deferred tax.",
+   "source_ref": "Section C.4; Table 1",
+   "tags": [
+    "liability",
+    "deductible",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6601,
+   "qref": "TT-006601",
+   "id": "taxfs-deferred-tax-basics-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company accrues interest receivable that ZIMRA taxes only on a cash (receipts) basis. The tax base of that receivable and the deferred tax that arises are:",
+   "options": {
+    "A": "Tax base equals carrying amount; no deferred tax",
+    "B": "Tax base nil; a taxable temporary difference giving a DTL",
+    "C": "Tax base nil; a deductible temporary difference giving a DTA"
+   },
+   "correct": "B",
+   "explanation": "Accrued interest not yet taxed will be fully taxable on receipt with no offsetting deduction, so its tax base is nil (para 7). Carrying amount exceeds tax base on an asset — a taxable temporary difference giving a DTL.",
+   "source_ref": "Section C.3; Section D Example 3; IAS 12 para 7",
+   "tags": [
+    "interestreceivable",
+    "cashbasis",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6602,
+   "qref": "TT-006602",
+   "id": "taxfs-deferred-tax-basics-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An accrued expense (e.g. a bonus or audit-fee accrual) is deductible for tax only when paid. Its tax base and the deferred tax are:",
+   "options": {
+    "A": "Tax base nil; a deductible temporary difference giving a DTA",
+    "B": "Tax base equals carrying amount; no deferred tax",
+    "C": "Tax base nil; a taxable temporary difference giving a DTL"
+   },
+   "correct": "A",
+   "explanation": "Under para 8 the tax base is the carrying amount less the future-deductible amount; since the whole accrual is deductible later, the tax base is nil. The liability's carrying amount exceeds its tax base — a deductible temporary difference giving a DTA.",
+   "source_ref": "Section C.3; Section D Example 2; IAS 12 para 8",
+   "tags": [
+    "accrual",
+    "DTA",
+    "incurred"
+   ]
+  },
+  {
+   "qid": 6603,
+   "qref": "TT-006603",
+   "id": "taxfs-deferred-tax-basics-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Revenue received in advance has already been taxed by ZIMRA on receipt (cash basis). The tax base of the liability and the deferred tax are:",
+   "options": {
+    "A": "Tax base nil; a deductible temporary difference giving a DTA",
+    "B": "Tax base equals carrying amount; no deferred tax",
+    "C": "Tax base nil; a taxable temporary difference giving a DTL"
+   },
+   "correct": "A",
+   "explanation": "Since none of the advance remains taxable in future, the tax base is carrying amount less nil-future-taxable = nil (para 8). The carrying amount of the liability exceeds its tax base — a deductible temporary difference giving a DTA (future accounting revenue carries no further tax).",
+   "source_ref": "Section C.3; IAS 12 para 8",
+   "tags": [
+    "revenueinadvance",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6604,
+   "qref": "TT-006604",
+   "id": "taxfs-deferred-tax-basics-q16",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Trade receivables of USD 120,000 relate to revenue that has already been included in taxable profit. The temporary difference is:",
+   "options": {
+    "A": "USD 120,000 taxable, giving a DTL",
+    "B": "Nil — the tax base equals the carrying amount, so there is no deferred tax",
+    "C": "USD 120,000 deductible, giving a DTA"
+   },
+   "correct": "B",
+   "explanation": "Recovering receivables whose revenue was already taxed produces no further taxable amount, so the tax base equals the carrying amount (USD 120,000) and there is no temporary difference and no deferred tax. The balance-sheet method still requires testing every line, but this one nets to nil.",
+   "source_ref": "Section D Example 4; IAS 12 para 7",
+   "tags": [
+    "receivables",
+    "notempdiff"
+   ]
+  },
+  {
+   "qid": 6605,
+   "qref": "TT-006605",
+   "id": "taxfs-deferred-tax-basics-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is ZIMRA's relationship to deferred tax?",
+   "options": {
+    "A": "ZIMRA assesses deferred tax annually on the ITF 12C return",
+    "B": "ZIMRA does not assess deferred tax — it is an accounting figure that never appears on an ITF 12C return; ZIMRA assesses current tax only",
+    "C": "ZIMRA collects deferred tax in cash at year-end"
+   },
+   "correct": "B",
+   "explanation": "Deferred tax is an IAS 12 accounting concept, never a cash liability to the fiscus and never on an ITF 12C return; ZIMRA assesses only current tax. Deferred tax matters for the external audit and readers of the financial statements.",
+   "source_ref": "Section A; Section E",
+   "tags": [
+    "ZIMRA",
+    "accountingfigure",
+    "ITF12C"
+   ]
+  },
+  {
+   "qid": 6606,
+   "qref": "TT-006606",
+   "id": "taxfs-deferred-tax-basics-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the balance-sheet method, the deferred tax recognised in profit or loss for the YEAR is:",
+   "options": {
+    "A": "The closing deferred tax balance in full",
+    "B": "The movement (change) in the deferred tax balance between the opening and closing balance sheets",
+    "C": "The current tax for the year"
+   },
+   "correct": "B",
+   "explanation": "The balance-sheet method produces a deferred tax balance; the year's deferred tax charge or credit is the MOVEMENT in that balance between opening and closing dates. It is neither the whole closing balance nor the current tax figure.",
+   "source_ref": "Section C.1",
+   "tags": [
+    "movement",
+    "yearcharge",
+    "balancesheet"
+   ]
+  },
+  {
+   "qid": 6607,
+   "qref": "TT-006607",
+   "id": "taxfs-deferred-tax-basics-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraphs 58 and 61A, the deferred tax movement is normally recognised in profit or loss, EXCEPT where:",
+   "options": {
+    "A": "The company is loss-making",
+    "B": "The underlying item was recognised in other comprehensive income or directly in equity, in which case the deferred tax follows it there",
+    "C": "The reversal will occur in more than five years"
+   },
+   "correct": "B",
+   "explanation": "Deferred tax follows its underlying item: para 58 sends it to P&L unless the item was in OCI (e.g. a revaluation surplus) or equity, in which case paras 61A-65 route the deferred tax to the same place. Loss-making status and reversal timing do not change this.",
+   "source_ref": "Section C.7; Section F Pitfall 7; IAS 12 paras 58, 61A",
+   "tags": [
+    "presentation",
+    "OCI",
+    "para58"
+   ]
+  },
+  {
+   "qid": 6608,
+   "qref": "TT-006608",
+   "id": "taxfs-deferred-tax-basics-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 51 ('manner of recovery') matters for an asset such as revalued land because:",
+   "options": {
+    "A": "Land is never subject to deferred tax",
+    "B": "Recovery by sale may engage the Capital Gains Tax Act, giving different tax consequences (and rate) from recovery by use",
+    "C": "Discounting is permitted for land"
+   },
+   "correct": "B",
+   "explanation": "Para 51 measures deferred tax on the tax consequences of the EXPECTED manner of recovery: recovery by use follows income-tax consequences, while recovery by sale may engage the Capital Gains Tax Act [Chapter 23:01] at different rates. Land is not exempt, and discounting is never permitted.",
+   "source_ref": "Section C.6; Section F Pitfall 6; IAS 12 para 51; CGT Act [Chapter 23:01]",
+   "tags": [
+    "para51",
+    "mannerofrecovery",
+    "CGT"
+   ]
+  },
+  {
+   "qid": 6609,
+   "qref": "TT-006609",
+   "id": "taxfs-deferred-tax-basics-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Plant has a carrying amount of USD 90,000 and a tax base (tax written-down value) of USD 75,000. The deferred tax balance at the 25% company rate is:",
+   "options": {
+    "A": "A DTL of USD 3,750",
+    "B": "A DTA of USD 3,750",
+    "C": "A DTL of USD 22,500"
+   },
+   "correct": "A",
+   "explanation": "Carrying amount 90,000 less tax base 75,000 = a taxable temporary difference of USD 15,000 (carrying > tax base on an asset). 15,000 × 25% = USD 3,750 DTL. It is a liability, not an asset, and USD 22,500 wrongly applies 25% to the whole carrying amount.",
+   "source_ref": "Section D Example 1/4; IAS 12 paras 47; Finance Act s 14(2)(c)",
+   "tags": [
+    "calculation",
+    "plant",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6610,
+   "qref": "TT-006610",
+   "id": "taxfs-deferred-tax-basics-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A leave-pay provision has a carrying amount of USD 40,000 and a tax base of nil (deductible only when paid). The deferred tax at 25% is:",
+   "options": {
+    "A": "A DTL of USD 10,000",
+    "B": "A DTA of USD 10,000",
+    "C": "No deferred tax"
+   },
+   "correct": "B",
+   "explanation": "Carrying amount 40,000 less tax base nil = a deductible temporary difference of USD 40,000 (liability carrying amount exceeds tax base). 40,000 × 25% = USD 10,000 DTA (assuming probable future taxable profit). It is an asset, not a liability, and a temporary difference does arise.",
+   "source_ref": "Section D Example 2; IAS 12 paras 8, 24",
+   "tags": [
+    "calculation",
+    "provision",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6611,
+   "qref": "TT-006611",
+   "id": "taxfs-deferred-tax-basics-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Interest receivable of USD 8,000 (taxed by ZIMRA on a cash basis, tax base nil) gives a deferred tax balance at 25% of:",
+   "options": {
+    "A": "A DTL of USD 2,000",
+    "B": "A DTA of USD 2,000",
+    "C": "No deferred tax"
+   },
+   "correct": "A",
+   "explanation": "Carrying amount 8,000 less tax base nil = a taxable temporary difference of USD 8,000 (asset carrying > tax base). 8,000 × 25% = USD 2,000 DTL. It is a liability (taxable on receipt with no offsetting deduction), not an asset.",
+   "source_ref": "Section D Example 3; IAS 12 para 7",
+   "tags": [
+    "calculation",
+    "interest",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6612,
+   "qref": "TT-006612",
+   "id": "taxfs-deferred-tax-basics-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A company has DTLs of USD 3,750 (plant) and USD 2,000 (interest receivable), and a DTA of USD 10,000 (leave-pay provision), all against the same authority. Its net deferred tax position is:",
+   "options": {
+    "A": "A net DTL of USD 15,750",
+    "B": "A net DTA of USD 4,250",
+    "C": "A net DTL of USD 4,250"
+   },
+   "correct": "B",
+   "explanation": "Total DTLs = 3,750 + 2,000 = 5,750; DTA = 10,000; net = 10,000 − 5,750 = a net DTA of USD 4,250. It is a net asset (DTA exceeds DTLs); USD 15,750 wrongly sums all balances without netting.",
+   "source_ref": "Section D Example 4",
+   "tags": [
+    "calculation",
+    "net",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6613,
+   "qref": "TT-006613",
+   "id": "taxfs-deferred-tax-basics-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An accrued audit fee of USD 15,000 is deductible only when paid; a non-deductible fine of USD 15,000 is also expensed. The correct deferred tax treatment at 25% is:",
+   "options": {
+    "A": "The audit-fee accrual gives a DTA of USD 3,750; the fine gives no deferred tax",
+    "B": "Both give a DTA of USD 3,750",
+    "C": "The audit-fee accrual gives a DTL of USD 3,750; the fine gives a DTA of USD 3,750"
+   },
+   "correct": "A",
+   "explanation": "The audit-fee accrual has a tax base of nil, a deductible temporary difference of USD 15,000, giving a DTA of 15,000 × 25% = USD 3,750. The fine is a PERMANENT difference (never deductible, s 16(1)(d) principle) — no reversal, so no deferred tax. The fine never creates a deferred tax balance.",
+   "source_ref": "Section G/H Answer 1; IAS 12 paras 8, 24",
+   "tags": [
+    "calculation",
+    "auditfee",
+    "fine",
+    "permanent"
+   ]
+  },
+  {
+   "qid": 6614,
+   "qref": "TT-006614",
+   "id": "taxfs-deferred-tax-basics-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A delivery vehicle has, at the end of Year 1, a carrying amount of USD 48,000 and a tax base of USD 45,000. The deferred tax at 25% is:",
+   "options": {
+    "A": "A DTL of USD 750",
+    "B": "A DTA of USD 750",
+    "C": "A DTL of USD 12,000"
+   },
+   "correct": "A",
+   "explanation": "Carrying amount 48,000 less tax base 45,000 = a taxable temporary difference of USD 3,000 (asset carrying > tax base). 3,000 × 25% = USD 750 DTL. It is a liability; USD 12,000 wrongly applies 25% to the carrying amount.",
+   "source_ref": "Section G/H Answer 2; IAS 12 paras 7, 47",
+   "tags": [
+    "calculation",
+    "vehicle",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6615,
+   "qref": "TT-006615",
+   "id": "taxfs-deferred-tax-basics-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "By the end of Year 2 the same vehicle has a carrying amount of USD 36,000 and a tax base of USD 30,000. The deferred tax balance at 25% is:",
+   "options": {
+    "A": "A DTL of USD 1,500",
+    "B": "A DTL of USD 750",
+    "C": "A DTA of USD 1,500"
+   },
+   "correct": "A",
+   "explanation": "Carrying amount 36,000 less tax base 30,000 = a taxable temporary difference of USD 6,000; × 25% = USD 1,500 DTL. The balance has grown from USD 750 (Year 1) to USD 1,500, charging USD 750 to the tax expense in Year 2 as allowances continued to outpace depreciation.",
+   "source_ref": "Section G/H Answer 2",
+   "tags": [
+    "calculation",
+    "vehicle",
+    "DTLgrowth"
+   ]
+  },
+  {
+   "qid": 6616,
+   "qref": "TT-006616",
+   "id": "taxfs-deferred-tax-basics-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Rent received in advance of USD 30,000 has already been taxed by ZIMRA on receipt. The deferred tax balance at 25% is:",
+   "options": {
+    "A": "A DTA of USD 7,500",
+    "B": "A DTL of USD 7,500",
+    "C": "No deferred tax"
+   },
+   "correct": "A",
+   "explanation": "The advance's tax base is nil (none remains taxable in future), so the liability's carrying amount (30,000) exceeds its tax base — a deductible temporary difference of USD 30,000 giving a DTA of 30,000 × 25% = USD 7,500. Future accounting revenue will carry no further tax, a benefit IAS 12 recognises now.",
+   "source_ref": "Section G/H Answer 3; IAS 12 para 8",
+   "tags": [
+    "scenario",
+    "rentadvance",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6617,
+   "qref": "TT-006617",
+   "id": "taxfs-deferred-tax-basics-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A high-export manufacturer is taxed at a reduced 17.5% rate under section 14(3)(b), expected to persist. It has a taxable temporary difference of USD 200,000 on plant. The deferred tax liability is:",
+   "options": {
+    "A": "USD 50,000 (at 25%)",
+    "B": "USD 35,000 (at 17.5%)",
+    "C": "USD 35,000 discounted for the eight-year reversal"
+   },
+   "correct": "B",
+   "explanation": "Para 47 uses the rate expected on reversal: since the 17.5% s 14(3)(b) rate is expected to persist, the DTL is 200,000 × 17.5% = USD 35,000 — not 25%. And para 53 forbids discounting, so no present-valuing for the eight-year delay.",
+   "source_ref": "Section G/H Answer 4; IAS 12 paras 47, 53; Finance Act s 14(3)(b)",
+   "tags": [
+    "calculation",
+    "specialrate",
+    "17.5percent"
+   ]
+  },
+  {
+   "qid": 6618,
+   "qref": "TT-006618",
+   "id": "taxfs-deferred-tax-basics-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A start-up that has never made a profit and has no taxable temporary differences would generate a USD 50,000 DTA on its assessed loss at 25%. Under IAS 12, it should:",
+   "options": {
+    "A": "Recognise the DTA in full, since the loss is valid",
+    "B": "Not recognise the DTA — paras 34/35 require probable future taxable profit, and a history of losses is strong evidence it may not be available",
+    "C": "Recognise half the DTA as a prudent compromise"
+   },
+   "correct": "B",
+   "explanation": "Para 34 recognises a DTA on an unused loss only to the extent future taxable profit is probable, and para 35 treats a history of recent losses as strong evidence that profit may not be available. With no profit history and no taxable temporary differences to absorb the loss, the threshold is not met, so the DTA is not recognised (disclosed instead).",
+   "source_ref": "Section G/H Answer 5; IAS 12 paras 34, 35",
+   "tags": [
+    "DTA",
+    "losses",
+    "probable"
+   ]
+  },
+  {
+   "qid": 6619,
+   "qref": "TT-006619",
+   "id": "taxfs-deferred-tax-basics-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The 'initial recognition exemption' in IAS 12 paragraph 15 means a DTL is NOT recognised on:",
+   "options": {
+    "A": "Any asset whose value exceeds USD 100,000",
+    "B": "The initial recognition of an asset or liability in a transaction that is not a business combination and, at the time, affects neither accounting profit nor taxable profit",
+    "C": "Any plant attracting the special initial allowance"
+   },
+   "correct": "B",
+   "explanation": "Besides the goodwill exception, para 15 exempts the initial recognition of an asset or liability in a transaction that is neither a business combination nor affects accounting or taxable profit at the time. It is not a size threshold, and ordinary plant with capital allowances is fully within the DTL rule.",
+   "source_ref": "Section B; Section C.5; IAS 12 para 15",
+   "tags": [
+    "IRE",
+    "para15",
+    "exemption"
+   ]
+  },
+  {
+   "qid": 6620,
+   "qref": "TT-006620",
+   "id": "taxfs-deferred-tax-basics-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The overarching purpose of deferred tax under IAS 12 is to:",
+   "options": {
+    "A": "Increase the cash tax payable to ZIMRA",
+    "B": "Make total tax expense (current + deferred) track accounting profit times the statutory rate, by stripping out timing differences",
+    "C": "Replace the current tax computation entirely"
+   },
+   "correct": "B",
+   "explanation": "Deferred tax smooths the lumpy timing of capital allowances so that total tax expense reconciles to accounting profit at the statutory rate, showing a sustainable tax burden — the foundation for the ETR reconciliation. It does not change cash tax to ZIMRA (current tax does that) and does not replace the current tax computation.",
+   "source_ref": "Section A; Section D Example 5; Section I",
+   "tags": [
+    "purpose",
+    "smoothing",
+    "ETR"
+   ]
+  }
+ ]
+}

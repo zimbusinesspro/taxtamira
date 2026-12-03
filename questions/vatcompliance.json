@@ -1,0 +1,666 @@
+{
+ "lesson_slug": "vatcompliance",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "VAT Returns, Payment & Compliance",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 1197,
+   "qref": "TT-001197",
+   "id": "vatcompliance-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 27 divides registered operators into how many tax-period categories?",
+   "options": {
+    "A": "Two",
+    "B": "Four (A, B, C and D)",
+    "C": "Six"
+   },
+   "correct": "B",
+   "explanation": "Section 27 creates four categories: A and B (alternating two-month cycles), C (monthly), and D (approved periods for solely-farming operators). Two (A) and six (C) are incorrect.",
+   "source_ref": "Sections Executive Summary, B.1; VAT Act s 27",
+   "tags": [
+    "categories",
+    "section27"
+   ]
+  },
+  {
+   "qid": 1198,
+   "qref": "TT-001198",
+   "id": "vatcompliance-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Category C operators file VAT returns on what cycle?",
+   "options": {
+    "A": "Monthly (one-month periods)",
+    "B": "Every two months",
+    "C": "Annually"
+   },
+   "correct": "A",
+   "explanation": "Category C is the monthly category - one-month periods ending the last day of each month - compulsory for large operators above the threshold, available on application, and imposable on repeat defaulters. Two-monthly cycles (B) are Categories A and B; there is no annual VAT category (C).",
+   "source_ref": "Sections B.1; VAT Act s 27(1)",
+   "tags": [
+    "category-c",
+    "monthly"
+   ]
+  },
+  {
+   "qid": 1199,
+   "qref": "TT-001199",
+   "id": "vatcompliance-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 28(2), when must a registered operator file a return?",
+   "options": {
+    "A": "Only in periods when tax is payable",
+    "B": "For every tax period, whether or not tax is payable or a refund is due",
+    "C": "Only once a year"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) requires a return for every period whether or not tax is payable or a refund is due (ZIMRA v Packers International 16-SC-028) - dormancy is not exemption; the nil return is itself the compliance. Filing only when tax is due (A) or annually (C) breaches the section.",
+   "source_ref": "Sections B.2, F; VAT Act s 28(2); Packers International 16-SC-028",
+   "tags": [
+    "nil-return",
+    "section28-2"
+   ]
+  },
+  {
+   "qid": 1200,
+   "qref": "TT-001200",
+   "id": "vatcompliance-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 29, within what period must a seller under a power of sale file the special return and pay the tax?",
+   "options": {
+    "A": "Within 30 days of the sale",
+    "B": "Within 6 months of the sale",
+    "C": "By the end of the year of assessment"
+   },
+   "correct": "A",
+   "explanation": "Section 29 requires the seller under a power of sale to file the prescribed special return within 30 days of the sale, pay the tax out of the proceeds, and copy the owner; both then exclude the transaction from their s 28 returns. Six months (B) and year-end (C) are wrong.",
+   "source_ref": "Sections B.3, C.5; VAT Act s 29",
+   "tags": [
+    "special-return",
+    "section29",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 1201,
+   "qref": "TT-001201",
+   "id": "vatcompliance-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 39, what penalty attaches to failure to pay VAT by the due date, on top of interest?",
+   "options": {
+    "A": "A penalty equal to 100% of the tax",
+    "B": "A penalty of 5% of the tax",
+    "C": "No penalty if a return was filed"
+   },
+   "correct": "A",
+   "explanation": "Section 39(2)(a)(i) imposes a penalty equal to the amount of the tax (100%) plus interest at the prescribed rate for each month or part-month of default. The penalty is not 5% (B), and filing a return does not avoid the late-payment penalty (C).",
+   "source_ref": "Sections Executive Summary, B.6, C.4; VAT Act s 39",
+   "tags": [
+    "penalty",
+    "section39",
+    "100-percent"
+   ]
+  },
+  {
+   "qid": 1202,
+   "qref": "TT-001202",
+   "id": "vatcompliance-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 38(4), in what currency must VAT be accounted for on supplies for which foreign currency was received?",
+   "options": {
+    "A": "Local currency only",
+    "B": "In that foreign currency",
+    "C": "Whichever currency is most convenient"
+   },
+   "correct": "B",
+   "explanation": "Section 38(4) requires an operator who receives foreign currency for supplies to account for the VAT in foreign currency; SI 142 of 2019 (ZWL legal tender) neither invalidates forex receipts nor relieves the forex payment obligation. It is not local-only (A) or free choice (C); VAT follows the currency of trade.",
+   "source_ref": "Sections B.5, C.3; VAT Act s 38(4)",
+   "tags": [
+    "currency",
+    "section38",
+    "foreign-currency"
+   ]
+  },
+  {
+   "qid": 1203,
+   "qref": "TT-001203",
+   "id": "vatcompliance-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which standard rate applies to standard-rated outputs on returns from 1 January 2026?",
+   "options": {
+    "A": "15%",
+    "B": "15.5%",
+    "C": "10%"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2026 standard-rated outputs are taxed at 15.5% (Finance Act, 2025). 15% (A) applied before 1 January 2026; 10% (C) is the separate manual export-band rate that files on its own return, not the standard rate.",
+   "source_ref": "Sections Executive Summary, C.2; Finance Act 2025",
+   "tags": [
+    "rate",
+    "2026"
+   ]
+  },
+  {
+   "qid": 1204,
+   "qref": "TT-001204",
+   "id": "vatcompliance-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 30(2) (inserted by the Finance (No. 2) Act 7 of 2024), what must procuring entities (PRAZ, ministries, tender-procuring organisations) file each month?",
+   "options": {
+    "A": "A return detailing tenders awarded and their values, by the 10th day after every month",
+    "B": "A combined VAT 7 for all tender winners",
+    "C": "Nothing - tender data is confidential"
+   },
+   "correct": "A",
+   "explanation": "Section 30(2) requires procuring entities to file, by the 10th day after every month, a return detailing tenders awarded and their values - an information-matching tool to surface unregistered or under-declaring tender winners. It is not a combined VAT 7 (B), and the duty is statutory, not waived for confidentiality (C).",
+   "source_ref": "Sections B.3, D.3; VAT Act s 30(2)",
+   "tags": [
+    "tender-returns",
+    "section30-2"
+   ]
+  },
+  {
+   "qid": 1205,
+   "qref": "TT-001205",
+   "id": "vatcompliance-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Category A's two-month periods end in which months?",
+   "options": {
+    "A": "January, March, May, July, September and November",
+    "B": "February, April, June, August, October and December",
+    "C": "Every month of the year"
+   },
+   "correct": "A",
+   "explanation": "Category A periods end on the last day of January, March, May, July, September and November; Category B periods end February, April, June, August, October and December (B). Monthly endings (C) describe Category C, not A.",
+   "source_ref": "Sections B.1; VAT Act s 27(1)",
+   "tags": [
+    "category-a",
+    "periods"
+   ]
+  },
+  {
+   "qid": 1206,
+   "qref": "TT-001206",
+   "id": "vatcompliance-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three routes into Category C (monthly filing) under section 27(5)?",
+   "options": {
+    "A": "Trailing/leading 12-month taxable supplies above the threshold; written application; or the Commissioner's direction against a repeat defaulter",
+    "B": "Only being a large company by headcount",
+    "C": "Automatic allocation by the Commissioner to balance A and B"
+   },
+   "correct": "A",
+   "explanation": "Section 27(5) provides three routes into Category C: (a) 12-month taxable supplies above the threshold (trailing or leading), (b) written application for monthly periods, or (c) the Commissioner's direction against a repeat defaulter. Headcount (B) is irrelevant, and the A/B balancing allocation (C) governs entry to A or B, not C.",
+   "source_ref": "Sections B.1, H Answer 1; VAT Act s 27(5)",
+   "tags": [
+    "category-c",
+    "entry-routes"
+   ]
+  },
+  {
+   "qid": 1207,
+   "qref": "TT-001207",
+   "id": "vatcompliance-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Category D is reserved for operators whose trade consists of what?",
+   "options": {
+    "A": "Solely agricultural, pastoral or other farming activities (below the farming threshold), on written application and approval",
+    "B": "Any business with seasonal income",
+    "C": "Digital-services suppliers"
+   },
+   "correct": "A",
+   "explanation": "Category D is reserved for operators whose trade consists solely of agricultural, pastoral or other farming activities (or qualifying separately registered branches) below the farming threshold, on written application and Commissioner approval. It is not for any seasonal business (B) or digital suppliers (C).",
+   "source_ref": "Sections B.1, D.2; VAT Act s 27(6)",
+   "tags": [
+    "category-d",
+    "farming"
+   ]
+  },
+  {
+   "qid": 1208,
+   "qref": "TT-001208",
+   "id": "vatcompliance-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the Commissioner allocate operators between Categories A and B?",
+   "options": {
+    "A": "Alphabetically by operator name",
+    "B": "So the two categories are approximately equal in number, smoothing national filing flows (and the operator may be moved between them)",
+    "C": "By the operator's free choice each period"
+   },
+   "correct": "B",
+   "explanation": "Section 27(3)-(4) require the Commissioner to allocate every operator not in C or D to A or B, keeping the two categories approximately equal in number to load-balance the filing system, and the Commissioner may move an operator between them from a future period. It is not alphabetical (A) or operator-chosen each period (C).",
+   "source_ref": "Sections A, B.1; VAT Act s 27(3)-(4)",
+   "tags": [
+    "a-b-allocation",
+    "load-balancing"
+   ]
+  },
+  {
+   "qid": 1209,
+   "qref": "TT-001209",
+   "id": "vatcompliance-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 38(2), what may the Commissioner accept where, for reasons beyond the operator's control, the tax cannot be accurately calculated by the deadline?",
+   "options": {
+    "A": "A waiver of all tax for that period",
+    "B": "A deposit of the estimated liability as a provisional payment, trued up on final determination",
+    "C": "Indefinite postponement with no payment"
+   },
+   "correct": "B",
+   "explanation": "Section 38(2)-(3) let the Commissioner accept a deposit of the estimated liability as a provisional payment where accurate computation is impossible for reasons beyond the operator's control; the excess is refundable and any shortfall recoverable once the liability is finally determined. It is not a waiver (A) or indefinite postponement (C) - a shield against the 100% penalty on the estimated core, not a holiday.",
+   "source_ref": "Sections B.5, D.2; VAT Act s 38(2)",
+   "tags": [
+    "deposit",
+    "provisional-payment",
+    "section38-2"
+   ]
+  },
+  {
+   "qid": 1210,
+   "qref": "TT-001210",
+   "id": "vatcompliance-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 39(2)(b), how is an improperly obtained VAT refund treated?",
+   "options": {
+    "A": "It is written off",
+    "B": "The improper amount is deemed unpaid tax, so the 100% penalty and interest run on it from the refund period",
+    "C": "It is recovered without any penalty or interest"
+   },
+   "correct": "B",
+   "explanation": "Section 39(2)(b) deems a refund (or s 44(6) set-off) that was not properly refundable to be unpaid tax, so the 100% penalty and interest run on it as if it had been tax due, from the refund period. It is neither written off (A) nor recovered penalty-free (C).",
+   "source_ref": "Sections B.6, F; VAT Act s 39(2)(b)",
+   "tags": [
+    "refund-clawback",
+    "section39-2b"
+   ]
+  },
+  {
+   "qid": 1211,
+   "qref": "TT-001211",
+   "id": "vatcompliance-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress that USD and ZWG streams must never be netted on a return?",
+   "options": {
+    "A": "Because cross-currency set-off is allowed only for large operators",
+    "B": "Because VAT follows the money: each currency stream is computed, reported and paid separately, so a USD refund position cannot extinguish a ZWG liability",
+    "C": "Because ZWG supplies are exempt"
+   },
+   "correct": "B",
+   "explanation": "Under section 38(4) the VAT follows the currency of trade: USD receipts give USD output and USD remittance, ZWG receipts give ZWG remittance, with no cross-currency netting - a USD refund cannot extinguish a ZWG payable on the same return. Netting is not a size-based privilege (A), and ZWG supplies are not exempt (C).",
+   "source_ref": "Sections C.3, F; VAT Act s 38(4)",
+   "tags": [
+    "currency-streams",
+    "no-netting"
+   ]
+  },
+  {
+   "qid": 1212,
+   "qref": "TT-001212",
+   "id": "vatcompliance-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "From 1 January 2026, how is input tax claimed on the return?",
+   "options": {
+    "A": "Through manual input schedules attached to the return",
+    "B": "Only through FDMS-validated fiscal invoices auto-populated into the Invoice Management Module on TaRMS",
+    "C": "On the operator's word, without supporting documents"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2026 manual input schedules are discontinued (save approval); input tax is claimed only through 'Valid', correctly-addressed FDMS-validated fiscal invoices auto-populated into the Invoice Management Module on TaRMS (Public Notices 11 and 23 of 2026). So manual schedules (A) and undocumented claims (C) are not permitted.",
+   "source_ref": "Sections Executive Summary, C.2, F; Public Notices 11 & 23 of 2026",
+   "tags": [
+    "input-tax",
+    "fdms",
+    "invoice-management-module"
+   ]
+  },
+  {
+   "qid": 1213,
+   "qref": "TT-001213",
+   "id": "vatcompliance-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "After a section 29 power-of-sale special return is filed, how do the seller and the owner treat the transaction in their own section 28 returns?",
+   "options": {
+    "A": "Both include it again to be safe",
+    "B": "Both exclude it - the special return is a complete, self-contained settlement of that supply",
+    "C": "Only the owner includes it, in his own return"
+   },
+   "correct": "B",
+   "explanation": "The s 29 special return is a ring-fenced, complete settlement: the seller pays the tax from the proceeds within 30 days and copies the owner, and both then exclude the transaction from their s 28 returns - avoiding double-counting or an orphaned output. Including it again (A) double-counts; partial inclusion by the owner (C) misstates.",
+   "source_ref": "Sections B.3, C.5; VAT Act s 29",
+   "tags": [
+    "special-return",
+    "ring-fence",
+    "exclusion"
+   ]
+  },
+  {
+   "qid": 1214,
+   "qref": "TT-001214",
+   "id": "vatcompliance-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 28(3), how are extensions of the furnishing or payment period characterised?",
+   "options": {
+    "A": "Automatic on request",
+    "B": "A discretionary power, applied for prospectively and subject to section 38 - never presumed",
+    "C": "Available only to Category D operators"
+   },
+   "correct": "B",
+   "explanation": "Section 28(3) lets the Commissioner extend the furnishing or payment period on the circumstances of a case, but subject to section 38 - a discretion applied for prospectively and never presumed. It is not automatic (A) or limited to Category D (C); the s 38(2) deposit is the lawful route when accurate computation is genuinely impossible.",
+   "source_ref": "Sections B.2, F; VAT Act s 28(3)",
+   "tags": [
+    "extension",
+    "section28-3",
+    "discretion"
+   ]
+  },
+  {
+   "qid": 1215,
+   "qref": "TT-001215",
+   "id": "vatcompliance-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 27 also lets Category C function as a discipline tool. How?",
+   "options": {
+    "A": "By exempting defaulters from returns",
+    "B": "By allowing the Commissioner to direct repeat defaulters into monthly filing, where they are watched twelve times a year",
+    "C": "By moving compliant operators to annual filing"
+   },
+   "correct": "B",
+   "explanation": "Under s 27(5)(c) the Commissioner may direct a repeat defaulter into Category C monthly filing as supervision - twelve filings a year instead of six. It does not exempt defaulters (A), and there is no annual-filing reward for compliance (C).",
+   "source_ref": "Sections A, B.1; VAT Act s 27(5)(c)",
+   "tags": [
+    "category-c",
+    "discipline-tool"
+   ]
+  },
+  {
+   "qid": 1216,
+   "qref": "TT-001216",
+   "id": "vatcompliance-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is Category A's combined December 2025 / January 2026 return computed across the rate change?",
+   "options": {
+    "A": "A single blended rate for the whole combined period",
+    "B": "December outputs at 15% (15/115) and January outputs at 15.5% (15.5/115.5), computed separately and summed",
+    "C": "The whole period at 15% because it begins in 2025"
+   },
+   "correct": "B",
+   "explanation": "Category A's combined December 2025/January 2026 return splits the rate by month: December outputs at 15% (15/115) and January outputs at 15.5% (15.5/115.5), computed separately and summed (Public Notice 07 of 2026). A blended rate (A) or whole-period 15% (C) misstates one of the months.",
+   "source_ref": "Sections C.1, D.2, F; Public Notice 07 of 2026",
+   "tags": [
+    "category-a",
+    "rate-straddle",
+    "split-computation"
+   ]
+  },
+  {
+   "qid": 1217,
+   "qref": "TT-001217",
+   "id": "vatcompliance-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statutory deadline did section 33 of the Finance (No. 2) Act 7 of 2024 set for section 28(1) returns and payment, with effect from 1 January 2025?",
+   "options": {
+    "A": "The 25th day of the following month",
+    "B": "The 15th day of the first month after the tax period",
+    "C": "The last day of the tax period itself"
+   },
+   "correct": "B",
+   "explanation": "Section 33 of the Finance (No. 2) Act 7 of 2024 shortened the s 28(1) deadline from the 25th to the 15th day of the first month after the tax period, with effect from 1 January 2025 (the 2026 administered cycle layers a return-by-the-10th / payment-by-the-15th operation on top). The 25th (A) was the prior position; the last day of the period (C) is not the deadline.",
+   "source_ref": "Sections B.2, H Answer 2; VAT Act s 28(1); FA (No. 2) 7 of 2024",
+   "tags": [
+    "deadline",
+    "section28-1",
+    "15th-day"
+   ]
+  },
+  {
+   "qid": 1218,
+   "qref": "TT-001218",
+   "id": "vatcompliance-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where a section 50A agent withheld VAT, what must accompany the operator's return to support the withholding credit?",
+   "options": {
+    "A": "Nothing - the credit is automatic",
+    "B": "The VAT withholding certificate schedules",
+    "C": "A police report"
+   },
+   "correct": "B",
+   "explanation": "Where s 50A agents withheld, the VAT withholding certificate schedules must accompany the return to support the credit - in VAT, the credit is documentary, like everything else. The credit is not automatic (A), and a police report (C) is irrelevant.",
+   "source_ref": "Sections C.2, D.3, F; VAT Act s 50A",
+   "tags": [
+    "withholding-credit",
+    "certificates",
+    "section50A"
+   ]
+  },
+  {
+   "qid": 1219,
+   "qref": "TT-001219",
+   "id": "vatcompliance-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A sheriff sells a debtor's attached equipment for USD 5,775 (no non-taxability statement given) in 2026. What tax must the section 29 special return show (fraction 15.5/115.5)?",
+   "options": {
+    "A": "USD 775",
+    "B": "USD 895.13",
+    "C": "USD 866.25"
+   },
+   "correct": "A",
+   "explanation": "The selling price is VAT-inclusive, so tax = 5,775 x 15.5/115.5 = USD 775. Option B applies 15.5% to the inclusive 5,775; option C uses 15% on the inclusive amount. The seller pays the USD 775 from the proceeds within 30 days and copies the owner.",
+   "source_ref": "Section D.1; VAT Act s 29",
+   "tags": [
+    "calculation",
+    "special-return",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 1220,
+   "qref": "TT-001220",
+   "id": "vatcompliance-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A judgment creditor's agent sells a debtor's machinery for USD 9,240 (VAT-inclusive, 2026) under a power of sale. What tax does the section 29 return show, and by when must it be filed if the sale was on 3 August 2026?",
+   "options": {
+    "A": "USD 1,240, filed by 2 September 2026",
+    "B": "USD 1,432.20, filed by 31 December 2026",
+    "C": "USD 1,386, filed within 6 months"
+   },
+   "correct": "A",
+   "explanation": "Tax = 9,240 x 15.5/115.5 = USD 1,240. The s 29 return must be filed within 30 days of the sale - by 2 September 2026 - with the tax paid from the proceeds and a copy to the owner. Option B applies 15.5% to the inclusive amount and a wrong deadline; option C uses 15% and a wrong period.",
+   "source_ref": "Section H Answer 3; VAT Act s 29",
+   "tags": [
+    "calculation",
+    "special-return",
+    "30-days"
+   ]
+  },
+  {
+   "qid": 1221,
+   "qref": "TT-001221",
+   "id": "vatcompliance-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Category C operator owes USD 10,000 for March 2026 but files nothing and pays four months late. What is the minimum exposure of tax plus the section 39 penalty, before interest?",
+   "options": {
+    "A": "USD 20,000",
+    "B": "USD 10,500",
+    "C": "USD 11,000"
+   },
+   "correct": "A",
+   "explanation": "Tax USD 10,000 + s 39(2)(a)(i) penalty (100%) USD 10,000 = USD 20,000, before interest at the prescribed forex rate per month or part-month - late VAT roughly doubles before interest. Option B adds only 5%; option C adds only 10%.",
+   "source_ref": "Sections C.4, Table 2; VAT Act s 39",
+   "tags": [
+    "calculation",
+    "penalty",
+    "default-stack"
+   ]
+  },
+  {
+   "qid": 1222,
+   "qref": "TT-001222",
+   "id": "vatcompliance-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mutoko Mills cannot accurately compute its April 2026 VAT by the deadline (systems crash). It pays a section 38(2) deposit of USD 18,000; the true liability is later determined as USD 19,400. What follows?",
+   "options": {
+    "A": "The USD 1,400 shortfall is recoverable (with the s 39 analysis on any late element); had it overpaid, the excess would be refundable",
+    "B": "The USD 18,000 deposit is final and no adjustment is made",
+    "C": "The whole liability is waived because of the systems crash"
+   },
+   "correct": "A",
+   "explanation": "A s 38(2) deposit is a provisional payment, trued up on final determination: the USD 1,400 shortfall (19,400 - 18,000) is recoverable (with the s 39 analysis on any late element), and an overpayment would be refundable. The deposit is not final (B), and a systems crash does not waive the tax (C) - the deposit shields the estimated core from the 100% penalty.",
+   "source_ref": "Section D.2; VAT Act s 38(2)",
+   "tags": [
+    "deposit",
+    "scenario",
+    "true-up"
+   ]
+  },
+  {
+   "qid": 1223,
+   "qref": "TT-001223",
+   "id": "vatcompliance-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mberi Traders (Category C) owes ZWG-stream tax of ZWG 850,000 and has a USD-stream refund of USD 2,000 for July 2026; it files and pays nothing until November. What is the correct analysis under sections 28, 38 and 39?",
+   "options": {
+    "A": "The USD 2,000 refund can be netted against the ZWG liability, leaving little owing",
+    "B": "The July return was still due (s 28(2)); the ZWG 850,000 is payable in ZWG and cannot be netted against the separate USD refund (s 38(4)); and s 39 adds a 100% penalty (ZWG 850,000) plus interest on the unpaid ZWG tax",
+    "C": "Nothing is owed because a refund position exists"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) required the July return regardless of the mixed position; under s 38(4) the ZWG 850,000 is payable in ZWG and the USD 2,000 refund is a separate USD-stream claim that cannot be netted; s 39(2)(a) adds a 100% penalty (ZWG 850,000) plus interest on the unpaid ZWG tax. Netting (A) and 'nothing owed' (C) are both wrong - streams are never netted.",
+   "source_ref": "Section H Answer 4; VAT Act ss 28, 38(4), 39",
+   "tags": [
+    "scenario",
+    "no-netting",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 1224,
+   "qref": "TT-001224",
+   "id": "vatcompliance-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tsitsi (Category C) makes no supplies at all in June 2026. What must she do, and what is the risk of doing nothing?",
+   "options": {
+    "A": "Nothing - no supplies means no return",
+    "B": "File the nil return for June by the July deadline (s 28(2)); skipping it invites late-return consequences and flags her for a section 31 estimated assessment",
+    "C": "Deregister automatically for that month"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) requires a return for every period even when nil (Packers International); Tsitsi must file June's nil return by the July deadline. Doing nothing invites late-return consequences and flags her for s 31 estimation. 'No supplies, no return' (A) is the classic pitfall, and there is no automatic monthly deregistration (C).",
+   "source_ref": "Sections D.1, F; VAT Act ss 28(2), 31",
+   "tags": [
+    "nil-return",
+    "scenario",
+    "dormant"
+   ]
+  },
+  {
+   "qid": 1225,
+   "qref": "TT-001225",
+   "id": "vatcompliance-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A ministry awards USD 2.4m of tenders in May 2026, including a USD 400,000 award to a winner with no VAT registration. What compliance step does the ministry owe, and what is the consequence for the winner?",
+   "options": {
+    "A": "The ministry owes nothing; only the winner reports",
+    "B": "By 10 June 2026 the ministry files the section 30(2) tender-award return; ZIMRA matches the winners against registration records, and the unregistered USD 400,000 winner meets the registration backdating machinery",
+    "C": "The ministry must pay the winner's VAT itself"
+   },
+   "correct": "B",
+   "explanation": "Under s 30(2) the procuring ministry must file the monthly tender-award return by the 10th (here 10 June 2026) listing awards and values; ZIMRA cross-checks winners against registration and declaration records, so the unregistered USD 400,000 winner surfaces and faces the registration backdating machinery. The ministry's duty is real (A is wrong), but it does not pay the winner's VAT (C).",
+   "source_ref": "Section D.3; VAT Act s 30(2)",
+   "tags": [
+    "tender-returns",
+    "scenario",
+    "information-matching"
+   ]
+  },
+  {
+   "qid": 1226,
+   "qref": "TT-001226",
+   "id": "vatcompliance-q30",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson frames period-by-period compliance as a four-question discipline. Which set captures it?",
+   "options": {
+    "A": "Which category am I; what goes in the return; by when must I file and pay; and in which currency?",
+    "B": "Who is my auditor; what is my profit; when is year-end; and what is my tax rate?",
+    "C": "Am I exempt; do I have staff; is my landlord registered; and what is inflation?"
+   },
+   "correct": "A",
+   "explanation": "The lesson distils compliance into four questions each period: which category am I (s 27), what goes in the return (the s 15 computation), by when must I file and pay (ss 28, 38), and in which currency (s 38(4)). Options B and C list considerations that are not the compliance discipline the lesson sets out.",
+   "source_ref": "Sections Executive Summary, I; VAT Act ss 27, 28, 38",
+   "tags": [
+    "compliance-discipline",
+    "overview"
+   ]
+  },
+  {
+   "qid": 1227,
+   "qref": "TT-001227",
+   "id": "vatcompliance-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a category-changing event occurs (e.g. growth past the Category C threshold), what is the operator's own duty?",
+   "options": {
+    "A": "To wait for ZIMRA to notice the change",
+    "B": "To make the section 25(d) notification of the category-changing event",
+    "C": "To stop filing until reassessed"
+   },
+   "correct": "B",
+   "explanation": "When a category-changing event occurs, the operator must make the s 25(d) notification (covered in the Registration lesson); category moves take effect from a future period. The operator cannot simply wait for ZIMRA (A) or stop filing (B is the duty; stopping, C, breaches s 28).",
+   "source_ref": "Sections B.1, C.1; VAT Act s 25(d)",
+   "tags": [
+    "category-change",
+    "notification",
+    "section25"
+   ]
+  },
+  {
+   "qid": 1228,
+   "qref": "TT-001228",
+   "id": "vatcompliance-q32",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 30(1), from whom may the Commissioner require further or other returns?",
+   "options": {
+    "A": "Only registered operators",
+    "B": "Any person - operator or not, on his own behalf or as agent or trustee - in the prescribed form as required",
+    "C": "Only companies, never individuals"
+   },
+   "correct": "B",
+   "explanation": "Section 30(1) lets the Commissioner require any person - operator or not, acting on his own behalf or as agent or trustee - to furnish further or other returns in prescribed form. It is not limited to registered operators (A) or to companies (C).",
+   "source_ref": "Sections B.3; VAT Act s 30(1)",
+   "tags": [
+    "other-returns",
+    "section30-1"
+   ]
+  }
+ ]
+}

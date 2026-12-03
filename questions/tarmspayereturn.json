@@ -1,0 +1,659 @@
+{
+ "lesson_slug": "tarmspayereturn",
+ "module": "TaRMS Essentials",
+ "lesson_title": "PAYE Return in TaRMS — the Form P2",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4139,
+   "qref": "TT-004139",
+   "id": "tarmspayereturn-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the Form P2 in the Zimbabwean PAYE system?",
+   "options": {
+    "A": "The monthly return through which an employer declares total remuneration, gross PAYE and the AIDS Levy, and remits the total to ZIMRA",
+    "B": "An annual return reconciling an employee's final income tax liability",
+    "C": "The certificate an employer gives each employee at year end"
+   },
+   "correct": "A",
+   "explanation": "The P2 is the 'Return for the Remittance of P.A.Y.E.' — the monthly employer remittance return for total remuneration, gross PAYE and AIDS Levy. The annual reconciliation return (para 4) and the employee certificate (the ITF 16, para 14) are different documents.",
+   "source_ref": "Executive Summary; Section C.1; Thirteenth Schedule",
+   "tags": [
+    "p2",
+    "definition",
+    "paye"
+   ]
+  },
+  {
+   "qid": 4140,
+   "qref": "TT-004140",
+   "id": "tarmspayereturn-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which instrument is the governing law for employees' tax (PAYE) in Zimbabwe?",
+   "options": {
+    "A": "The Thirteenth Schedule to the Income Tax Act [Chapter 23:06]",
+    "B": "The Value Added Tax Act [Chapter 23:12]",
+    "C": "The Capital Gains Tax Act [Chapter 23:01]"
+   },
+   "correct": "A",
+   "explanation": "Section 73(1) states 'Employees' tax shall be payable in terms of the Thirteenth Schedule.' The VAT and CGT Acts govern entirely different taxes.",
+   "source_ref": "Section B.1; s 73(1); Thirteenth Schedule",
+   "tags": [
+    "legislative",
+    "thirteenth-schedule",
+    "s73"
+   ]
+  },
+  {
+   "qid": 4141,
+   "qref": "TT-004141",
+   "id": "tarmspayereturn-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By when must an employer pay over PAYE withheld and file the P2 for a month's payroll?",
+   "options": {
+    "A": "On the 10th day of the month following the month of withholding",
+    "B": "Within 30 days after the end of the month",
+    "C": "On the last day of the month of withholding"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(1) requires payment 'on the 10th day of the month following' (with a discretionary good-cause extension capped at 7 days). January payroll is therefore due by 10 February. It is a pay-by date, not a 30-day window.",
+   "source_ref": "Section B.4; para 3(1)",
+   "tags": [
+    "deadline",
+    "para3",
+    "monthly"
+   ]
+  },
+  {
+   "qid": 4142,
+   "qref": "TT-004142",
+   "id": "tarmspayereturn-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the AIDS Levy on a P2 computed?",
+   "options": {
+    "A": "3% of the tax (Gross PAYE)",
+    "B": "3% of total remuneration",
+    "C": "15.5% of the tax"
+   },
+   "correct": "A",
+   "explanation": "The published 2025 tables state 'Aids Levy is 3% of the Individuals' Tax payable' — it is 3% of the tax (line 3), never 3% of remuneration (line 1). 15.5% is the VAT rate, unrelated to PAYE.",
+   "source_ref": "Section B.9; Section C.1 line 4; 2025 tables",
+   "tags": [
+    "aids-levy",
+    "rate",
+    "line4"
+   ]
+  },
+  {
+   "qid": 4143,
+   "qref": "TT-004143",
+   "id": "tarmspayereturn-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within how long of becoming an employer must a person register as an employer?",
+   "options": {
+    "A": "14 days",
+    "B": "7 days",
+    "C": "30 days"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 2(1) requires application for registration 'within 14 days' of becoming an employer. 7 days is the new-employee tax-code declaration period (para 16(1)); 30 days is the year-end certificate/return timeline (paras 4 and 14).",
+   "source_ref": "Section B.3; para 2(1)",
+   "tags": [
+    "registration",
+    "14-days",
+    "para2"
+   ]
+  },
+  {
+   "qid": 4144,
+   "qref": "TT-004144",
+   "id": "tarmspayereturn-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the prescribed employees' tax certificate that an employer must deliver to each employee?",
+   "options": {
+    "A": "The ITF 16 (formerly Form P.6)",
+    "B": "The ITF 263 tax clearance",
+    "C": "The REV 5 return"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 14 requires delivery of the employees' tax certificate — the ITF 16 (formerly Form P.6). The ITF 263 is a tax clearance certificate and the REV 5 is the s 80 contract-withholding return.",
+   "source_ref": "Section B.8; para 14",
+   "tags": [
+    "itf16",
+    "certificate",
+    "para14"
+   ]
+  },
+  {
+   "qid": 4145,
+   "qref": "TT-004145",
+   "id": "tarmspayereturn-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the Thirteenth Schedule, what is the legal nature of PAYE?",
+   "options": {
+    "A": "A collection mechanism (withholding) for the employee's income tax, credited against their final liability",
+    "B": "A separate tax on employers distinct from income tax",
+    "C": "A voluntary contribution the employer may waive"
+   },
+   "correct": "A",
+   "explanation": "PAYE is withholding, not a separate tax: the employee's liability is income tax under s 6 read with s 8(1)(b); the employer merely deducts and remits, and the deduction is a credit against the employee's final tax. It cannot be waived — an agreement not to withhold is void (para 7).",
+   "source_ref": "Section A point 1; s 6; s 8(1)(b)",
+   "tags": [
+    "concept",
+    "withholding",
+    "credit"
+   ]
+  },
+  {
+   "qid": 4146,
+   "qref": "TT-004146",
+   "id": "tarmspayereturn-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In TaRMS, where do the P2 totals come from?",
+   "options": {
+    "A": "They are derived from the per-employee earnings recorded in the Employee Management module",
+    "B": "They are typed in directly with no underlying employee data",
+    "C": "They are imported from the employee's personal income tax return"
+   },
+   "correct": "A",
+   "explanation": "The SSP guide confirms the Employees and Earnings pages feed directly into the P2 and that the P2 totals are derived from the per-employee earnings recorded there. The compliance work has moved upstream into the Employee Management module.",
+   "source_ref": "Section A point 3; Section C.4",
+   "tags": [
+    "tarms",
+    "employee-management",
+    "derived"
+   ]
+  },
+  {
+   "qid": 4147,
+   "qref": "TT-004147",
+   "id": "tarmspayereturn-q09",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tendai employs a housekeeper at USD 250/month and a gardener at USD 180/month. Is Tendai an 'employer' who must run PAYE?",
+   "options": {
+    "A": "Yes — both annual rates (USD 3,000 and USD 2,160) exceed the USD 1,200 threshold, so each is an 'employee' and Tendai must register and withhold",
+    "B": "No — the Thirteenth Schedule has a de minimis exemption for household and micro employers",
+    "C": "No — domestic workers are never 'employees' for PAYE purposes"
+   },
+   "correct": "A",
+   "explanation": "The 'employee' test turns on the employee's annual remuneration rate against the USD 1,200 tax-free threshold, not on the employer's scale. Both exceed it, so Tendai is an employer within paragraph 1 and must register within 14 days and run monthly PAYE. There is no de minimis employer exemption and no blanket exclusion of domestic staff.",
+   "source_ref": "Section D.1; para 1; para 2(1)",
+   "tags": [
+    "scenario",
+    "household-employer",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 4148,
+   "qref": "TT-004148",
+   "id": "tarmspayereturn-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An employee is paid partly in USD and partly in ZiG in the same month. How must the employer handle the PAYE?",
+   "options": {
+    "A": "Determine the tax on each currency portion separately and file two P2s — one per currency, paid in its own currency, never netted",
+    "B": "Convert the ZiG pay into USD and file a single USD P2 on the combined amount",
+    "C": "File one P2 in the currency of the larger portion and ignore the smaller"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(1b) (the Thirteenth Schedule's expression of s 37AA) requires the foreign-currency portion's employees' tax to be determined separately; the result is one P2 per currency stream, each on its own table, paid separately into the Single Account's respective ledger — never netted or converted.",
+   "source_ref": "Section C.3; Section B.4; para 3(1b); s 37AA",
+   "tags": [
+    "currency-streams",
+    "para3-1b",
+    "two-p2"
+   ]
+  },
+  {
+   "qid": 4149,
+   "qref": "TT-004149",
+   "id": "tarmspayereturn-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the P2, which persons are counted in the 'Number of Employees' line?",
+   "options": {
+    "A": "Employees who received remuneration on standard PAYE — excluding independent contractors subject to the s 80 30% withholding",
+    "B": "Every person paid by the business, including s 80 independent contractors",
+    "C": "Only salaried managers, excluding wage-earning staff"
+   },
+   "correct": "A",
+   "explanation": "Line 2 counts employees who received remuneration, including contract employees on standard PAYE, but independent contractors under the s 80 30% withholding are declared on the REV 5, not the P2. Wage-earning staff are employees and are counted.",
+   "source_ref": "Section C.1 line 2; Section F point 2; s 80",
+   "tags": [
+    "headcount",
+    "contractors",
+    "rev5"
+   ]
+  },
+  {
+   "qid": 4150,
+   "qref": "TT-004150",
+   "id": "tarmspayereturn-q12",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A finance director says: 'Our drivers signed agreements confirming they are independent contractors, so we pay them gross.' What is the correct statutory position?",
+   "options": {
+    "A": "Labels do not decide status; if the drivers are in substance employees PAYE was withholdable and an agreement not to withhold is void (para 7) — and even genuine contractors need a valid ITF 263 or 30% applies under s 80 (REV 5)",
+    "B": "The signed agreements are conclusive, so paying gross is lawful",
+    "C": "The drivers must register for VAT and account for the tax themselves"
+   },
+   "correct": "A",
+   "explanation": "Employee status turns on substance (contract of service: control, integration), so signed labels do not protect the employer — para 10 exposure follows and para 7 makes any non-withholding agreement void. Even if genuinely independent, gross payment is lawful only with a valid ITF 263; otherwise s 80 requires 30% withholding on the REV 5. VAT is irrelevant to the question.",
+   "source_ref": "Section D.3; Section E; para 7; para 10; s 80",
+   "tags": [
+    "contractor-test",
+    "substance",
+    "para7"
+   ]
+  },
+  {
+   "qid": 4151,
+   "qref": "TT-004151",
+   "id": "tarmspayereturn-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which item must be included in 'Total Remuneration' (line 1) of the P2 besides cash salary?",
+   "options": {
+    "A": "Taxable benefits such as motor vehicle, housing, school fees and low-interest loans at their deemed values",
+    "B": "Only cash salary and wages — benefits are excluded from PAYE",
+    "C": "Employer pension contributions made directly to a fund"
+   },
+   "correct": "A",
+   "explanation": "Remuneration is defined widely to capture amounts paid in cash or in kind, including the taxable benefits quantified via s 8(1)(f) and ZIMRA's deemed values. Omitting benefits is the classic PAYE audit adjustment. Cash-only declaration understates the base.",
+   "source_ref": "Section B.2; Section C.1 line 1; Section F point 3; s 8(1)(f)",
+   "tags": [
+    "remuneration",
+    "benefits",
+    "line1"
+   ]
+  },
+  {
+   "qid": 4152,
+   "qref": "TT-004152",
+   "id": "tarmspayereturn-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the consequence of an agreement between employer and employee that the employer will NOT withhold PAYE ('cash in hand, no tax')?",
+   "options": {
+    "A": "The agreement is void under paragraph 7 and has no legal existence",
+    "B": "It is valid if both parties sign it before a commissioner of oaths",
+    "C": "It shifts the entire liability to the employee"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 7 renders void any agreement whereby the employer undertakes not to withhold. Such clauses have no legal effect and cannot shift the para 10 personal liability off the employer.",
+   "source_ref": "Section B.6; para 7",
+   "tags": [
+    "void-agreement",
+    "para7",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 4153,
+   "qref": "TT-004153",
+   "id": "tarmspayereturn-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An employer ceases to be an employer (closes its payroll) on 18 June. When is the final PAYE remittance due?",
+   "options": {
+    "A": "19 June — 'the following day after the day on which he or she ceases to be an employer'",
+    "B": "10 July — the normal 10th-of-following-month deadline",
+    "C": "30 June — the end of the month of cessation"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(1) accelerates the deadline on cessation: the final remittance is due 'on the following day' after ceasing to be an employer, i.e. 19 June — not the ordinary 10th-of-following-month rule.",
+   "source_ref": "Section B.4; Section F point 9; para 3(1)",
+   "tags": [
+    "cessation",
+    "acceleration",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 4154,
+   "qref": "TT-004154",
+   "id": "tarmspayereturn-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the year-end control identity that ZIMRA auditors test for PAYE?",
+   "options": {
+    "A": "The sum of the twelve monthly P2s must equal the sum of all ITF 16 certificates (remuneration, PAYE and AIDS Levy)",
+    "B": "The sum of the P2s must equal the company's VAT output tax for the year",
+    "C": "Each P2 must equal one twelfth of the prior year's total exactly"
+   },
+   "correct": "A",
+   "explanation": "The control identity is Σ(12 monthly P2s) = Σ(all ITF 16s) for total remuneration, total PAYE and total AIDS Levy. A mismatch points to a payroll-register correction (remuneration variance) or a table/credit error (PAYE/levy variance). VAT is unrelated.",
+   "source_ref": "Section C.5; Section B.5; para 4; para 14",
+   "tags": [
+    "itf16",
+    "reconciliation",
+    "control-identity"
+   ]
+  },
+  {
+   "qid": 4155,
+   "qref": "TT-004155",
+   "id": "tarmspayereturn-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which three pages make up the SSP Employee Management module that feeds the P2?",
+   "options": {
+    "A": "Employees, Earnings, and Assessment of Employee Earnings",
+    "B": "Pending Tax Returns, Payments, and Case Management",
+    "C": "Taxpayer Information, Registration, and Refunds"
+   },
+   "correct": "A",
+   "explanation": "The Employee Management module's three pages are Employees (register/manage staff), Earnings (calculation methods, upload, generate earnings) and Assessment of Employee Earnings (review before submitting the P2). The other options name unrelated SSP modules.",
+   "source_ref": "Section C.4; SSP External Guide",
+   "tags": [
+    "tarms",
+    "employee-management",
+    "workflow"
+   ]
+  },
+  {
+   "qid": 4156,
+   "qref": "TT-004156",
+   "id": "tarmspayereturn-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When does the bonus exemption apply and how much is it for the year of assessment 2025?",
+   "options": {
+    "A": "An aggregate annual exemption of US$700 (or local-currency equivalent) under Third Schedule para 4(o), applied once",
+    "B": "US$700 per bonus, applied to each separate bonus the employee receives",
+    "C": "US$1,200 aggregate, matching the tax-free threshold"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 4(o) of the Third Schedule (substituted by the Finance Act 2024) exempts bonuses up to an aggregate of US$700 for the year — applied once, not per-bonus. US$1,200 is the annual tax-free entry threshold, a different figure.",
+   "source_ref": "Section B.9; Section F point 7; Third Schedule para 4(o)",
+   "tags": [
+    "bonus-exemption",
+    "700",
+    "para4o"
+   ]
+  },
+  {
+   "qid": 4157,
+   "qref": "TT-004157",
+   "id": "tarmspayereturn-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Filing the P2 on time but paying the tax 'when cash allows' has what effect under paragraph 3(1)?",
+   "options": {
+    "A": "It discharges only half the duty; the failure 'to pay' leaves the para 10 exposure live with s 71 interest running",
+    "B": "It fully satisfies paragraph 3(1) because the return was filed by the 10th",
+    "C": "It is permitted indefinitely provided a return was filed"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(1) is a duty to withhold AND pay; the 10th-day deadline is for both. Submitting without paying leaves the 'failure to pay' limb of para 10 fully armed, with interest under s 71 running. The only lawful valves are the ≤7-day good-cause indulgence (before the deadline) or the Debt Management instalment route.",
+   "source_ref": "Section C.6; Section F point 5; para 3(1); para 10; s 71",
+   "tags": [
+    "pay-by-date",
+    "para10",
+    "interest"
+   ]
+  },
+  {
+   "qid": 4158,
+   "qref": "TT-004158",
+   "id": "tarmspayereturn-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Using the 2025 USD monthly table, compute the total amount to be withheld (PAYE + AIDS Levy) for an employee earning USD 1,800 in the month.",
+   "options": {
+    "A": "USD 468.65",
+    "B": "USD 455.00",
+    "C": "USD 540.00"
+   },
+   "correct": "A",
+   "explanation": "The 1,000.01–2,000.00 band applies: tax = 1,800 × 30% − 85.00 = USD 455.00; AIDS Levy = 455.00 × 3% = USD 13.65; total withheld = 455.00 + 13.65 = USD 468.65. USD 455.00 omits the AIDS Levy; USD 540.00 wrongly takes 3% of remuneration as the levy or mis-bands.",
+   "source_ref": "Section C.2 worked example; 2025 USD monthly table",
+   "tags": [
+    "calculation",
+    "usd",
+    "aids-levy"
+   ]
+  },
+  {
+   "qid": 4159,
+   "qref": "TT-004159",
+   "id": "tarmspayereturn-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Using the 2025 ZiG monthly table, compute the total amount to be withheld (PAYE + AIDS Levy) for an employee earning ZiG 18,000 in the month.",
+   "options": {
+    "A": "ZiG 3,625.60",
+    "B": "ZiG 3,520.00",
+    "C": "ZiG 4,500.00"
+   },
+   "correct": "A",
+   "explanation": "The 8,400.01–28,000 band applies: tax = 18,000 × 25% − 980 = ZiG 3,520.00; AIDS Levy = 3,520.00 × 3% = ZiG 105.60; total = 3,520.00 + 105.60 = ZiG 3,625.60. ZiG 3,520.00 omits the levy; ZiG 4,500.00 applies 25% with no band deduction.",
+   "source_ref": "Section C.2 worked example; 2025 ZiG monthly table",
+   "tags": [
+    "calculation",
+    "zig",
+    "aids-levy"
+   ]
+  },
+  {
+   "qid": 4160,
+   "qref": "TT-004160",
+   "id": "tarmspayereturn-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An employee is paid USD 1,100 and ZiG 9,000 in the same month. What are the amounts withheld on each stream and how many P2s are filed?",
+   "options": {
+    "A": "USD 252.35 and ZiG 1,308.10, on two P2s (one per currency)",
+    "B": "A single combined P2 after converting ZiG into USD",
+    "C": "USD 245.00 and ZiG 1,270.00, on one netted P2"
+   },
+   "correct": "A",
+   "explanation": "Streams are computed separately (para 3(1b)). USD: 1,100 × 30% − 85 = 245.00; levy 7.35; total USD 252.35. ZiG: 9,000 × 25% − 980 = 1,270.00; levy 38.10; total ZiG 1,308.10. Two P2s are filed, one per currency, never netted or converted. Option C omits the AIDS Levy and wrongly nets.",
+   "source_ref": "Section H Q2; Section C.3; para 3(1b); s 37AA",
+   "tags": [
+    "calculation",
+    "currency-streams",
+    "two-p2"
+   ]
+  },
+  {
+   "qid": 4161,
+   "qref": "TT-004161",
+   "id": "tarmspayereturn-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Pamberi Engineering's March 2026 USD payroll totals: Gross PAYE USD 1,616.50 and AIDS Levy USD 48.50. What is the Total Tax Due (line 5) on the P2?",
+   "options": {
+    "A": "USD 1,665.00",
+    "B": "USD 1,616.50",
+    "C": "USD 1,713.50"
+   },
+   "correct": "A",
+   "explanation": "Line 5 = line 3 (Gross PAYE) + line 4 (AIDS Levy) = 1,616.50 + 48.50 = USD 1,665.00, filed and paid by 10 April 2026. USD 1,616.50 omits the levy; USD 1,713.50 wrongly adds the levy twice / mis-adds.",
+   "source_ref": "Section D.2 worked table; Section C.1 line 5",
+   "tags": [
+    "calculation",
+    "total-tax-due",
+    "line5"
+   ]
+  },
+  {
+   "qid": 4162,
+   "qref": "TT-004162",
+   "id": "tarmspayereturn-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chenai (Pvt) Ltd withheld PAYE of USD 4,200 plus AIDS Levy USD 126 for August but remitted nothing and filed no P2. What is its statutory exposure under paragraph 10, and can it recover anything from employees?",
+   "options": {
+    "A": "Personally liable for USD 4,326 (tax + levy) PLUS a further amount equal to it (another USD 4,326), with s 71 interest; it recovers nothing from employees because the tax was withheld",
+    "B": "Liable only for USD 4,326 with no further amount, and may recover it all from employees",
+    "C": "Liable for USD 4,326 plus a 3% penalty, recoverable in full from employees"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 10(1) makes the employer personally liable for the tax it failed to pay (4,200 + 126 = USD 4,326) AND a further amount equal to it (USD 4,326), as debts to the State with s 71 interest. Paragraph 12 lets an employer recover only tax it FAILED TO WITHHOLD; here the tax WAS withheld (payroll paid net), so nothing is recoverable, and the further amount is never recoverable (para 12(4)).",
+   "source_ref": "Section H Q1; Section B.7; para 10; para 12",
+   "tags": [
+    "penalty",
+    "further-amount",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 4163,
+   "qref": "TT-004163",
+   "id": "tarmspayereturn-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "On what condition may the Commissioner remit the 'further amount' charged under paragraph 10, and is the tax itself remissible?",
+   "options": {
+    "A": "The further amount may be waived or repaid only if the failure 'was not due to an intent to evade'; the tax itself is never remitted",
+    "B": "Both the tax and the further amount may be remitted on hardship grounds",
+    "C": "Neither the tax nor the further amount may ever be remitted"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 11 lets the Commissioner waive or repay the further amount only where satisfied the failure 'was not due to an intent to evade' (authority: Endeavour Foundation 1995 SC). Remission reaches the penalty, never the tax. So options B and C are both wrong on the tax/penalty split.",
+   "source_ref": "Section B.7; Section H Q1; para 11; Endeavour Foundation 1995 SC",
+   "tags": [
+    "remission",
+    "para11",
+    "endeavour-foundation"
+   ]
+  },
+  {
+   "qid": 4164,
+   "qref": "TT-004164",
+   "id": "tarmspayereturn-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A bookkeeper computed the AIDS Levy as 3% of total remuneration (USD 18,000) instead of 3% of Gross PAYE (USD 3,950). What is the over-remittance for the month?",
+   "options": {
+    "A": "USD 421.50",
+    "B": "USD 540.00",
+    "C": "USD 118.50"
+   },
+   "correct": "A",
+   "explanation": "Correct levy = 3% × 3,950 = USD 118.50. Erroneous levy = 3% × 18,000 = USD 540.00. Over-remittance = 540.00 − 118.50 = USD 421.50. USD 540.00 is the wrong figure itself and USD 118.50 is the correct levy, not the over-remittance.",
+   "source_ref": "Section H Q5; Section F point 1",
+   "tags": [
+    "calculation",
+    "aids-levy-error",
+    "correction"
+   ]
+  },
+  {
+   "qid": 4165,
+   "qref": "TT-004165",
+   "id": "tarmspayereturn-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Retail's manager earns USD 2,000 and receives a USD 1,000 December bonus (no bonus exemption used yet). What is the PAYE on the USD stream for the month (before levy)?",
+   "options": {
+    "A": "USD 620.00",
+    "B": "USD 720.00",
+    "C": "USD 455.00"
+   },
+   "correct": "A",
+   "explanation": "Apply the US$700 bonus exemption first: 1,000 − 700 = USD 300 of bonus taxable. Taxable remuneration = 2,000 + 300 = USD 2,300, in the 2,000.01–3,000.00 band: tax = 2,300 × 35% − 185 = USD 620.00. USD 720.00 ignores the exemption (taxing the full 3,000); USD 455.00 mis-bands or taxes only the salary.",
+   "source_ref": "Section D.3; 2025 USD table; Third Schedule para 4(o)",
+   "tags": [
+    "calculation",
+    "bonus-exemption",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 4166,
+   "qref": "TT-004166",
+   "id": "tarmspayereturn-q28",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "In the employer's insolvency, how do the two amounts under paragraph 10(1) rank?",
+   "options": {
+    "A": "The para 10(1)(a) tax ranks as ordinary tax, while the para 10(1)(b) further amount ranks with s 46 additional-tax claims",
+    "B": "Both rank equally as ordinary unsecured claims",
+    "C": "Both rank ahead of all other creditors as secured claims"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 13 gives the two amounts different ranks: the para 10(1)(a) tax ranks as ordinary tax, while the para 10(1)(b) further amount ranks with s 46 additional-tax claims — a deliberate two-rank design. They do not rank equally, nor as secured super-priority claims.",
+   "source_ref": "Section B.7; para 13; s 46",
+   "tags": [
+    "insolvency",
+    "ranking",
+    "para13"
+   ]
+  },
+  {
+   "qid": 4167,
+   "qref": "TT-004167",
+   "id": "tarmspayereturn-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A non-resident company seconds executives to Zimbabwe and pays them offshore. What does the Thirteenth Schedule require to bring their Zimbabwean-source remuneration onto a P2?",
+   "options": {
+    "A": "Appointment of a resident representative (para 2(4)–(6)), with the Commissioner able to cancel work permits on default",
+    "B": "Nothing — offshore-paid executives are outside the PAYE net entirely",
+    "C": "Registration of each executive as their own employer"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 2(4)–(6) requires a non-resident employer to appoint a resident representative to secure registration and act as its agent; on default the Commissioner-General may appoint one and/or cause work permits to be cancelled. Offshore payment does not remove Zimbabwean-source remuneration from PAYE, and employees are not their own employers.",
+   "source_ref": "Section D.3; Section B.3; para 2(4)-(6)",
+   "tags": [
+    "non-resident",
+    "resident-representative",
+    "work-permit"
+   ]
+  },
+  {
+   "qid": 4168,
+   "qref": "TT-004168",
+   "id": "tarmspayereturn-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A new employee furnishes no tax code declaration and no Commissioner's directive exists. How does the employer withhold?",
+   "options": {
+    "A": "Per the prescribed tax deduction tables (the default rule under para 3(3))",
+    "B": "At a flat 30% until a declaration is filed",
+    "C": "Nothing is withheld until the declaration arrives"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(3) provides that where an employee has furnished no tax code declaration and no directive exists, the employer withholds per the prescribed tables — the default. The new employee has 7 days to furnish the declaration (para 16(1)). 30% is the s 80 contractor rate, not PAYE; withholding cannot simply be suspended.",
+   "source_ref": "Section B.4; para 3(3); para 16(1)",
+   "tags": [
+    "default-rule",
+    "tax-code",
+    "para3-3"
+   ]
+  },
+  {
+   "qid": 4169,
+   "qref": "TT-004169",
+   "id": "tarmspayereturn-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the P2 described as a 'derived' document in TaRMS, and what is the practical compliance consequence?",
+   "options": {
+    "A": "Because its totals are built from per-employee earnings in the Employee Management module, the real compliance work moves upstream — register employees and review earnings before the P2 nearly writes itself",
+    "B": "Because ZIMRA generates it automatically with no employer input at all",
+    "C": "Because it is copied unchanged from the previous month's P2"
+   },
+   "correct": "A",
+   "explanation": "Pre-SSP the P2 was filled with whatever totals payroll produced; in the SSP the totals are derived from per-employee earnings recorded in the Employee Management module. So compliance moves upstream: neglect the module and the P2 becomes a monthly fight. It is not auto-generated without input, nor a copy of last month.",
+   "source_ref": "Section A point 3; Section C.4; Section F point 8",
+   "tags": [
+    "derived",
+    "upstream",
+    "employee-management"
+   ]
+  }
+ ]
+}

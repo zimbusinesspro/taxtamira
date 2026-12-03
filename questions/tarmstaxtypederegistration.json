@@ -1,0 +1,680 @@
+{
+ "lesson_slug": "tarmstaxtypederegistration",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Tax Type Deregistration in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4551,
+   "qref": "TT-004551",
+   "id": "tarmstaxtypederegistration-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What exactly does tax type deregistration remove from a taxpayer's record in TaRMS?",
+   "options": {
+    "A": "A single revenue head (e.g. VAT or PAYE), while the TIN and all other heads survive",
+    "B": "The taxpayer's entire TIN and registration record",
+    "C": "Only the taxpayer's online login credentials, leaving all heads active"
+   },
+   "correct": "A",
+   "explanation": "Tax type deregistration is the formal removal of one revenue head; the TIN and the taxpayer's overall registration survive. B describes TIN deregistration (the next lesson). C is unrelated — it does not touch revenue heads at all.",
+   "source_ref": "Executive Summary; Section A; Section C.1",
+   "tags": [
+    "definition",
+    "tax-type",
+    "scope"
+   ]
+  },
+  {
+   "qid": 4552,
+   "qref": "TT-004552",
+   "id": "tarmstaxtypederegistration-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which three concepts does the lesson insist be kept distinct?",
+   "options": {
+    "A": "Tax type deregistration, TIN deregistration, and taxpayer status changes (deactivation/inactivation/reactivation)",
+    "B": "Registration, assessment, and objection",
+    "C": "Input tax, output tax, and the tax fraction"
+   },
+   "correct": "A",
+   "explanation": "The lesson repeatedly distinguishes removing one head (tax type deregistration), closing the whole record (TIN deregistration), and administrative status changes of the whole record. B and C are real tax concepts but are not the three-way distinction this lesson draws.",
+   "source_ref": "Section A; Pitfall 5",
+   "tags": [
+    "taxonomy",
+    "distinction"
+   ]
+  },
+  {
+   "qid": 4553,
+   "qref": "TT-004553",
+   "id": "tarmstaxtypederegistration-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which provision is the complete code for cancelling a VAT registration?",
+   "options": {
+    "A": "Section 24 of the VAT Act [Chapter 23:12]",
+    "B": "Section 7(2) of the VAT Act [Chapter 23:12]",
+    "C": "Section 25B(4) of the Income Tax Act [Chapter 23:06]"
+   },
+   "correct": "A",
+   "explanation": "Section 24 (“Cancellation of registration”) is the complete code, with subsections (1)–(7) providing the three routes out of the register. Section 7(2) is the exit-charge deemed supply, not the cancellation code. Section 25B(4) is the income-tax notification rule, not VAT.",
+   "source_ref": "Section B.1; References",
+   "tags": [
+    "section-24",
+    "VAT",
+    "legislation"
+   ]
+  },
+  {
+   "qid": 4554,
+   "qref": "TT-004554",
+   "id": "tarmstaxtypederegistration-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the VAT registration threshold referenced in section 23(1) for the forward-looking cancellation test?",
+   "options": {
+    "A": "US$25,000",
+    "B": "US$40,000",
+    "C": "US$60,000"
+   },
+   "correct": "A",
+   "explanation": "The forward 12-month test in s 24(1) is measured against the s 23(1) threshold, currently US$25,000 (Finance Act 13/2023, w.e.f. 1 January 2024). US$40,000 and US$60,000 are stock/turnover figures from the worked scenarios, not the threshold.",
+   "source_ref": "Section B.1; Section C.2; References",
+   "tags": [
+    "threshold",
+    "section-23",
+    "25000"
+   ]
+  },
+  {
+   "qid": 4555,
+   "qref": "TT-004555",
+   "id": "tarmstaxtypederegistration-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the request route (s 24(1)–(2)), what actually ends the operator's liability to be registered?",
+   "options": {
+    "A": "The Commissioner's satisfaction that forward 12-month taxable supplies will not exceed the threshold",
+    "B": "The operator's own calculation that turnover has fallen below US$25,000",
+    "C": "The mere submission of a deregistration application, regardless of the Commissioner's view"
+   },
+   "correct": "A",
+   "explanation": "The test turns on the Commissioner's satisfaction about the coming 12 months; the operator's own arithmetic does not end the liability, and the operator remains fully registered until the notified effective date. Hence B and C are wrong.",
+   "source_ref": "Section B.1 (s 24(1)–(2)); Section C.2",
+   "tags": [
+    "request-route",
+    "commissioner-satisfaction"
+   ]
+  },
+  {
+   "qid": 4556,
+   "qref": "TT-004556",
+   "id": "tarmstaxtypederegistration-q06",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A registered operator ceases to carry on all its trades. Which route applies and what is the notification deadline?",
+   "options": {
+    "A": "The cessation route, s 24(3) — compulsory written notice within 21 days of cessation",
+    "B": "The request route, s 24(2) — voluntary, with no deadline",
+    "C": "The PAYE route, 13th Schedule — within 14 days of cessation"
+   },
+   "correct": "A",
+   "explanation": "Ceasing all trades triggers the compulsory cessation route: written notice within 21 days (s 24(3)–(4)). The request route (s 24(2)) is voluntary and below-threshold, not cessation. The 14-day clock belongs to PAYE/income tax, not VAT cessation.",
+   "source_ref": "Section B.1 (s 24(3)); Section C.2; Cessation-deadlines table",
+   "tags": [
+    "cessation-route",
+    "21-days"
+   ]
+  },
+  {
+   "qid": 4557,
+   "qref": "TT-004557",
+   "id": "tarmstaxtypederegistration-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 24(4), what must the cessation-of-all-trades notification contain?",
+   "options": {
+    "A": "It must be in writing, state the date all trades ceased, and state whether the operator intends to carry on any trade within 12 months",
+    "B": "Only the operator's TIN and bank account details",
+    "C": "A signed admission of any outstanding VAT debt"
+   },
+   "correct": "A",
+   "explanation": "Section 24(4) requires the notice to be in writing, to state the cessation date, and to state the 12-month resumption intention — the SSP form fields are the statute restated. B and C are not what s 24(4) prescribes.",
+   "source_ref": "Section B.1 (s 24(4)); Step 3 walkthrough",
+   "tags": [
+    "section-24-4",
+    "notification-content"
+   ]
+  },
+  {
+   "qid": 4558,
+   "qref": "TT-004558",
+   "id": "tarmstaxtypederegistration-q08",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An operator ceases trading but tells ZIMRA it firmly plans to restart the same trade in about eight months. What follows under s 24(3)?",
+   "options": {
+    "A": "The Commissioner shall not cancel — the registration (and nil-return filing) continues, because resumption is likely within 12 months",
+    "B": "The Commissioner must cancel immediately from the date of cessation",
+    "C": "The operator may stop filing returns at once because trade has ceased"
+   },
+   "correct": "A",
+   "explanation": "The proviso to s 24(3) forbids cancellation where there are reasonable grounds to believe the operator will carry on any trade within 12 months. The registration survives the shutdown and nil returns must still be filed, so B and C are wrong.",
+   "source_ref": "Section B.1 proviso; Section C.2; Pitfall 6",
+   "tags": [
+    "12-month-proviso",
+    "resumption"
+   ]
+  },
+  {
+   "qid": 4559,
+   "qref": "TT-004559",
+   "id": "tarmstaxtypederegistration-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When does a VAT cancellation under the request or cessation routes ordinarily take effect?",
+   "options": {
+    "A": "From the last day of the tax period during which the qualifying event occurred (or another date the Commissioner determines)",
+    "B": "From the date the operator submitted the deregistration application",
+    "C": "Retrospectively from the first day the operator went below threshold"
+   },
+   "correct": "A",
+   "explanation": "Cancellation generally takes effect from the last day of the relevant tax period (of satisfaction or cessation), or such other date as the Commissioner determines, with written notice of the effective date. It is not the application date (B) nor an automatic backdate (C).",
+   "source_ref": "Section B.1 (s 24(2),(3),(5)); Key takeaways",
+   "tags": [
+    "effective-date",
+    "tax-period"
+   ]
+  },
+  {
+   "qid": 4560,
+   "qref": "TT-004560",
+   "id": "tarmstaxtypederegistration-q10",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "The Commissioner is satisfied a registered operator is carrying on no trade at all and acts to clear the dormant registration without any application. Which subsection is being used?",
+   "options": {
+    "A": "Section 24(5) — Commissioner-initiated cancellation for dormancy",
+    "B": "Section 24(2) — the operator's written request",
+    "C": "Section 24(6) — cancelling a voluntary registration on s 23(7) grounds"
+   },
+   "correct": "A",
+   "explanation": "Section 24(5) lets the Commissioner cancel where satisfied no trade is being carried on — the dormancy route, needing no application. B is operator-initiated; C is specifically for voluntary registrants failing the s 23(7) integrity grounds.",
+   "source_ref": "Section B.1 (s 24(5)); Section C.2",
+   "tags": [
+    "dormancy",
+    "commissioner-route",
+    "section-24-5"
+   ]
+  },
+  {
+   "qid": 4561,
+   "qref": "TT-004561",
+   "id": "tarmstaxtypederegistration-q11",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A person registered voluntarily under s 23(3). ZIMRA proposes to cancel under s 24(6) for failing a s 23(7) ground. What is the effect of the person lodging an objection?",
+   "options": {
+    "A": "The cancellation does not take effect until the Commissioner's decision becomes final and conclusive",
+    "B": "The objection is irrelevant — cancellation still takes effect on the Commissioner's chosen date",
+    "C": "The objection automatically reinstates the registration permanently"
+   },
+   "correct": "A",
+   "explanation": "The proviso to s 24(6) suspends the cancellation: if the voluntary registrant objects, cancellation does not take effect until the decision is final and conclusive. It is a suspension, not irrelevance (B) nor a permanent reinstatement (C).",
+   "source_ref": "Section B.1 (s 24(6)); Section D/Answer 5",
+   "tags": [
+    "voluntary-registration",
+    "objection-suspends",
+    "section-23-7"
+   ]
+  },
+  {
+   "qid": 4562,
+   "qref": "TT-004562",
+   "id": "tarmstaxtypederegistration-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the VAT “exit charge” on deregistration, and which provision creates it?",
+   "options": {
+    "A": "Section 7(2) deems trade goods and assignable rights supplied in the course of trade immediately before the person ceases to be a registered operator",
+    "B": "Section 24(7) imposes a flat penalty for cancelling a registration",
+    "C": "Section 26 charges output tax on all future sales after deregistration"
+   },
+   "correct": "A",
+   "explanation": "Section 7(2) deems trade assets supplied immediately before the person ceases to be registered — the exit charge. Section 24(7) is just the written-notice rule; s 26 is the savings (liabilities survive) provision and charges nothing.",
+   "source_ref": "Section B.2 (s 7(2)); Executive Summary",
+   "tags": [
+    "exit-charge",
+    "section-7-2",
+    "deemed-supply"
+   ]
+  },
+  {
+   "qid": 4563,
+   "qref": "TT-004563",
+   "id": "tarmstaxtypederegistration-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 9(5), how is the value of the deemed supply on deregistration determined for each asset?",
+   "options": {
+    "A": "The lesser of cost (including tax and certain further costs) or open market value",
+    "B": "Always the open market value at the effective date",
+    "C": "Always the original cost of acquisition"
+   },
+   "correct": "A",
+   "explanation": "Section 9(5) fixes the deemed consideration at the lesser of cost or open market value per asset — a conservative clawback, not a market-value disposal. So neither “always OMV” (B) nor “always cost” (C) is correct.",
+   "source_ref": "Section B.2 (s 9(5)); Section C.3",
+   "tags": [
+    "section-9-5",
+    "lesser-of-cost-or-omv",
+    "valuation"
+   ]
+  },
+  {
+   "qid": 4564,
+   "qref": "TT-004564",
+   "id": "tarmstaxtypederegistration-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "At deregistration a company holds a passenger motor vehicle on which input tax was denied under s 16(2) at acquisition. How does it feature in the exit charge?",
+   "options": {
+    "A": "It is excluded — no input tax in, no exit charge out",
+    "B": "It is included at open market value like any other asset",
+    "C": "It is included at cost regardless of OMV"
+   },
+   "correct": "A",
+   "explanation": "Section 7(2) excludes goods whose input tax was denied under s 16(2) — the symmetry principle: no input tax in, no exit charge out. The passenger car is therefore left out entirely, so B and C are wrong.",
+   "source_ref": "Section B.2 exclusions; Section C.3; Answer 2",
+   "tags": [
+    "section-16-2",
+    "input-denied",
+    "exclusion",
+    "motor-vehicle"
+   ]
+  },
+  {
+   "qid": 4565,
+   "qref": "TT-004565",
+   "id": "tarmstaxtypederegistration-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mufakose Hardware deregisters holding: trading stock cost USD 13,800 (OMV 11,500, input claimed); a delivery truck cost USD 17,250 (OMV 9,200, input claimed); and a director's passenger car cost USD 11,500 (OMV 8,000, input denied). Using the lesson's 15/115 fraction, what output tax arises on the s 7(2) deemed supply?",
+   "options": {
+    "A": "USD 2,700.00",
+    "B": "USD 3,000.00",
+    "C": "USD 5,400.00"
+   },
+   "correct": "A",
+   "explanation": "Stock = lesser of 13,800/11,500 = 11,500; truck = lesser of 17,250/9,200 = 9,200; car excluded (input denied). Consideration = 11,500 + 9,200 = 20,700. Output tax = 20,700 × 15/115 = USD 2,700.00. B wrongly applies 15% to 20,000; C wrongly includes the car / uses cost figures.",
+   "source_ref": "Section D.2 worked table (steps 1–5)",
+   "tags": [
+    "calculation",
+    "exit-charge",
+    "15-115"
+   ]
+  },
+  {
+   "qid": 4566,
+   "qref": "TT-004566",
+   "id": "tarmstaxtypederegistration-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "At its effective date Gweru Auto Spares holds trading stock costing USD 9,200 (OMV 10,500), a forklift costing USD 6,900 (OMV 3,450), and a passenger vehicle (cost 8,050, OMV 5,000) with input tax denied. Using 15/115, the output tax on the deemed supply is:",
+   "options": {
+    "A": "USD 1,650.00",
+    "B": "USD 2,100.00",
+    "C": "USD 1,800.00"
+   },
+   "correct": "A",
+   "explanation": "Stock = lesser of 9,200/10,500 = 9,200 (cost, as it appreciated); forklift = lesser of 6,900/3,450 = 3,450 (OMV, as it depreciated); vehicle excluded (input denied). Consideration = 12,650. Output tax = 12,650 × 15/115 = USD 1,650.00. The distractors mis-value the forklift at cost or include the vehicle.",
+   "source_ref": "Section G Q2 / Answer 2 worked table",
+   "tags": [
+    "calculation",
+    "lesser-of",
+    "exit-charge"
+   ]
+  },
+  {
+   "qid": 4567,
+   "qref": "TT-004567",
+   "id": "tarmstaxtypederegistration-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 8(5), in which return must the s 7(2) deemed-supply output tax be accounted for?",
+   "options": {
+    "A": "The final tax period's VAT 7 (time of supply is immediately before cessation of registration)",
+    "B": "The first VAT 7 filed after the effective date",
+    "C": "The income tax return for the year of deregistration"
+   },
+   "correct": "A",
+   "explanation": "Section 8(5) fixes the time of supply as immediately before the person ceases to be registered, so the output tax falls into the final tax period on the final VAT 7. It is not a later VAT 7 (B) and not an income tax matter (C).",
+   "source_ref": "Section B.2 (s 8(5)); Step 6 walkthrough",
+   "tags": [
+    "time-of-supply",
+    "section-8-5",
+    "final-return"
+   ]
+  },
+  {
+   "qid": 4568,
+   "qref": "TT-004568",
+   "id": "tarmstaxtypederegistration-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A group transfers Subsidiary A's whole trade to Subsidiary B (a registered operator) under a written going-concern agreement, then winds A down. What is the VAT consequence for the transferred assets?",
+   "options": {
+    "A": "The disposal is zero-rated under s 10(1)(e) (s 7(6) supply), so nothing remains on hand for the s 7(2) exit charge to bite",
+    "B": "The s 7(2) exit charge still applies to all the transferred assets at OMV",
+    "C": "The transfer is standard-rated because going-concern sales cannot be zero-rated"
+   },
+   "correct": "A",
+   "explanation": "A compliant written s 7(6)/s 10(1)(e) going-concern disposal to a registered operator is zero-rated; the assets leave A under an actual supply before cessation, so the s 7(2) deemed supply has nothing to bite on. B ignores the going-concern escape; C is wrong — such disposals are exactly what s 10(1)(e) zero-rates (only a missing written agreement makes it standard-rated).",
+   "source_ref": "Section C.3; Section D.3 (s 7(6), s 10(1)(e))",
+   "tags": [
+    "going-concern",
+    "zero-rating",
+    "section-10-1-e",
+    "restructuring"
+   ]
+  },
+  {
+   "qid": 4569,
+   "qref": "TT-004569",
+   "id": "tarmstaxtypederegistration-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the s 55 death/insolvency continuation escape the s 7(2) exit charge?",
+   "options": {
+    "A": "The estate (through the executor or trustee) is deemed the same registered operator continuing the trade, so the assets never leave the VAT net",
+    "B": "Section 55 abolishes output tax for all estates",
+    "C": "Because deceased estates are exempt from VAT entirely"
+   },
+   "correct": "A",
+   "explanation": "Section 55 deems the deceased's or sequestrated operator's estate, as represented by the executor/trustee, to be one and the same registered operator where the trade continues — the assets stay in the net, so no exit charge. B and C overstate this into a blanket exemption, which the lesson does not support.",
+   "source_ref": "Section B.2 (s 55); Section C.3",
+   "tags": [
+    "section-55",
+    "continuation",
+    "estate"
+   ]
+  },
+  {
+   "qid": 4570,
+   "qref": "TT-004570",
+   "id": "tarmstaxtypederegistration-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What do VAT Act s 26 and Income Tax Act s 25D both establish about deregistration?",
+   "options": {
+    "A": "Obligations and liabilities incurred while registered are not affected by deregistration — it is prospective only",
+    "B": "All outstanding returns and debts are written off on cancellation",
+    "C": "The taxpayer's records may be destroyed immediately after cancellation"
+   },
+   "correct": "A",
+   "explanation": "Sections 26 (VAT) and 25D (ITA) are the savings provisions: deregistration closes the tap going forward but never drains existing debts, unfiled returns or duties. B is the very misconception they refute; C is wrong because the s 37B six-year record duty survives.",
+   "source_ref": "Section B.3 (s 26 / s 25D); Pitfall 3; Answer 3",
+   "tags": [
+    "savings",
+    "section-26",
+    "section-25D",
+    "prospective"
+   ]
+  },
+  {
+   "qid": 4571,
+   "qref": "TT-004571",
+   "id": "tarmstaxtypederegistration-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A company deregisters for VAT but leaves several VAT 7 returns for registered periods unfiled and an old VAT debt outstanding. A director says “those fell away with the registration.” Correct?",
+   "options": {
+    "A": "No — s 26 keeps the returns due and the debt recoverable; the Single Account ledger line survives and oldest-debt-first allocation applies",
+    "B": "Yes — cancellation extinguishes all pre-cancellation returns and debts",
+    "C": "Only the debt survives; the unfiled returns are cancelled"
+   },
+   "correct": "A",
+   "explanation": "Section 26 expressly preserves obligations and liabilities for things done while registered: unfiled returns remain expected (and block ITF 263) and the debt stays in the Single Account, where oldest-debt-first allocation can swallow later payments. B and C contradict the savings provision.",
+   "source_ref": "Section B.3; Section C.5; Pitfall 3; Answer 3",
+   "tags": [
+    "arrears",
+    "single-account",
+    "oldest-debt-first"
+   ]
+  },
+  {
+   "qid": 4572,
+   "qref": "TT-004572",
+   "id": "tarmstaxtypederegistration-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the Thirteenth Schedule (PAYE), within what period must a person notify the Commissioner of having ceased to be an employer?",
+   "options": {
+    "A": "Within 14 days of ceasing to be an employer (para 2(2))",
+    "B": "Within 21 days of ceasing to be an employer",
+    "C": "Within 30 days of the end of the tax year"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 2(2) of the Thirteenth Schedule requires notice within 14 days of ceasing to be an employer. The 21-day clock is the VAT cessation rule (s 24(3)); 30 days is not used here.",
+   "source_ref": "Section B.5 (para 2(2)); Cessation-deadlines table",
+   "tags": [
+    "PAYE",
+    "13th-schedule",
+    "14-days"
+   ]
+  },
+  {
+   "qid": 4573,
+   "qref": "TT-004573",
+   "id": "tarmstaxtypederegistration-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employer terminates all staff and ceases to be an employer on Wednesday 17 June 2026 (mid-month). When is the employees' tax withheld in June due?",
+   "options": {
+    "A": "Thursday 18 June 2026 — the day after cessation (para 3(1))",
+    "B": "10 July 2026 — the ordinary 10th-of-following-month rule",
+    "C": "1 July 2026 — 14 days after cessation"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 3(1) accelerates the remittance for a person who ceases to be an employer before month-end to the day after cessation — 18 June 2026. The ordinary 10th-of-month rule (B) does not apply on mid-month cessation; the 14-day clock (C) governs notification, certificates and returns, not the remittance.",
+   "source_ref": "Section B.5 (para 3(1)); Answer 4",
+   "tags": [
+    "PAYE",
+    "next-day-rule",
+    "remittance",
+    "mid-month"
+   ]
+  },
+  {
+   "qid": 4574,
+   "qref": "TT-004574",
+   "id": "tarmstaxtypederegistration-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 25B(4) of the Income Tax Act requires a registrable taxpayer to notify ceasing to be registrable within 14 days. What enforces it?",
+   "options": {
+    "A": "The s 25C civil penalty — US$30 fixed plus US$30 per day up to 90 days, with closure-notice machinery since 1 Jan 2025",
+    "B": "Automatic criminal prosecution with mandatory imprisonment",
+    "C": "Immediate cancellation of the TIN with no penalty"
+   },
+   "correct": "A",
+   "explanation": "Failure to comply with s 25B(4) is a civil infringement under s 25C: US$30 + US$30/day (max 90 days), backed since 1 January 2025 by the s 25C(3) closure-notice machinery (and s 25C(4) offence for defying a closure notice). It is not automatic imprisonment (B) nor a penalty-free TIN cancellation (C).",
+   "source_ref": "Section B.4 (s 25B(4), s 25C); Pitfall 4",
+   "tags": [
+    "section-25C",
+    "civil-penalty",
+    "income-tax"
+   ]
+  },
+  {
+   "qid": 4575,
+   "qref": "TT-004575",
+   "id": "tarmstaxtypederegistration-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "In the SSP, how is a tax type deregistration carried out?",
+   "options": {
+    "A": "As an application launched from Taxpayer Information that ZIMRA processes — a saved draft discharges nothing",
+    "B": "As a self-service edit on the Taxpayer Profile that takes effect instantly",
+    "C": "By emailing the Commissioner directly, bypassing the portal"
+   },
+   "correct": "A",
+   "explanation": "Deregistration is an application (not a self-service edit) launched from the Taxpayer Information module and processed by ZIMRA; a draft left unsubmitted discharges no statutory duty and does not stop the clocks. B misstates it as an instant edit; C ignores the portal channel.",
+   "source_ref": "Executive Summary; Section C.4 Steps 2,5; Pitfall 4; Key takeaways",
+   "tags": [
+    "SSP",
+    "application-not-edit",
+    "draft-discharges-nothing"
+   ]
+  },
+  {
+   "qid": 4576,
+   "qref": "TT-004576",
+   "id": "tarmstaxtypederegistration-q26",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An operator files its VAT deregistration application and immediately stops charging VAT and filing VAT 7 returns. What is wrong with this?",
+   "options": {
+    "A": "Registration continues until the notified effective date — every period in the gap is an unfiled return with penalty and ITF 263 exposure",
+    "B": "Nothing — the application date is the effective date",
+    "C": "Nothing — once an application is filed the head is immediately removed"
+   },
+   "correct": "A",
+   "explanation": "This is the headline pitfall: the head stays alive until the written notice (s 24(7)) states the effective date. Stopping early creates unfiled returns, penalties, ITF 263 blockage and — for VAT actually charged — trust-money liability. B and C wrongly treat the application date as the cut-off.",
+   "source_ref": "Pitfall 1; Step 6 walkthrough",
+   "tags": [
+    "effective-date",
+    "compliance-gap",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 4577,
+   "qref": "TT-004577",
+   "id": "tarmstaxtypederegistration-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tendai, a sole-trader pharmacist, loses both her assistants on 31 March 2026 and decides to work alone. She does nothing about her PAYE head. By October, what is the most direct consequence inside TaRMS?",
+   "options": {
+    "A": "TaRMS keeps expecting monthly P2 returns; the accumulating unfiled periods block her ITF 263 renewal",
+    "B": "Her income tax head is automatically cancelled along with PAYE",
+    "C": "Her VAT registration is suspended for non-payment"
+   },
+   "correct": "A",
+   "explanation": "Because the PAYE head is still registered, TaRMS keeps generating expected P2 returns; the unfiled periods block the ITF 263 clearance (triggering the s 80 30% withholding on qualifying contract receipts). Removing one head never touches another (B), and she is not described as VAT-registered (C).",
+   "source_ref": "Section D.1 (“If she does nothing”)",
+   "tags": [
+    "PAYE",
+    "ITF-263",
+    "pending-returns",
+    "section-80"
+   ]
+  },
+  {
+   "qid": 4578,
+   "qref": "TT-004578",
+   "id": "tarmstaxtypederegistration-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For how long must a deregistered taxpayer keep the records of the closed head's registered periods?",
+   "options": {
+    "A": "Six years (s 37B and the VAT record provisions)",
+    "B": "Until the effective date of cancellation, then they may be destroyed",
+    "C": "Twelve months after deregistration"
+   },
+   "correct": "A",
+   "explanation": "Cancellation does not end the s 37B six-year record-keeping duty; destroying the closed head's records is itself an offence and cripples the taxpayer in any later audit of the registered periods. B and C understate the retention period.",
+   "source_ref": "Section C.5; Pitfall 8; Key takeaways",
+   "tags": [
+    "records",
+    "section-37B",
+    "six-years"
+   ]
+  },
+  {
+   "qid": 4579,
+   "qref": "TT-004579",
+   "id": "tarmstaxtypederegistration-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is a below-threshold operator obliged to deregister for VAT?",
+   "options": {
+    "A": "No — s 24(1)–(2) is permissive; an exporter or capital-intensive operator may choose to stay registered to keep recovering input tax",
+    "B": "Yes — deregistration is compulsory the moment turnover falls below US$25,000",
+    "C": "Yes — the Commissioner must cancel automatically once the threshold is breached"
+   },
+   "correct": "A",
+   "explanation": "The request route is permissive: a below-threshold operator may request cancellation but is not obliged to, and an exporter (zero-rated outputs) or start-up may prefer to stay registered for full input recovery — subject only to the Commissioner acting under s 24(5). B and C wrongly make it compulsory/automatic.",
+   "source_ref": "Section C.2; Pitfall 7",
+   "tags": [
+    "permissive",
+    "input-recovery",
+    "exporter"
+   ]
+  },
+  {
+   "qid": 4580,
+   "qref": "TT-004580",
+   "id": "tarmstaxtypederegistration-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator obtains cancellation by overstating the permanence of cessation, then resumes the same trade four months later. What is the likely consequence?",
+   "options": {
+    "A": "Re-registration backdated under s 23(4)(b) to the date liability resumed, with output tax extracted from takings at the tax fraction",
+    "B": "Nothing — once cancelled, a fresh registration starts cleanly from the resumption date with no back-tax",
+    "C": "A permanent ban from ever re-registering for VAT"
+   },
+   "correct": "A",
+   "explanation": "Ignoring the 12-month resumption proviso backfires: ZIMRA can backdate re-registration under s 23(4)(b) to when liability resumed and extract output tax from the takings at the tax fraction. B ignores backdating; C is not a remedy the lesson describes.",
+   "source_ref": "Pitfall 6; Section B.1 (s 24(3) proviso)",
+   "tags": [
+    "backdating",
+    "section-23-4-b",
+    "resumption",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 4581,
+   "qref": "TT-004581",
+   "id": "tarmstaxtypederegistration-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which authority is annotated in the source Act at s 9(5) as concerning the method of computing the consideration of the deemed supply?",
+   "options": {
+    "A": "Triangle Ltd & Hippo Valley Estates v ZIMRA & 10 Ors (20-HMA-028; on appeal 21-SC-082)",
+    "B": "Afritrade International Ltd v ZIMRA (21-SC-003)",
+    "C": "E.J (Pvt) Ltd v ZIMRA (19-HH-528)"
+   },
+   "correct": "A",
+   "explanation": "The Triangle/Hippo Valley citation is annotated at s 9(5) on computing the deemed-supply consideration (cited at annotation level only). Afritrade is annotated at s 23(4) on effective dates; E.J (Pvt) Ltd is annotated at the s 10(1)(e) going-concern zero-rating.",
+   "source_ref": "Section B.2 / Section E case law",
+   "tags": [
+    "case-law",
+    "section-9-5",
+    "triangle-hippo-valley"
+   ]
+  },
+  {
+   "qid": 4582,
+   "qref": "TT-004582",
+   "id": "tarmstaxtypederegistration-q32",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer wants to remove only its VAT head but mistakenly submits a taxpayer “deactivation” from the Taxpayer Profile page. Why does the lesson warn against this?",
+   "options": {
+    "A": "Deactivation suspends the whole taxpayer record, whereas tax type deregistration removes a single head — picking the wrong application causes months of correction work",
+    "B": "Deactivation and tax type deregistration are identical, so it makes no difference",
+    "C": "Deactivation removes the VAT head faster than a deregistration application"
+   },
+   "correct": "A",
+   "explanation": "The lesson flags confusing taxpayer status changes with tax type deregistration: deactivation is a status change of the whole record, not removal of one head. Choosing the wrong application creates correction work, so B (“identical”) and C (“faster”) are both wrong.",
+   "source_ref": "Section A (3 concepts); Pitfall 5",
+   "tags": [
+    "deactivation",
+    "status-change",
+    "pitfall"
+   ]
+  }
+ ]
+}

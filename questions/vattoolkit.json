@@ -1,0 +1,714 @@
+{
+ "lesson_slug": "vattoolkit",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "VAT Exam & Practitioner Toolkit",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1710,
+   "qref": "TT-001710",
+   "id": "vattoolkit-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the core equation of VAT for a tax period, as stated in the toolkit?",
+   "options": {
+    "A": "VAT payable = output tax − input tax (± adjustments); a negative result is a refund",
+    "B": "VAT payable = input tax − output tax",
+    "C": "VAT payable = total sales × 15.5%"
+   },
+   "correct": "A",
+   "explanation": "The core equation is output tax minus input tax (plus or minus adjustments); a negative result is a refund under s 15(6)/s 44. Reversing the terms or taxing gross sales misstates it.",
+   "source_ref": "Executive Summary; Section I; VAT Act s 15",
+   "tags": [
+    "core equation",
+    "output minus input"
+   ]
+  },
+  {
+   "qid": 1711,
+   "qref": "TT-001711",
+   "id": "vattoolkit-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard VAT rate and tax fraction from 1 January 2026?",
+   "options": {
+    "A": "15%, fraction 15/115",
+    "B": "15.5%, fraction 15.5/115.5",
+    "C": "14.5%, fraction 14.5/114.5"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2026 the standard rate is 15.5% (Finance Act 2025, Act 7/2025), giving a VAT fraction of 15.5/115.5 for extracting tax from VAT-inclusive amounts. 15%/15:115 applied to 31 December 2025.",
+   "source_ref": "Executive Summary; Section B; Table 2; Finance Act 2025",
+   "tags": [
+    "rate",
+    "15.5%",
+    "fraction"
+   ]
+  },
+  {
+   "qid": 1712,
+   "qref": "TT-001712",
+   "id": "vattoolkit-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "At what level of taxable supplies must an operator register under section 23?",
+   "options": {
+    "A": "Once taxable supplies exceed US$25,000 in any 12 months",
+    "B": "Once profit exceeds US$25,000",
+    "C": "Once standard-rated supplies exceed US$100,000"
+   },
+   "correct": "A",
+   "explanation": "Section 23 makes registration compulsory once taxable supplies exceed US$25,000 in any 12 months (threshold set by Finance Act 10/2020); the operator must apply within 30 days. The test is on taxable supplies, not profit.",
+   "source_ref": "Executive Summary; Section B; Table 2; VAT Act s 23",
+   "tags": [
+    "s23",
+    "registration",
+    "US$25,000"
+   ]
+  },
+  {
+   "qid": 1713,
+   "qref": "TT-001713",
+   "id": "vattoolkit-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "By when must a VAT return be furnished and the tax paid under section 28(1)?",
+   "options": {
+    "A": "By the 25th day of the month following the tax period",
+    "B": "By the 15th day of the month following the tax period",
+    "C": "By the last day of the tax period"
+   },
+   "correct": "B",
+   "explanation": "Section 28(1) requires the return and payment by the 15th day of the month after the tax period — shortened from the 25th by the Finance (No.2) Act 7/2024 w.e.f. 1 January 2025. It is not the period-end date.",
+   "source_ref": "Executive Summary; Section B; Table 2; VAT Act s 28(1)",
+   "tags": [
+    "s28",
+    "deadline",
+    "15th"
+   ]
+  },
+  {
+   "qid": 1714,
+   "qref": "TT-001714",
+   "id": "vattoolkit-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the ten-step master workflow, why must classification (Step 2) precede output-tax computation (Step 5)?",
+   "options": {
+    "A": "Because classification has no effect on the rate",
+    "B": "Because both the rate AND the input-recovery consequences depend on which box (exempt / zero-rated / standard) the supply falls into",
+    "C": "Because output tax is always computed at 15.5% regardless of classification"
+   },
+   "correct": "B",
+   "explanation": "Until a supply is classified you cannot know whether to charge 15.5%, 0% or nothing, nor whether related input tax is recoverable. Computing first and classifying later is how candidates tax exempt income or miss input recovery on zero-rated exports.",
+   "source_ref": "Section C; Section H Answer 1; Section F pitfall 1",
+   "tags": [
+    "workflow",
+    "classify first"
+   ]
+  },
+  {
+   "qid": 1715,
+   "qref": "TT-001715",
+   "id": "vattoolkit-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statement about zero-rated versus exempt supplies is correct?",
+   "options": {
+    "A": "Both deny input recovery",
+    "B": "Zero-rating gives 0% output tax with FULL input recovery; exemption gives no output tax but NO input recovery",
+    "C": "Exempt supplies count toward the registration threshold; zero-rated do not"
+   },
+   "correct": "B",
+   "explanation": "Zero-rated supplies (s 10) carry 0% output tax but preserve full input recovery; exempt supplies (s 11) carry no output tax and trap input tax. Zero-rated supplies are taxable supplies that count toward the threshold; exempt supplies do not.",
+   "source_ref": "Section C Step 2; Section F pitfall 2; Section I; VAT Act ss 10, 11",
+   "tags": [
+    "zero-rated vs exempt",
+    "input recovery"
+   ]
+  },
+  {
+   "qid": 1716,
+   "qref": "TT-001716",
+   "id": "vattoolkit-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where a supply could be both zero-rated and exempt, which treatment prevails?",
+   "options": {
+    "A": "Exemption beats zero-rating",
+    "B": "Zero-rating beats exemption",
+    "C": "The operator chooses whichever gives less tax"
+   },
+   "correct": "B",
+   "explanation": "The toolkit states zero-rating beats exemption where both could apply — preserving input recovery — and zero-rated supplies remain taxable supplies. The operator does not have a free choice.",
+   "source_ref": "Section C Step 2; VAT Act ss 10, 11",
+   "tags": [
+    "zero-rating beats exemption"
+   ]
+  },
+  {
+   "qid": 1717,
+   "qref": "TT-001717",
+   "id": "vattoolkit-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 16, input tax on which of the following is DENIED?",
+   "options": {
+    "A": "Trading stock used to make taxable supplies",
+    "B": "A passenger motor vehicle and entertainment",
+    "C": "Shared overheads used partly for taxable supplies"
+   },
+   "correct": "B",
+   "explanation": "Section 16 denies input tax on entertainment and passenger motor vehicles. Trading stock for taxable use is fully deductible; shared overheads are apportioned, not denied outright.",
+   "source_ref": "Section C Step 6; Section F pitfall 3; Section I; VAT Act s 16",
+   "tags": [
+    "s16",
+    "denied input",
+    "passenger vehicle"
+   ]
+  },
+  {
+   "qid": 1718,
+   "qref": "TT-001718",
+   "id": "vattoolkit-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 16, what is required before any input tax may be deducted?",
+   "options": {
+    "A": "A valid tax invoice",
+    "B": "Ministerial approval",
+    "C": "Nothing — input tax is automatic"
+   },
+   "correct": "A",
+   "explanation": "No input tax may be deducted without a valid tax invoice (s 16): 'no invoice, no deduction.' It is neither automatic nor subject to ministerial approval.",
+   "source_ref": "Section C Step 6; Section F pitfall 8; VAT Act s 16",
+   "tags": [
+    "s16",
+    "tax invoice"
+   ]
+  },
+  {
+   "qid": 1719,
+   "qref": "TT-001719",
+   "id": "vattoolkit-q10",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kopje Traders (Category C, March 2026): standard-rated sales US$200,000; documented exports US$80,000; exempt rent US$5,000. What is total OUTPUT tax?",
+   "options": {
+    "A": "US$31,000",
+    "B": "US$43,400",
+    "C": "US$31,775"
+   },
+   "correct": "A",
+   "explanation": "Output = standard 200,000 × 15.5% = US$31,000; exports 80,000 × 0% = US$0; exempt rent contributes US$0. Total output tax = US$31,000. Charging 15.5% on exports or exempt rent overstates it.",
+   "source_ref": "Section D (Kopje Traders); VAT Act ss 6, 10, 11",
+   "tags": [
+    "calculation",
+    "output tax",
+    "mixed supplies"
+   ]
+  },
+  {
+   "qid": 1720,
+   "qref": "TT-001720",
+   "id": "vattoolkit-q11",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kopje Traders' input tax: stock US$22,000 (taxable); passenger vehicle US$3,100 (denied); shared overheads US$6,000 apportioned at 98.25%. What is total deductible INPUT tax?",
+   "options": {
+    "A": "US$27,895",
+    "B": "US$31,100",
+    "C": "US$28,000"
+   },
+   "correct": "A",
+   "explanation": "Stock US$22,000 (full) + overheads 6,000 × 98.25% = US$5,895 + vehicle US$0 (denied) = US$27,895. Including the denied vehicle input or failing to apportion overheads overstates the deduction.",
+   "source_ref": "Section D (Kopje Traders); VAT Act s 16",
+   "tags": [
+    "calculation",
+    "input tax",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1721,
+   "qref": "TT-001721",
+   "id": "vattoolkit-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "With output tax US$31,000 and deductible input tax US$27,895, what is Kopje Traders' net VAT, and when is it due?",
+   "options": {
+    "A": "US$3,105 payable, due 15 April 2026",
+    "B": "US$3,105 refundable, due 25 April 2026",
+    "C": "US$58,895 payable, due 15 April 2026"
+   },
+   "correct": "A",
+   "explanation": "Net VAT = output 31,000 − input 27,895 = US$3,105 payable (a positive figure), due by the 15th of the next month — 15 April 2026 (s 28). It is payable, not refundable, and the figures are netted, not added.",
+   "source_ref": "Section D (Kopje Traders); VAT Act s 28",
+   "tags": [
+    "calculation",
+    "net VAT",
+    "due date"
+   ]
+  },
+  {
+   "qid": 1722,
+   "qref": "TT-001722",
+   "id": "vattoolkit-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Category C operator (May 2026): standard sales US$150,000; documented exports US$60,000; exempt rent US$10,000; stock input US$18,000; entertainment input US$1,550 (denied); overhead input US$4,000 at 95.45% taxable use. What is the net VAT and due date?",
+   "options": {
+    "A": "US$1,432 payable, due 15 June 2026",
+    "B": "US$5,250 payable, due 15 June 2026",
+    "C": "US$1,432 refundable, due 15 July 2026"
+   },
+   "correct": "A",
+   "explanation": "Output = 150,000 × 15.5% = US$23,250 (exports and rent add nil). Input = stock 18,000 + overheads 4,000 × 95.45% = 3,818 + entertainment 0 (denied) = US$21,818. Net = 23,250 − 21,818 = US$1,432 payable, due 15 June 2026.",
+   "source_ref": "Section G Q2; Section H Answer 2; VAT Act ss 6, 16, 28",
+   "tags": [
+    "calculation",
+    "integrated return",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1723,
+   "qref": "TT-001723",
+   "id": "vattoolkit-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Farai's trailing-12-month taxable supplies reach US$26,000 at the end of April 2026. What must he do?",
+   "options": {
+    "A": "Nothing — he is below the threshold",
+    "B": "Apply to register within 30 days (by end-May 2026), because he has crossed the US$25,000 threshold",
+    "C": "Register only once supplies reach US$100,000"
+   },
+   "correct": "B",
+   "explanation": "US$26,000 crosses the US$25,000 s 23 threshold, so Farai must apply to register within 30 days (by end-May 2026). The threshold is on taxable supplies, not profit, and is US$25,000, not US$100,000.",
+   "source_ref": "Section D (Farai); VAT Act s 23",
+   "tags": [
+    "scenario",
+    "registration",
+    "30 days"
+   ]
+  },
+  {
+   "qid": 1724,
+   "qref": "TT-001724",
+   "id": "vattoolkit-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A trader's taxable supplies, INCLUDING zero-rated exports, reach US$25,400 over twelve months. Must the trader register?",
+   "options": {
+    "A": "No — zero-rated exports do not count toward the threshold",
+    "B": "Yes — the threshold is tested on taxable supplies (standard + zero-rated), so US$25,400 crosses US$25,000; apply within 30 days",
+    "C": "No — only profit counts"
+   },
+   "correct": "B",
+   "explanation": "Taxable supplies include zero-rated exports, so US$25,400 crosses the US$25,000 threshold and the trader must apply within 30 days. The threshold excludes exempt supplies and is not based on profit.",
+   "source_ref": "Section G Q3; Section H Answer 3; VAT Act s 23",
+   "tags": [
+    "registration",
+    "zero-rated counts",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 1725,
+   "qref": "TT-001725",
+   "id": "vattoolkit-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Border Foods (Category A) has a period straddling the rate change: December 2025 standard sales US$2,000 and January 2026 standard sales US$3,000. What is total output tax?",
+   "options": {
+    "A": "US$765 (US$300 at 15% + US$465 at 15.5%)",
+    "B": "US$750 (US$5,000 × 15%)",
+    "C": "US$775 (US$5,000 × 15.5%)"
+   },
+   "correct": "A",
+   "explanation": "Time of supply (s 8) fixes the rate per portion: December at 15% (2,000 × 15% = US$300) and January at 15.5% (3,000 × 15.5% = US$465), total US$765. Applying a single rate to the whole period is wrong.",
+   "source_ref": "Section D (Border Foods); VAT Act s 8; Finance Act 2025",
+   "tags": [
+    "calculation",
+    "rate straddle",
+    "Category A"
+   ]
+  },
+  {
+   "qid": 1726,
+   "qref": "TT-001726",
+   "id": "vattoolkit-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Category A operator has December 2025 standard sales of US$4,000 and January 2026 standard sales of US$6,000. What is total output tax, and which section decides the rate per portion?",
+   "options": {
+    "A": "US$1,530; section 8 (time of supply) fixes each portion's rate",
+    "B": "US$1,550; section 23 fixes the rate",
+    "C": "US$1,500; section 9 fixes the rate"
+   },
+   "correct": "A",
+   "explanation": "December 4,000 × 15% = US$600; January 6,000 × 15.5% = US$930; total US$1,530. Section 8 (time of supply) decides which rate applies to each portion across the 1 January 2026 boundary, not s 23 (registration) or s 9 (value).",
+   "source_ref": "Section G Q4; Section H Answer 4; VAT Act s 8",
+   "tags": [
+    "calculation",
+    "rate straddle",
+    "s8"
+   ]
+  },
+  {
+   "qid": 1727,
+   "qref": "TT-001727",
+   "id": "vattoolkit-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 9(4), how is the value of a supply between connected persons determined?",
+   "options": {
+    "A": "By the price actually charged, however low",
+    "B": "By substituting the open market value",
+    "C": "It is exempt from VAT"
+   },
+   "correct": "B",
+   "explanation": "Section 9(4) substitutes the open market value for supplies between connected persons, preventing value-shifting by under-pricing. The actual (possibly understated) price is not accepted, and the supply is not exempt.",
+   "source_ref": "Section C Step 4; Section E (anti-avoidance); VAT Act s 9(4)",
+   "tags": [
+    "s9(4)",
+    "connected persons",
+    "open market value"
+   ]
+  },
+  {
+   "qid": 1728,
+   "qref": "TT-001728",
+   "id": "vattoolkit-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the pay-now-argue-later principle (section 36), what is the effect of lodging an objection or appeal on the disputed tax?",
+   "options": {
+    "A": "It automatically suspends payment until the dispute is resolved",
+    "B": "The tax remains payable unless the Commissioner directs suspension",
+    "C": "It cancels the assessment"
+   },
+   "correct": "B",
+   "explanation": "Section 36 (pay-now-argue-later) keeps the tax payable despite a dispute unless the Commissioner directs suspension (Mayor Logistics; Trek Petroleum). The dispute neither suspends payment automatically nor cancels the assessment.",
+   "source_ref": "Section E; Section F pitfall 10; Section H Answer 5; VAT Act s 36",
+   "tags": [
+    "s36",
+    "pay now argue later"
+   ]
+  },
+  {
+   "qid": 1729,
+   "qref": "TT-001729",
+   "id": "vattoolkit-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37, who bears the burden of proof in a VAT dispute?",
+   "options": {
+    "A": "ZIMRA must prove the assessment is correct",
+    "B": "The taxpayer (operator) must prove exemption, zero-rating, or input-tax entitlement, and that the Commissioner's decision is wrong",
+    "C": "Neither party bears a burden"
+   },
+   "correct": "B",
+   "explanation": "Section 37 places the onus on the operator to prove exemption, zero-rating or input-tax entitlement, and on appeal to show the Commissioner is wrong (PIL; R. Investments). Most Zimbabwean VAT cases turn on this documentary burden.",
+   "source_ref": "Section A; Section E; Section I; VAT Act s 37",
+   "tags": [
+    "s37",
+    "burden of proof"
+   ]
+  },
+  {
+   "qid": 1730,
+   "qref": "TT-001730",
+   "id": "vattoolkit-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 10(3) require for a supply to be zero-rated?",
+   "options": {
+    "A": "Nothing beyond charging 0%",
+    "B": "Documentary proof (e.g. export evidence); without it the zero rate fails and the onus is on the operator (s 37)",
+    "C": "Ministerial pre-approval of each export"
+   },
+   "correct": "B",
+   "explanation": "Section 10(3) makes documentary proof mandatory for zero-rating; without it the zero rate fails (VSL; E.J), and the burden is the operator's (s 37). It is not automatic, nor does it require per-export ministerial approval.",
+   "source_ref": "Section C Step 10; Section E; Section F pitfall 9; VAT Act s 10(3)",
+   "tags": [
+    "s10(3)",
+    "zero-rating proof",
+    "documentation"
+   ]
+  },
+  {
+   "qid": 1731,
+   "qref": "TT-001731",
+   "id": "vattoolkit-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An operator receives a section 31 assessment it disputes. What are the key procedural deadlines?",
+   "options": {
+    "A": "Object within 30 days of the assessment; if disallowed, appeal to the Fiscal Appeal Court within 30 days",
+    "B": "Object within 6 months; appeal within 12 months",
+    "C": "There is no deadline to object"
+   },
+   "correct": "A",
+   "explanation": "Under Part VI, a written objection must reach the Commissioner within 30 days of the assessment (s 32), and on disallowance an appeal to the Fiscal Appeal Court must be lodged within 30 days (s 33(2)) — the 'two 30-day clocks'. Pay-now-argue-later (s 36) applies throughout.",
+   "source_ref": "Section E; Section G Q5; Section H Answer 5; VAT Act ss 32, 33, 36",
+   "tags": [
+    "objection",
+    "appeal",
+    "30 days"
+   ]
+  },
+  {
+   "qid": 1732,
+   "qref": "TT-001732",
+   "id": "vattoolkit-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which Zimbabwean cases establish that documentation decides zero-rating?",
+   "options": {
+    "A": "VSL (Pvt) Ltd 19-HH-023 and E.J (Pvt) Ltd 19-HH-528",
+    "B": "Mayor Logistics 14-CC-007 and Trek Petroleum 17-SC-056",
+    "C": "Mylo 16-HH-717 and Auction City 15-HH-315"
+   },
+   "correct": "A",
+   "explanation": "VSL 19-HH-023 and E.J 19-HH-528 hold that without s 10(3) proof the zero rate fails. Mayor Logistics/Trek concern pay-now-argue-later; Mylo/Auction City concern the breadth of 'supply'.",
+   "source_ref": "Section E; VAT Act s 10(3)",
+   "tags": [
+    "case law",
+    "zero-rating",
+    "documentation"
+   ]
+  },
+  {
+   "qid": 1733,
+   "qref": "TT-001733",
+   "id": "vattoolkit-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 27, which category covers large operators filing MONTHLY?",
+   "options": {
+    "A": "Category C",
+    "B": "Category A",
+    "C": "Category D"
+   },
+   "correct": "A",
+   "explanation": "Category C is monthly (large operators). Categories A and B are two-month periods (ending odd/even months); Category D is special periods on written application (e.g. farming).",
+   "source_ref": "Section B; Section D; VAT Act s 27",
+   "tags": [
+    "s27",
+    "categories",
+    "Category C"
+   ]
+  },
+  {
+   "qid": 1734,
+   "qref": "TT-001734",
+   "id": "vattoolkit-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "In the Kopje Traders return, what was the effect of the exempt residential rent on input-tax recovery?",
+   "options": {
+    "A": "It added output tax at 15.5%",
+    "B": "It added no output tax but tainted overhead recovery, forcing apportionment (98.25%)",
+    "C": "It allowed full recovery of all input tax"
+   },
+   "correct": "B",
+   "explanation": "Exempt rent (s 11) carries no output tax but introduces exempt activity, so shared overheads must be apportioned — only the 98.25% taxable share is recoverable. It neither generates output tax nor permits full recovery.",
+   "source_ref": "Section D (Kopje Traders teaching points); VAT Act ss 11, 16",
+   "tags": [
+    "exempt",
+    "apportionment",
+    "tainting"
+   ]
+  },
+  {
+   "qid": 1735,
+   "qref": "TT-001735",
+   "id": "vattoolkit-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 6, where is the VAT rate actually fixed?",
+   "options": {
+    "A": "In the VAT Act itself",
+    "B": "In the Charging Act (the annual Finance Act)",
+    "C": "By ZIMRA internal policy"
+   },
+   "correct": "B",
+   "explanation": "Section 6 charges VAT 'at such rate as may be fixed by the Charging Act' — the annual Finance Act (15.5% from 1 Jan 2026 under the Finance Act 2025). The rate is not in the VAT Act and is not set by ZIMRA policy.",
+   "source_ref": "Section B; Section I; VAT Act s 6; Finance Act 2025",
+   "tags": [
+    "s6",
+    "Charging Act",
+    "rate provenance"
+   ]
+  },
+  {
+   "qid": 1736,
+   "qref": "TT-001736",
+   "id": "vattoolkit-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator claims full input tax on shared overheads even though it also makes exempt supplies. What is wrong?",
+   "options": {
+    "A": "Nothing — full recovery is always allowed",
+    "B": "It overstates the deduction; mixed suppliers must apportion and recover only the taxable share (s 16)",
+    "C": "It understates the deduction"
+   },
+   "correct": "B",
+   "explanation": "Where exempt activity exists, full input recovery on shared overheads overstates the deduction; s 16 requires apportionment so only the taxable-use share is recovered. Forgetting apportionment is a master-list pitfall.",
+   "source_ref": "Section C Step 6; Section F pitfall 4; VAT Act s 16",
+   "tags": [
+    "apportionment",
+    "mixed supplier",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 1737,
+   "qref": "TT-001737",
+   "id": "vattoolkit-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the ten-step workflow, what is the LAST step, and why does it matter?",
+   "options": {
+    "A": "Keep the evidence — retain tax invoices, zero-rating proof, apportionment and adjustment workings, because the burden of proof is the taxpayer's (s 37)",
+    "B": "Compute output tax",
+    "C": "Register for VAT"
+   },
+   "correct": "A",
+   "explanation": "Step 10 is keeping the evidence (ss 10(3), 16, 37): undocumented positions fail on audit because the operator bears the burden of proof. Output tax (Step 5) and registration come earlier in the spine.",
+   "source_ref": "Section C Step 10; Section I; VAT Act ss 10(3), 16, 37",
+   "tags": [
+    "workflow",
+    "evidence",
+    "record-keeping"
+   ]
+  },
+  {
+   "qid": 1738,
+   "qref": "TT-001738",
+   "id": "vattoolkit-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case establishes that a garnishee (agent appointment) is a collection mechanism and not itself an assessment that can be objected to?",
+   "options": {
+    "A": "ZIMRA v Packers International 16-SC-028",
+    "B": "Delta Beverages 23-HH-577",
+    "C": "Mylo (Pvt) Ltd 16-HH-717"
+   },
+   "correct": "A",
+   "explanation": "Packers International 16-SC-028 holds the garnishee is collection, not the assessment — so demand letters and garnishees are not objectionable (object to the assessment instead). Delta and Mylo concern the breadth of the charge and 'supply'.",
+   "source_ref": "Section E; Section F pitfall 11; VAT Act s 32",
+   "tags": [
+    "case law",
+    "garnishee",
+    "Packers"
+   ]
+  },
+  {
+   "qid": 1739,
+   "qref": "TT-001739",
+   "id": "vattoolkit-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where input tax exceeds output tax for a period, the result is:",
+   "options": {
+    "A": "A refund under s 15(6)/s 44, subject to ZIMRA verification and set-off",
+    "B": "An automatic penalty",
+    "C": "Carried back to the prior year only"
+   },
+   "correct": "A",
+   "explanation": "A negative net position (input exceeding output) is a refund under s 15(6)/s 44, subject to ZIMRA verification and set-off against other liabilities. It is not a penalty or a carry-back.",
+   "source_ref": "Section C Step 8; Section I; VAT Act ss 15(6), 44",
+   "tags": [
+    "refund",
+    "s15(6)",
+    "s44"
+   ]
+  },
+  {
+   "qid": 1740,
+   "qref": "TT-001740",
+   "id": "vattoolkit-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Step 1 of the workflow asks whether there is a 'supply within the charge' (s 6). Which of these is still within the charge even without a local registered-operator sale?",
+   "options": {
+    "A": "An import or an imported service",
+    "B": "A purely private gift between individuals",
+    "C": "A supply by a non-registered hobbyist not required to register"
+   },
+   "correct": "A",
+   "explanation": "Section 6(1)(b)/(c) brings imports and imported services within the charge even though there is no local registered-operator supply. A private gift or a sub-threshold hobbyist's supply is out of scope.",
+   "source_ref": "Section C Step 1; Section B; VAT Act s 6",
+   "tags": [
+    "s6",
+    "charge",
+    "imports"
+   ]
+  },
+  {
+   "qid": 1741,
+   "qref": "TT-001741",
+   "id": "vattoolkit-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A candidate computes output tax on every line of a return first, then classifies supplies afterward. What error is this likely to produce?",
+   "options": {
+    "A": "None — order does not matter",
+    "B": "Taxing exempt income and/or missing input recovery on zero-rated exports, because the rate and recovery consequences depend on classification",
+    "C": "Only a rounding error"
+   },
+   "correct": "B",
+   "explanation": "Computing before classifying causes the classic errors: charging output tax on exempt income and failing to recover input tax on zero-rated exports, because both the rate and the input-recovery rule depend on the box. The ten-step order exists to prevent exactly this.",
+   "source_ref": "Section C; Section F pitfall 1; Section H Answer 1",
+   "tags": [
+    "workflow",
+    "ordering error",
+    "exam technique"
+   ]
+  },
+  {
+   "qid": 1742,
+   "qref": "TT-001742",
+   "id": "vattoolkit-q33",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which Finance Act change shortened the section 28 return/payment deadline, and to what date?",
+   "options": {
+    "A": "The Finance (No.2) Act 7/2024, shortening it from the 25th to the 15th, w.e.f. 1 January 2025",
+    "B": "The Finance Act 10/2020, lengthening it to the 30th",
+    "C": "The Finance Act 2025, moving it to the 5th"
+   },
+   "correct": "A",
+   "explanation": "The Finance (No.2) Act 7/2024 shortened the s 28(1) deadline from the 25th to the 15th of the following month, w.e.f. 1 January 2025. Finance Act 10/2020 set the registration threshold; Finance Act 2025 set the 15.5% rate.",
+   "source_ref": "Section B; Table 2; References; VAT Act s 28(1)",
+   "tags": [
+    "s28",
+    "deadline change",
+    "FA(No.2) 7/2024"
+   ]
+  },
+  {
+   "qid": 1743,
+   "qref": "TT-001743",
+   "id": "vattoolkit-q34",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the 'big-picture insight' the toolkit identifies for mastering VAT?",
+   "options": {
+    "A": "Memorising isolated rules is sufficient",
+    "B": "Mastering VAT is mastering a process — run every transaction through the same disciplined workflow (classify first, document always, sequence the netting, respect deadlines)",
+    "C": "Only the rate matters"
+   },
+   "correct": "B",
+   "explanation": "The toolkit stresses that VAT mastery is process mastery: the practitioner who runs every transaction through the same disciplined workflow produces correct returns and survives audits, while one who treats each rule in isolation does not.",
+   "source_ref": "Section I (big-picture insight); Section C",
+   "tags": [
+    "process",
+    "workflow",
+    "key takeaway"
+   ]
+  }
+ ]
+}

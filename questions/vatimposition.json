@@ -1,0 +1,487 @@
+{
+ "lesson_slug": "vatimposition",
+ "module": "Value Added Tax",
+ "lesson_title": "VAT Imposition — the Charge",
+ "generated": "2026-06-14",
+ "questions": [
+  {
+   "qid": 23,
+   "qref": "TT-000023",
+   "id": "vatimposition-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Act fixes the VAT standard rate, even though the charge to VAT is imposed by the VAT Act [Chapter 23:12]?",
+   "options": {
+    "A": "The VAT Act itself, in section 6",
+    "B": "The Finance Act [Chapter 23:04]",
+    "C": "The Income Tax Act [Chapter 23:06]"
+   },
+   "correct": "B",
+   "explanation": "Section 6 imposes the charge at such rate as is fixed by the Charging Act, which is the Finance Act [Chapter 23:04]. The VAT Act sets the structure of the tax; the rate is set annually through the Finance Act. The Income Tax Act is unrelated to the VAT rate.",
+   "source_ref": "Section B; VAT Act s 6; Finance Act",
+   "tags": [
+    "rate",
+    "charging act"
+   ]
+  },
+  {
+   "qid": 24,
+   "qref": "TT-000024",
+   "id": "vatimposition-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard rate of VAT in Zimbabwe with effect from 1 January 2026?",
+   "options": {
+    "A": "14.5%",
+    "B": "15%",
+    "C": "15.5%"
+   },
+   "correct": "C",
+   "explanation": "The standard rate rose from 15% to 15.5% with effect from 1 January 2026 (Finance Act No. 7 of 2025; ZIMRA PN 07 of 2026). 15% was the prior rate; 14.5% has never applied.",
+   "source_ref": "Section B; current standard rate 15.5% from 1 Jan 2026",
+   "tags": [
+    "rate"
+   ]
+  },
+  {
+   "qid": 25,
+   "qref": "TT-000025",
+   "id": "vatimposition-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The VAT tax fraction used to extract output tax from a VAT-inclusive price at the current standard rate is:",
+   "options": {
+    "A": "15.5/100",
+    "B": "15.5/115.5",
+    "C": "15/115"
+   },
+   "correct": "B",
+   "explanation": "The tax fraction is rate/(100+rate) = 15.5/115.5. 15/115 was the fraction at the old 15% rate; 15.5/100 wrongly treats the price as VAT-exclusive.",
+   "source_ref": "Section C; tax fraction 15.5/115.5",
+   "tags": [
+    "tax fraction",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 26,
+   "qref": "TT-000026",
+   "id": "vatimposition-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the VAT Act, a person who has NOT registered but whose taxable turnover exceeded the compulsory threshold is:",
+   "options": {
+    "A": "outside the VAT net until they actually register",
+    "B": "a registered operator, because the definition covers a person who is or is required to be registered",
+    "C": "liable only for a registration penalty, not output tax"
+   },
+   "correct": "B",
+   "explanation": "A registered operator is any person who is OR is required to be registered. Exceeding the s 23 threshold makes the person required to be registered, so they are a registered operator for s 6(1)(a) and can be assessed for output tax they should have charged. Option A misreads the definition; option C understates the exposure.",
+   "source_ref": "Section C; definition of registered operator; s 23",
+   "tags": [
+    "registered operator",
+    "registration"
+   ]
+  },
+  {
+   "qid": 27,
+   "qref": "TT-000027",
+   "id": "vatimposition-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of the following is one of the hooks (heads of charge) under section 6 of the VAT Act?",
+   "options": {
+    "A": "The supply of goods or services by a registered operator in the course of trade",
+    "B": "The receipt of any salary by an employee",
+    "C": "The holding of shares in a Zimbabwean company"
+   },
+   "correct": "A",
+   "explanation": "Section 6(1)(a) charges VAT on a taxable supply by a registered operator in the course or furtherance of a trade. Salaries (employment) and mere shareholding are not supplies in the course of a trade and are outside the VAT charge.",
+   "source_ref": "Section B; s 6(1)(a)",
+   "tags": [
+    "charge",
+    "hooks"
+   ]
+  },
+  {
+   "qid": 28,
+   "qref": "TT-000028",
+   "id": "vatimposition-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who is liable to account for VAT on an imported service consumed in Zimbabwe (the reverse charge)?",
+   "options": {
+    "A": "The non-resident supplier",
+    "B": "The Zimbabwean recipient of the service",
+    "C": "No one — imported services are outside VAT"
+   },
+   "correct": "B",
+   "explanation": "Under the imported-services hook, the Zimbabwean recipient self-accounts for VAT (the reverse charge) because the non-resident supplier is outside ZIMRA's reach. Imported services consumed in Zimbabwe are within the charge, so option C is wrong.",
+   "source_ref": "Section B/C; s 6(1)(c) imported services; reverse charge",
+   "tags": [
+    "imported services",
+    "reverse charge"
+   ]
+  },
+  {
+   "qid": 29,
+   "qref": "TT-000029",
+   "id": "vatimposition-q07",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rumbi runs an unregistered catering business whose taxable turnover clearly exceeded the compulsory-registration threshold last year; she charges no VAT. Is she making taxable supplies under section 6?",
+   "options": {
+    "A": "No — she has not registered, so charges no VAT",
+    "B": "Yes — she is required to be registered, so she is a registered operator making taxable supplies",
+    "C": "Only if ZIMRA first issues her a registration certificate"
+   },
+   "correct": "B",
+   "explanation": "Because her turnover exceeded the s 23 threshold she is required to be registered and is therefore a registered operator; her continuous catering for consideration is a trade, and her supplies of catering are taxable supplies under s 6(1)(a). ZIMRA can assess the output tax (via the tax fraction on her receipts) plus penalty and interest. Registration status does not depend on a certificate first issuing.",
+   "source_ref": "Section H Q2; s 6(1)(a); registered operator definition; s 23",
+   "tags": [
+    "scenario",
+    "registered operator"
+   ]
+  },
+  {
+   "qid": 30,
+   "qref": "TT-000030",
+   "id": "vatimposition-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A registered operator deregisters and still holds trading stock on which input tax was previously claimed. What is the VAT consequence?",
+   "options": {
+    "A": "Nothing — deregistration ends all VAT obligations",
+    "B": "A deemed supply arises and output tax is due on the assets retained",
+    "C": "The previously claimed input tax is simply ignored"
+   },
+   "correct": "B",
+   "explanation": "Section 7(2) deems the assets to be supplied in the course of the trade immediately before deregistration; because input tax was claimed, the operator must account for output tax on the value retained — preserving symmetry. Deregistration does not wipe the liability, and the retained-asset charge is the mechanism, not ignoring the input tax.",
+   "source_ref": "Section C; s 7(2) deregistration deemed supply",
+   "tags": [
+    "deemed supply",
+    "deregistration"
+   ]
+  },
+  {
+   "qid": 31,
+   "qref": "TT-000031",
+   "id": "vatimposition-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The transfer of a trade as a going concern between two registered operators, meeting the section 10 conditions, is:",
+   "options": {
+    "A": "outside the VAT charge entirely",
+    "B": "a standard-rated supply at 15.5%",
+    "C": "a taxable supply that is zero-rated (0%)"
+   },
+   "correct": "C",
+   "explanation": "Two-step analysis: the going-concern transfer is a deemed supply within the charge (s 7(6) / s 6(1)(a)) — step 1 — but where the s 10 conditions are met (written agreement; transfer of the assets needed to carry on the trade) it is zero-rated — step 2. It is within the charge (so not A) but at 0% (so not standard-rated).",
+   "source_ref": "Section H Q5; s 7(6); s 10 zero-rating",
+   "tags": [
+    "going concern",
+    "zero-rating"
+   ]
+  },
+  {
+   "qid": 32,
+   "qref": "TT-000032",
+   "id": "vatimposition-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the VAT Act NOT state the standard rate itself?",
+   "options": {
+    "A": "Because the rate never changes",
+    "B": "Because tax rates are set annually through the Finance Act giving effect to the Budget",
+    "C": "Because ZIMRA sets the rate administratively each month"
+   },
+   "correct": "B",
+   "explanation": "The structure of VAT lives in the VAT Act while rates are fixed annually via the Finance Act (the Budget), letting Parliament adjust the rate without amending the VAT Act. The rate does change (15% to 15.5%), and it is not set administratively by ZIMRA.",
+   "source_ref": "Section H Q1; Finance Act",
+   "tags": [
+    "rate",
+    "charging act"
+   ]
+  },
+  {
+   "qid": 33,
+   "qref": "TT-000033",
+   "id": "vatimposition-q11",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A Zimbabwean registered operator pays a UK software firm USD 8,000 for a subscription used in Zimbabwe. Which hook applies and who pays?",
+   "options": {
+    "A": "Hook (a) supply by a registered operator; the UK firm pays",
+    "B": "Hook (c) imported services; the Zimbabwean recipient self-accounts",
+    "C": "No hook applies; foreign software is exempt"
+   },
+   "correct": "B",
+   "explanation": "A service supplied by a non-resident and consumed in Zimbabwe is an imported service; the reverse charge makes the Zimbabwean recipient liable to account for the VAT. It is not a domestic supply by a registered operator, and imported services are within the charge (not exempt).",
+   "source_ref": "Section H Q3(b); s 6(1)(c) imported services",
+   "tags": [
+    "imported services",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 34,
+   "qref": "TT-000034",
+   "id": "vatimposition-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Goods imported into Zimbabwe are brought into the VAT charge under which hook, and VAT is generally collected by whom at entry?",
+   "options": {
+    "A": "The imported-services hook; collected by the supplier",
+    "B": "The import-of-goods hook; collected at the border on the duty-paid value",
+    "C": "They are outside VAT because customs duty already applies"
+   },
+   "correct": "B",
+   "explanation": "The import-of-goods hook charges VAT on goods imported, collected at importation on the duty-paid value (customs value plus duty). It is distinct from imported services, and VAT on imports applies in addition to customs duty (not instead of it).",
+   "source_ref": "Section B; s 6(1)(b) import of goods; VAT on importation",
+   "tags": [
+    "imports",
+    "charge"
+   ]
+  },
+  {
+   "qid": 35,
+   "qref": "TT-000035",
+   "id": "vatimposition-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following must ALL be present for a supply to fall within section 6(1)(a)?",
+   "options": {
+    "A": "A registered operator, a supply of goods or services, made in the course or furtherance of a trade, for consideration",
+    "B": "A written contract, a tax invoice, and payment in USD",
+    "C": "A profit, a bank account, and a tax clearance certificate"
+   },
+   "correct": "A",
+   "explanation": "Hook (a) requires a registered operator making a supply of goods/services in the course or furtherance of a trade. The items in B and C (invoice, USD, profit, clearance) are not elements of the charge — e.g. a trade need not be profitable, and the form of payment is irrelevant to whether the charge bites.",
+   "source_ref": "Section C; s 6(1)(a) elements",
+   "tags": [
+    "charge",
+    "elements"
+   ]
+  },
+  {
+   "qid": 36,
+   "qref": "TT-000036",
+   "id": "vatimposition-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Chivi Distributors makes standard-rated sales with a VAT-INCLUSIVE value of USD 92,400 in a period. Using the tax fraction, the output tax embedded in the sales is:",
+   "options": {
+    "A": "USD 14,322",
+    "B": "USD 12,400",
+    "C": "USD 13,860"
+   },
+   "correct": "B",
+   "explanation": "Output tax = inclusive value x tax fraction = 92,400 x 15.5/115.5 = USD 12,400 (VAT-exclusive value 80,000). Option C wrongly applies 15% on the inclusive amount (92,400 x 15% = 13,860); option A applies 15.5% to the inclusive amount. The correct method uses the fraction 15.5/115.5 on an inclusive price.",
+   "source_ref": "Section H Q3(a); tax fraction 15.5/115.5",
+   "tags": [
+    "calculation",
+    "tax fraction"
+   ]
+  },
+  {
+   "qid": 37,
+   "qref": "TT-000037",
+   "id": "vatimposition-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Chivi Distributors also pays a non-resident firm USD 8,000 for an imported service used in Zimbabwe. The VAT due on that imported service is:",
+   "options": {
+    "A": "USD 1,240",
+    "B": "USD 1,200",
+    "C": "USD 1,073"
+   },
+   "correct": "A",
+   "explanation": "Imported-services VAT is charged on the value (USD 8,000, a VAT-exclusive consideration) at 15.5%: 8,000 x 15.5% = USD 1,240. Option B applies 15%; option C wrongly applies the inclusive fraction 15.5/115.5 to 8,000. The reverse-charge value here is exclusive, so apply the rate, not the fraction.",
+   "source_ref": "Section H Q3(b); s 6(1)(c); rate 15.5%",
+   "tags": [
+    "calculation",
+    "imported services"
+   ]
+  },
+  {
+   "qid": 38,
+   "qref": "TT-000038",
+   "id": "vatimposition-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On deregistration a registered operator retains stock and equipment with a VAT-EXCLUSIVE value of USD 30,000 on which input tax was claimed. The output tax on the deemed supply is:",
+   "options": {
+    "A": "USD 4,025",
+    "B": "USD 4,650",
+    "C": "USD 4,500"
+   },
+   "correct": "B",
+   "explanation": "Section 7(2) deems a supply of the retained assets; output tax = 30,000 x 15.5% = USD 4,650 (the value is VAT-exclusive, so apply the rate). Option C applies 15%; option A applies the inclusive fraction. Because input tax was claimed, the proviso does not exempt the assets.",
+   "source_ref": "Section H Q4; s 7(2); rate 15.5%",
+   "tags": [
+    "calculation",
+    "deemed supply"
+   ]
+  },
+  {
+   "qid": 39,
+   "qref": "TT-000039",
+   "id": "vatimposition-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A business charged VAT-inclusive prices but never registered despite being over the threshold. ZIMRA assesses it. How is the output tax it should have accounted for best computed, and can it recover that VAT from past customers?",
+   "options": {
+    "A": "Apply 15.5% to receipts; it can bill past customers the VAT",
+    "B": "Apply the fraction 15.5/115.5 to the receipts; it generally cannot recover the VAT from past customers",
+    "C": "No output tax is due because it never charged VAT separately"
+   },
+   "correct": "B",
+   "explanation": "Because prices were VAT-inclusive in substance, the embedded output tax is extracted with the fraction 15.5/115.5 on receipts. The operator was required to be registered, so output tax IS due (not C), and it generally cannot go back to past customers to recover it (so not A) — the trap the is or required to be wording closes.",
+   "source_ref": "Section H Q2; tax fraction; registered operator",
+   "tags": [
+    "scenario",
+    "tax fraction",
+    "registration"
+   ]
+  },
+  {
+   "qid": 40,
+   "qref": "TT-000040",
+   "id": "vatimposition-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The correct order of analysis for any transaction under the VAT charge is:",
+   "options": {
+    "A": "Decide the rate first, then whether it is within the charge",
+    "B": "Determine whether it is within the charge (s 6 / s 7), then classify the rate (standard/zero/exempt)",
+    "C": "Check for a tax invoice first, then the charge"
+   },
+   "correct": "B",
+   "explanation": "Always charge first (is it a taxable supply within s 6 or a deemed supply under s 7?), then classify the rate (standard 15.5%, zero-rated, or exempt). Jumping to the rate, or to invoicing, before establishing the charge is the common error.",
+   "source_ref": "Section H Q5; two-step analysis",
+   "tags": [
+    "method",
+    "charge"
+   ]
+  },
+  {
+   "qid": 41,
+   "qref": "TT-000041",
+   "id": "vatimposition-q19",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 7 of the VAT Act mainly provides for:",
+   "options": {
+    "A": "Deemed supplies (e.g. assets retained on deregistration; going-concern transfers)",
+    "B": "The registration threshold",
+    "C": "Penalties for late returns"
+   },
+   "correct": "A",
+   "explanation": "Section 7 sets out deemed supplies — situations treated as supplies even without an ordinary sale, such as s 7(2) assets on ceasing to be registered and s 7(6) going-concern transfers. The threshold (s 23) and penalties are elsewhere.",
+   "source_ref": "Section B; s 7 deemed supplies",
+   "tags": [
+    "deemed supply"
+   ]
+  },
+  {
+   "qid": 42,
+   "qref": "TT-000042",
+   "id": "vatimposition-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A registered manufacturer takes finished goods from its own stock for the personal use of a director. For VAT, this is most likely:",
+   "options": {
+    "A": "outside VAT because no sale occurred",
+    "B": "a deemed supply, so output tax is due on the goods applied to non-business use",
+    "C": "zero-rated because it is internal"
+   },
+   "correct": "B",
+   "explanation": "Applying business assets (on which input tax was claimed) to private/non-business use is treated as a deemed supply, so output tax is due — preventing tax-free private consumption. The absence of a sale does not take it outside VAT, and it is not zero-rated.",
+   "source_ref": "Section C; s 7 deemed supplies / change of use",
+   "tags": [
+    "scenario",
+    "deemed supply"
+   ]
+  },
+  {
+   "qid": 43,
+   "qref": "TT-000043",
+   "id": "vatimposition-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Mid-year, the standard rate can be changed without amending the VAT Act by using:",
+   "options": {
+    "A": "a ZIMRA internal memo",
+    "B": "VAT Act section 81 or Finance Act section 30 (rate-change mechanisms)",
+    "C": "a change to the Income Tax Act"
+   },
+   "correct": "B",
+   "explanation": "The rate can be adjusted through the statutory rate-change mechanisms (e.g. VAT Act s 81 / Finance Act s 30) without rewriting the VAT Act, which is how the 15.5% change took effect. A ZIMRA memo cannot change the rate, and the Income Tax Act does not govern VAT rates.",
+   "source_ref": "Section H Q1; s 81 VAT Act / s 30 Finance Act",
+   "tags": [
+    "rate change"
+   ]
+  },
+  {
+   "qid": 44,
+   "qref": "TT-000044",
+   "id": "vatimposition-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A registered operator sells goods for a VAT-EXCLUSIVE price of USD 50,000. What is the VAT charged and the total invoice value at the standard rate?",
+   "options": {
+    "A": "VAT 7,750; total 57,750",
+    "B": "VAT 7,500; total 57,500",
+    "C": "VAT 6,710; total 56,710"
+   },
+   "correct": "A",
+   "explanation": "On a VAT-exclusive price apply the rate: 50,000 x 15.5% = USD 7,750 VAT; total 57,750. Option B uses 15%; option C wrongly applies the inclusive fraction to an exclusive price. Use the rate on exclusive amounts and the fraction only on inclusive amounts.",
+   "source_ref": "Section C; rate 15.5% on exclusive price",
+   "tags": [
+    "calculation",
+    "rate"
+   ]
+  },
+  {
+   "qid": 45,
+   "qref": "TT-000045",
+   "id": "vatimposition-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statement about exempt versus zero-rated supplies is correct?",
+   "options": {
+    "A": "Both bear VAT at 0% and allow full input-tax recovery",
+    "B": "Zero-rated supplies are taxable at 0% (input tax recoverable); exempt supplies are outside the charge (no input-tax recovery)",
+    "C": "Exempt and zero-rated mean exactly the same thing"
+   },
+   "correct": "B",
+   "explanation": "Zero-rated supplies are taxable supplies at 0%, so related input tax is recoverable; exempt supplies are not taxable supplies, so no output tax and no input-tax recovery. They are not the same, and exempt supplies do not allow input recovery.",
+   "source_ref": "Section C; rate classification",
+   "tags": [
+    "zero-rated",
+    "exempt"
+   ]
+  },
+  {
+   "qid": 46,
+   "qref": "TT-000046",
+   "id": "vatimposition-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Two registered operators sign a written agreement transferring a restaurant, with all assets needed to run it, as a going concern. The seller worries about charging 15.5% on the price. The best advice is:",
+   "options": {
+    "A": "Charge 15.5% output tax on the full price",
+    "B": "Treat it as outside VAT and issue no VAT documentation",
+    "C": "Treat it as a taxable supply at 0% under s 10; no output tax, but report it and retain full input recovery"
+   },
+   "correct": "C",
+   "explanation": "The transfer is within the charge (s 7(6)) but, meeting the s 10 going-concern conditions, is zero-rated: no output tax on the price, yet it is a taxable supply that is reported and preserves the seller's input-tax recovery. Charging 15.5% (A) over-taxes; treating it as outside VAT (B) skips step one of the analysis.",
+   "source_ref": "Section H Q5; s 7(6); s 10",
+   "tags": [
+    "scenario",
+    "going concern",
+    "zero-rating"
+   ]
+  }
+ ]
+}

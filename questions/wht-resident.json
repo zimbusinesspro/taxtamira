@@ -1,0 +1,662 @@
+{
+ "lesson_slug": "wht-resident",
+ "module": "Withholding Taxes",
+ "lesson_title": "Resident Withholding Taxes in Zimbabwe — Shareholders' Tax, Interest, Contracts & Other Resident WHTs (Income Tax Act [Chapter 23:06]; Finance Act)",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6493,
+   "qref": "TT-006493",
+   "id": "wht-resident-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In a withholding tax (WHT), whose duty is it to deduct the tax from a payment and remit it to ZIMRA?",
+   "options": {
+    "A": "The payer, who deducts at source and accounts for the tax on the recipient's behalf",
+    "B": "The recipient, who self-assesses and pays ZIMRA after year-end",
+    "C": "ZIMRA, which deducts the tax directly from the recipient's bank account"
+   },
+   "correct": "A",
+   "explanation": "A WHT shifts the duty to collect from the recipient to the payer: the payer deducts tax at source and remits it to ZIMRA, accounting for it on the recipient's behalf. B describes ordinary post-year assessment on the recipient, which is exactly what withholding replaces at the payment point. C is wrong because ZIMRA receives the remitted tax from the payer; it does not deduct from accounts itself.",
+   "source_ref": "Section A; first principles - collection at source; payer deducts and remits",
+   "tags": [
+    "concept",
+    "payer-duty"
+   ]
+  },
+  {
+   "qid": 6494,
+   "qref": "TT-006494",
+   "id": "wht-resident-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the Resident Shareholders' Tax rate on a dividend from a security listed on a registered securities exchange?",
+   "options": {
+    "A": "10%",
+    "B": "15%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "The Finance Act (s 17) sets 10% for dividends from a listed security and 15% for any other (unlisted/private) dividend. B (15%) is the rate for unlisted dividends - a classic wrong-rate-per-listing-status error. C (5%) is the term-deposit interest rate, not a dividend rate.",
+   "source_ref": "Section B.2 / I; resident shareholders' tax; Finance Act s 17 rate; final tax",
+   "tags": [
+    "rate",
+    "dividend"
+   ]
+  },
+  {
+   "qid": 6495,
+   "qref": "TT-006495",
+   "id": "wht-resident-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A dividend from an unlisted private Zimbabwean company is subject to Resident Shareholders' Tax at what rate?",
+   "options": {
+    "A": "15%",
+    "B": "10%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "For any dividend other than one from a listed security the rate is 15% (Finance Act s 17). B (10%) applies only to listed securities. C (5%) is the interest rate on a >=90-day fixed deposit, not a dividend rate.",
+   "source_ref": "Section B.2 / C.2; resident shareholders' tax; unlisted dividend; Finance Act s 17",
+   "tags": [
+    "rate",
+    "dividend"
+   ]
+  },
+  {
+   "qid": 6496,
+   "qref": "TT-006496",
+   "id": "wht-resident-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the Residents' Tax on Interest, what rate applies to interest on a fixed-term deposit with a tenure of at least 90 days?",
+   "options": {
+    "A": "5%",
+    "B": "15%",
+    "C": "10%"
+   },
+   "correct": "A",
+   "explanation": "The Finance Act (s 22) sets 5% for interest on a fixed-term deposit of at least 90 days and 15% in every other case; the reduced rate rewards longer-term saving. B (15%) is the rate for ordinary/other interest. C (10%) is the listed-dividend / contract-withholding rate, not an interest rate.",
+   "source_ref": "Section B.3 / C.3; residents' tax on interest; Finance Act s 22; 90-day threshold",
+   "tags": [
+    "rate",
+    "interest"
+   ]
+  },
+  {
+   "qid": 6497,
+   "qref": "TT-006497",
+   "id": "wht-resident-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When a payer pays under a contract and the payee cannot produce a valid tax-clearance certificate (ITF 263), what percentage must the payer withhold?",
+   "options": {
+    "A": "10%",
+    "B": "15%",
+    "C": "5%"
+   },
+   "correct": "A",
+   "explanation": "The contract withholding is 10% of the payment where the payee lacks a valid ITF 263; the amount is creditable against the payee's income tax. B (15%) is the unlisted-dividend / other-interest rate. C (5%) is the term-deposit interest rate. Neither applies to the contract withholding.",
+   "source_ref": "Section B.4 / C.4; contract withholding; 10% non-tax-clearance rate",
+   "tags": [
+    "rate",
+    "contract",
+    "itf263"
+   ]
+  },
+  {
+   "qid": 6498,
+   "qref": "TT-006498",
+   "id": "wht-resident-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following correctly classifies the resident WHTs as final or creditable?",
+   "options": {
+    "A": "Resident shareholders' tax and residents' tax on interest are final; the contract/ITF 263 withholding is creditable",
+    "B": "Resident shareholders' tax is creditable; residents' tax on interest and the contract withholding are final",
+    "C": "All three resident WHTs are final taxes requiring no further action by the recipient"
+   },
+   "correct": "A",
+   "explanation": "Resident shareholders' tax on dividends and the residents' tax on interest are final taxes (they discharge the recipient's liability on that income); the contract/ITF 263 withholding is creditable (a prepayment the recipient credits against its assessment). B inverts the dividend treatment - shareholders' tax is final, not creditable. C is wrong because the contract withholding is creditable, not final, and requires the recipient to include the gross income and claim the credit.",
+   "source_ref": "Section B.6 / Table 2; final vs creditable classification",
+   "tags": [
+    "final-vs-creditable",
+    "concept"
+   ]
+  },
+  {
+   "qid": 6499,
+   "qref": "TT-006499",
+   "id": "wht-resident-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For income that has suffered a FINAL resident WHT, what must the recipient do in its income-tax return?",
+   "options": {
+    "A": "Nothing further on that stream - the income is fully taxed and is excluded from further tax",
+    "B": "Include the gross income, compute tax, and credit the WHT already withheld",
+    "C": "Re-declare the income and pay tax again, then apply for a refund of the WHT"
+   },
+   "correct": "A",
+   "explanation": "A final WHT discharges the recipient's liability on that income, so nothing further is done and the income is excluded from further tax. B describes the treatment of a creditable WHT (e.g. the contract withholding), not a final one. C would double-count a finally-taxed income stream - exactly the misclassification error the lesson warns against.",
+   "source_ref": "Section C.6 / D.5 / Table 2; final WHT - recipient action",
+   "tags": [
+    "final-vs-creditable",
+    "concept"
+   ]
+  },
+  {
+   "qid": 6500,
+   "qref": "TT-006500",
+   "id": "wht-resident-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For income that has suffered a CREDITABLE resident WHT, the recipient should:",
+   "options": {
+    "A": "Include the gross income in its return, compute its tax, and credit the WHT - claiming a refund if over-withheld",
+    "B": "Exclude the income entirely because the WHT has already discharged the liability",
+    "C": "Treat the WHT as a final tax and ignore the income in the return"
+   },
+   "correct": "A",
+   "explanation": "A creditable WHT is a prepayment: the recipient includes the gross income, computes its tax, and credits the WHT, claiming a refund if the credit exceeds the tax due. B and C both wrongly treat the creditable WHT as final - which would lose the credit (a pitfall the lesson flags as misclassification).",
+   "source_ref": "Section C.6 / D.5 / Table 2; creditable WHT - recipient action",
+   "tags": [
+    "final-vs-creditable",
+    "concept"
+   ]
+  },
+  {
+   "qid": 6501,
+   "qref": "TT-006501",
+   "id": "wht-resident-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens to a payer who fails to withhold a resident WHT that it should have deducted?",
+   "options": {
+    "A": "The payer becomes personally liable for the tax it should have withheld, plus penalties and interest",
+    "B": "The recipient becomes solely liable, since it is the recipient's income that is taxed",
+    "C": "No liability arises provided the recipient later declares the income in full"
+   },
+   "correct": "A",
+   "explanation": "Because the payer is the appointed collection agent, a payer who fails to withhold is personally liable for the tax it should have deducted, plus penalties and interest - even after paying the recipient in full. B and C wrongly shift the risk to the recipient; the withholding duty and its risk sit with the payer.",
+   "source_ref": "Section B.7 / C.7 / E; payer personal liability for failure to withhold",
+   "tags": [
+    "payer-duty",
+    "liability"
+   ]
+  },
+  {
+   "qid": 6502,
+   "qref": "TT-006502",
+   "id": "wht-resident-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Treaty (DTA) reduced WHT rates are available to which recipients?",
+   "options": {
+    "A": "Non-resident recipients only - not residents",
+    "B": "All recipients, resident and non-resident alike",
+    "C": "Resident recipients only, since they are taxed in Zimbabwe"
+   },
+   "correct": "A",
+   "explanation": "DTA-reduced rates apply only to non-resident recipients; the resident WHTs (covered in this lesson) carry no treaty relief. B is wrong because residents cannot claim treaty reduction on resident WHTs. C inverts the rule - treaty relief is a non-resident feature, covered in the next lesson.",
+   "source_ref": "Section A / F.9 / I; resident vs non-resident; DTA relief only for non-residents",
+   "tags": [
+    "dta",
+    "resident-vs-nonresident"
+   ]
+  },
+  {
+   "qid": 6503,
+   "qref": "TT-006503",
+   "id": "wht-resident-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who is responsible for withholding the Residents' Tax on Interest on a bank deposit?",
+   "options": {
+    "A": "The paying institution (the bank/financial institution paying the interest)",
+    "B": "The resident depositor, who self-withholds before declaring the interest",
+    "C": "ZIMRA, at the point the depositor files the annual return"
+   },
+   "correct": "A",
+   "explanation": "The residents' tax on interest is withheld by the paying institution - the bank or financial institution paying the interest. B is wrong because withholding is the payer's duty, not the recipient's self-assessment. C confuses withholding (at payment) with assessment (after year-end).",
+   "source_ref": "Section B.3 / C.3; residents' tax on interest; paying institution withholds",
+   "tags": [
+    "payer-duty",
+    "interest"
+   ]
+  },
+  {
+   "qid": 6504,
+   "qref": "TT-006504",
+   "id": "wht-resident-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who withholds the Resident Shareholders' Tax on a dividend declared by a Zimbabwean company?",
+   "options": {
+    "A": "The company declaring the dividend (or its paying agent)",
+    "B": "The resident shareholder receiving the dividend",
+    "C": "The registered securities exchange on which the company is listed"
+   },
+   "correct": "A",
+   "explanation": "The dividend-paying company (or its paying agent) withholds the resident shareholders' tax and pays the shareholder the net. B wrongly puts the duty on the recipient. C is wrong - the exchange's role is only to determine listing status (and thus the 10% vs 15% rate), not to withhold.",
+   "source_ref": "Section B.2 / C.2; resident shareholders' tax; company withholds",
+   "tags": [
+    "payer-duty",
+    "dividend"
+   ]
+  },
+  {
+   "qid": 6505,
+   "qref": "TT-006505",
+   "id": "wht-resident-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A supplier presents a valid ITF 263 tax-clearance certificate for a contract payment. The correct treatment is:",
+   "options": {
+    "A": "No contract withholding - the payer pays in full and the supplier accounts for tax normally",
+    "B": "Withhold 10% anyway, because all contract payments attract the withholding",
+    "C": "Withhold 5% as a reduced rate for cleared suppliers"
+   },
+   "correct": "A",
+   "explanation": "The 10% contract withholding bites only where the payee cannot produce a valid ITF 263. With a valid clearance, no withholding applies and the supplier is paid in full. B is the pitfall of applying the withholding despite a valid clearance. C invents a non-existent reduced contract rate.",
+   "source_ref": "Section B.4 / C.4 / D.3 / F.4; contract withholding; valid ITF 263 means no withholding",
+   "tags": [
+    "itf263",
+    "contract",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 6506,
+   "qref": "TT-006506",
+   "id": "wht-resident-q14",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which charging section of the Income Tax Act covers the tobacco levy?",
+   "options": {
+    "A": "Section 36A",
+    "B": "Section 36C",
+    "C": "Section 28"
+   },
+   "correct": "A",
+   "explanation": "The tobacco levy is charged under s 36A (Twenty-Fourth Schedule). B (s 36C) is the presumptive tax. C (s 28) is the resident shareholders' tax. The lesson groups s 36A and s 36C as collection-logic taxes for the agricultural and informal sectors.",
+   "source_ref": "Section B.1 / B.5 / References; tobacco levy s 36A",
+   "tags": [
+    "section",
+    "tobacco"
+   ]
+  },
+  {
+   "qid": 6507,
+   "qref": "TT-006507",
+   "id": "wht-resident-q15",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The presumptive tax on hard-to-tax informal-sector activities is charged under which section?",
+   "options": {
+    "A": "Section 36C",
+    "B": "Section 36A",
+    "C": "Section 34"
+   },
+   "correct": "A",
+   "explanation": "Presumptive tax is charged under s 36C (Twenty-Sixth Schedule). B (s 36A) is the tobacco levy. C (s 34) is the residents' tax on interest. Presumptive tax applies a fixed presumed charge collected through licensing bodies/agents.",
+   "source_ref": "Section B.1 / B.5 / C.5; presumptive tax s 36C",
+   "tags": [
+    "section",
+    "presumptive"
+   ]
+  },
+  {
+   "qid": 6508,
+   "qref": "TT-006508",
+   "id": "wht-resident-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Each resident WHT has a three-part legal structure. Which combination is correct?",
+   "options": {
+    "A": "A charging section in the Income Tax Act, a Schedule to the Act, and a rate fixed in the Finance Act",
+    "B": "A Finance Act charging section, a ZIMRA practice note, and a rate set by the courts",
+    "C": "A constitutional provision, a regulation, and a rate set by the paying company"
+   },
+   "correct": "A",
+   "explanation": "To apply a WHT you read all three parts: the charging section in the ITA (imposing the tax and the withholding duty), the Schedule (operational rules), and the rate fixed in the Finance Act. B and C invent sources - the charging section is in the ITA (not the Finance Act), and rates are set by the Finance Act, not courts or companies.",
+   "source_ref": "Section B.1; charging section + Schedule + Finance Act rate",
+   "tags": [
+    "structure",
+    "concept"
+   ]
+  },
+  {
+   "qid": 6509,
+   "qref": "TT-006509",
+   "id": "wht-resident-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Zimbabwean WHT disputes most often turn on which issues rather than the rates themselves?",
+   "options": {
+    "A": "Who bears the withholding duty, the consequences of failure, and the characterisation of a payment (dividend vs interest vs contract)",
+    "B": "The constitutionality of withholding and whether residents may claim DTA relief",
+    "C": "The exchange rate to be used and whether the recipient consented to withholding"
+   },
+   "correct": "A",
+   "explanation": "Because resident WHTs are mechanical and statute-driven, litigation focuses on who bears the duty (payer as collection agent, personally liable for failure) and on characterising a payment to fix which WHT applies. B and C raise issues the lesson does not present as the focus - DTA relief is a non-resident matter, and recipient consent is irrelevant to a statutory duty.",
+   "source_ref": "Section E; case law - payer-liability and characterisation",
+   "tags": [
+    "caselaw",
+    "characterisation"
+   ]
+  },
+  {
+   "qid": 6510,
+   "qref": "TT-006510",
+   "id": "wht-resident-q18",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "A resident investor receives a US$10,000 dividend from a ZSE-listed company. How much Resident Shareholders' Tax is withheld?",
+   "options": {
+    "A": "US$1,000",
+    "B": "US$1,500",
+    "C": "US$500"
+   },
+   "correct": "A",
+   "explanation": "Listed dividend rate is 10%: 10,000 x 10% = US$1,000 (net US$9,000), and it is final. B (US$1,500) wrongly applies the 15% unlisted rate. C (US$500) applies 5%, the term-deposit interest rate, not a dividend rate.",
+   "source_ref": "Section D.1; resident shareholders' tax; listed 10%",
+   "tags": [
+    "calculation",
+    "dividend"
+   ]
+  },
+  {
+   "qid": 6511,
+   "qref": "TT-006511",
+   "id": "wht-resident-q19",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "A resident investor receives a US$10,000 dividend from an unlisted private company. How much Resident Shareholders' Tax is withheld?",
+   "options": {
+    "A": "US$1,500",
+    "B": "US$1,000",
+    "C": "US$2,000"
+   },
+   "correct": "A",
+   "explanation": "Unlisted dividend rate is 15%: 10,000 x 15% = US$1,500 (net US$8,500), final. B (US$1,000) wrongly applies the 10% listed rate. C (US$2,000) uses an old 20% rate that was reduced to 15% by the Finance (No. 3) Act 10 of 2009 and is not current.",
+   "source_ref": "Section D.1 / B.2; resident shareholders' tax; unlisted 15%",
+   "tags": [
+    "calculation",
+    "dividend"
+   ]
+  },
+  {
+   "qid": 6512,
+   "qref": "TT-006512",
+   "id": "wht-resident-q20",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A resident earns US$4,000 interest on a 180-day fixed deposit. How much Residents' Tax on Interest is withheld, and what is the net received?",
+   "options": {
+    "A": "WHT US$200; net US$3,800",
+    "B": "WHT US$600; net US$3,400",
+    "C": "WHT US$400; net US$3,600"
+   },
+   "correct": "A",
+   "explanation": "A 180-day deposit is >=90 days, so the 5% rate applies: 4,000 x 5% = US$200 WHT, net US$3,800. B applies the wrong 15% other rate (4,000 x 15% = US$600). C uses a non-existent 10% interest rate.",
+   "source_ref": "Section D.2; residents' tax on interest; 5% on >=90-day deposit",
+   "tags": [
+    "calculation",
+    "interest"
+   ]
+  },
+  {
+   "qid": 6513,
+   "qref": "TT-006513",
+   "id": "wht-resident-q21",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A resident earns US$4,000 interest on an ordinary call account. How much Residents' Tax on Interest is withheld?",
+   "options": {
+    "A": "US$600",
+    "B": "US$200",
+    "C": "US$400"
+   },
+   "correct": "A",
+   "explanation": "An ordinary call account is not a >=90-day fixed deposit, so the 15% other rate applies: 4,000 x 15% = US$600 (net US$3,400). B (US$200) wrongly applies the 5% term-deposit rate. C (US$400) uses a non-existent 10% rate.",
+   "source_ref": "Section D.2 / B.3; residents' tax on interest; 15% other",
+   "tags": [
+    "calculation",
+    "interest"
+   ]
+  },
+  {
+   "qid": 6514,
+   "qref": "TT-006514",
+   "id": "wht-resident-q22",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A company pays a supplier US$50,000 under a contract and the supplier has NO valid ITF 263. How much is withheld and what does the supplier receive?",
+   "options": {
+    "A": "Withhold US$5,000; supplier receives US$45,000",
+    "B": "Withhold US$7,500; supplier receives US$42,500",
+    "C": "Withhold US$2,500; supplier receives US$47,500"
+   },
+   "correct": "A",
+   "explanation": "With no valid ITF 263 the 10% contract withholding applies: 50,000 x 10% = US$5,000 withheld, supplier paid US$45,000, and US$5,000 remitted (creditable). B applies 15% (50,000 x 15% = 7,500), the wrong rate. C applies 5% (2,500), also wrong - the contract rate is 10%.",
+   "source_ref": "Section D.3; contract withholding; 10% no ITF 263",
+   "tags": [
+    "calculation",
+    "contract",
+    "itf263"
+   ]
+  },
+  {
+   "qid": 6515,
+   "qref": "TT-006515",
+   "id": "wht-resident-q23",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A company pays an unclearance supplier US$80,000 under a contract but FAILS to withhold. What is the payer personally liable for (before penalties and interest)?",
+   "options": {
+    "A": "US$8,000 - the 10% it should have withheld",
+    "B": "Nothing - the supplier must account for the tax",
+    "C": "US$12,000 - 15% of the payment"
+   },
+   "correct": "A",
+   "explanation": "The payer is personally liable for the 10% it should have withheld: 80,000 x 10% = US$8,000, plus penalties and interest, even though it paid the supplier in full. B wrongly shifts the liability to the supplier. C applies the wrong 15% rate to compute US$12,000.",
+   "source_ref": "Section D.4 / B.7; payer personal liability; 10% of payment",
+   "tags": [
+    "calculation",
+    "liability",
+    "contract"
+   ]
+  },
+  {
+   "qid": 6516,
+   "qref": "TT-006516",
+   "id": "wht-resident-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Zindoga Construction (Pvt) Ltd pays a supplier US$120,000 under a contract. The supplier has no valid ITF 263. How much must Zindoga withhold, and is the WHT final or creditable?",
+   "options": {
+    "A": "Withhold US$12,000; creditable",
+    "B": "Withhold US$18,000; final",
+    "C": "Withhold US$12,000; final"
+   },
+   "correct": "A",
+   "explanation": "No valid ITF 263 triggers the 10% contract withholding: 120,000 x 10% = US$12,000 (supplier receives US$108,000), and it is creditable - the supplier credits the US$12,000 against its income tax. B uses the wrong 15% rate and wrongly calls it final. C has the right amount but wrongly classifies it as final; the contract withholding is creditable.",
+   "source_ref": "Section G.2 / H Answer 2; contract withholding; 10% creditable",
+   "tags": [
+    "scenario",
+    "calculation",
+    "contract",
+    "itf263"
+   ]
+  },
+  {
+   "qid": 6517,
+   "qref": "TT-006517",
+   "id": "wht-resident-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tendai, a resident, receives US$6,000 in dividends from a ZSE-listed company and US$5,000 interest on a 120-day fixed deposit. What is the total WHT withheld across both?",
+   "options": {
+    "A": "US$850",
+    "B": "US$1,350",
+    "C": "US$1,100"
+   },
+   "correct": "A",
+   "explanation": "Listed dividend: 6,000 x 10% = US$600. Interest on a 120-day (>=90-day) deposit: 5,000 x 5% = US$250. Total = US$850, both final. B applies 15% to both (900 + 750 = 1,650 - not even an option correctly) or mixes rates; using 15% on the dividend and 15% on interest gives 900+750=1,650, while 1,350 reflects wrongly applying 15% to one and 5% mis-set - both reflect the wrong-rate pitfall. C reflects applying 10% to both (600+500=1,100), wrongly taxing the term deposit at 10% instead of 5%.",
+   "source_ref": "Section G.3 / H Answer 3; listed 10% + term-deposit 5%",
+   "tags": [
+    "scenario",
+    "calculation",
+    "dividend",
+    "interest"
+   ]
+  },
+  {
+   "qid": 6518,
+   "qref": "TT-006518",
+   "id": "wht-resident-q26",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mukoma Savings Bank pays US$2,000 interest to a resident customer on an ordinary savings account. Which statement is correct?",
+   "options": {
+    "A": "The bank withholds US$300 (15%) and remits it to ZIMRA as a final tax",
+    "B": "The customer must self-assess and pay US$100 (5%) after year-end",
+    "C": "No withholding applies because interest is always exempt"
+   },
+   "correct": "A",
+   "explanation": "An ordinary savings account is not a >=90-day fixed deposit, so the 15% rate applies: 2,000 x 15% = US$300, withheld by the bank (the paying institution) and generally final. B wrongly puts the duty on the customer and uses the 5% term rate. C overstates the exemption - only certain prescribed interest is exempt, not all interest.",
+   "source_ref": "Section B.3 / C.3 / D.2; residents' tax on interest; bank withholds 15% other",
+   "tags": [
+    "scenario",
+    "calculation",
+    "interest",
+    "payer-duty"
+   ]
+  },
+  {
+   "qid": 6519,
+   "qref": "TT-006519",
+   "id": "wht-resident-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A bank is about to withhold residents' tax on interest paid on a prescribed government instrument that the Act exempts. What is the correct action?",
+   "options": {
+    "A": "Do not withhold - withholding on exempt interest would over-collect",
+    "B": "Withhold 15% to be safe, since all interest is taxable",
+    "C": "Withhold 5% as a reduced rate for government instruments"
+   },
+   "correct": "A",
+   "explanation": "Certain interest - e.g. on prescribed government instruments - may be exempt, and withholding on exempt interest over-collects, so the bank should check the exemptions and not withhold. B ignores the exemption (a listed pitfall). C invents a reduced rate for government instruments; the 5% rate is for >=90-day deposits, not exempt instruments.",
+   "source_ref": "Section B.3 / C.3 / F.8; interest exemptions; do not withhold on exempt interest",
+   "tags": [
+    "scenario",
+    "interest",
+    "exemption",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 6520,
+   "qref": "TT-006520",
+   "id": "wht-resident-q28",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The Income Tax Act provides express WHT credits (e.g. for presumptive tax and non-residents' fees/royalties) in which sections?",
+   "options": {
+    "A": "Sections 95-97",
+    "B": "Sections 28-34",
+    "C": "Sections 17-22"
+   },
+   "correct": "A",
+   "explanation": "The Act gives express credits in ss 95-97 where certain taxes have been withheld (e.g. non-residents' fees/royalties and presumptive tax under s 97). B (ss 28-34) are charging sections for the resident WHTs themselves. C (ss 17 and 22) are the Finance Act rate provisions, not credit provisions.",
+   "source_ref": "Section B.6 / I / References; WHT credits ss 95-97",
+   "tags": [
+    "section",
+    "credit"
+   ]
+  },
+  {
+   "qid": 6521,
+   "qref": "TT-006521",
+   "id": "wht-resident-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chari Holdings (resident) has three income streams: a dividend (shareholders' tax withheld), bank interest (interest tax withheld), and a contract receipt from which 10% was withheld for lack of ITF 263. How should it treat these in its income-tax return?",
+   "options": {
+    "A": "Exclude the dividend and interest (final); include the gross contract income and credit the 10% withheld",
+    "B": "Include all three gross and credit every WHT, claiming refunds on each",
+    "C": "Exclude all three because every WHT discharges the liability"
+   },
+   "correct": "A",
+   "explanation": "The dividend and interest are final - excluded from further tax. The contract receipt is creditable - the gross income is included, tax computed, and the 10% credited (refund if over-withheld). B wrongly treats the final taxes as creditable. C wrongly treats the creditable contract withholding as final, losing the credit.",
+   "source_ref": "Section D.5 / C.6 / Table 2; final vs creditable in the return",
+   "tags": [
+    "scenario",
+    "final-vs-creditable"
+   ]
+  },
+  {
+   "qid": 6522,
+   "qref": "TT-006522",
+   "id": "wht-resident-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A ZIMRA officer must decide whether a payment to a resident is a dividend, interest, or a contract payment. Why does this characterisation matter?",
+   "options": {
+    "A": "It fixes which resident WHT applies, hence the rate and whether the tax is final or creditable",
+    "B": "It determines whether the recipient may claim DTA relief on the payment",
+    "C": "It decides whether ZIMRA, rather than the payer, must collect the tax"
+   },
+   "correct": "A",
+   "explanation": "Characterisation fixes which WHT applies - dividend (10%/15%, final), interest (5%/15%, final), or contract (10%, creditable) - and thus the rate and final/creditable status; the lesson identifies characterisation as a genuine source of dispute. B is wrong - DTA relief is a non-resident matter, not a resident one. C is wrong - the payer is always the collection agent regardless of characterisation.",
+   "source_ref": "Section E / C.6; characterisation fixes the applicable WHT",
+   "tags": [
+    "scenario",
+    "characterisation",
+    "caselaw"
+   ]
+  },
+  {
+   "qid": 6523,
+   "qref": "TT-006523",
+   "id": "wht-resident-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Besides deducting and remitting, what must a payer issue so the recipient can evidence a creditable WHT?",
+   "options": {
+    "A": "A withholding certificate",
+    "B": "An ITF 263 tax-clearance certificate",
+    "C": "A DTA residence certificate"
+   },
+   "correct": "A",
+   "explanation": "The payer must issue the recipient a withholding certificate; without it the recipient cannot evidence a creditable WHT. B (ITF 263) is the supplier's own tax clearance that avoids the contract withholding - not what the payer issues after withholding. C (DTA residence certificate) is a non-resident treaty document, irrelevant to resident WHTs.",
+   "source_ref": "Section B.7 / C.1 / F.6; withholding certificate",
+   "tags": [
+    "payer-duty",
+    "certificate"
+   ]
+  },
+  {
+   "qid": 6524,
+   "qref": "TT-006524",
+   "id": "wht-resident-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Two residents each earn US$3,000 interest: Rudo on a 30-day deposit and Sekai on a 100-day fixed deposit. Compare their WHT.",
+   "options": {
+    "A": "Rudo pays US$450 (15%); Sekai pays US$150 (5%) - the >=90-day tenure cuts Sekai's rate",
+    "B": "Both pay US$150 (5%), since the interest amounts are equal",
+    "C": "Both pay US$450 (15%), since the term length does not affect the rate"
+   },
+   "correct": "A",
+   "explanation": "Rudo's 30-day deposit is under 90 days, so 15% applies: 3,000 x 15% = US$450. Sekai's 100-day deposit is >=90 days, so 5% applies: 3,000 x 5% = US$150 - the deliberate reward for longer-term saving. B wrongly applies 5% to the 30-day deposit. C wrongly ignores the 90-day split, applying 15% to both.",
+   "source_ref": "Section B.3 / C.3 / D.2; 90-day tenure threshold; 5% vs 15%",
+   "tags": [
+    "scenario",
+    "calculation",
+    "interest"
+   ]
+  }
+ ]
+}

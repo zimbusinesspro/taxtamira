@@ -1,0 +1,602 @@
+{
+ "lesson_slug": "tarmsbalance",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Account Balances & Statements: Reading What ZIMRA Says You Owe - and Proving What You Don't",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3667,
+   "qref": "TT-003667",
+   "id": "tarmsbalance-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "TaRMS expresses a taxpayer's position through four reading surfaces. Which one gives one figure as at a date (the 'position')?",
+   "options": {
+    "A": "the Balance page (current or historical date)",
+    "B": "the Tax Type Report",
+    "C": "the Assessment Notices page"
+   },
+   "correct": "A",
+   "explanation": "The Balance page gives the position - one figure as at a date, per currency. The Tax Type Report (B) is the line-level general ledger; the Assessment Notices page (C) shows the source instruments. The accounting analogues are: Balance = position, Summary Report = trial balance, Tax Type Report = ledger, Assessment Notices = source documents.",
+   "source_ref": "Executive Summary; Section C.1 (four reading surfaces)",
+   "tags": [
+    "Balance",
+    "reading-surfaces",
+    "position"
+   ]
+  },
+  {
+   "qid": 3668,
+   "qref": "TT-003668",
+   "id": "tarmsbalance-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Every balance decomposes into which three layers?",
+   "options": {
+    "A": "principal, penalty and interest",
+    "B": "USD, ZiG and customs duty",
+    "C": "income tax, VAT and PAYE"
+   },
+   "correct": "A",
+   "explanation": "Every balance decomposes into principal (the tax an assessment quantified), penalty (s 46/VAT s 39 instruments) and interest (s 71(2)/Fifth Schedule). Currencies (B) and tax heads (C) are different axes of the ledger, not the layers of a single balance.",
+   "source_ref": "Executive Summary; Section C.2",
+   "tags": [
+    "principal-penalty-interest",
+    "decomposition"
+   ]
+  },
+  {
+   "qid": 3669,
+   "qref": "TT-003669",
+   "id": "tarmsbalance-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why must every balance be read with its date?",
+   "options": {
+    "A": "because ZIMRA changes the assessment daily",
+    "B": "because s 71(2)/Fifth Schedule interest accrues daily, so the same head can show different figures on Monday and Friday with no transaction in between",
+    "C": "because the exchange rate resets each morning"
+   },
+   "correct": "B",
+   "explanation": "Interest accrues by operation of law, daily, from the due date (s 71(2); VAT Fifth Schedule), so the same head differs across a week with no posting - a balance is only meaningful with its date. The assessment principal is fixed by its instrument (A), and the date discipline is about interest, not exchange rates (C).",
+   "source_ref": "Executive Summary; Section B.2; Section C.3",
+   "tags": [
+    "date",
+    "interest",
+    "s71(2)"
+   ]
+  },
+  {
+   "qid": 3670,
+   "qref": "TT-003670",
+   "id": "tarmsbalance-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The Fifth Schedule VAT interest rate (as substituted by SI 25/2025) on a FOREIGN-currency liability is:",
+   "options": {
+    "A": "bank policy rate + 5%",
+    "B": "10% per annum",
+    "C": "1.5% per month"
+   },
+   "correct": "B",
+   "explanation": "SI 25/2025 sets VAT Fifth Schedule interest at bank policy rate + 5% for local currency and 10% per annum for foreign currency. The policy-rate-plus-5% figure (A) is the local-currency rate; 1.5%/month (C) is not the prescribed rate.",
+   "source_ref": "Executive Summary; Section B.2 (SI 25/2025)",
+   "tags": [
+    "VAT",
+    "interest",
+    "10%",
+    "SI25-2025"
+   ]
+  },
+  {
+   "qid": 3671,
+   "qref": "TT-003671",
+   "id": "tarmsbalance-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 52, notices of assessment are:",
+   "options": {
+    "A": "open to public inspection by anyone",
+    "B": "NOT open to public inspection, but every taxpayer is entitled to certified copies of their OWN notices",
+    "C": "available only to the taxpayer's bank"
+   },
+   "correct": "B",
+   "explanation": "Section 52 has two limbs: a confidentiality rule (assessments are not open to public inspection) and an access rule (every taxpayer is entitled to copies certified by or on behalf of the Commissioner of their own notices). They are not public (A), and a bank cannot obtain them except through the taxpayer (C).",
+   "source_ref": "Section B.4 (s 52)",
+   "tags": [
+    "s52",
+    "certified-copies",
+    "confidentiality"
+   ]
+  },
+  {
+   "qid": 3672,
+   "qref": "TT-003672",
+   "id": "tarmsbalance-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 51(3), the 30-day objection window must be announced:",
+   "options": {
+    "A": "only in the statute book, which taxpayers are expected to consult",
+    "B": "on the face of the notice of assessment itself (Barclays Bank v ZIMRA)",
+    "C": "in a separate letter sent six months later"
+   },
+   "correct": "B",
+   "explanation": "Section 51(3) requires the Commissioner to give notice, in the notice of assessment itself, that any objection must be sent within 30 days of the notice date (Barclays Bank 04-HH-162) - the taxpayer cannot be left to find the deadline only in the statute (A), nor is it deferred to a later letter (C).",
+   "source_ref": "Section B.3 (s 51(3)); Barclays 04-HH-162",
+   "tags": [
+    "s51(3)",
+    "30-day",
+    "Barclays"
+   ]
+  },
+  {
+   "qid": 3673,
+   "qref": "TT-003673",
+   "id": "tarmsbalance-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How must the Summary Report be read?",
+   "options": {
+    "A": "netting USD and ZiG into one overall figure",
+    "B": "per currency - there is no single 'the' balance, only the USD balance and the ZiG balance",
+    "C": "in USD only, ignoring ZiG"
+   },
+   "correct": "B",
+   "explanation": "Because of currency segregation, every reading is taken per currency - netting USD against ZiG (A) misstates both (the USD arrears keep accruing 10% while the ZiG credit earns nothing). Ignoring ZiG (C) is half a statement.",
+   "source_ref": "Section C.3 (currency); Section F pitfall 2",
+   "tags": [
+    "per-currency",
+    "segregation",
+    "Summary-Report"
+   ]
+  },
+  {
+   "qid": 3674,
+   "qref": "TT-003674",
+   "id": "tarmsbalance-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which surface is the 'general ledger' that shows every assessment, payment and adjustment for a head?",
+   "options": {
+    "A": "the Balance page",
+    "B": "the Tax Type Report",
+    "C": "the Summary Report"
+   },
+   "correct": "B",
+   "explanation": "The Tax Type Report is the general-ledger drill-down - every assessment, payment and adjustment in the period. The Balance page (A) is the position; the Summary Report (C) is the trial balance (net balance per tax type).",
+   "source_ref": "Section C.1 (analogues table)",
+   "tags": [
+    "Tax-Type-Report",
+    "general-ledger",
+    "drill-down"
+   ]
+  },
+  {
+   "qid": 3675,
+   "qref": "TT-003675",
+   "id": "tarmsbalance-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is interest described as needing 'no instrument'?",
+   "options": {
+    "A": "because ZIMRA must issue a penalty notice before interest starts",
+    "B": "because interest accrues by operation of law (s 71(2)/Fifth Schedule) from the due date - it is not a penalty and requires no separate instrument",
+    "C": "because interest only applies after a court order"
+   },
+   "correct": "B",
+   "explanation": "Interest is not a penalty and needs no instrument: s 71(2) attaches automatic, continuous interest from the due date, which is why the Balance page carries a date field. It does not await a penalty notice (A) or a court order (C).",
+   "source_ref": "Section B.2",
+   "tags": [
+    "interest",
+    "operation-of-law",
+    "s71(2)"
+   ]
+  },
+  {
+   "qid": 3676,
+   "qref": "TT-003676",
+   "id": "tarmsbalance-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The 'allocation cascade' error described in the lesson is:",
+   "options": {
+    "A": "paying the headline principal and assuming the head is clean, while penalty and accrued interest remain as the oldest open items absorbing the next payment",
+    "B": "ZIMRA applying payments to the newest debt first",
+    "C": "interest being charged twice on the same period"
+   },
+   "correct": "A",
+   "explanation": "Reading a balance without decomposing it invites paying the principal and assuming the head is clean, while penalty and accrued interest remain the oldest open items and quietly absorb the next payment (oldest-first allocation). Allocation is oldest-first, not newest-first (B), and interest is not double-charged (C).",
+   "source_ref": "Section C.2; Section D.1; Section F pitfall 3",
+   "tags": [
+    "allocation-cascade",
+    "residue",
+    "decomposition"
+   ]
+  },
+  {
+   "qid": 3677,
+   "qref": "TT-003677",
+   "id": "tarmsbalance-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Reading down the four-surface table for any balance question follows which order?",
+   "options": {
+    "A": "instrument -> lines -> composition -> position",
+    "B": "position -> composition -> lines -> instrument (Balance -> Summary -> Tax Type -> Assessment Notices)",
+    "C": "any order; the surfaces are interchangeable"
+   },
+   "correct": "B",
+   "explanation": "The reading order runs down the table: position (Balance) -> composition (Summary Report) -> lines (Tax Type Report) -> instrument (Assessment Notices). Tracing a payment reads the same table upward. The reverse order (A) and 'any order' (C) miss the structure.",
+   "source_ref": "Section C.1 (reading order)",
+   "tags": [
+    "reading-order",
+    "surfaces",
+    "trace"
+   ]
+  },
+  {
+   "qid": 3678,
+   "qref": "TT-003678",
+   "id": "tarmsbalance-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a paying counterparty that wants to avoid 30% withholding, the correct instrument is:",
+   "options": {
+    "A": "an SSP Balance-page screenshot",
+    "B": "a valid ITF 263 (s 80) - the only instrument a paying counterparty needs",
+    "C": "a s 52 certified copy of every assessment"
+   },
+   "correct": "B",
+   "explanation": "For general standing and payment at gross, the ITF 263 is the operative instrument (s 80: valid certificate = payment at gross). A screenshot (A) is informal comfort only; the s 52 certified copy (C) is for evidencing the CONTENT of a specific assessment (litigation, estates, due diligence), not routine payment.",
+   "source_ref": "Section C.4 (instruments for third parties)",
+   "tags": [
+    "ITF263",
+    "s80",
+    "third-parties"
+   ]
+  },
+  {
+   "qid": 3679,
+   "qref": "TT-003679",
+   "id": "tarmsbalance-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where the CONTENT of a specific assessment must be formally evidenced (e.g. litigation or due diligence), the proper instrument is:",
+   "options": {
+    "A": "a s 52 certified copy of the notice",
+    "B": "an emailed PDF screenshot of the Summary Report",
+    "C": "the taxpayer's own internal ledger"
+   },
+   "correct": "A",
+   "explanation": "Section 52 entitles the taxpayer to certified copies of their own notices - the proper instrument for formal evidence of an assessment's content. Screenshots/exports (B) are adequate only for informal comfort, and the internal ledger (C) is not an authoritative ZIMRA record.",
+   "source_ref": "Section B.4; Section C.4",
+   "tags": [
+    "s52",
+    "certified-copy",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 3680,
+   "qref": "TT-003680",
+   "id": "tarmsbalance-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 79 (and VAT s 42) provide that a certified extract from ZIMRA's records is conclusive evidence in recovery (Trek Petroleum). The lesson's 'symmetry' point is that:",
+   "options": {
+    "A": "only ZIMRA can ever use the ledger as evidence",
+    "B": "the same certification machinery that arms ZIMRA in court is available to the taxpayer via s 52 - ZIMRA's ledger is powerful evidence, and the taxpayer has a statutory right to its contents",
+    "C": "the ledger has no evidential weight at all"
+   },
+   "correct": "B",
+   "explanation": "Read with s 52, the doctrine is symmetrical: s 79's certified extract is conclusive for ZIMRA in recovery (Trek Petroleum 17-SC-056), and the taxpayer has a statutory right (s 52) to certified copies of its own notices. So the ledger is not ZIMRA-only (A), and it has strong evidential weight (C).",
+   "source_ref": "Section B.4 (s 79 symmetry); Trek Petroleum 17-SC-056",
+   "tags": [
+    "s79",
+    "s52",
+    "Trek",
+    "symmetry"
+   ]
+  },
+  {
+   "qid": 3681,
+   "qref": "TT-003681",
+   "id": "tarmsbalance-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 51(4), ZIMRA files complete copies of all notices of assessment and may destroy them only after:",
+   "options": {
+    "A": "6 years from the date of issue (the mirror of the taxpayer's s 37B duty)",
+    "B": "2 years from the date of issue",
+    "C": "immediately after the objection window closes"
+   },
+   "correct": "A",
+   "explanation": "Section 51(4) requires copies of all notices to be filed in the Commissioner's office, destructible only after 6 years from issue - ZIMRA's retention rule mirroring the taxpayer's s 37B duty, which is why a lost notice is recoverable, not fatal (request the s 52 certified copy). It is not 2 years (B) or destroyed at window-close (C).",
+   "source_ref": "Section B.3 (s 51(4)); Section F pitfall 7",
+   "tags": [
+    "s51(4)",
+    "retention",
+    "6-year"
+   ]
+  },
+  {
+   "qid": 3682,
+   "qref": "TT-003682",
+   "id": "tarmsbalance-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Once a balance changes because a principal is reduced (e.g. by a successful objection), the interest is:",
+   "options": {
+    "A": "negotiated separately with the auditor",
+    "B": "recalculated - not negotiated - because interest accrues on the principal and stops only when the principal dies",
+    "C": "left unchanged at its original figure"
+   },
+   "correct": "B",
+   "explanation": "Interest stops accruing only when the principal dies and is recalculated (not negotiated) when the principal changes; penalty may be remitted or contested on its own terms, and principal falls with payment/objection/reduced assessment. It is not negotiated (A) or left unchanged when the principal changes (C).",
+   "source_ref": "Section C.2 (different law, different remedies)",
+   "tags": [
+    "interest",
+    "recalculation",
+    "principal"
+   ]
+  },
+  {
+   "qid": 3683,
+   "qref": "TT-003683",
+   "id": "tarmsbalance-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An audit assessment appears on which page, and how is it distinguished from an ordinary assessment?",
+   "options": {
+    "A": "Audit Assessment Notices, typically with a different sequence number and reference",
+    "B": "the Balance page, with a red flag",
+    "C": "the Summary Report, as a negative line"
+   },
+   "correct": "A",
+   "explanation": "Audit-flow instruments surface on the Audit Assessment Notices page, typically with their own sequence number and reference, distinct from ordinary assessments. The Balance page (B) shows only the net position; the Summary Report (C) shows net balances per head, not the instrument.",
+   "source_ref": "Section B.1; Section C.1",
+   "tags": [
+    "Audit-Assessment-Notices",
+    "sequence",
+    "instrument"
+   ]
+  },
+  {
+   "qid": 3684,
+   "qref": "TT-003684",
+   "id": "tarmsbalance-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does an UNREAD SSP notification stop the s 51(3) 30-day objection clock from running?",
+   "options": {
+    "A": "yes - the clock only starts when the taxpayer opens the notification",
+    "B": "no - the clock runs from the notice date regardless; an unread notification does not stop it (hence Notifications email-forwarding hygiene and the monthly instrument sweep)",
+    "C": "yes, but only for VAT assessments"
+   },
+   "correct": "B",
+   "explanation": "Notices route through Notifications, but an unread notification does not stop the s 51(3) clock, which runs from the notice date - so configure email forwarding and sweep instruments monthly (pitfall 6). The clock does not wait for the notification to be opened (A), and the rule is not VAT-only (C).",
+   "source_ref": "Section F pitfall 6",
+   "tags": [
+    "s51(3)",
+    "notifications",
+    "clock"
+   ]
+  },
+  {
+   "qid": 3685,
+   "qref": "TT-003685",
+   "id": "tarmsbalance-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A VAT (USD) head shows a Summary Report net balance of USD 4,930. The Tax Type Report shows a March VAT 7 principal of USD 4,000 and accrued Fifth Schedule interest of USD 530. What is the penalty layer?",
+   "options": {
+    "A": "USD 400",
+    "B": "USD 930",
+    "C": "USD 0"
+   },
+   "correct": "A",
+   "explanation": "Net balance 4,930 = principal 4,000 + penalty + interest 530, so penalty = 4,930 - 4,000 - 530 = USD 400 (a VAT s 39 late-payment exposure). USD 930 (B) wrongly adds penalty and interest together; USD 0 (C) ignores the s 39 layer.",
+   "source_ref": "Section C.2 (decomposition example)",
+   "tags": [
+    "calculation",
+    "decomposition",
+    "VAT-s39"
+   ]
+  },
+  {
+   "qid": 3686,
+   "qref": "TT-003686",
+   "id": "tarmsbalance-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tapiwa receives a s 47 additional assessment for under-declared rentals (principal USD 2,200), pays exactly USD 2,200 the same week, and treats the matter closed - then his next ITF 263 renewal fails. Why?",
+   "options": {
+    "A": "ZIMRA lost the payment",
+    "B": "the instrument also carried s 46 additional tax (USD 1,100) and accrued s 71(2) interest; his USD 2,200 was allocated oldest-first across all three layers, leaving a residue on each - so the head was never clean",
+    "C": "rental income is not taxable, so the assessment was invalid"
+   },
+   "correct": "B",
+   "explanation": "The decomposition Tapiwa never did: the instrument carried s 46 additional tax of USD 1,100 plus s 71(2) interest, and his USD 2,200 hit the Single Account and was allocated oldest-first across principal, penalty and interest, leaving a residue on each - so the ITF 263 check still fails. The payment was received (A), and rental income is taxable (C). The cure: read the Tax Type Report and pay the dated full residue.",
+   "source_ref": "Section D.1 (Tapiwa); Section C.2",
+   "tags": [
+    "scenario",
+    "allocation",
+    "residue",
+    "ITF263"
+   ]
+  },
+  {
+   "qid": 3687,
+   "qref": "TT-003687",
+   "id": "tarmsbalance-q21",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A head shows net USD 7,150 (principal 6,000 from a s 45 estimated assessment dated 40 days ago; penalty 600; interest 550). The taxpayer says: 'We'll object to the estimate and pay nothing meanwhile.' What is wrong?",
+   "options": {
+    "A": "nothing - that is the correct strategy",
+    "B": "the objection is out of time (the s 51(3) window is 30 days; the notice is 40 days old); 'pay nothing meanwhile' ignores pay-now (s 69) so the head stays dirty and fails the ITF 263; and the three layers are independent, so even a successful merits challenge recalculates interest and leaves penalty arguments to run",
+    "C": "only that the figures are too small to object to"
+   },
+   "correct": "B",
+   "explanation": "Three problems: (i) the window is dead/dying - the s 45 assessment is 40 days old but s 51(3) gives 30 days from the notice date; (ii) 'pay nothing meanwhile' misreads pay-now (s 69) - non-payment keeps the head dirty and fails the ITF 263 check; (iii) the layers are independent - a successful merits challenge recalculates interest and may leave penalty arguments separate. So it is not the correct strategy (A), and size is not the issue (C).",
+   "source_ref": "Section G/H Question and Answer 2",
+   "tags": [
+    "scenario",
+    "30-day",
+    "pay-now",
+    "layers"
+   ]
+  },
+  {
+   "qid": 3688,
+   "qref": "TT-003688",
+   "id": "tarmsbalance-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi Hardware's books show a VAT liability USD 530 LOWER than TaRMS at 31 December. The decomposition explains it as:",
+   "options": {
+    "A": "a ZIMRA error requiring an objection",
+    "B": "accrued Fifth Schedule interest to 31 December that the books had not accrued - an adjusting entry, not a finding",
+    "C": "a duplicated assessment that must be reversed"
+   },
+   "correct": "B",
+   "explanation": "The decomposition shows the difference is accrued Fifth Schedule interest to 31 December which the books had not accrued - an adjusting entry, not a finding; the auditors' file note records the source as ZIMRA's own ledger, read per currency at a stated date. It is not a ZIMRA error (A) or a duplicate (C).",
+   "source_ref": "Section D.2 (Pamberi year-end pack)",
+   "tags": [
+    "scenario",
+    "accrued-interest",
+    "year-end",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3689,
+   "qref": "TT-003689",
+   "id": "tarmsbalance-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Holdings receives a USD 240,000 audit assessment on a subsidiary and lodges an objection on day 12 of 30. Pending the outcome, how should the group REPORT and PLAN for the balance?",
+   "options": {
+    "A": "report it as nil, since it is disputed",
+    "B": "report the balance gross with a note, and plan liquidity on the LEDGER figure - because s 69 pay-now means the ledger figure remains operative for clearance and allocation, not the hoped-for objection outcome",
+    "C": "remove it from the dashboard until the objection is decided"
+   },
+   "correct": "B",
+   "explanation": "Because s 69's pay-now principle keeps the ledger figure operative for clearance checks and allocation pending the objection, the group reports the balance gross with a note and plans liquidity on the ledger, not on the hoped-for outcome. Reporting nil (A) or hiding it (C) misstates the position the system still enforces; for any counterparty needing formal evidence, s 52 certified copies are provided.",
+   "source_ref": "Section D.3 (Mukonde Holdings)",
+   "tags": [
+    "scenario",
+    "pay-now",
+    "gross-reporting",
+    "objection-window"
+   ]
+  },
+  {
+   "qid": 3690,
+   "qref": "TT-003690",
+   "id": "tarmsbalance-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A client's bank asks for 'a ZIMRA statement showing the company owes nothing.' What is the correct advice?",
+   "options": {
+    "A": "email the bank a screenshot of the Balance page showing zero",
+    "B": "the request conflates two instruments: for general standing supply the ITF 263 (s 80); for the content of specific assessments, s 52 governs - the bank cannot get them from ZIMRA (limb one), but the taxpayer is entitled to certified copies (limb two) and can supply them",
+    "C": "tell the bank ZIMRA does not issue any such documents"
+   },
+   "correct": "B",
+   "explanation": "For general standing the proper document is the ITF 263 (s 80), which the bank can verify; for the content of specific assessments, s 52 applies - assessments are not open to public inspection (limb one), but the taxpayer is entitled to certified copies of its own notices and can supply them (limb two). A screenshot (A) is neither instrument, and ZIMRA does issue these instruments (C).",
+   "source_ref": "Section G/H Question and Answer 4; Section C.4",
+   "tags": [
+    "scenario",
+    "ITF263",
+    "s52",
+    "instruments"
+   ]
+  },
+  {
+   "qid": 3691,
+   "qref": "TT-003691",
+   "id": "tarmsbalance-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Nestle Zimbabwe v ZIMRA (annotated to s 51(2)) adds which qualifier to the duty to give notice of assessment?",
+   "options": {
+    "A": "the notice counts only if it complies with the law - a notice that does not comply does not count",
+    "B": "the notice need not be in writing",
+    "C": "notice may be dispensed with for large taxpayers"
+   },
+   "correct": "A",
+   "explanation": "Section 51(2) requires notice of assessment to be given to the taxpayer, and Nestle Zimbabwe 20-SC-290 / 23-HH-312 adds that it counts 'provided it complies with the law' - a non-compliant notice does not count. Notice is a formal requirement, not dispensable (B), and applies to all taxpayers (C).",
+   "source_ref": "Section B.3 (s 51(2)); Nestle 20-SC-290",
+   "tags": [
+    "s51(2)",
+    "Nestle",
+    "lawful-notice"
+   ]
+  },
+  {
+   "qid": 3692,
+   "qref": "TT-003692",
+   "id": "tarmsbalance-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which surface is the taxpayer's tax 'trial balance' - the net balance per tax type for a date range?",
+   "options": {
+    "A": "the Summary Report",
+    "B": "the Assessment Notices page",
+    "C": "the Balance page"
+   },
+   "correct": "A",
+   "explanation": "The Summary Report is the trial balance per head - net balance per tax type for the date range, read per currency. The Assessment Notices page (B) is the source documents; the Balance page (C) is the single-figure position.",
+   "source_ref": "Section C.1; Section H Answer 1",
+   "tags": [
+    "Summary-Report",
+    "trial-balance",
+    "per-head"
+   ]
+  },
+  {
+   "qid": 3693,
+   "qref": "TT-003693",
+   "id": "tarmsbalance-q27",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why can the same head show different balances on two dates with no transactions in between?",
+   "options": {
+    "A": "because ZIMRA re-estimates the principal each day",
+    "B": "because s 71(2) (and the VAT Fifth Schedule, SI 25/2025) interest accrues daily by operation of law, so each unpaid principal adds its daily increment between the two reading dates",
+    "C": "because the Summary Report rounds differently each day"
+   },
+   "correct": "B",
+   "explanation": "Interest accrues by operation of law, daily, without any instrument: s 71(2) (rate per SI 212/2022) and the VAT Fifth Schedule (SI 25/2025: policy+5% local; 10% foreign) add a daily increment to each unpaid principal, so the Friday balance exceeds Monday's with no posting - which is why every balance is read and paid with its date. The principal is not re-estimated daily (A), and it is not a rounding artefact (C).",
+   "source_ref": "Section G/H Question and Answer 5; Section B.2",
+   "tags": [
+    "interest",
+    "daily-accrual",
+    "date-sensitive"
+   ]
+  },
+  {
+   "qid": 3694,
+   "qref": "TT-003694",
+   "id": "tarmsbalance-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 71(2), the automatic interest from the due date is subject to which proviso (MR Bank 19-HH-779)?",
+   "options": {
+    "A": "a special-circumstances extension proviso",
+    "B": "a blanket waiver for first-time defaulters",
+    "C": "a cap of 5% total interest"
+   },
+   "correct": "A",
+   "explanation": "Section 71(2)'s automatic interest is subject to the special-circumstances extension proviso (MR Bank 19-HH-779). There is no blanket first-timer waiver (B) or 5% total cap (C); interest otherwise runs continuously from the due date until the principal dies.",
+   "source_ref": "Section B.2; Section E (MR Bank 19-HH-779)",
+   "tags": [
+    "s71(2)",
+    "MR-Bank",
+    "special-circumstances"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "lesson_slug": "cgtintermediaries",
+ "module": "Capital Gains Tax (CGT)",
+ "lesson_title": "Intermediaries in the Collection of Capital Gains Tax",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 2133,
+   "qref": "TT-002133",
+   "id": "cgtintermediaries-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Part of the Capital Gains Tax Act governs the collection of CGT through intermediaries?",
+   "options": {
+    "A": "Part IIIA (sections 22A-22L)",
+    "B": "Part I (sections 1-5)",
+    "C": "Part V (objections)"
+   },
+   "correct": "A",
+   "explanation": "Part IIIA (ss 22A-22L), headed 'Capital Gains Withholding Tax on Specified Assets', is the intermediary/withholding regime, supplemented by the transfer-gating in ss 30A/30B and the rates in Finance Act s 39.",
+   "source_ref": "Executive Summary; Section B; CGT Act Part IIIA",
+   "tags": [
+    "Part IIIA",
+    "intermediaries",
+    "framework"
+   ]
+  },
+  {
+   "qid": 2134,
+   "qref": "TT-002134",
+   "id": "cgtintermediaries-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The capital gains withholding system operates as a three-tier cascade. What is the correct order?",
+   "options": {
+    "A": "Depositary (s 22C) -> agent (s 22D) -> payee (s 22E)",
+    "B": "Payee -> agent -> depositary",
+    "C": "Registrar -> Sheriff -> seller"
+   },
+   "correct": "A",
+   "explanation": "The duty relays down the chain: a depositary withholds first (s 22C); if not, an agent who receives the proceeds withholds (s 22D); failing that, the payee (seller) pays the tax itself (s 22E). The obligation is intercepted as early as possible and never disappears.",
+   "source_ref": "Section A; Section C; CGT Act ss 22C-22E",
+   "tags": [
+    "cascade",
+    "three-tier",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 2135,
+   "qref": "TT-002135",
+   "id": "cgtintermediaries-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within how long must a depositary remit withheld CGT to the Commissioner?",
+   "options": {
+    "A": "No later than the 3rd working day after payment",
+    "B": "Within 30 days",
+    "C": "Within 6 months"
+   },
+   "correct": "A",
+   "explanation": "Section 22C requires remittance no later than the 3rd working day from the date the depositary paid the seller (the window was shortened to three working days by Act 3/2009). This is far shorter than the monthly cycles of PAYE or VAT.",
+   "source_ref": "Section B; Section F Pitfall 4; CGT Act s 22C",
+   "tags": [
+    "3 working days",
+    "remittance",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 2136,
+   "qref": "TT-002136",
+   "id": "cgtintermediaries-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Finance Act section 39, the CGWT rate on the sale of a listed marketable security is:",
+   "options": {
+    "A": "1% of the sale price, and it is a final tax",
+    "B": "20% of the gain",
+    "C": "15% of the price"
+   },
+   "correct": "A",
+   "explanation": "Section 39(a) sets 1% of the sale price on a listed marketable security, and that amount is the final tax — no further CGT and no s 22J reconciliation. (Reduced from 2% by FA 7/2024.)",
+   "source_ref": "Section B; Section D; Finance Act s 39(a)",
+   "tags": [
+    "listed security",
+    "1%",
+    "final tax"
+   ]
+  },
+  {
+   "qid": 2137,
+   "qref": "TT-002137",
+   "id": "cgtintermediaries-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The CGWT rate on the sale of an unlisted (other) marketable security is:",
+   "options": {
+    "A": "5% of the price, provisional",
+    "B": "1% of the price, final",
+    "C": "20% of the gain"
+   },
+   "correct": "A",
+   "explanation": "Section 39(d) sets 5% of the price on an unlisted/other marketable security as a provisional amount, credited under s 22J against the 20%-of-gain final liability (post-22 Feb 2019), with any excess refunded.",
+   "source_ref": "Section B; Section D; Finance Act s 39(d)",
+   "tags": [
+    "unlisted security",
+    "5%",
+    "provisional"
+   ]
+  },
+  {
+   "qid": 2138,
+   "qref": "TT-002138",
+   "id": "cgtintermediaries-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A depositary or agent who fails to withhold or remit CGWT is, under section 22H, personally liable for:",
+   "options": {
+    "A": "The tax plus a further 15% penalty",
+    "B": "Only a fixed US$100 fine",
+    "C": "Nothing — the seller bears it"
+   },
+   "correct": "A",
+   "explanation": "Section 22H(1) imposes personal liability for the tax that should have been withheld plus a further 15% penalty. The 15% is waivable under s 22H(2) where there was no intent to evade, but the underlying tax is not.",
+   "source_ref": "Section B; CGT Act s 22H",
+   "tags": [
+    "section 22H",
+    "15% penalty",
+    "personal liability"
+   ]
+  },
+  {
+   "qid": 2139,
+   "qref": "TT-002139",
+   "id": "cgtintermediaries-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 22FA, every person acting as a depositary in the ordinary course of business must register with the Commissioner within:",
+   "options": {
+    "A": "30 days",
+    "B": "7 days",
+    "C": "12 months"
+   },
+   "correct": "A",
+   "explanation": "Section 22FA requires registration within 30 days of commencing the business. Contravention is a criminal offence under s 22FA(4) (fine up to level three or up to one month's imprisonment), not a mere civil default.",
+   "source_ref": "Section B; CGT Act s 22FA",
+   "tags": [
+    "registration",
+    "30 days",
+    "criminal offence"
+   ]
+  },
+  {
+   "qid": 2140,
+   "qref": "TT-002140",
+   "id": "cgtintermediaries-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 30A, the Registrar of Deeds or a company's share-transfer official may not register an acquisition unless:",
+   "options": {
+    "A": "A ZIMRA certificate confirming the CGT has been paid is produced",
+    "B": "The buyer pays a fee",
+    "C": "The seller is a resident"
+   },
+   "correct": "A",
+   "explanation": "Section 30A bars registration of a specified-asset acquisition without a ZIMRA certificate that any CGT payable has been paid — making the registrar the final intermediary. Per Sabeta M 12-HH-079, once the tax is paid ZIMRA must issue the certificate.",
+   "source_ref": "Section B; Section C; CGT Act s 30A",
+   "tags": [
+    "section 30A",
+    "transfer gate",
+    "certificate"
+   ]
+  },
+  {
+   "qid": 2141,
+   "qref": "TT-002141",
+   "id": "cgtintermediaries-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the role of section 22J in the withholding system?",
+   "options": {
+    "A": "It allows the CGWT withheld to be credited against the seller's final CGT, with any excess refunded — confirming it is an advance, not an extra tax",
+    "B": "It exempts all withholding",
+    "C": "It doubles the tax"
+   },
+   "correct": "A",
+   "explanation": "Section 22J confirms CGWT is an advance collection: where a person proves CGWT was paid, it is credited against the final CGT, with any excess refunded. The 1% final tax on listed securities is the exception (no further assessment).",
+   "source_ref": "Section B; Section F Pitfall 1; CGT Act s 22J",
+   "tags": [
+    "section 22J",
+    "credit",
+    "advance"
+   ]
+  },
+  {
+   "qid": 2142,
+   "qref": "TT-002142",
+   "id": "cgtintermediaries-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is 'depositary' defined functionally rather than by profession?",
+   "options": {
+    "A": "Because the status is transactional — a person is a depositary only when they hold the price of a specified asset and must pay it to the seller",
+    "B": "Because only lawyers can ever be depositaries",
+    "C": "Because the definition applies to all banks at all times"
+   },
+   "correct": "A",
+   "explanation": "Section 22A repeatedly uses 'holds the whole or any part of the price ... and is required ... to pay ... to the seller'. The test is functional: do you control the seller's money on its way through? A practitioner who only drafts the agreement, or a bank merely processing a payment instruction, is not a depositary for that sale.",
+   "source_ref": "Section C; Section H Answer 3; CGT Act s 22A",
+   "tags": [
+    "depositary",
+    "functional",
+    "definition"
+   ]
+  },
+  {
+   "qid": 2143,
+   "qref": "TT-002143",
+   "id": "cgtintermediaries-q11",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A commercial bank merely executes an electronic payment instruction between two account-holders on a property sale. Is it a depositary?",
+   "options": {
+    "A": "No — it does not hold the price on behalf of a party and is not required to pay the seller; a financial institution is a depositary only when it holds the price of a marketable security for a party (s 22A(d))",
+    "B": "Yes — all banks are always depositaries",
+    "C": "Only if the amount exceeds US$100,000"
+   },
+   "correct": "A",
+   "explanation": "Section 22A requires holding the price of a specified asset on behalf of a party and being required to pay the seller. A bank merely moving money in the ordinary course of banking is not a depositary; a financial institution holding the price of a marketable security for a party (s 22A(d)) is.",
+   "source_ref": "Section H Answer 3; CGT Act s 22A",
+   "tags": [
+    "bank",
+    "financial institution",
+    "functional"
+   ]
+  },
+  {
+   "qid": 2144,
+   "qref": "TT-002144",
+   "id": "cgtintermediaries-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 22D, when must an agent withhold CGWT?",
+   "options": {
+    "A": "When the agent receives the proceeds for the payee and no depositary withheld and no clearance certificate issued",
+    "B": "Whenever the agent drafts the sale agreement",
+    "C": "Only if the agent is a lawyer"
+   },
+   "correct": "A",
+   "explanation": "Section 22D catches money that slipped past the depositary tier: where an agent receives the proceeds for the payee, no s 22C withholding occurred, and no clearance certificate issued, the agent must withhold and remit within 3 working days, issuing a certificate to the payee.",
+   "source_ref": "Section B; CGT Act s 22D",
+   "tags": [
+    "agent",
+    "second tier",
+    "section 22D"
+   ]
+  },
+  {
+   "qid": 2145,
+   "qref": "TT-002145",
+   "id": "cgtintermediaries-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 22D contains deeming rules. Under section 22D(4), where a trust receives the proceeds:",
+   "options": {
+    "A": "The trustee is deemed an agent and the beneficiary the payee, pulling trust structures into the cascade",
+    "B": "The trust is exempt from withholding",
+    "C": "The proceeds are tax-free"
+   },
+   "correct": "A",
+   "explanation": "Section 22D(4) deems a trustee an agent and the beneficiary the payee, so the trustee must withhold if the depositary did not. A business cannot use a trust to break the chain. Section 22D(3) similarly deems an address-holder an agent.",
+   "source_ref": "Section B; Section D; CGT Act s 22D(3)-(4)",
+   "tags": [
+    "trust trap",
+    "deemed agent",
+    "section 22D"
+   ]
+  },
+  {
+   "qid": 2146,
+   "qref": "TT-002146",
+   "id": "cgtintermediaries-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the section 22E longstop ensure?",
+   "options": {
+    "A": "That the payee (seller) must pay the CGWT itself where neither a depositary nor an agent withheld and no clearance issued — so someone always accounts for the tax",
+    "B": "That the buyer always pays",
+    "C": "That no tax is ever due if the chain is broken"
+   },
+   "correct": "A",
+   "explanation": "Section 22E is the backstop: if the proceeds reach the seller still unwithheld, the seller must self-withhold within 3 working days. The cascade guarantees somebody always accounts — depositary first, agent second, payee last.",
+   "source_ref": "Section B; Section C; CGT Act s 22E",
+   "tags": [
+    "payee",
+    "longstop",
+    "section 22E"
+   ]
+  },
+  {
+   "qid": 2147,
+   "qref": "TT-002147",
+   "id": "cgtintermediaries-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 22F, when is CGWT NOT withheld?",
+   "options": {
+    "A": "Where the gain is exempt under section 10; and on a unit trust's internal trading (but it IS withheld on an investor's redemption)",
+    "B": "Never — withholding always applies",
+    "C": "Only for non-residents"
+   },
+   "correct": "A",
+   "explanation": "Section 22F(a) excuses withholding where the gain is exempt under s 10; s 22F(b) excuses a unit trust's internal trading but requires withholding on the investor's redemption. The withholding point for collective investments is the investor's redemption.",
+   "source_ref": "Section B; Section F Pitfall 6; CGT Act s 22F",
+   "tags": [
+    "exemption",
+    "unit trust",
+    "section 22F"
+   ]
+  },
+  {
+   "qid": 2148,
+   "qref": "TT-002148",
+   "id": "cgtintermediaries-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the purpose of a clearance certificate (ss 22C(5), 22D(7), 22E(2))?",
+   "options": {
+    "A": "It authorises release of the seller's funds WITHOUT withholding, where the Commissioner is satisfied little/no CGT will arise or adequate payment arrangements exist",
+    "B": "It confirms the CGT has been paid so title can register",
+    "C": "It is the same as the section 30A transfer certificate"
+   },
+   "correct": "A",
+   "explanation": "The clearance certificate lets the seller or depositary demonstrate to the Commissioner, before payout, that little/no CGT will arise (or that arrangements exist), and obtain authority to pay the seller in full — avoiding cash being needlessly locked up pending a s 22J refund. It is distinct from the s 30A transfer certificate.",
+   "source_ref": "Section C; Section F Pitfall 9; CGT Act s 22C(5)",
+   "tags": [
+    "clearance certificate",
+    "release funds",
+    "without withholding"
+   ]
+  },
+  {
+   "qid": 2149,
+   "qref": "TT-002149",
+   "id": "cgtintermediaries-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the section 30A transfer certificate differ from a clearance certificate?",
+   "options": {
+    "A": "The transfer certificate confirms CGT has been PAID so registration can proceed; the clearance certificate authorises release of funds WITHOUT withholding",
+    "B": "They are identical",
+    "C": "The transfer certificate is sought before the clearance certificate always"
+   },
+   "correct": "A",
+   "explanation": "The clearance certificate (ss 22C(5)/22D(7)/22E(2)) authorises release of funds without withholding before payout; the transfer certificate (s 30A) confirms the CGT has been paid so the Registrar/share-transfer official can register the acquisition. They serve different stages.",
+   "source_ref": "Section C; Section F Pitfall 9; Table 2; CGT Act ss 22C(5), 30A",
+   "tags": [
+    "two certificates",
+    "clearance vs transfer",
+    "distinction"
+   ]
+  },
+  {
+   "qid": 2150,
+   "qref": "TT-002150",
+   "id": "cgtintermediaries-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 22L suspended Part IIIA for marketable securities. What is its current status?",
+   "options": {
+    "A": "The suspension was lifted with effect from 17 October 2005 (SI 188/2005), so depositary withholding on shares now operates",
+    "B": "It remains suspended indefinitely",
+    "C": "It was never enacted"
+   },
+   "correct": "A",
+   "explanation": "Section 22L suspended securities withholding until the Minister re-activated it; SI 188/2005 lifted the suspension w.e.f. 17 October 2005. Depositary withholding on share sales now operates through brokers and financial institutions. Relying on notes saying 'suspended for securities' is a real-world error.",
+   "source_ref": "Section B; Section F Pitfall 5; CGT Act s 22L; SI 188/2005",
+   "tags": [
+    "section 22L",
+    "suspension lifted",
+    "securities"
+   ]
+  },
+  {
+   "qid": 2151,
+   "qref": "TT-002151",
+   "id": "cgtintermediaries-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 30B (w.e.f. 1 January 2024) was designed to reach what?",
+   "options": {
+    "A": "Nominees and beneficial owners behind offshore/indirect transfers of Zimbabwean mining title (25%+ control tests)",
+    "B": "All residential property sales",
+    "C": "Listed-share traders"
+   },
+   "correct": "A",
+   "explanation": "Section 30B is a special CGT reaching nominees and beneficial owners behind offshore transfers of Zimbabwean mining title — defining 'mining title' to include a share, stake, right or interest, and using beneficial-owner/controller tests (25%+ votes, binding decision, veto). It pierces structures used to move mining rights offshore. The Chamber of Mines is challenging it.",
+   "source_ref": "Section B; Section D; CGT Act s 30B",
+   "tags": [
+    "section 30B",
+    "nominees",
+    "indirect transfer"
+   ]
+  },
+  {
+   "qid": 2152,
+   "qref": "TT-002152",
+   "id": "cgtintermediaries-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 22G requires depositaries to file returns:",
+   "options": {
+    "A": "Monthly (on or before the last day of every month), accompanied by the tax",
+    "B": "Annually only",
+    "C": "Only when audited"
+   },
+   "correct": "A",
+   "explanation": "Section 22G requires a monthly statement (on or before the last day of every month) giving particulars of sales and CGWT withheld, accompanied by the tax. This monthly return is separate from the per-transaction 3-working-day remittance — confusing the two leads to late payments.",
+   "source_ref": "Section B; Section F Pitfall 4; CGT Act s 22G",
+   "tags": [
+    "monthly return",
+    "section 22G",
+    "accompanied by tax"
+   ]
+  },
+  {
+   "qid": 2153,
+   "qref": "TT-002153",
+   "id": "cgtintermediaries-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 22I allows a refund of over-withheld CGWT, provided the claim is made within:",
+   "options": {
+    "A": "6 years of the date the tax was paid",
+    "B": "60 days",
+    "C": "1 year"
+   },
+   "correct": "A",
+   "explanation": "Section 22I requires the Commissioner to refund CGWT charged in excess, provided the claim is made within 6 years. Interest runs (at the Minister's fixed rate, currently SI 211/2022) on amounts not refunded within 60 days, unless the overpayment was the taxpayer's fault.",
+   "source_ref": "Section B; CGT Act s 22I",
+   "tags": [
+    "refund",
+    "6 years",
+    "section 22I"
+   ]
+  },
+  {
+   "qid": 2154,
+   "qref": "TT-002154",
+   "id": "cgtintermediaries-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rumbi sells ZSE-listed shares for US$40,000 through her broker. What CGWT is withheld and what is its character?",
+   "options": {
+    "A": "US$400 (1% of price), a final tax — no further CGT to pay",
+    "B": "US$2,000 (5%), provisional",
+    "C": "US$8,000 (20% of gain)"
+   },
+   "correct": "A",
+   "explanation": "Section 22A(d) makes the broker a depositary; since the s 22L suspension was lifted, withholding on shares operates. The broker withholds 1% of US$40,000 = US$400 under Finance Act s 39(a), which is the final tax — Rumbi has no further CGT and no s 22J reconciliation.",
+   "source_ref": "Section D; Finance Act s 39(a); CGT Act s 22A(d)",
+   "tags": [
+    "calculation",
+    "listed shares",
+    "1% final"
+   ]
+  },
+  {
+   "qid": 2155,
+   "qref": "TT-002155",
+   "id": "cgtintermediaries-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An investor sells unlisted shares for US$60,000 (acquired 2022 for US$35,000). What does the broker withhold, what is the final CGT, and how is it reconciled?",
+   "options": {
+    "A": "Withhold US$3,000 (5% provisional); final CGT US$5,000 (20% of the US$25,000 gain); the US$3,000 is credited (s 22J), leaving US$2,000 payable",
+    "B": "Withhold US$3,000, final tax, nothing more",
+    "C": "Withhold US$600 (1%), final"
+   },
+   "correct": "A",
+   "explanation": "Unlisted shares bear 5% provisional withholding (s 39(d)): 5% x 60,000 = US$3,000. Post-2019 acquisition, so final CGT = 20% x (60,000 - 35,000) = US$5,000. The US$3,000 is credited under s 22J, leaving US$2,000 payable. (A smaller gain would yield a refund.)",
+   "source_ref": "Section G Q4; Section H Answer 4; Finance Act s 39(d); CGT Act ss 22J",
+   "tags": [
+    "calculation",
+    "unlisted shares",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 2156,
+   "qref": "TT-002156",
+   "id": "cgtintermediaries-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An investor sells listed ZSE shares for US$75,000 and, separately, unlisted shares for US$60,000. What CGWT must the broker withhold on each?",
+   "options": {
+    "A": "Listed: US$750 (1%, final); unlisted: US$3,000 (5%, provisional)",
+    "B": "Listed: US$3,750; unlisted: US$600",
+    "C": "Both at 20% of the price"
+   },
+   "correct": "A",
+   "explanation": "On the listed shares: 1% x 75,000 = US$750 (final tax, s 39(a)). On the unlisted shares: 5% x 60,000 = US$3,000 (provisional, s 39(d), reconciled on the CGT 1 with credit under s 22J).",
+   "source_ref": "Section G Q4; Section H Answer 4; Finance Act s 39(a),(d)",
+   "tags": [
+    "calculation",
+    "listed vs unlisted",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 2157,
+   "qref": "TT-002157",
+   "id": "cgtintermediaries-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A legal practitioner holds US$200,000 of a buyer's money in trust on a commercial building sale (seller acquired it 2021) and pays the seller the full amount without withholding and without a clearance certificate. What is the practitioner's exposure?",
+   "options": {
+    "A": "Personal liability under s 22H for the CGWT that should have been withheld plus a 15% penalty (penalty waivable only if no intent to evade); the tax itself is not waivable, and transfer cannot register without a s 30A certificate",
+    "B": "No exposure — the seller bears all CGT",
+    "C": "Only a US$100 fixed fine"
+   },
+   "correct": "A",
+   "explanation": "The practitioner is a depositary (s 22A(a)) who breached s 22C(1). Section 22H(1) makes the practitioner personally liable for the CGWT plus a 15% penalty; the penalty may be waived under s 22H(2) only if there was no intent to evade, but the tax is not waivable. The buyer's transfer cannot register without the s 30A certificate.",
+   "source_ref": "Section G Q1; Section H Answer 1; CGT Act ss 22C, 22H, 30A",
+   "tags": [
+    "personal liability",
+    "section 22H",
+    "conveyancer"
+   ]
+  },
+  {
+   "qid": 2158,
+   "qref": "TT-002158",
+   "id": "cgtintermediaries-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A foreign group sells a Mauritius company whose only substantial asset is a Zimbabwean special grant, executing the deal entirely offshore. Compare the position before and after 1 January 2024.",
+   "options": {
+    "A": "Before 2024 the offshore sale arguably escaped Zimbabwean CGT; from 1 January 2024 section 30B reaches the indirect transfer of mining title via beneficial-owner/controller tests (the provision is in force but contested by the Chamber of Mines)",
+    "B": "It was always taxed identically",
+    "C": "It is exempt in both periods"
+   },
+   "correct": "A",
+   "explanation": "Pre-2024, no Zimbabwean depositary held the price and no Zimbabwean registrar registered a transfer, so Part IIIA and s 30A did not engage. Section 30B (FA 13/2023, w.e.f. 1 Jan 2024) draws the indirect transfer into a special Zimbabwean CGT by defining 'mining title' to include a share/stake/interest and using 25%+ control tests. Its reach is live and contested (Chamber of Mines challenge).",
+   "source_ref": "Section G Q5; Section H Answer 5; CGT Act s 30B",
+   "tags": [
+    "section 30B",
+    "offshore",
+    "mining title"
+   ]
+  },
+  {
+   "qid": 2159,
+   "qref": "TT-002159",
+   "id": "cgtintermediaries-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What did Law Society of Zimbabwe & Mollat v Minister of Finance 99-SC-092 establish about the intermediary regime?",
+   "options": {
+    "A": "The State may lawfully conscript intermediaries to collect tax and condition fund release on a clearance certificate, but defective enactment of a money-extraction provision can be struck down",
+    "B": "That withholding is always unconstitutional",
+    "C": "That clearance certificates are never required"
+   },
+   "correct": "A",
+   "explanation": "The case confirms the withholding/clearance architecture is constitutionally permissible when properly enacted, while showing its limits — s 36 of Finance Act 29/1998 was held ultra vires s 16 of the Constitution for the period before it was properly amended (1 Jan-7 Jul 1999).",
+   "source_ref": "Section E; CGT Act Part IIIA",
+   "tags": [
+    "case law",
+    "constitutional",
+    "Law Society"
+   ]
+  },
+  {
+   "qid": 2160,
+   "qref": "TT-002160",
+   "id": "cgtintermediaries-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 22C(4), where two or more depositaries hold parts of the price for one sale, they are:",
+   "options": {
+    "A": "Severally liable up to the amount each holds, and payment by one absolves the others pro tanto",
+    "B": "Each liable for the full tax separately",
+    "C": "Not liable at all"
+   },
+   "correct": "A",
+   "explanation": "Section 22C(4) makes multiple depositaries severally liable up to the amount each holds, with payment by one absolving the others pro tanto. A depositary's s 22C liability is capped at the money it holds (s 22C(2)), though s 22H penalties apply for failing to withhold what it could have.",
+   "source_ref": "Section B; CGT Act s 22C(2),(4)",
+   "tags": [
+    "several liability",
+    "multiple depositaries",
+    "pro tanto"
+   ]
+  },
+  {
+   "qid": 2161,
+   "qref": "TT-002161",
+   "id": "cgtintermediaries-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An estate agency regularly holds buyers' deposits and balances in its trust account. Which obligations does it have as a depositary?",
+   "options": {
+    "A": "Register under s 22FA within 30 days, withhold under s 22C, file monthly returns with the tax under s 22G, and issue certificates to sellers",
+    "B": "Only file an annual income tax return",
+    "C": "None — estate agents are exempt"
+   },
+   "correct": "A",
+   "explanation": "Each holding makes the agency a depositary. It must register under s 22FA within 30 days (failure is criminal), withhold under s 22C on qualifying sales, file monthly returns with the tax under s 22G, and issue certificates. Paying proceeds out in full without withholding triggers s 22H personal liability plus 15%.",
+   "source_ref": "Section D; CGT Act ss 22C, 22FA, 22G, 22H",
+   "tags": [
+    "estate agency",
+    "depositary duties",
+    "registration"
+   ]
+  },
+  {
+   "qid": 2162,
+   "qref": "TT-002162",
+   "id": "cgtintermediaries-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the legislature provide a three-tier cascade rather than simply obliging the seller to pay?",
+   "options": {
+    "A": "Because the money may travel through different hands; intercepting it as early as possible (while a professional or institution still holds it) prevents leakage once the seller is paid",
+    "B": "Because three taxes are charged",
+    "C": "Because the seller is always exempt"
+   },
+   "correct": "A",
+   "explanation": "A seller-only duty would leak exactly where the State's leverage is greatest — when a professional or institution is still holding the funds. The cascade catches the money at the depositary, then the agent, then the payee, ensuring it is intercepted early while guaranteeing someone always accounts.",
+   "source_ref": "Section C; Section H Answer 2; CGT Act ss 22C-22E",
+   "tags": [
+    "cascade rationale",
+    "leakage",
+    "collection"
+   ]
+  },
+  {
+   "qid": 2163,
+   "qref": "TT-002163",
+   "id": "cgtintermediaries-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A common pitfall is treating provisional CGWT as a final tax. Which withholding IS expressly final?",
+   "options": {
+    "A": "The 1% on listed securities (Finance Act s 39(a))",
+    "B": "The 5% on unlisted securities",
+    "C": "The provisional withholding on immovable property"
+   },
+   "correct": "A",
+   "explanation": "Only the 1% on listed securities is expressly a final tax (s 39(a)). The 5% on unlisted securities and the provisional withholding on immovable property are advances credited under s 22J against the final liability. Treating them as final risks over- or under-payment.",
+   "source_ref": "Section F Pitfall 1; Finance Act s 39",
+   "tags": [
+    "final vs provisional",
+    "1% listed",
+    "pitfall"
+   ]
+  }
+ ]
+}

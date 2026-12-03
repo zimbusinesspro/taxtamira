@@ -1,0 +1,681 @@
+{
+ "lesson_slug": "taxfs-deferred-advanced",
+ "module": "Tax in Financial Statements",
+ "lesson_title": "Deferred Tax — Losses, Recognition and Measurement",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6557,
+   "qref": "TT-006557",
+   "id": "taxfs-deferred-advanced-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under IAS 12 paragraph 15, a deferred tax LIABILITY is recognised:",
+   "options": {
+    "A": "Only to the extent it is probable that taxable profit will be available",
+    "B": "For all taxable temporary differences, subject only to the goodwill and initial-recognition exemptions",
+    "C": "Only where the entity has a history of taxable profits"
+   },
+   "correct": "B",
+   "explanation": "Para 15 makes DTL recognition near-automatic: recognise for ALL taxable temporary differences, subject only to the goodwill and initial-recognition exemptions. The 'probable' filter and a profit history govern DTA recognition (paras 24/34), not DTLs.",
+   "source_ref": "Section B; Executive Summary; IAS 12 para 15",
+   "tags": [
+    "DTL",
+    "para15",
+    "recognition"
+   ]
+  },
+  {
+   "qid": 6558,
+   "qref": "TT-006558",
+   "id": "taxfs-deferred-advanced-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A deferred tax ASSET for a deductible temporary difference is recognised (IAS 12 para 24):",
+   "options": {
+    "A": "For all deductible temporary differences without condition",
+    "B": "To the extent that it is probable that taxable profit will be available against which the difference can be utilised",
+    "C": "Only when the difference has reversed"
+   },
+   "correct": "B",
+   "explanation": "Para 24 makes DTA recognition conditional — 'to the extent that it is probable that taxable profit will be available'. It is not unconditional (that is the DTL rule, para 15), and it is recognised before reversal, when recovery is probable.",
+   "source_ref": "Section B; Section C1; IAS 12 para 24",
+   "tags": [
+    "DTA",
+    "para24",
+    "probable"
+   ]
+  },
+  {
+   "qid": 6559,
+   "qref": "TT-006559",
+   "id": "taxfs-deferred-advanced-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In IFRS, the recognition threshold 'probable' that carries this lesson means:",
+   "options": {
+    "A": "More likely than not (a greater-than-50% likelihood)",
+    "B": "Virtually certain",
+    "C": "Merely possible"
+   },
+   "correct": "A",
+   "explanation": "'Probable' means more likely than not — above 50%. It is a lower hurdle than 'virtually certain' and a higher hurdle than 'merely possible'; a DTA turns on a balance-of-probabilities forecast of future taxable profit.",
+   "source_ref": "Section C1; IAS 12 paras 24, 34",
+   "tags": [
+    "probable",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 6560,
+   "qref": "TT-006560",
+   "id": "taxfs-deferred-advanced-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 34 governs the deferred tax asset arising from:",
+   "options": {
+    "A": "The carryforward of unused tax losses and unused tax credits",
+    "B": "Goodwill on a business combination",
+    "C": "Revaluation surpluses recognised in OCI"
+   },
+   "correct": "A",
+   "explanation": "Para 34 applies the same 'probable future taxable profit' test to the DTA on carried-forward unused tax losses and credits — in Zimbabwe, the assessed loss of s 15(3). Goodwill and OCI revaluations are governed by other provisions.",
+   "source_ref": "Section B; IAS 12 para 34; ITA s 15(3)",
+   "tags": [
+    "para34",
+    "losses",
+    "DTA"
+   ]
+  },
+  {
+   "qid": 6561,
+   "qref": "TT-006561",
+   "id": "taxfs-deferred-advanced-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a company with a history of recent losses, IAS 12 paragraph 35 requires that a DTA on losses be recognised only to the extent of:",
+   "options": {
+    "A": "Optimistic management forecasts of trading profit",
+    "B": "Sufficient taxable temporary differences or convincing other evidence",
+    "C": "The accounting profit reported in prior periods"
+   },
+   "correct": "B",
+   "explanation": "Para 35 treats recent losses as strong evidence that future taxable profit may not be available, so a loss-history company is restricted to recognising a DTA against reversing taxable temporary differences or convincing other evidence — not forecasts alone (and not prior accounting profit).",
+   "source_ref": "Section B; Section C2; IAS 12 para 35",
+   "tags": [
+    "para35",
+    "losshistory",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 6562,
+   "qref": "TT-006562",
+   "id": "taxfs-deferred-advanced-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which is the STRONGEST, most objective evidence that future taxable profit is probable?",
+   "options": {
+    "A": "Sufficient reversing taxable temporary differences against the same authority (para 28)",
+    "B": "Management's forecast of future trading profit (para 29)",
+    "C": "Tax-planning opportunities (para 30)"
+   },
+   "correct": "A",
+   "explanation": "The evidence hierarchy descends from objective to judgemental: reversing taxable temporary differences (para 28) are built-in future taxable profit requiring no forecast; forecast trading profit (para 29) is judgemental; tax-planning opportunities (para 30) are weakest and must be realistic and within management's control.",
+   "source_ref": "Section C2; Table 2; IAS 12 paras 28-30",
+   "tags": [
+    "para28",
+    "evidence",
+    "hierarchy"
+   ]
+  },
+  {
+   "qid": 6563,
+   "qref": "TT-006563",
+   "id": "taxfs-deferred-advanced-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Zimbabwe, the 'unused tax loss' of IAS 12 corresponds to which statutory concept?",
+   "options": {
+    "A": "The gross income of section 8",
+    "B": "The assessed loss carried forward under section 15(3)",
+    "C": "The capital allowance under the Fourth Schedule"
+   },
+   "correct": "B",
+   "explanation": "IAS 12's unused tax loss is the assessed loss carried forward under section 15(3) of the Income Tax Act. Section 8 is gross income and the Fourth Schedule grants capital allowances; neither is the carry-forward loss.",
+   "source_ref": "Section B; Executive Summary; ITA s 15(3)",
+   "tags": [
+    "assessedloss",
+    "s15(3)"
+   ]
+  },
+  {
+   "qid": 6564,
+   "qref": "TT-006564",
+   "id": "taxfs-deferred-advanced-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An ordinary (non-mining) Zimbabwean assessed loss may be carried forward for a maximum of:",
+   "options": {
+    "A": "Six years from the year it was first determined (proviso (iv)(b))",
+    "B": "Indefinitely, with no time limit",
+    "C": "Three years from the year of the loss"
+   },
+   "correct": "A",
+   "explanation": "Section 15(3) proviso (iv)(b) extinguishes any tranche of an ordinary assessed loss first determined more than six years before the year of deduction. Indefinite carry-forward applies only to mining losses; there is no three-year rule.",
+   "source_ref": "Section B; Section C3; ITA s 15(3) proviso (iv)(b)",
+   "tags": [
+    "sixyear",
+    "expiry",
+    "proviso(iv)(b)"
+   ]
+  },
+  {
+   "qid": 6565,
+   "qref": "TT-006565",
+   "id": "taxfs-deferred-advanced-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why may a mining company recognise a DTA on a ten-year-old assessed loss when a manufacturer cannot?",
+   "options": {
+    "A": "Mining losses are taxed at a higher rate, increasing the DTA",
+    "B": "An assessed loss from mining operations is excluded from the six-year limit and carries forward indefinitely",
+    "C": "Mining companies are exempt from the 'probable' recognition test"
+   },
+   "correct": "B",
+   "explanation": "Proviso (iv)(b) expressly excepts mining-operation losses from the six-year guillotine, so they carry forward indefinitely and a ten-year-old loss is still valid; recognition then turns only on probable future mining profit. A manufacturer's ten-year-old loss has expired by law (para 36(b)). The rate is 25% either way, and the 'probable' test still applies.",
+   "source_ref": "Section C3; Section H Answer 2; ITA s 15(3) proviso (iv)(b)",
+   "tags": [
+    "mining",
+    "indefinite",
+    "expiry"
+   ]
+  },
+  {
+   "qid": 6566,
+   "qref": "TT-006566",
+   "id": "taxfs-deferred-advanced-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 15(3) proviso (iv)(a), where losses are carried forward over several years they are consumed:",
+   "options": {
+    "A": "Last-in-first-out (the most recent loss first)",
+    "B": "First-in-first-out (the earliest year's loss deducted first)",
+    "C": "Pro rata across all open years"
+   },
+   "correct": "B",
+   "explanation": "Proviso (iv)(a) imposes a strict FIFO order — the loss first determined in the earliest year is deducted first. This ordering matters when scheduling tranches against the six-year expiry. It is not LIFO or pro rata.",
+   "source_ref": "Section B; Section C3; ITA s 15(3) proviso (iv)(a)",
+   "tags": [
+    "FIFO",
+    "proviso(iv)(a)",
+    "ordering"
+   ]
+  },
+  {
+   "qid": 6567,
+   "qref": "TT-006567",
+   "id": "taxfs-deferred-advanced-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A loss company changes hands and the Commissioner finds the change was mainly to traffic the loss. Under proviso (ii) and IAS 12 paragraph 56, the accounting consequence is:",
+   "options": {
+    "A": "The DTA is unaffected because IFRS overrides the Act",
+    "B": "The entire pre-change loss is forfeited, so the DTA is derecognised (reduced to nil)",
+    "C": "The DTA is remeasured at a higher rate"
+   },
+   "correct": "B",
+   "explanation": "Section 15(3) proviso (ii) forfeits the whole pre-change assessed loss where the share change is mainly to exploit it, so recovery becomes legally impossible and para 56 requires the DTA to be written down to nil. IFRS does not override the Act, and there is no remeasurement of a forfeited loss.",
+   "source_ref": "Section C3; Section D Example 5; ITA s 15(3) proviso (ii); IAS 12 para 56",
+   "tags": [
+    "forfeiture",
+    "proviso(ii)",
+    "derecognition"
+   ]
+  },
+  {
+   "qid": 6568,
+   "qref": "TT-006568",
+   "id": "taxfs-deferred-advanced-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Because Zimbabwe has no group loss relief, a deferred tax asset on losses must be supported by:",
+   "options": {
+    "A": "The future taxable profit of any profitable company in the group",
+    "B": "The loss company's own future taxable profit",
+    "C": "The group's consolidated accounting profit"
+   },
+   "correct": "B",
+   "explanation": "Each company is assessed separately and there is no group relief, so the 'available taxable profit' must be the loss company's OWN future taxable profit. A profitable parent or sister cannot lend its income to the recognition test, and consolidated accounting profit is irrelevant.",
+   "source_ref": "Section C1; Section F Pitfall 6",
+   "tags": [
+    "nogrouprelief",
+    "sameentity"
+   ]
+  },
+  {
+   "qid": 6569,
+   "qref": "TT-006569",
+   "id": "taxfs-deferred-advanced-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 47 requires every deferred tax balance to be measured at:",
+   "options": {
+    "A": "The rate in force at the date the difference originated",
+    "B": "The rate expected to apply when the item reverses, based on law enacted or substantively enacted by the reporting date",
+    "C": "A discounted present value of the future tax"
+   },
+   "correct": "B",
+   "explanation": "Para 47 measures deferred tax at the rate expected on reversal, drawn from enacted or substantively enacted law at the reporting date — not the origination-date rate. Discounting is prohibited (para 53).",
+   "source_ref": "Section B; Section C4; IAS 12 para 47",
+   "tags": [
+    "para47",
+    "measurement",
+    "reversalrate"
+   ]
+  },
+  {
+   "qid": 6570,
+   "qref": "TT-006570",
+   "id": "taxfs-deferred-advanced-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "However distant the reversal, a deferred tax balance under IAS 12 paragraph 53 is:",
+   "options": {
+    "A": "Discounted to present value using the company's cost of capital",
+    "B": "Carried at its undiscounted amount — deferred tax is never discounted",
+    "C": "Written off if reversal is more than six years away"
+   },
+   "correct": "B",
+   "explanation": "Para 53 prohibits discounting deferred tax absolutely, because reliable scheduling of every reversal is impracticable (para 54). Balances are carried undiscounted regardless of timing; the six-year rule limits loss recognition, not all deferred tax.",
+   "source_ref": "Section C4; Section F Pitfall 4; IAS 12 para 53",
+   "tags": [
+    "nodiscounting",
+    "para53"
+   ]
+  },
+  {
+   "qid": 6571,
+   "qref": "TT-006571",
+   "id": "taxfs-deferred-advanced-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where a company's income straddles different rates (e.g. part ordinary 25%, part special section 14(3) regime), IAS 12 paragraph 49 requires deferred tax to be measured at:",
+   "options": {
+    "A": "The highest applicable rate",
+    "B": "The average rate expected to apply to the profit of the periods of reversal",
+    "C": "The lowest applicable rate"
+   },
+   "correct": "B",
+   "explanation": "Para 49 uses the average rate expected to apply on reversal, so the preparer must forecast the mix of income — not simply pick the highest or lowest headline rate.",
+   "source_ref": "Section C4; Table 3; IAS 12 para 49",
+   "tags": [
+    "para49",
+    "averagerate",
+    "banded"
+   ]
+  },
+  {
+   "qid": 6572,
+   "qref": "TT-006572",
+   "id": "taxfs-deferred-advanced-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 51 ('manner of recovery') means that an asset expected to be recovered through sale rather than use may be measured on:",
+   "options": {
+    "A": "The income-tax consequences of using it regardless",
+    "B": "The capital gains tax consequences of selling it",
+    "C": "A blended rate fixed by ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "Para 51 measures deferred tax on the tax consequences of the expected manner of recovery: an asset held for sale follows the CGT consequences of selling (Capital Gains Tax Act [Chapter 23:01]); an asset held for use follows the income-tax consequences. There is no ZIMRA-fixed blended rate.",
+   "source_ref": "Section C4; IAS 12 para 51; CGT Act [Chapter 23:01]",
+   "tags": [
+    "para51",
+    "mannerofrecovery",
+    "CGT"
+   ]
+  },
+  {
+   "qid": 6573,
+   "qref": "TT-006573",
+   "id": "taxfs-deferred-advanced-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do IAS 12 paragraphs 56 and 37 treat the recognition decision over time?",
+   "options": {
+    "A": "Recognition is permanent once made and never revisited",
+    "B": "A recognised DTA is reviewed (and written down) each period under para 56; an unrecognised DTA is reassessed (and brought on) each period under para 37",
+    "C": "Only DTLs are reviewed; DTAs are fixed at initial recognition"
+   },
+   "correct": "B",
+   "explanation": "Recognition is a living estimate: para 56 reviews a recognised DTA down when recovery is no longer probable (reversing if it returns), and para 37 reassesses an unrecognised DTA up when recovery becomes probable. It is neither permanent nor one-directional.",
+   "source_ref": "Section C5; Section H Answer 5; IAS 12 paras 37, 56",
+   "tags": [
+    "para56",
+    "para37",
+    "livingestimate"
+   ]
+  },
+  {
+   "qid": 6574,
+   "qref": "TT-006574",
+   "id": "taxfs-deferred-advanced-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When part of an assessed loss is NOT recognised as a DTA, IAS 12 paragraph 81(e) requires disclosure of:",
+   "options": {
+    "A": "Nothing — unrecognised amounts are not disclosed",
+    "B": "The amount (and any expiry date) of the unused tax losses for which no DTA is recognised",
+    "C": "Only the tax rate used"
+   },
+   "correct": "B",
+   "explanation": "Para 81(e) requires disclosure of the amount, and any expiry date, of unused tax losses and deductible temporary differences for which no DTA is recognised. The unrecognised portion is disclosed, not ignored.",
+   "source_ref": "Section D Example 2; IAS 12 para 81(e)",
+   "tags": [
+    "para81e",
+    "disclosure",
+    "unrecognised"
+   ]
+  },
+  {
+   "qid": 6575,
+   "qref": "TT-006575",
+   "id": "taxfs-deferred-advanced-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "IAS 12 paragraph 27 explains the recognition asymmetry by stating that tax-reduction benefits flow to the entity:",
+   "options": {
+    "A": "Automatically, like a liability",
+    "B": "Only if it earns sufficient taxable profits against which the deductions can be offset",
+    "C": "Whenever the difference is identified, regardless of profitability"
+   },
+   "correct": "B",
+   "explanation": "Para 27 anchors the prudence logic: a DTA's benefit materialises only if the entity earns sufficient taxable profits to absorb the deduction — which is why the 'probable' filter guards DTAs but not DTLs.",
+   "source_ref": "Section A; Section B; IAS 12 para 27",
+   "tags": [
+    "para27",
+    "asymmetry",
+    "prudence"
+   ]
+  },
+  {
+   "qid": 6576,
+   "qref": "TT-006576",
+   "id": "taxfs-deferred-advanced-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Zimbabwe's ring-fences — petroleum losses not sheltering other trades (s 15(3)(5)) and losses generally not offsetting interest income (s 15(3)(6)) — are the local embodiment of which IAS 12 provision?",
+   "options": {
+    "A": "Paragraph 53 (no discounting)",
+    "B": "Paragraph 27A (losses restricted to a specific type of income)",
+    "C": "Paragraph 15 (DTL recognition)"
+   },
+   "correct": "B",
+   "explanation": "Para 27A requires a deductible difference to be assessed only against income of the appropriate type where tax law restricts loss use — exactly the function of Zimbabwe's petroleum, interest and mining-location ring-fences. Para 53 is discounting and para 15 is DTL recognition.",
+   "source_ref": "Section B; Section F Pitfall 8; IAS 12 para 27A; ITA s 15(3)(5)-(6)",
+   "tags": [
+    "para27A",
+    "ringfence",
+    "restricted"
+   ]
+  },
+  {
+   "qid": 6577,
+   "qref": "TT-006577",
+   "id": "taxfs-deferred-advanced-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Zambezi Logistics (consistently profitable, no loss history) suffers a one-off USD 800,000 assessed loss from a warehouse fire, with forecast taxable profits of USD 500,000 (2026) and USD 700,000 (2027). The DTA recognised at 31 December 2025 is:",
+   "options": {
+    "A": "USD 200,000",
+    "B": "USD 800,000",
+    "C": "USD 100,000"
+   },
+   "correct": "A",
+   "explanation": "The loss is from an identifiable non-recurring cause, there is no loss history (para 35 brake does not bite), and forecast profit of USD 1,200,000 within two years absorbs it well inside the six-year window — recovery is probable in full. DTA = 800,000 × 25% = USD 200,000. USD 800,000 is the loss itself (not the tax effect); USD 100,000 understates it.",
+   "source_ref": "Section D Example 1; IAS 12 paras 34-36; Finance Act s 14(2)(c)",
+   "tags": [
+    "calculation",
+    "Zambezi",
+    "fullrecognition"
+   ]
+  },
+  {
+   "qid": 6578,
+   "qref": "TT-006578",
+   "id": "taxfs-deferred-advanced-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kopje Manufacturing has an assessed loss of USD 1,000,000 (all first determined in 2025) and realistic forecast taxable profit of USD 120,000 per year, with no material taxable temporary differences. The DTA that may be RECOGNISED at 31 December 2025 is:",
+   "options": {
+    "A": "USD 250,000",
+    "B": "USD 180,000",
+    "C": "USD 70,000"
+   },
+   "correct": "B",
+   "explanation": "The 2025 loss must be used by 2031 (six years). Over 2026-2031, 6 × 120,000 = USD 720,000 is utilisable before expiry; DTA recognised = 720,000 × 25% = USD 180,000. USD 250,000 wrongly recognises the whole loss (1,000,000 × 25%); USD 70,000 is the UNrecognised portion.",
+   "source_ref": "Section D Example 2; ITA s 15(3) proviso (iv)(b)",
+   "tags": [
+    "calculation",
+    "Kopje",
+    "sixyear",
+    "partial"
+   ]
+  },
+  {
+   "qid": 6579,
+   "qref": "TT-006579",
+   "id": "taxfs-deferred-advanced-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On the Kopje facts (USD 1,000,000 loss; USD 720,000 utilisable within six years), the DTA NOT recognised is:",
+   "options": {
+    "A": "USD 280,000",
+    "B": "USD 70,000",
+    "C": "USD 180,000"
+   },
+   "correct": "B",
+   "explanation": "USD 280,000 of loss (1,000,000 − 720,000) expires unused; the unrecognised DTA = 280,000 × 25% = USD 70,000, disclosed under para 81(e). USD 280,000 is the pre-tax loss, not the DTA; USD 180,000 is the recognised DTA.",
+   "source_ref": "Section D Example 2; IAS 12 para 81(e)",
+   "tags": [
+    "calculation",
+    "Kopje",
+    "unrecognised"
+   ]
+  },
+  {
+   "qid": 6580,
+   "qref": "TT-006580",
+   "id": "taxfs-deferred-advanced-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Hwange Plant has a loss history, an assessed loss of USD 400,000, and a DTL of USD 150,000 (taxable temporary difference of USD 600,000 reversing 2026-2028). The DTA on the loss is recognised because:",
+   "options": {
+    "A": "Optimistic forecasts alone justify it despite the loss history",
+    "B": "The USD 600,000 of reversing taxable differences is objective future taxable profit (para 28) that fully covers the USD 400,000 loss within the window",
+    "C": "Mining losses are exempt from the recognition test"
+   },
+   "correct": "B",
+   "explanation": "Under para 35 a loss-history company anchors recognition on para 28 evidence: the USD 600,000 of reversing taxable temporary differences is built-in future taxable profit against the same entity/authority and fully covers the USD 400,000 loss without relying on forecast trading profit. Forecasts alone would not suffice, and this is not a mining-exemption point.",
+   "source_ref": "Section D Example 3; IAS 12 paras 28, 35",
+   "tags": [
+    "scenario",
+    "Hwange",
+    "para28",
+    "losshistory"
+   ]
+  },
+  {
+   "qid": 6581,
+   "qref": "TT-006581",
+   "id": "taxfs-deferred-advanced-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Hwange Plant: DTL on capital allowances USD 150,000 and DTA on the assessed loss USD 100,000 (USD 400,000 × 25%), same entity and authority. The net deferred tax presented is:",
+   "options": {
+    "A": "A net DTA of USD 50,000",
+    "B": "A net DTL of USD 50,000",
+    "C": "A net DTL of USD 250,000"
+   },
+   "correct": "B",
+   "explanation": "DTL 150,000 less DTA 100,000 = a net DTL of USD 50,000, offset because both relate to the same taxable entity and authority. It is a liability (DTL exceeds DTA), not a net asset, and the two are netted (not summed to 250,000).",
+   "source_ref": "Section D Example 3; IAS 12 offset",
+   "tags": [
+    "calculation",
+    "Hwange",
+    "netDTL",
+    "offset"
+   ]
+  },
+  {
+   "qid": 6582,
+   "qref": "TT-006582",
+   "id": "taxfs-deferred-advanced-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Nyanga Estates carries a DTL on a USD 2,000,000 taxable temporary difference, measured at 25% = USD 500,000. A Budget announcement, substantively enacted by year-end, cuts the rate to 24% for the reversal periods. The remeasurement (item originally in P&L) is:",
+   "options": {
+    "A": "A deferred tax income (credit) of USD 20,000",
+    "B": "A deferred tax expense of USD 20,000",
+    "C": "A deferred tax income of USD 480,000"
+   },
+   "correct": "A",
+   "explanation": "New DTL = 2,000,000 × 24% = USD 480,000; the fall from 500,000 to 480,000 is a USD 20,000 credit to P&L (Dr DTL, Cr deferred tax income), shown as 'effect of change in tax rate'. It is a credit (the liability falls), not an expense; USD 480,000 is the whole remeasured balance, not the movement.",
+   "source_ref": "Section D Example 4; IAS 12 paras 47-48",
+   "tags": [
+    "calculation",
+    "Nyanga",
+    "ratechange",
+    "remeasurement"
+   ]
+  },
+  {
+   "qid": 6583,
+   "qref": "TT-006583",
+   "id": "taxfs-deferred-advanced-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Save Valley Trading carries a DTA of USD 125,000 on an assessed loss; its shares are sold to a profitable group on 30 November 2026, the acquirer's main purpose being to use the loss. At 31 December 2026 the entity should:",
+   "options": {
+    "A": "Leave the DTA unchanged pending the assessment",
+    "B": "Derecognise the DTA — Dr deferred tax expense USD 125,000, Cr DTA USD 125,000 (para 56; proviso (ii))",
+    "C": "Increase the DTA because the new group is profitable"
+   },
+   "correct": "B",
+   "explanation": "Proviso (ii) forfeits the pre-change loss, so recovery is no longer probable and para 56 requires the DTA to be reduced to nil — Dr deferred tax expense, Cr DTA USD 125,000. The DTA cannot be left unchanged or increased; the new group's profitability is irrelevant because the loss itself is forfeited.",
+   "source_ref": "Section D Example 5; IAS 12 para 56; ITA s 15(3) proviso (ii)",
+   "tags": [
+    "scenario",
+    "SaveValley",
+    "derecognition"
+   ]
+  },
+  {
+   "qid": 6584,
+   "qref": "TT-006584",
+   "id": "taxfs-deferred-advanced-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Matabeleland Cotton left a USD 90,000 DTA on losses unrecognised in 2024. In 2026 it signs a five-year supply contract making future taxable profit probable, with the losses still within the six-year window. In 2026 it should:",
+   "options": {
+    "A": "Recognise the USD 90,000 DTA — Dr DTA, Cr deferred tax income (para 37)",
+    "B": "Continue to leave the DTA unrecognised; reassessment is not permitted",
+    "C": "Recognise the DTA only when the profits are actually earned"
+   },
+   "correct": "A",
+   "explanation": "Para 37 requires a previously unrecognised DTA to be brought on once future taxable profit becomes probable — the contract is the 'convincing other evidence'. So recognise USD 90,000 in 2026 (Dr DTA, Cr deferred tax income). Reassessment IS required each period, and recognition occurs when recovery becomes probable, not when profit is finally earned.",
+   "source_ref": "Section D Example 6; IAS 12 para 37",
+   "tags": [
+    "scenario",
+    "Matabeleland",
+    "para37",
+    "bringback"
+   ]
+  },
+  {
+   "qid": 6585,
+   "qref": "TT-006585",
+   "id": "taxfs-deferred-advanced-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Bulawayo Steel (loss history) has a USD 1,200,000 assessed loss (first determined 2025), a DTL of USD 100,000 (USD 400,000 taxable difference reversing 2026-2028) and forecast taxable profit of USD 150,000/year. Using paras 28 and 35 and the six-year limit, the net deferred tax is:",
+   "options": {
+    "A": "A net DTA of USD 200,000",
+    "B": "A net DTL of USD 200,000",
+    "C": "A net DTA of USD 300,000"
+   },
+   "correct": "A",
+   "explanation": "Para 28 supports USD 400,000 of the loss objectively; the USD 150,000/yr forecast over 2026-2031 (USD 900,000) covers the remaining USD 800,000 within the six-year window, so the whole loss is recoverable: DTA = 1,200,000 × 25% = USD 300,000. Net of the USD 100,000 DTL = net DTA USD 200,000. It is a net asset (DTA exceeds DTL), and USD 300,000 is the gross DTA before offset.",
+   "source_ref": "Section G/H Answer 1; IAS 12 paras 28, 35; ITA s 15(3) proviso (iv)(b)",
+   "tags": [
+    "scenario",
+    "BulawayoSteel",
+    "netDTA"
+   ]
+  },
+  {
+   "qid": 6586,
+   "qref": "TT-006586",
+   "id": "taxfs-deferred-advanced-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A company's net DTL is USD 750,000 at 25%. The Budget, substantively enacted before year-end, raises the rate to 26% for the reversal periods (underlying item in P&L). The remeasurement is:",
+   "options": {
+    "A": "A deferred tax expense of USD 30,000",
+    "B": "A deferred tax income of USD 30,000",
+    "C": "A deferred tax expense of USD 780,000"
+   },
+   "correct": "A",
+   "explanation": "The taxable temporary difference is 750,000 ÷ 0.25 = USD 3,000,000; at 26% the DTL becomes USD 780,000, an increase of USD 30,000 charged as deferred tax expense (Dr deferred tax expense, Cr DTL) — 'effect of change in tax rate'. It is an expense (the liability rises), and USD 780,000 is the whole new balance, not the movement.",
+   "source_ref": "Section G/H Answer 3; IAS 12 paras 47-48",
+   "tags": [
+    "calculation",
+    "ratechange",
+    "DTL"
+   ]
+  },
+  {
+   "qid": 6587,
+   "qref": "TT-006587",
+   "id": "taxfs-deferred-advanced-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The words 'to the extent that' in the DTA recognition test mean that recognition is:",
+   "options": {
+    "A": "All-or-nothing — the whole DTA is booked or none of it",
+    "B": "Divisible — a DTA is recognised on the portion of the loss/difference whose recovery is probable, with the rest unrecognised",
+    "C": "Deferred until the difference fully reverses"
+   },
+   "correct": "B",
+   "explanation": "'To the extent that' makes recognition divisible: if recovery of part of a loss is probable, a DTA is booked on that part and the remainder is left unrecognised (and disclosed under para 81(e), revisited under para 37). It is not all-or-nothing, nor postponed to reversal.",
+   "source_ref": "Section C1; IAS 12 paras 24, 34",
+   "tags": [
+    "divisible",
+    "toextent",
+    "partial"
+   ]
+  },
+  {
+   "qid": 6588,
+   "qref": "TT-006588",
+   "id": "taxfs-deferred-advanced-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Between the annual Budget announcement and the gazetting of the Finance Act, a newly announced rate is used to measure deferred tax (IAS 12 para 48) when:",
+   "options": {
+    "A": "It is never used until formally gazetted",
+    "B": "The announcement has the substantive effect of actual enactment by the reporting date",
+    "C": "Management simply prefers the new rate"
+   },
+   "correct": "B",
+   "explanation": "Para 48 allows a substantively enacted rate to be used if the announcement has the substantive effect of actual enactment by the reporting date — so a 31 December company uses a substantively certain Budget rate, not the old one. It is neither barred until gazetting nor a matter of preference.",
+   "source_ref": "Section C4; Section F Pitfall 3; IAS 12 paras 47-48",
+   "tags": [
+    "para48",
+    "substantiveenactment",
+    "Budget"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "lesson_slug": "vatpractical",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "Practical VAT Application",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 1487,
+   "qref": "TT-001487",
+   "id": "vatpractical-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the core equation used to compute VAT payable for a period?",
+   "options": {
+    "A": "output tax + input tax",
+    "B": "output tax - input tax (plus or minus adjustments); a negative result is a refund",
+    "C": "total sales x 15.5%"
+   },
+   "correct": "B",
+   "explanation": "VAT payable = output tax - input tax (+/- adjustments); a negative result is a refund (s 15(6)/s 44). A adds the two; C ignores input recovery.",
+   "source_ref": "Section A / C / I; VAT Act s 15",
+   "tags": [
+    "core equation",
+    "net VAT"
+   ]
+  },
+  {
+   "qid": 1488,
+   "qref": "TT-001488",
+   "id": "vatpractical-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What standard rate and tax fraction are used throughout this lesson (from 1 January 2026)?",
+   "options": {
+    "A": "15% and 15/115",
+    "B": "15.5% and 15.5/115.5",
+    "C": "14.5% and 14.5/114.5"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2026 the rate is 15.5% (Finance Act 2025) and the fraction is 15.5/115.5. 15/115 (A) applied to 2025; 14.5% (C) is older.",
+   "source_ref": "Section Executive Summary / C; rate 15.5%",
+   "tags": [
+    "rate",
+    "fraction",
+    "15.5%"
+   ]
+  },
+  {
+   "qid": 1489,
+   "qref": "TT-001489",
+   "id": "vatpractical-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Net VAT for a period is due by:",
+   "options": {
+    "A": "the last day of the tax period",
+    "B": "the 15th day of the month after the tax period (s 28)",
+    "C": "the 25th day of the following month"
+   },
+   "correct": "B",
+   "explanation": "Section 28 requires the return and payment by the 15th of the month following the tax period. The 25th (C) is the imported-services deadline, not the VAT 7 deadline.",
+   "source_ref": "Section C / I; VAT Act s 28",
+   "tags": [
+    "due date",
+    "15th",
+    "s28"
+   ]
+  },
+  {
+   "qid": 1490,
+   "qref": "TT-001490",
+   "id": "vatpractical-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the first habit to apply to each supply before computing VAT?",
+   "options": {
+    "A": "Compute output tax immediately",
+    "B": "Classify it as standard-rated, zero-rated or exempt",
+    "C": "Apply for a refund"
+   },
+   "correct": "B",
+   "explanation": "The lesson's first habit is 'classify before you compute' — decide standard/zero-rated/exempt for each supply first (ss 10, 11). Computing first (A) risks miscategorisation; refunds (C) come at the end.",
+   "source_ref": "Section A / C; VAT Act ss 10, 11",
+   "tags": [
+    "classify first",
+    "method"
+   ]
+  },
+  {
+   "qid": 1491,
+   "qref": "TT-001491",
+   "id": "vatpractical-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "To extract the VAT contained in a VAT-inclusive amount, you:",
+   "options": {
+    "A": "multiply by 15.5%",
+    "B": "multiply by 15.5/115.5",
+    "C": "divide by 15.5"
+   },
+   "correct": "B",
+   "explanation": "VAT inside an inclusive amount = amount x 15.5/115.5. Multiplying the inclusive figure by 15.5% (A) overstates the VAT; C is not a valid operation.",
+   "source_ref": "Section C / Table 2; tax fraction 15.5/115.5",
+   "tags": [
+    "inclusive",
+    "tax fraction"
+   ]
+  },
+  {
+   "qid": 1492,
+   "qref": "TT-001492",
+   "id": "vatpractical-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "To add VAT to a tax-exclusive amount, you:",
+   "options": {
+    "A": "multiply by 15.5%",
+    "B": "multiply by 15.5/115.5",
+    "C": "add a flat USD 15.50"
+   },
+   "correct": "A",
+   "explanation": "VAT on a tax-exclusive amount = amount x 15.5%. The fraction 15.5/115.5 (B) is for extracting VAT from inclusive amounts; C is nonsensical.",
+   "source_ref": "Section C / Table 2; rate 15.5%",
+   "tags": [
+    "exclusive",
+    "rate"
+   ]
+  },
+  {
+   "qid": 1493,
+   "qref": "TT-001493",
+   "id": "vatpractical-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Input tax on which acquisitions is always denied?",
+   "options": {
+    "A": "Trading stock and freight",
+    "B": "Entertainment and passenger motor vehicles",
+    "C": "Factory machinery"
+   },
+   "correct": "B",
+   "explanation": "Entertainment and passenger motor vehicles are blocked under s 16 and never recoverable. Trading stock/freight (A) and factory machinery (C) are ordinary taxable-use inputs.",
+   "source_ref": "Section C / F.4 / I; VAT Act s 16",
+   "tags": [
+    "denied inputs",
+    "entertainment",
+    "PMV"
+   ]
+  },
+  {
+   "qid": 1494,
+   "qref": "TT-001494",
+   "id": "vatpractical-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Zero-rating an export is conditional on:",
+   "options": {
+    "A": "holding section 10(3) documentary proof",
+    "B": "the buyer being registered in Zimbabwe",
+    "C": "the Commissioner's prior written approval of each sale"
+   },
+   "correct": "A",
+   "explanation": "Zero-rating under s 10 is conditional on the operator holding s 10(3) documentary proof; without it the supply is reassessed at the standard rate. B and C are not the condition.",
+   "source_ref": "Section A / D.2 / I; VAT Act s 10(3)",
+   "tags": [
+    "zero-rating",
+    "s10(3)",
+    "proof"
+   ]
+  },
+  {
+   "qid": 1495,
+   "qref": "TT-001495",
+   "id": "vatpractical-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In a VAT dispute, who bears the burden of proof?",
+   "options": {
+    "A": "ZIMRA",
+    "B": "the taxpayer (s 37)",
+    "C": "the Fiscal Appeal Court"
+   },
+   "correct": "B",
+   "explanation": "Section 37 places the onus on the taxpayer to prove favourable treatment and, on appeal, to show the decision is wrong. ZIMRA need not justify its assessment (A).",
+   "source_ref": "Section A / E / I; VAT Act s 37",
+   "tags": [
+    "burden of proof",
+    "s37"
+   ]
+  },
+  {
+   "qid": 1496,
+   "qref": "TT-001496",
+   "id": "vatpractical-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is shared (non-directly-attributable) input tax apportioned under the standard method?",
+   "options": {
+    "A": "input VAT x (taxable supplies / total supplies)",
+    "B": "input VAT x (exempt supplies / total supplies)",
+    "C": "input VAT in full regardless of mix"
+   },
+   "correct": "A",
+   "explanation": "The standard turnover method recovers shared input tax in the ratio of taxable supplies to total supplies. B uses the exempt ratio (the irrecoverable portion); C ignores the mix.",
+   "source_ref": "Section C / D; VAT Act s 16; Reg 21",
+   "tags": [
+    "apportionment",
+    "turnover ratio"
+   ]
+  },
+  {
+   "qid": 1497,
+   "qref": "TT-001497",
+   "id": "vatpractical-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of making exempt supplies on the related input tax?",
+   "options": {
+    "A": "It is fully recoverable",
+    "B": "It is trapped (irrecoverable) — exemption denies input recovery",
+    "C": "It is recoverable at 50%"
+   },
+   "correct": "B",
+   "explanation": "Exempt supplies (s 11) carry no output tax but trap the attributable input tax — it cannot be recovered. This is exemption's hard edge (Chiremba's clinic). A and C are wrong.",
+   "source_ref": "Section D.3 / F.2 / I; VAT Act s 11, s 16",
+   "tags": [
+    "exemption",
+    "trapped input"
+   ]
+  },
+  {
+   "qid": 1498,
+   "qref": "TT-001498",
+   "id": "vatpractical-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does zero-rating differ from exemption in input-tax terms?",
+   "options": {
+    "A": "Both deny input recovery",
+    "B": "Zero-rating preserves full input recovery (often a refund); exemption traps input tax",
+    "C": "Zero-rating traps input tax; exemption allows recovery"
+   },
+   "correct": "B",
+   "explanation": "Zero-rated supplies are taxable at 0% with full input recovery (often a refund), whereas exempt supplies block recovery. C reverses the rule; A is wrong for zero-rating.",
+   "source_ref": "Section D.2 / D.3 / I; VAT Act ss 10, 11",
+   "tags": [
+    "zero-rating",
+    "exemption",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 1499,
+   "qref": "TT-001499",
+   "id": "vatpractical-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When input tax exceeds output tax for a period, the excess is:",
+   "options": {
+    "A": "carried as a permanent loss",
+    "B": "refundable under section 15(6)/section 44",
+    "C": "added to the next period's output tax"
+   },
+   "correct": "B",
+   "explanation": "A negative net VAT (input > output) is refundable under s 15(6)/s 44 — the typical exporter position. It is neither a permanent loss (A) nor added to output (C).",
+   "source_ref": "Section C / D.2; VAT Act s 15(6), s 44",
+   "tags": [
+    "refund",
+    "excess input"
+   ]
+  },
+  {
+   "qid": 1500,
+   "qref": "TT-001500",
+   "id": "vatpractical-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mhuka Hardware records a single VAT-inclusive cash sale of USD 23,100. How is the VAT on it computed?",
+   "options": {
+    "A": "23,100 x 15.5% = USD 3,580.50",
+    "B": "23,100 x 15.5/115.5 = USD 3,100 (value USD 20,000)",
+    "C": "23,100 / 15.5 = USD 1,490"
+   },
+   "correct": "B",
+   "explanation": "An inclusive amount requires the tax fraction: 23,100 x 15.5/115.5 = USD 3,100 (tax-exclusive value USD 20,000). Applying 15.5% to the gross (A) overstates the VAT.",
+   "source_ref": "Section D.1 (Case Study 1); tax fraction 15.5/115.5",
+   "tags": [
+    "inclusive",
+    "extraction",
+    "Mhuka"
+   ]
+  },
+  {
+   "qid": 1501,
+   "qref": "TT-001501",
+   "id": "vatpractical-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Ziya Exports lets a residential staff cottage (exempt) alongside its taxable trade. What is the consequence for its shared head-office overheads?",
+   "options": {
+    "A": "The overhead input tax is fully recoverable",
+    "B": "The overhead input tax must be apportioned by the taxable-use ratio (here 98.90%)",
+    "C": "The overhead input tax is fully denied"
+   },
+   "correct": "B",
+   "explanation": "The exempt rent makes Ziya a mixed supplier, so shared overheads are apportioned: taxable 360,000 / total 364,000 = 98.90%, giving 5,000 x 98.90% = USD 4,945. Full recovery (A) ignores the exempt activity; full denial (C) is wrong.",
+   "source_ref": "Section D.2 (Case Study 2); VAT Act s 16; Reg 21",
+   "tags": [
+    "apportionment",
+    "exempt rent",
+    "Ziya"
+   ]
+  },
+  {
+   "qid": 1502,
+   "qref": "TT-001502",
+   "id": "vatpractical-q16",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "In Chiremba Clinic & Pharmacy, the exempt clinic affects input tax how?",
+   "options": {
+    "A": "It allows the clinic's medical-supply input tax to be recovered in full",
+    "B": "It traps the clinic's directly-attributable input tax (USD 3,000) and drags shared-overhead recovery down to the taxable ratio (58.33%)",
+    "C": "It has no effect on input recovery"
+   },
+   "correct": "B",
+   "explanation": "Exempt clinic activity traps the USD 3,000 of directly-attributable input tax and reduces overhead recovery to the taxable ratio: taxable 70,000 / total 120,000 = 58.33%. A and C ignore exemption's effect.",
+   "source_ref": "Section D.3 (Case Study 3); VAT Act s 11, s 16",
+   "tags": [
+    "exemption",
+    "apportionment",
+    "Chiremba"
+   ]
+  },
+  {
+   "qid": 1503,
+   "qref": "TT-001503",
+   "id": "vatpractical-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Across the 1 January 2026 rate change, which provision determines the rate applying to each supply?",
+   "options": {
+    "A": "Section 9 (value of supply)",
+    "B": "Section 8 (time of supply) — the earlier of invoice or payment fixes the period and rate",
+    "C": "Section 11 (exempt supplies)"
+   },
+   "correct": "B",
+   "explanation": "Section 8 (time of supply) fixes which rate applies: supplies whose time of supply is on/before 31 Dec 2025 keep 15%; those from 1 Jan 2026 take 15.5%. Value (A) and exemption (C) are different questions.",
+   "source_ref": "Section D.4 / F.6; VAT Act s 8",
+   "tags": [
+    "time of supply",
+    "rate change",
+    "straddle"
+   ]
+  },
+  {
+   "qid": 1504,
+   "qref": "TT-001504",
+   "id": "vatpractical-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A medical practice (exempt) buys equipment with USD 3,100 of input VAT, used wholly in the practice. How much is recoverable, and what changes if it is also used 40% in a taxable retail arm?",
+   "options": {
+    "A": "USD 3,100 wholly; nothing changes",
+    "B": "Nil if wholly exempt; if 40% taxable use, apportion to USD 1,240 (3,100 x 40%)",
+    "C": "USD 1,550 in both cases"
+   },
+   "correct": "B",
+   "explanation": "Wholly exempt use traps all USD 3,100 (s 11/s 16). Any taxable use rescues a proportionate share: 3,100 x 40% = USD 1,240 recoverable, the rest trapped. A and C misstate the recovery.",
+   "source_ref": "Section G/H (Answer 4); VAT Act s 11, s 16",
+   "tags": [
+    "exemption",
+    "apportionment",
+    "mixed use"
+   ]
+  },
+  {
+   "qid": 1505,
+   "qref": "TT-001505",
+   "id": "vatpractical-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A computed VAT refund is:",
+   "options": {
+    "A": "paid automatically without any checks",
+    "B": "subject to verification and set-off under section 44",
+    "C": "always denied"
+   },
+   "correct": "B",
+   "explanation": "Refunds are subject to verification and possible set-off under s 44, so clean records speed payment. They are neither automatic (A) nor always denied (C).",
+   "source_ref": "Section F.9; VAT Act s 44",
+   "tags": [
+    "refund",
+    "verification",
+    "s44"
+   ]
+  },
+  {
+   "qid": 1506,
+   "qref": "TT-001506",
+   "id": "vatpractical-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When an asset on which input tax was fully claimed is moved wholly to exempt use, what must be done?",
+   "options": {
+    "A": "Nothing — the original claim stands",
+    "B": "A change-in-use adjustment under section 17 claws back the previously allowed input tax",
+    "C": "The asset must be sold"
+   },
+   "correct": "B",
+   "explanation": "Section 17 requires a change-in-use adjustment clawing back input tax when an asset moves to exempt use (Chiremba's refrigerator). The original claim does not simply stand (A); no sale is required (C).",
+   "source_ref": "Section D.3 / F.10; VAT Act s 17",
+   "tags": [
+    "change in use",
+    "adjustment",
+    "s17"
+   ]
+  },
+  {
+   "qid": 1507,
+   "qref": "TT-001507",
+   "id": "vatpractical-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Compulsory VAT registration is triggered once taxable supplies exceed what, and within how long must one apply?",
+   "options": {
+    "A": "US$25,000 in 12 months; apply within 30 days",
+    "B": "US$60,000 in 12 months; apply within 60 days",
+    "C": "US$10,000 in 6 months; apply within 14 days"
+   },
+   "correct": "A",
+   "explanation": "Registration is compulsory once taxable supplies exceed US$25,000 in 12 months, with application within 30 days (s 23). The other thresholds/periods are wrong.",
+   "source_ref": "Section B / I; VAT Act s 23",
+   "tags": [
+    "registration",
+    "threshold",
+    "30 days"
+   ]
+  },
+  {
+   "qid": 1508,
+   "qref": "TT-001508",
+   "id": "vatpractical-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mhuka Hardware (Feb 2026): tax-exclusive sales USD 120,000 plus a VAT-inclusive sale of USD 23,100. What is total output tax?",
+   "options": {
+    "A": "USD 18,600",
+    "B": "USD 21,700",
+    "C": "USD 22,180.50"
+   },
+   "correct": "B",
+   "explanation": "Exclusive sales: 120,000 x 15.5% = 18,600; inclusive sale extracted: 23,100 x 15.5/115.5 = 3,100. Total output = 18,600 + 3,100 = USD 21,700. A omits the inclusive sale; C wrongly applies 15.5% to the gross inclusive figure.",
+   "source_ref": "Section D.1 (Case Study 1); rate 15.5%; fraction 15.5/115.5",
+   "tags": [
+    "calculation",
+    "output tax",
+    "Mhuka"
+   ]
+  },
+  {
+   "qid": 1509,
+   "qref": "TT-001509",
+   "id": "vatpractical-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mhuka Hardware has output tax USD 21,700 and input tax of USD 14,000 (stock) + USD 1,000 (staff party, denied) + USD 2,500 (overheads). What is the net VAT and when is it due?",
+   "options": {
+    "A": "USD 5,200 payable, due 15 March 2026",
+    "B": "USD 4,200 payable, due 28 February 2026",
+    "C": "USD 4,200 refund"
+   },
+   "correct": "A",
+   "explanation": "The staff-party entertainment input is denied, so input tax = 14,000 + 2,500 = 16,500. Net = 21,700 - 16,500 = USD 5,200 payable, due by the 15th of the next month (15 March 2026). B wrongly allows the entertainment; C has the sign wrong.",
+   "source_ref": "Section D.1 (Case Study 1); VAT Act s 16, s 28",
+   "tags": [
+    "calculation",
+    "net VAT",
+    "denied input"
+   ]
+  },
+  {
+   "qid": 1510,
+   "qref": "TT-001510",
+   "id": "vatpractical-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Ziya Exports (Mar 2026): output tax USD 9,300; input tax USD 28,000 (fully attributable) + USD 4,945 (apportioned overheads). What is the net VAT result?",
+   "options": {
+    "A": "USD 23,645 refund",
+    "B": "USD 23,645 payable",
+    "C": "USD 18,700 refund"
+   },
+   "correct": "A",
+   "explanation": "Input tax = 28,000 + 4,945 = 32,945; net = 9,300 - 32,945 = -23,645, i.e. a USD 23,645 refund (s 15(6)/s 44), provided s 10(3) export proof is held. B has the sign wrong; C miscomputes.",
+   "source_ref": "Section D.2 (Case Study 2); VAT Act s 15(6), s 44",
+   "tags": [
+    "calculation",
+    "refund",
+    "Ziya"
+   ]
+  },
+  {
+   "qid": 1511,
+   "qref": "TT-001511",
+   "id": "vatpractical-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "If Ziya cannot produce section 10(3) proof for its USD 300,000 exports, ZIMRA reassesses them at 15.5%. Starting from output USD 9,300 and input USD 32,945, what is the new position?",
+   "options": {
+    "A": "Still a USD 23,645 refund",
+    "B": "A USD 22,855 liability (9,300 + 46,500 - 32,945), before additional tax and interest",
+    "C": "A USD 46,500 liability"
+   },
+   "correct": "B",
+   "explanation": "Reassessing the exports adds 300,000 x 15.5% = 46,500 of output tax: 9,300 + 46,500 - 32,945 = USD 22,855 payable, plus s 66 additional tax and interest. The refund is lost (A); C ignores the existing output and input.",
+   "source_ref": "Section D.2 (Case Study 2); VAT Act s 10(3), s 66",
+   "tags": [
+    "calculation",
+    "zero rate lost",
+    "reassessment"
+   ]
+  },
+  {
+   "qid": 1512,
+   "qref": "TT-001512",
+   "id": "vatpractical-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Category C operator (June 2026): standard sales USD 90,000; documented exports USD 40,000; exempt rent USD 10,000; input on stock USD 9,000; a director's car input USD 1,550 (denied); shared overhead input USD 3,000 at a 92.86% taxable ratio. What is the net VAT and due date?",
+   "options": {
+    "A": "USD 2,164 payable, due 15 July 2026",
+    "B": "USD 614 payable, due 15 July 2026",
+    "C": "USD 2,164 refund"
+   },
+   "correct": "A",
+   "explanation": "Output = 90,000 x 15.5% = 13,950 (exports 0, rent 0). Input = 9,000 (stock) + 3,000 x 92.86% = 2,786 (the car is denied) = 11,786. Net = 13,950 - 11,786 = USD 2,164 payable, due 15 July 2026. B wrongly allows the car; C has the sign wrong.",
+   "source_ref": "Section G/H (Answer 1); VAT Act ss 16, 28",
+   "tags": [
+    "calculation",
+    "full return",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 1513,
+   "qref": "TT-001513",
+   "id": "vatpractical-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A retailer rings up a single VAT-inclusive sale of USD 46,200 on 20 February 2026. What is the VAT and the tax-exclusive value?",
+   "options": {
+    "A": "VAT USD 7,161; value USD 39,039",
+    "B": "VAT USD 6,200; value USD 40,000",
+    "C": "VAT USD 6,930; value USD 39,270"
+   },
+   "correct": "B",
+   "explanation": "Inclusive amount -> use the fraction: 46,200 x 15.5/115.5 = USD 6,200; value = 46,200 - 6,200 = USD 40,000 (check 40,000 x 15.5% = 6,200). A wrongly applies 15.5% to the gross; C is incorrect.",
+   "source_ref": "Section G/H (Answer 2); tax fraction 15.5/115.5",
+   "tags": [
+    "calculation",
+    "inclusive extraction"
+   ]
+  },
+  {
+   "qid": 1514,
+   "qref": "TT-001514",
+   "id": "vatpractical-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An exporter's USD 15,000 refund rests on USD 200,000 of zero-rated exports, but it can prove documents for only half. What is the revised position?",
+   "options": {
+    "A": "The refund stands at USD 15,000",
+    "B": "The USD 100,000 unproven exports are reassessed at 15.5% (USD 15,500 output), turning the refund into a net liability of about USD 500 before additional tax and interest",
+    "C": "A USD 31,000 liability"
+   },
+   "correct": "B",
+   "explanation": "Unproven exports lose the zero rate (s 10(3)): 100,000 x 15.5% = 15,500 of output tax. 15,500 - 15,000 = a net liability of about USD 500, before s 66 additional tax and interest. The proven half stays zero-rated, so A and C are wrong.",
+   "source_ref": "Section G/H (Answer 3); VAT Act s 10(3), s 37, s 66",
+   "tags": [
+    "calculation",
+    "proof",
+    "reassessment"
+   ]
+  },
+  {
+   "qid": 1515,
+   "qref": "TT-001515",
+   "id": "vatpractical-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An operator supplies goods with a time of supply of 28 December 2025 (USD 5,000) and another with a time of supply of 5 January 2026 (USD 7,000). What is total output tax?",
+   "options": {
+    "A": "USD 1,860",
+    "B": "USD 1,835",
+    "C": "USD 1,800"
+   },
+   "correct": "B",
+   "explanation": "Time of supply (s 8) fixes the rate: 5,000 x 15% = 750 (2025) and 7,000 x 15.5% = 1,085 (2026); total = USD 1,835. A applies 15.5% to both; C applies 15% to both.",
+   "source_ref": "Section G/H (Answer 5); VAT Act s 8",
+   "tags": [
+    "calculation",
+    "straddle",
+    "time of supply"
+   ]
+  },
+  {
+   "qid": 1516,
+   "qref": "TT-001516",
+   "id": "vatpractical-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Chiremba's shared overhead input tax is USD 4,000, with taxable supplies USD 70,000 and total supplies USD 120,000. How much of the overhead input is recoverable?",
+   "options": {
+    "A": "USD 4,000 in full",
+    "B": "USD 2,333 (4,000 x 58.33%)",
+    "C": "USD 1,667"
+   },
+   "correct": "B",
+   "explanation": "Taxable ratio = 70,000 / 120,000 = 58.33%; recoverable overhead = 4,000 x 58.33% = USD 2,333. Full recovery (A) ignores the exempt clinic; C uses the exempt ratio.",
+   "source_ref": "Section D.3 (Case Study 3); VAT Act s 16; Reg 21",
+   "tags": [
+    "calculation",
+    "apportionment",
+    "Chiremba"
+   ]
+  }
+ ]
+}

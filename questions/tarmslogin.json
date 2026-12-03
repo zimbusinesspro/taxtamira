@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmslogin",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Logging In and Access to the Self-Service Portal",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3959,
+   "qref": "TT-003959",
+   "id": "tarmslogin-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP module covers login, password reset, the user profile and logout?",
+   "options": {
+    "A": "Getting Started",
+    "B": "Taxpayer Registration",
+    "C": "Assignee Management"
+   },
+   "correct": "A",
+   "explanation": "The Getting Started module is the gateway covering SSP account creation, login, password reset, the SSP user profile, changing the password and inactivity logout. Taxpayer Registration (B) issues the TIN; Assignee Management (C) grants other users access.",
+   "source_ref": "Executive Summary; Section A",
+   "tags": [
+    "Getting Started",
+    "login",
+    "module"
+   ]
+  },
+  {
+   "qid": 3960,
+   "qref": "TT-003960",
+   "id": "tarmslogin-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standard SSP login flow?",
+   "options": {
+    "A": "Enter username/email and password, complete browser verification (a code to phone or email) where requested, then land on the 16-module dashboard in User mode",
+    "B": "Enter only a TIN to be logged straight into Taxpayer mode",
+    "C": "Scan a fiscal QR code to authenticate"
+   },
+   "correct": "A",
+   "explanation": "Login is: username (or registered email) + password → browser verification code (to registered phone/email) where the device is not recognised → the 16-module welcome dashboard in User mode. B confuses the TIN (a taxpayer identifier) with login; C is the FDMS invoice-validation flow, not login.",
+   "source_ref": "Executive Summary; Section C.2",
+   "tags": [
+    "login flow",
+    "verification",
+    "User mode"
+   ]
+  },
+  {
+   "qid": 3961,
+   "qref": "TT-003961",
+   "id": "tarmslogin-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statutory provision is the legal reason the SSP is built on one-person-one-login rather than shared departmental passwords?",
+   "options": {
+    "A": "Section 5 of the Income Tax Act — the preservation-of-secrecy duty, with offences for unauthorised disclosure",
+    "B": "Section 80 — the 30% withholding",
+    "C": "Section 72 — quarterly payment dates"
+   },
+   "correct": "A",
+   "explanation": "s 5 imposes the preservation of secrecy over taxpayer information (offences under s 5(5)/(5a)), so the portal uses individual verified logins and recorded access grants to keep every access authorised and attributable — shared logins create exactly the untraceable access s 5 prevents. s 80 (B) and s 72 (C) are unrelated charging/payment provisions.",
+   "source_ref": "Executive Summary; Sections B, H(2); ITA s 5",
+   "tags": [
+    "s 5 secrecy",
+    "one login",
+    "access discipline"
+   ]
+  },
+  {
+   "qid": 3962,
+   "qref": "TT-003962",
+   "id": "tarmslogin-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "After login you arrive in User mode. What must you do to manage a taxpayer's affairs?",
+   "options": {
+    "A": "Nothing — User mode shows all taxpayer data automatically",
+    "B": "Use the 'shift' control to select the taxpayer, entering Taxpayer mode where the full module set and that taxpayer's balances, returns and notifications appear",
+    "C": "Log out and log back in under the taxpayer's TIN"
+   },
+   "correct": "B",
+   "explanation": "User mode has no taxpayer selected and a limited module set; you must shift to the chosen taxpayer to enter Taxpayer mode, where the full module set (subject to role) and that taxpayer's data appear. A is wrong (User mode shows only your user-level items); C misunderstands the user/taxpayer model.",
+   "source_ref": "Section C.3; F(5)",
+   "tags": [
+    "shift",
+    "Taxpayer mode",
+    "User mode"
+   ]
+  },
+  {
+   "qid": 3963,
+   "qref": "TT-003963",
+   "id": "tarmslogin-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the SSP does not recognise your browser/device, what is the browser-verification step?",
+   "options": {
+    "A": "It emails a new permanent password",
+    "B": "It challenges you for a verification code sent to your registered phone or email, which you enter and Verify",
+    "C": "It requires a fingerprint scan"
+   },
+   "correct": "B",
+   "explanation": "Where the device is unrecognised, the portal sends a verification code to your registered phone or email; you retrieve it, enter it and click Verify. This is why current profile contacts matter. A and C are not how SSP verification works.",
+   "source_ref": "Section C.2; C.1",
+   "tags": [
+    "browser verification",
+    "code",
+    "device"
+   ]
+  },
+  {
+   "qid": 3964,
+   "qref": "TT-003964",
+   "id": "tarmslogin-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does 'password reset' differ from 'password change'?",
+   "options": {
+    "A": "Reset is the forgotten-password route (unauthenticated, via Forgot Password → emailed link); change is the known-password route (inside a session, at Getting Started → Changing the Password)",
+    "B": "They are identical processes",
+    "C": "Reset is done inside a session; change is done from the login page"
+   },
+   "correct": "A",
+   "explanation": "Reset is the unauthenticated forgotten-password route from the login page (Forgot Password → emailed reset link); change is the authenticated route inside a valid session (Changing the Password — current password once, new password twice). C reverses them; B wrongly equates them.",
+   "source_ref": "Sections C.4, C.6, H(5)",
+   "tags": [
+    "password reset",
+    "password change",
+    "Forgot Password"
+   ]
+  },
+  {
+   "qid": 3965,
+   "qref": "TT-003965",
+   "id": "tarmslogin-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens after repeated incorrect login attempts, and what is the practical rule the lesson gives?",
+   "options": {
+    "A": "Nothing — you can keep guessing indefinitely",
+    "B": "The account is temporarily locked as a brute-force defence; the rule is to stop after two failures and use Forgot Password rather than guessing into a lock",
+    "C": "The account is permanently deleted"
+   },
+   "correct": "B",
+   "explanation": "Repeated incorrect attempts temporarily lock the account (a brute-force defence); the practical rule is to stop after two failures and use Forgot Password, especially on a deadline day, because a lock plus a support queue can cost the filing day. A and C overstate or understate the effect.",
+   "source_ref": "Sections C.5, F(3), H(5)",
+   "tags": [
+    "account lock",
+    "brute-force",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 3966,
+   "qref": "TT-003966",
+   "id": "tarmslogin-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How is a locked account resolved?",
+   "options": {
+    "A": "By changing the password from inside the portal",
+    "B": "By waiting out the prescribed lock period or contacting ZIMRA support — not through the user's own screens",
+    "C": "By creating a second user account"
+   },
+   "correct": "B",
+   "explanation": "A lock is resolved by waiting out the prescribed period or contacting ZIMRA support; it is not fixed from the user's own screens (and is avoided by switching to Forgot Password after early failures). A describes the change route (needs a valid session); C does not unlock the account.",
+   "source_ref": "Sections C.5, H(5); Table (access events)",
+   "tags": [
+    "account lock",
+    "ZIMRA support",
+    "resolution"
+   ]
+  },
+  {
+   "qid": 3967,
+   "qref": "TT-003967",
+   "id": "tarmslogin-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the SSP user profile (Getting Started → SSP User Profile) hold, and how does it differ from the taxpayer profile?",
+   "options": {
+    "A": "It holds your username, phone and email; it is distinct from the taxpayer profile, so changing your user email does nothing to the taxpayer's registered particulars (and vice versa)",
+    "B": "It holds the taxpayer's bank details and revenue heads",
+    "C": "It is the same thing as the taxpayer profile"
+   },
+   "correct": "A",
+   "explanation": "The SSP user profile maintains your username, phone and email (where verification codes and reset links go); it is distinct from the taxpayer profile under Taxpayer Information, so changing your user email does not update the taxpayer's particulars. B and C conflate the two profiles.",
+   "source_ref": "Sections C.7, F(6)",
+   "tags": [
+    "user profile",
+    "taxpayer profile",
+    "contacts"
+   ]
+  },
+  {
+   "qid": 3968,
+   "qref": "TT-003968",
+   "id": "tarmslogin-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress maintaining the SSP user profile's phone and email before they change in real life?",
+   "options": {
+    "A": "Because ZIMRA charges for profile updates",
+    "B": "Because verification codes and reset links go to whatever contacts are on file — a stale contact point can lock you out of your own recovery path",
+    "C": "Because the taxpayer's ITF 263 depends on the user's email"
+   },
+   "correct": "B",
+   "explanation": "Verification codes and reset links go to the phone/email on the user profile, so a stale contact point can lock you out of recovery — update the profile the day your contacts change. A invents a fee; C confuses the user profile with the taxpayer profile (ITF 263 checks run against the taxpayer profile).",
+   "source_ref": "Sections C.1, C.7, F(2)",
+   "tags": [
+    "recovery contacts",
+    "stale profile",
+    "lockout"
+   ]
+  },
+  {
+   "qid": 3969,
+   "qref": "TT-003969",
+   "id": "tarmslogin-q11",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the SSP do with an idle session, and what habit does the lesson recommend?",
+   "options": {
+    "A": "It keeps the session open indefinitely; no logout is needed",
+    "B": "It automatically logs out after a period of inactivity, but the recommended habit is to click Log Out deliberately, especially on shared devices",
+    "C": "It emails a warning but never logs out"
+   },
+   "correct": "B",
+   "explanation": "The SSP automatically logs out idle sessions as a backstop, but the lesson insists on deliberate Log Out — an abandoned authenticated session on a shared computer is open access to every taxpayer you represent, a direct s 5 secrecy exposure. A and C misstate the behaviour.",
+   "source_ref": "Sections C.8, F(7); ITA s 5",
+   "tags": [
+    "inactivity logout",
+    "log out",
+    "shared devices"
+   ]
+  },
+  {
+   "qid": 3970,
+   "qref": "TT-003970",
+   "id": "tarmslogin-q12",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An accountant logs in, sees 'no pending returns', and concludes the company has nothing to file — yet a VAT 7 is due. What is the most likely explanation?",
+   "options": {
+    "A": "ZIMRA has waived the return",
+    "B": "The accountant is in User mode (no taxpayer selected) or has shifted to the wrong taxpayer, so the company's Pending Tax Returns are invisible — confirm the active taxpayer name and check Pending Tax Returns in Taxpayer mode",
+    "C": "The VAT 7 is no longer required for any taxpayer"
+   },
+   "correct": "B",
+   "explanation": "In User mode or in the wrong taxpayer, the company's Pending Tax Returns are invisible and easily misread as 'nothing to file'; the habit is to confirm the active taxpayer name on screen and check Tax Return Management → Pending Tax Returns in Taxpayer mode. A and C invent waivers that do not exist.",
+   "source_ref": "Sections C.3, F(5), H(3)",
+   "tags": [
+    "scenario",
+    "wrong mode",
+    "pending returns"
+   ]
+  },
+  {
+   "qid": 3971,
+   "qref": "TT-003971",
+   "id": "tarmslogin-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson insist on at least two users with submission rights per taxpayer?",
+   "options": {
+    "A": "Because ZIMRA requires a minimum of two accounts to register",
+    "B": "Because a single login is a single point of human failure before every deadline — redundancy of people with access is part of compliance, since the law judges submission time, not effort",
+    "C": "Because two users halve the filing fees"
+   },
+   "correct": "B",
+   "explanation": "A single authorised user is a single point of failure on deadline day (lockout, departure); maintaining at least two users with submission rights provides redundancy, because the law judges the submission time and 'I could not log in' is no defence. A and C invent a ZIMRA rule and fees.",
+   "source_ref": "Sections D.2, D.4, F(8), I",
+   "tags": [
+    "two users",
+    "redundancy",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 3972,
+   "qref": "TT-003972",
+   "id": "tarmslogin-q14",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "The clerk who held the firm's ONLY SSP login resigned; her email is deactivated, the password is unknown, and the P2 is due on the 10th. What is the correct immediate sequence?",
+   "options": {
+    "A": "Wait until the email is reactivated, even if that means filing late",
+    "B": "Have any other user with assignee rights file the P2 on time; if none exists, a director/public officer contacts ZIMRA support with identity proof to recover access while a new user registers, and the P2 is filed the moment access exists",
+    "C": "Create a brand-new taxpayer registration to get a fresh login"
+   },
+   "correct": "B",
+   "explanation": "First look for another user holding assignee rights to file on time; failing that, a director/public officer escalates to ZIMRA support with identity proof to recover the orphaned account while a new staff member registers as a user, and the P2 is filed the moment access exists (the deadline judges submission). A accepts needless lateness; C wrongly duplicates the taxpayer registration.",
+   "source_ref": "Sections D.4, H(4)",
+   "tags": [
+    "scenario",
+    "orphaned login",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 3973,
+   "qref": "TT-003973",
+   "id": "tarmslogin-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "On a deadline day an accountant's login fails twice. What is the correct first action?",
+   "options": {
+    "A": "Keep entering passwords until one works",
+    "B": "Stop — do not burn remaining attempts toward a lock — and use Forgot Password to reset via the registered email",
+    "C": "Immediately create a new taxpayer record"
+   },
+   "correct": "B",
+   "explanation": "The drill is: stop after two failures (don't burn attempts toward a lock), then use Forgot Password to reset via the registered email (about two minutes if current); if the reset email is inaccessible, escalate to a second authorised user. A risks a lock plus support queue; C is irrelevant to login recovery.",
+   "source_ref": "Sections C.5, D.4, F(3)",
+   "tags": [
+    "scenario",
+    "deadline drill",
+    "Forgot Password"
+   ]
+  },
+  {
+   "qid": 3974,
+   "qref": "TT-003974",
+   "id": "tarmslogin-q16",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A sole trader receives an email that looks like it is from ZIMRA, containing a login link. What is the correct response?",
+   "options": {
+    "A": "Click the link and enter credentials — emails from ZIMRA are always genuine",
+    "B": "Treat it as phishing — never enter credentials from an emailed link; navigate directly to the URL or use a bookmark, since ZIMRA's substantive communications arrive in the portal's Notifications",
+    "C": "Forward the link to colleagues to log in faster"
+   },
+   "correct": "B",
+   "explanation": "Phishing campaigns mimic ZIMRA; credentials must never be entered from an emailed link. Type the URL or use a bookmark, and treat unsolicited 'ZIMRA' emails with login links as hostile — real correspondence lands in the portal's Notifications. A and C invite credential theft.",
+   "source_ref": "Sections C.2, D.1, F(4)",
+   "tags": [
+    "scenario",
+    "phishing",
+    "Notifications"
+   ]
+  },
+  {
+   "qid": 3975,
+   "qref": "TT-003975",
+   "id": "tarmslogin-q17",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Mbare Hardware has an accountant, an assistant and an external adviser. What is the correct SSP access setup?",
+   "options": {
+    "A": "One shared 'company login' on a sticky note for everyone",
+    "B": "Three separate user accounts, each granted appropriate roles over the company through Assignee Management; when someone leaves, their assignee access is removed — there is no shared password to rotate",
+    "C": "Each person registers the company afresh under their own TIN"
+   },
+   "correct": "B",
+   "explanation": "Correct setup is three separate user accounts with appropriate roles (e.g. assistant = preparer; accountant = submitter/payment authoriser; adviser = read-only/preparation), granted via Assignee Management; departures are handled by removing assignee access. A fails s 5 discipline and attribution; C wrongly duplicates the taxpayer.",
+   "source_ref": "Sections C.9, D.2, F(1)",
+   "tags": [
+    "scenario",
+    "Assignee Management",
+    "roles"
+   ]
+  },
+  {
+   "qid": 3976,
+   "qref": "TT-003976",
+   "id": "tarmslogin-q18",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the authorship of a submitted return have legal weight, per the lesson?",
+   "options": {
+    "A": "Because a submitted s 37A self-assessment return constitutes the assessment (s 37A(10)-(11)), so 'who submitted this return?' matters — individual logins give every submission an attributable author",
+    "B": "Because ZIMRA pays a bonus to the submitting user",
+    "C": "Because only the Commissioner may submit returns"
+   },
+   "correct": "A",
+   "explanation": "Because a submitted s 37A return constitutes the assessment (s 37A(10)-(11)), the question 'who submitted this return?' has legal weight; individual logins make every submission attributable — protective for the professional as much as for ZIMRA. B and C are incorrect.",
+   "source_ref": "Sections B, H(2); ITA s 37A(10)-(11)",
+   "tags": [
+    "s 37A",
+    "attribution",
+    "authorship"
+   ]
+  },
+  {
+   "qid": 3977,
+   "qref": "TT-003977",
+   "id": "tarmslogin-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does a public officer or representative taxpayer legitimately obtain access to a company's affairs on the SSP?",
+   "options": {
+    "A": "By logging in under the company's own credentials",
+    "B": "As a user granted appropriate rights over the taxpayer (Assignee Management + ZIMRA records), with answerability under ss 53-61 — not by impersonating the taxpayer",
+    "C": "By sharing the password with all directors"
+   },
+   "correct": "B",
+   "explanation": "The Act recognises representative taxpayers (ss 53-56) and the public officer (s 61); in portal terms they obtain access as a user granted rights over the taxpayer, not by impersonating it. A and C describe credential-sharing, which the one-login design and s 5 forbid.",
+   "source_ref": "Sections B, C.9; ITA ss 53-56, 61",
+   "tags": [
+    "public officer",
+    "representative",
+    "access grant"
+   ]
+  },
+  {
+   "qid": 3978,
+   "qref": "TT-003978",
+   "id": "tarmslogin-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is 'I could not log in' a valid statutory defence to late filing?",
+   "options": {
+    "A": "Yes — login problems automatically extend the deadline",
+    "B": "No — filing deadlines are met by submission, and submission requires access; login health is part of compliance, not an excuse",
+    "C": "Yes — but only for individuals, not companies"
+   },
+   "correct": "B",
+   "explanation": "Deadlines are met by submission, which presupposes a working login; 'I could not log in' is not a statutory defence to late filing, which is why login health (current contacts, known passwords, a second authorised user) is treated as part of compliance. A and C invent excuses.",
+   "source_ref": "Sections A, D.4, I",
+   "tags": [
+    "deadline",
+    "submission",
+    "no defence"
+   ]
+  },
+  {
+   "qid": 3979,
+   "qref": "TT-003979",
+   "id": "tarmslogin-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does ZIMRA's own guidance recommend about passwords?",
+   "options": {
+    "A": "Use a simple password shared with the team for convenience",
+    "B": "Use a strong password and rotate it at least annually",
+    "C": "Never change the password once set"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA's guidance is to use a strong password and rotate it at least annually (the change is done at Getting Started → Changing the Password). A breaches the one-login/secrecy discipline; C contradicts the rotation advice.",
+   "source_ref": "Sections C.6, I (security housekeeping)",
+   "tags": [
+    "password",
+    "rotation",
+    "security"
+   ]
+  },
+  {
+   "qid": 3980,
+   "qref": "TT-003980",
+   "id": "tarmslogin-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "If your registered email and phone are both lost, how do you recover SSP access?",
+   "options": {
+    "A": "Self-serve through Forgot Password as usual",
+    "B": "Contact ZIMRA support with proof of identity — the portal cannot send secrets to an address you no longer control, so prevention (keeping the profile current) is the cure",
+    "C": "Create a new login with the same username"
+   },
+   "correct": "B",
+   "explanation": "If the registered contacts are lost, self-service fails (the portal cannot send reset secrets to an address you do not hold), so recovery is via ZIMRA support with identity proof — and prevention by keeping the profile current is the real cure. A assumes accessible contacts; C is not how recovery works.",
+   "source_ref": "Sections C.4, Table (access events)",
+   "tags": [
+    "lost contacts",
+    "ZIMRA support",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 3981,
+   "qref": "TT-003981",
+   "id": "tarmslogin-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on SSP login or access mechanics?",
+   "options": {
+    "A": "Yes — several Supreme Court cases govern the login flow",
+    "B": "No — the lesson states honestly there is none; the adjacent authority (Afritrade 21-SC-003 on the public officer) sits behind the representation concepts and s 5 secrecy",
+    "C": "Yes — Afritrade was decided on the password-reset screen"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that no reported case addresses portal login/access mechanics; Afritrade 21-SC-003 concerns the public officer's answerability (treated in the Income Tax Course) and sits behind the representation concepts, not the login screens. A and C overstate the case law.",
+   "source_ref": "Sections B, E; Afritrade 21-SC-003",
+   "tags": [
+    "case law",
+    "candour",
+    "Afritrade"
+   ]
+  },
+  {
+   "qid": 3982,
+   "qref": "TT-003982",
+   "id": "tarmslogin-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An employee needs to manage the employer's affairs on the SSP. How should access be obtained?",
+   "options": {
+    "A": "The employee logs in using the company's TIN",
+    "B": "The employee uses their own user account and is granted assignee rights over the taxpayer through Assignee Management",
+    "C": "The employee shares the accountant's password"
+   },
+   "correct": "B",
+   "explanation": "An employee manages the employer's affairs through their own user account plus assignee rights granted by the taxpayer in Assignee Management (Roles, Assignees) — never by impersonating the taxpayer or sharing a password. A and C breach the one-login/s 5 discipline.",
+   "source_ref": "Section C.9 (access summary table)",
+   "tags": [
+    "scenario",
+    "employee access",
+    "assignee"
+   ]
+  },
+  {
+   "qid": 3983,
+   "qref": "TT-003983",
+   "id": "tarmslogin-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a staff member with SSP access leaves, what is the correct action, and why is it simpler under the one-login model?",
+   "options": {
+    "A": "Rotate the shared company password immediately",
+    "B": "Remove/deactivate their assignee access in Assignee Management — because each person has an individual login, there is no shared password to rotate, and departures are processed within days",
+    "C": "Delete the taxpayer record and re-register"
+   },
+   "correct": "B",
+   "explanation": "Under one-person-one-login a leaver's access is removed by deactivating their assignee grant in Assignee Management; there is no shared password to rotate, so a departure is a routine removal rather than a security incident. A presupposes a shared password (the wrong model); C is absurdly disproportionate.",
+   "source_ref": "Sections D.2, D.3, F(1); Table (access events)",
+   "tags": [
+    "leaver",
+    "Assignee Management",
+    "deactivate"
+   ]
+  },
+  {
+   "qid": 3984,
+   "qref": "TT-003984",
+   "id": "tarmslogin-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A large group's tax manager wants to demonstrate access control to auditors. Which practice best supports this?",
+   "options": {
+    "A": "Keeping one master login that only the manager uses",
+    "B": "Maintaining an access matrix (per entity/TIN, per user, per role) reviewed quarterly alongside the Assignee Management list, with leavers and movers processed on HR's trigger",
+    "C": "Sharing logins but logging who used them in a spreadsheet"
+   },
+   "correct": "B",
+   "explanation": "At group scale, login hygiene becomes governance: an access matrix (per TIN, per user, per role) reviewed quarterly with the Assignee Management list, leavers/movers processed on HR's trigger, and payment-authoriser rights held by fewer people — this matrix is evidence of control for audit. A and C undermine attribution and the audit trail.",
+   "source_ref": "Section D.3",
+   "tags": [
+    "scenario",
+    "access matrix",
+    "governance"
+   ]
+  },
+  {
+   "qid": 3985,
+   "qref": "TT-003985",
+   "id": "tarmslogin-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of these is NOT a legitimate way to obtain access to a taxpayer's affairs on the SSP?",
+   "options": {
+    "A": "An individual using their own account and shifting to themselves as taxpayer",
+    "B": "A tax agent using their own account plus a tax agent assignment",
+    "C": "Anyone logging in under another person's credentials"
+   },
+   "correct": "C",
+   "explanation": "The access summary lists own-account routes for individuals, employees (assignees), tax agents (agent assignment) and public officers/representatives; it expressly marks 'anyone using another person's login' as never legitimate. A and B are legitimate routes.",
+   "source_ref": "Section C.9 (access summary table); F(1)",
+   "tags": [
+    "legitimate access",
+    "credentials",
+    "never legitimate"
+   ]
+  },
+  {
+   "qid": 3986,
+   "qref": "TT-003986",
+   "id": "tarmslogin-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three contact/profile dependencies a user needs in place before first login?",
+   "options": {
+    "A": "A completed SSP user registration with a password-creation link, the password set via that link, and ongoing access to the registered email and phone (where verification codes go)",
+    "B": "A TIN, an ITF 263 and a bank account",
+    "C": "Two passwords and a fiscal device"
+   },
+   "correct": "A",
+   "explanation": "Before first login you need a completed SSP user registration (with the emailed password-creation link), the password set via that link, and ongoing access to the registered email and phone — the most-neglected dependency, since codes go there. B lists taxpayer-level items; C is unrelated.",
+   "source_ref": "Section C.1",
+   "tags": [
+    "first login",
+    "dependencies",
+    "contacts"
+   ]
+  },
+  {
+   "qid": 3987,
+   "qref": "TT-003987",
+   "id": "tarmslogin-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where do ZIMRA's substantive communications to a taxpayer actually arrive (as opposed to phishing emails)?",
+   "options": {
+    "A": "In the portal's Notifications module",
+    "B": "Only by post",
+    "C": "Through the Forgot Password link"
+   },
+   "correct": "A",
+   "explanation": "The lesson notes ZIMRA's substantive communications arrive in the portal's Notifications — which is why an unsolicited emailed 'ZIMRA' login link should be treated as phishing. B and C are not the channels for ZIMRA communications.",
+   "source_ref": "Section F(4)",
+   "tags": [
+    "Notifications",
+    "phishing",
+    "communications"
+   ]
+  },
+  {
+   "qid": 3988,
+   "qref": "TT-003988",
+   "id": "tarmslogin-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must a user confirm the active taxpayer name before any submission or payment?",
+   "options": {
+    "A": "Because acting in the wrong taxpayer (after a careless shift) is a real and recurring error that can file or pay against the wrong entity",
+    "B": "Because the portal blocks all actions until the name is confirmed",
+    "C": "Because the taxpayer name is needed to log in"
+   },
+   "correct": "A",
+   "explanation": "Working in the wrong taxpayer after a careless shift is a recurring error, so the habit is to verify the active taxpayer name before any submission or payment. B is false (the portal does not force confirmation); C confuses login with the shift step.",
+   "source_ref": "Sections C.3, F(5)",
+   "tags": [
+    "active taxpayer",
+    "shift",
+    "verification habit"
+   ]
+  }
+ ]
+}

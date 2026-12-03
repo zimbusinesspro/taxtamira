@@ -1,0 +1,751 @@
+{
+ "lesson_slug": "debtinterestpenalties",
+ "module": "Tax Debt Management",
+ "lesson_title": "Interest and Penalties on Tax Debt",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3095,
+   "qref": "TT-003095",
+   "id": "debtinterestpenalties-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the four components into which a tax debt should be dismantled before any computation?",
+   "options": {
+    "A": "Principal, interest, penalty/additional tax, and civil/criminal penalties",
+    "B": "Output tax, input tax, interest, and refund",
+    "C": "Assessment, objection, appeal, and write-off"
+   },
+   "correct": "A",
+   "explanation": "The lesson's central framework is that a tax debt has four components — principal, interest, penalty/additional tax, and civil/criminal penalties — each charged, timed and relieved differently. B lists VAT mechanics, not debt components. C lists procedural stages, not the anatomy of a debt.",
+   "source_ref": "Section C, Sub-concept 1; Table 1",
+   "tags": [
+    "components",
+    "debt-anatomy",
+    "four-components"
+   ]
+  },
+  {
+   "qid": 3096,
+   "qref": "TT-003096",
+   "id": "debtinterestpenalties-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which statement correctly characterises interest on overdue tax?",
+   "options": {
+    "A": "It is punitive and capped at 100% of the principal",
+    "B": "It is compensatory — the time-value price of the State being kept out of its money — and runs automatically from the due date",
+    "C": "It is discretionary and only imposed where the Commissioner finds an intent to evade"
+   },
+   "correct": "B",
+   "explanation": "Interest is compensatory: the rent on money the State should have had, running automatically from the due date; it is mandatory once tax is late (s 71(2) \"shall be payable\"). A describes a penalty, not interest. C is wrong: interest is automatic, not dependent on intent — only its waiver is discretionary.",
+   "source_ref": "Sections A and C, Sub-concept 2; s 71(2) ITA",
+   "tags": [
+    "interest",
+    "compensatory",
+    "section-71-2"
+   ]
+  },
+  {
+   "qid": 3097,
+   "qref": "TT-003097",
+   "id": "debtinterestpenalties-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "From what date does interest under s 71(2) of the Income Tax Act run?",
+   "options": {
+    "A": "From the date of assessment or demand",
+    "B": "From the original due date, until the tax is paid in full, on the declining balance",
+    "C": "From the date the objection or appeal is finally decided"
+   },
+   "correct": "B",
+   "explanation": "Section 71(2) runs interest on \"so much … as from time to time remains unpaid\" from the due date to the date of payment in full — declining balance, continuous accrual (Man (Pvt) Ltd 20-HH-078). A is a common pitfall: interest does NOT start at assessment; the years between liability and assessment are chargeable. C is wrong: pay-now-argue-later means interest keeps running during disputes.",
+   "source_ref": "Section B (s 71(2)); Section F (pitfalls); Man (Pvt) Ltd v ZIMRA 20-HH-078",
+   "tags": [
+    "interest",
+    "due-date",
+    "declining-balance",
+    "section-71-2"
+   ]
+  },
+  {
+   "qid": 3098,
+   "qref": "TT-003098",
+   "id": "debtinterestpenalties-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the Fifth Schedule (SI 25/2025), what VAT interest rates apply to local-currency and foreign-currency debt respectively?",
+   "options": {
+    "A": "10% local; bank policy rate + 5% foreign",
+    "B": "Bank policy rate + 5% local; flat 10% foreign",
+    "C": "25% on both local and foreign currency"
+   },
+   "correct": "B",
+   "explanation": "The Fifth Schedule as substituted by SI 25/2025 prescribes paragraph 1 (local currency) at the bank policy rate plus 5%, and paragraph 2 (foreign currency) at a flat 10%. A reverses the two. C states the old SI 53/2021 rate (25%), now superseded.",
+   "source_ref": "Section B (Fifth Schedule, SI 25/2025); VAT s 39(2)(a)(ii)",
+   "tags": [
+    "VAT",
+    "interest-rate",
+    "fifth-schedule",
+    "SI-25-2025"
+   ]
+  },
+  {
+   "qid": 3099,
+   "qref": "TT-003099",
+   "id": "debtinterestpenalties-q05",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Pamberi Hardware owes USD 8,000 of foreign-currency output tax and pays two full months and into a third part-month late. Using the s 39(2)(a) penalty and Fifth Schedule interest (10% p.a. forex, per month or part of a month), what is the total demand?",
+   "options": {
+    "A": "USD 16,200",
+    "B": "USD 8,200",
+    "C": "USD 16,000"
+   },
+   "correct": "A",
+   "explanation": "Principal 8,000 + penalty 8,000 (100%, s 39(2)(a)(i)) + interest 8,000 × 10% × 3/12 = 200 (three months-or-parts; the part-month counts whole) = USD 16,200. B omits the 100% penalty. C omits the interest. The 'per month or part of a month' rule makes the third part-month a full month.",
+   "source_ref": "Section D (SME VAT example); VAT s 39(2)(a)",
+   "tags": [
+    "calculation",
+    "VAT",
+    "penalty",
+    "interest",
+    "part-month"
+   ]
+  },
+  {
+   "qid": 3100,
+   "qref": "TT-003100",
+   "id": "debtinterestpenalties-q06",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A VAT operator owes USD 10,000 of foreign-currency output tax and pays two months and three days after the first day of the month following the due month. Compute the s 39 penalty and interest.",
+   "options": {
+    "A": "Penalty USD 10,000; interest USD 250 (three months-or-parts at 10% p.a.)",
+    "B": "Penalty USD 10,000; interest USD 167 (two months at 10% p.a.)",
+    "C": "Penalty USD 5,000; interest USD 250"
+   },
+   "correct": "A",
+   "explanation": "Penalty (s 39(2)(a)(i)) = 100% of tax = USD 10,000. Interest (Fifth Schedule para 2, 10% p.a. forex, per month or part of a month): two months plus three days = three months-or-parts, so 10,000 × 10% × 3/12 = USD 250. B wrongly pro-rates the three days away (VAT interest is not day-counted). C halves the penalty incorrectly.",
+   "source_ref": "Section H (Answer 3); VAT s 39(2)(a); Fifth Schedule para 2",
+   "tags": [
+    "calculation",
+    "VAT",
+    "part-of-a-month",
+    "penalty"
+   ]
+  },
+  {
+   "qid": 3101,
+   "qref": "TT-003101",
+   "id": "debtinterestpenalties-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does paying VAT \"one day into a new month\" matter so much for interest?",
+   "options": {
+    "A": "Because interest is pro-rated to the exact day, so one day adds a trivial amount",
+    "B": "Because VAT interest is charged for each month or part of a month, so a single day into a new month attracts a full month's interest",
+    "C": "Because a one-day delay converts the debt into foreign currency automatically"
+   },
+   "correct": "B",
+   "explanation": "Section 39(2)(a)(ii) charges interest for each month or part of a month; paying even one day into a new month triggers a full month's interest for that month. A is the pitfall the lesson warns against — VAT interest is NOT day-counted. C is unrelated: currency is fixed by how the tax was collected, not by a day's delay.",
+   "source_ref": "Section C, Sub-concept 2; Section F (pitfalls); VAT s 39(2)(a)(ii)",
+   "tags": [
+    "VAT",
+    "part-of-a-month",
+    "interest",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 3102,
+   "qref": "TT-003102",
+   "id": "debtinterestpenalties-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 46(1)(a), how is additional tax measured where a taxpayer defaults in rendering a return?",
+   "options": {
+    "A": "Always exactly 100% of the tax chargeable, with no alternative measure",
+    "B": "The greater of 100% of the tax chargeable or the maximum fine prescribed in s 81(1) for failing to submit a return",
+    "C": "The lesser of 50% of the tax or a fixed US$30 penalty"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1)(a) sets additional tax for non-filing at the GREATER of 100% of the tax chargeable or the maximum s 81(1) fine. For a substantial taxpayer the 100% dominates; for a nil/small liability the fine yardstick can dominate (e.g. a dormant company with nil tax). A ignores the fine alternative. C invents figures not in the section.",
+   "source_ref": "Section B (s 46(1)(a)); Section C, Sub-concept 3",
+   "tags": [
+    "additional-tax",
+    "section-46",
+    "greater-of",
+    "non-filing"
+   ]
+  },
+  {
+   "qid": 3103,
+   "qref": "TT-003103",
+   "id": "debtinterestpenalties-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Rudo's company files on time but cannot pay USD 20,000 (pays nine months late). Chipo's company FAILS to file the return for the same USD 20,000 and pays after assessment. What is the additional-tax difference?",
+   "options": {
+    "A": "Both face the same s 46 additional tax because both paid late",
+    "B": "Rudo faces no s 46(1)(a) additional tax (only interest); Chipo faces s 46(1)(a) additional tax of about USD 20,000 plus interest",
+    "C": "Rudo faces additional tax but Chipo does not, because Chipo had no return on file"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1)(a) is triggered by default in RENDERING a return, not by late payment. Rudo filed on time, so no additional tax — only s 71(2) interest. Chipo failed to file, so additional tax of the greater of 100% (USD 20,000) or the max s 81(1) fine applies, plus interest. A is wrong: late payment alone does not trigger s 46(1)(a). C inverts the result.",
+   "source_ref": "Section H (Answer 1); s 46(1)(a); s 71(2)",
+   "tags": [
+    "scenario",
+    "additional-tax",
+    "filing",
+    "section-46"
+   ]
+  },
+  {
+   "qid": 3104,
+   "qref": "TT-003104",
+   "id": "debtinterestpenalties-q10",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A taxpayer assessed additional tax in 2022 is found in a 2026 audit to have made an incorrect statement understating income tax by USD 100,000. What is the additional-tax consequence?",
+   "options": {
+    "A": "USD 100,000 (100% under s 46(1)(c)), no multiplier",
+    "B": "USD 200,000 — the s 46(1)(c) difference (USD 100,000) doubled by the s 46(1a) repeat multiplier",
+    "C": "USD 50,000, because incorrect statements attract only half the standard rate"
+   },
+   "correct": "B",
+   "explanation": "The base additional tax for an incorrect statement is the difference (USD 100,000, i.e. 100%) under s 46(1)(c). Because the taxpayer was previously made liable for additional tax (2022), the s 46(1a) repeat multiplier applies: 2× = USD 200,000. The trigger is prior LIABILITY, not prior conviction, and it applies even though the later default is under a different paragraph. A ignores the multiplier; C invents a half-rate.",
+   "source_ref": "Section H (Answer 4); s 46(1)(c) and s 46(1a)",
+   "tags": [
+    "calculation",
+    "repeat-multiplier",
+    "section-46-1a",
+    "200-percent"
+   ]
+  },
+  {
+   "qid": 3105,
+   "qref": "TT-003105",
+   "id": "debtinterestpenalties-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What triggers the s 46(1a) repeat multiplier that turns 100% additional tax into 200%?",
+   "options": {
+    "A": "A prior criminal conviction for a tax offence",
+    "B": "Prior liability for additional tax under any paragraph of s 46(1); the later default may be under the same or a different paragraph",
+    "C": "Two separate audits in the same year of assessment"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1a) doubles the amount where a taxpayer previously made liable for additional tax under any paragraph again does something rendering him liable — the trigger is prior liability, not prior conviction or payment, and the later default need not be under the same paragraph. A is wrong: a conviction is not required. C misstates the trigger.",
+   "source_ref": "Section C, Sub-concept 3; s 46(1a); PL Mines 15-HH-466",
+   "tags": [
+    "repeat-multiplier",
+    "section-46-1a",
+    "prior-liability"
+   ]
+  },
+  {
+   "qid": 3106,
+   "qref": "TT-003106",
+   "id": "debtinterestpenalties-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "According to PL Mines (Pvt) Ltd v ZIMRA 15-HH-466, how do the six paragraphs of s 46(1) operate?",
+   "options": {
+    "A": "They are cumulative — the Commissioner adds the amounts under each applicable paragraph",
+    "B": "They are disjunctive — the Commissioner selects the paragraph that fits; he does not stack them; 100% is the starting point",
+    "C": "They apply only to companies, never to individuals"
+   },
+   "correct": "B",
+   "explanation": "PL Mines confirms the s 46(1) paragraphs are disjunctive: the Commissioner picks the applicable head rather than aggregating them, and 100% is the starting point for additional tax. A is wrong: they are not stacked. C is wrong: s 46 applies to any taxpayer.",
+   "source_ref": "Section E (PL Mines 15-HH-466); Section C, Sub-concept 3",
+   "tags": [
+    "section-46",
+    "disjunctive",
+    "PL-Mines",
+    "case-law"
+   ]
+  },
+  {
+   "qid": 3107,
+   "qref": "TT-003107",
+   "id": "debtinterestpenalties-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under what test may the Commissioner remit income-tax additional tax under s 46(6)?",
+   "options": {
+    "A": "A threefold test of no loss to the State, no benefit to the taxpayer, and no intent",
+    "B": "A single-limb intent test — that the default/omission was not due to an intent to defraud, postpone or evade",
+    "C": "Only where the taxpayer pays the principal plus 50% of the interest first"
+   },
+   "correct": "B",
+   "explanation": "Section 46(6) is a single-limb intent test: the Commissioner may remit where the default was not due to an intent to defraud/postpone, or the omission/incorrect statement/non-disclosure was not due to an intent to evade. A is the VAT s 39(5) threefold test, a different gateway. C invents a precondition.",
+   "source_ref": "Section B and C, Sub-concept 4; s 46(6)",
+   "tags": [
+    "remission",
+    "section-46-6",
+    "intent-test"
+   ]
+  },
+  {
+   "qid": 3108,
+   "qref": "TT-003108",
+   "id": "debtinterestpenalties-q14",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What must be satisfied for remission of VAT penalty or interest under s 39(5)?",
+   "options": {
+    "A": "Any one of: no loss to the State, no benefit to the operator, or no intent",
+    "B": "No financial loss to the State OR no financial benefit to the operator; AND no intent to avoid or postpone liability",
+    "C": "Only that the operator eventually paid the principal in full"
+   },
+   "correct": "B",
+   "explanation": "Section 39(5) is a threefold, partly conjunctive test: limbs (a) no loss to the State and (b) no benefit to the operator are ALTERNATIVES, but the no-intent limb (c) is MANDATORY and must always be met. A is wrong: the no-intent limb is not optional. C is wrong: paying the principal does not by itself earn remission.",
+   "source_ref": "Section B and C, Sub-concept 4; s 39(5); VSL 19-HH-023",
+   "tags": [
+    "remission",
+    "VAT",
+    "section-39-5",
+    "threefold-test"
+   ]
+  },
+  {
+   "qid": 3109,
+   "qref": "TT-003109",
+   "id": "debtinterestpenalties-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A registered operator paid VAT one month late, earned no interest on the retained funds, caused ZIMRA no net loss, and the lateness was due to a bank error. Which remission gateway applies and is success likely?",
+   "options": {
+    "A": "Section 46(6); unlikely, because additional tax is never remitted",
+    "B": "Section 39(5); likely, because no loss to the State, no benefit, and no intent to avoid/postpone are all satisfied",
+    "C": "The s 71(2) proviso; certain, because a bank error is always a special circumstance"
+   },
+   "correct": "B",
+   "explanation": "VAT remission runs through s 39(5). On these facts no interest earned (no benefit), no net loss to the State, and a bank error (no intent to avoid/postpone) satisfy the threefold test, so the operator has a strong case (compare VSL/E.J/R/G; GTO shows ZIMRA silence can reinforce). The principal is still never remitted. A applies the wrong (income-tax) gateway. C invokes an income-tax interest proviso, not the VAT route.",
+   "source_ref": "Section H (Answer 5); s 39(5)",
+   "tags": [
+    "scenario",
+    "remission",
+    "VAT",
+    "section-39-5"
+   ]
+  },
+  {
+   "qid": 3110,
+   "qref": "TT-003110",
+   "id": "debtinterestpenalties-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the proviso to s 71(2), when may the Commissioner extend time for payment WITHOUT charging income-tax interest?",
+   "options": {
+    "A": "Whenever the taxpayer makes an honest error",
+    "B": "In special circumstances — a higher bar than mere innocence; deliberate misapplication of funds is not special (MR Bank 19-HH-779)",
+    "C": "Automatically, on any objection being lodged"
+   },
+   "correct": "B",
+   "explanation": "The proviso to s 71(2) lets the Commissioner extend time without interest only in special circumstances — something genuinely exceptional. MR Bank 19-HH-779 held a deliberate misapplication of funds is NOT a special circumstance. A sets the bar too low (innocence alone is not 'special'). C is wrong: objection does not suspend interest (pay-now-argue-later).",
+   "source_ref": "Section B and C, Sub-concept 4; s 71(2) proviso; MR Bank 19-HH-779",
+   "tags": [
+    "interest-relief",
+    "special-circumstances",
+    "section-71-2",
+    "MR-Bank"
+   ]
+  },
+  {
+   "qid": 3111,
+   "qref": "TT-003111",
+   "id": "debtinterestpenalties-q17",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which component of a tax debt can NEVER be reached by any remission power?",
+   "options": {
+    "A": "Interest",
+    "B": "The principal tax",
+    "C": "Additional tax"
+   },
+   "correct": "B",
+   "explanation": "The cardinal rule: remission reaches interest, penalty and additional tax — never the principal. Only a formal write-off (on stringent irrecoverability conditions) can extinguish the principal. A and C are precisely the add-ons that the remission gateways (s 46(6), s 71(2) proviso, 13th Sched para 11, s 39(5)) can relieve.",
+   "source_ref": "Sections A, C (Sub-concept 4) and I; s 46(6); s 39(5)",
+   "tags": [
+    "principal",
+    "remission",
+    "write-off"
+   ]
+  },
+  {
+   "qid": 3112,
+   "qref": "TT-003112",
+   "id": "debtinterestpenalties-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Thirteenth Schedule paragraph 10, what does an employer who fails to withhold or remit PAYE owe, and what may the employer recover from the employee?",
+   "options": {
+    "A": "The tax only; the employer recovers nothing",
+    "B": "The tax plus a further amount equal to 100%; the employer may recover the tax (but never the further amount) from the employee under paragraph 12",
+    "C": "A flat fixed penalty; the employer recovers the whole amount from the employee"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 10 makes the employer personally liable for the employees' tax plus a further amount equal to it (a 100% penalty; the old para 10(4) fixed penalty was repealed by Act 1/2018). Paragraph 12 lets the employer recover the tax — but never the further amount — from the employee. A omits the further amount; C misstates both the penalty form and the recovery rule.",
+   "source_ref": "Section B (PAYE); Section D (PAYE example); 13th Sched paras 10, 12",
+   "tags": [
+    "PAYE",
+    "further-amount",
+    "thirteenth-schedule",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 3113,
+   "qref": "TT-003113",
+   "id": "debtinterestpenalties-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under what condition may the PAYE \"further amount\" be remitted under Thirteenth Schedule paragraph 11?",
+   "options": {
+    "A": "Where the failure was not due to an intent to evade",
+    "B": "Where the employer pays the tax within 24 hours",
+    "C": "Where the employees consent in writing"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 11 allows remission of the further amount where the failure was not due to an intent to evade (Endeavour Foundation & UDC v COT 95-SC-095). Deliberately using withheld trust money for working capital looks like postponement and weakens the case. B and C are not the statutory test.",
+   "source_ref": "Section B and D (PAYE); 13th Sched para 11; Endeavour Foundation 95-SC-095",
+   "tags": [
+    "PAYE",
+    "remission",
+    "para-11",
+    "intent-to-evade"
+   ]
+  },
+  {
+   "qid": 3114,
+   "qref": "TT-003114",
+   "id": "debtinterestpenalties-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under \"pay now, argue later\" (s 69 ITA / s 36 VAT), what happens to the obligation to pay (and interest) during an objection or appeal?",
+   "options": {
+    "A": "Payment and interest are automatically suspended until the dispute is resolved",
+    "B": "The obligation to pay tax, additional tax, penalty and interest is NOT suspended unless the Commissioner so directs; interest keeps running",
+    "C": "Only the penalty is suspended; the tax and interest must still be paid"
+   },
+   "correct": "B",
+   "explanation": "Sections 69 (ITA) and 36 (VAT) provide the obligation to pay tax, additional tax, penalty and interest is not suspended by objection/appeal unless the Commissioner directs; interest accrues throughout (Mayor Logistics; Packers International; Trek). A wrongly assumes automatic suspension. C wrongly carves out only the penalty.",
+   "source_ref": "Section B and I; s 69 ITA; s 36 VAT; Mayor Logistics 14-CC-007",
+   "tags": [
+    "pay-now-argue-later",
+    "section-69",
+    "section-36",
+    "interest-meter"
+   ]
+  },
+  {
+   "qid": 3115,
+   "qref": "TT-003115",
+   "id": "debtinterestpenalties-q21",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How must foreign-currency and local-currency tax obligations be treated under s 37AA (ITA) and s 38(4) (VAT)?",
+   "options": {
+    "A": "Converted to USD and netted into a single balance",
+    "B": "Computed, penalised and carrying interest separately, and never netted",
+    "C": "Combined only for interest, but separated for penalties"
+   },
+   "correct": "B",
+   "explanation": "Currency segregation (s 37AA ITA; s 38(4)/(4a) VAT) requires foreign- and local-currency obligations to be returned, assessed, penalised and carry interest separately — never netted (Delta Beverages 23-HH-577; Inamo 23-SC-096). This is why the Fifth Schedule sets two interest rates. A is the pitfall the lesson condemns. C is wrong: separation applies across all components.",
+   "source_ref": "Section B and C, Sub-concept 5; s 37AA; s 38(4)",
+   "tags": [
+    "currency-segregation",
+    "section-37AA",
+    "section-38-4",
+    "never-netted"
+   ]
+  },
+  {
+   "qid": 3116,
+   "qref": "TT-003116",
+   "id": "debtinterestpenalties-q22",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi later pays exactly USD 8,000 (the original VAT principal) intending to clear \"the VAT\", while older penalty and interest are outstanding. What happens in the TaRMS Single Account?",
+   "options": {
+    "A": "The principal is cleared and interest stops, because the taxpayer directed the payment to the principal",
+    "B": "The payment is allocated to the oldest debt first (penalty/interest), so the principal is NOT extinguished and interest keeps running on it",
+    "C": "The payment is refunded because it does not match the total demand"
+   },
+   "correct": "B",
+   "explanation": "The Single Account allocates payments to the oldest debt first within a tax type; the taxpayer cannot direct a payment to the principal while older interest and penalty remain. So paying an amount equal to the principal does not clear it — the add-ons swallow the payment and interest continues on the surviving principal. To stop the meter, pay the whole balance or agree an instalment plan under s 71(1). A and C misstate the allocation rule.",
+   "source_ref": "Section C, Sub-concept 6; Section D (Single Account trap); s 72(8)",
+   "tags": [
+    "scenario",
+    "single-account",
+    "oldest-debt-first",
+    "allocation"
+   ]
+  },
+  {
+   "qid": 3117,
+   "qref": "TT-003117",
+   "id": "debtinterestpenalties-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does a criminal conviction under sections 81–86 displace the civil additional tax under section 46?",
+   "options": {
+    "A": "Yes — once convicted, the civil additional tax falls away",
+    "B": "No — s 46(3) preserves the Commissioner's right to charge additional tax in addition to penalty/recovery proceedings; the two may stack",
+    "C": "Only for fraud under s 86, where the criminal fine replaces the additional tax"
+   },
+   "correct": "B",
+   "explanation": "Section 46(3) expressly preserves the Commissioner's separate right to take recovery and penalty proceedings, so additional tax is cumulative with criminal sanctions — a dishonest taxpayer can face both. A and C wrongly assume the criminal track displaces the civil additional tax.",
+   "source_ref": "Section B and H (Answer 2); s 46(3); ss 81-86",
+   "tags": [
+    "criminal",
+    "cumulative",
+    "section-46-3",
+    "additional-tax"
+   ]
+  },
+  {
+   "qid": 3118,
+   "qref": "TT-003118",
+   "id": "debtinterestpenalties-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which is the most serious general income-tax offence, and what is its maximum sanction?",
+   "options": {
+    "A": "Section 81 (general default) — level 7 fine or three months",
+    "B": "Section 86 (wilful false statements/fraud, intent to evade) — level 8 fine or two years, with a rebuttable presumption of intent to evade",
+    "C": "Section 83 (subsequent conviction) — level 1 per day"
+   },
+   "correct": "B",
+   "explanation": "Section 86 is the most serious general offence: wilful false statements, false accounts and fraud (intent to evade), carrying a fine up to level 8 or imprisonment up to two years, with s 86(2) creating a rebuttable presumption that a wilful false statement was made with intent to evade. A (s 81) is the lowest rung (level 7 / three months). C (s 83) is the repeat-conviction add-on, not the most serious offence.",
+   "source_ref": "Section B (ss 81-86); s 86(2)",
+   "tags": [
+    "criminal",
+    "section-86",
+    "fraud",
+    "presumption-of-intent"
+   ]
+  },
+  {
+   "qid": 3119,
+   "qref": "TT-003119",
+   "id": "debtinterestpenalties-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the s 66 VAT \"additional tax\", and how does it relate to the s 39 penalty?",
+   "options": {
+    "A": "It is the same as the s 39 penalty, charged twice by mistake",
+    "B": "It is additional tax not exceeding 100% for evasion (intent required), separate from the s 39 penalty (which requires no intent)",
+    "C": "It is a fixed US$1,000-per-day registration penalty"
+   },
+   "correct": "B",
+   "explanation": "Section 66 charges additional tax up to 100% where the operator acts with intent to evade or to obtain an excess refund — it requires intent and is separate from the s 39 penalty, which is imposed for late payment with no intent needed. A conflates two distinct charges. C describes the s 80FF e-registration penalty, not s 66.",
+   "source_ref": "Section B (VAT s 66); Table 2",
+   "tags": [
+    "VAT",
+    "section-66",
+    "evasion",
+    "additional-tax"
+   ]
+  },
+  {
+   "qid": 3120,
+   "qref": "TT-003120",
+   "id": "debtinterestpenalties-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 38A (breach of the foreign-currency remittance rule in s 38(4a)), what civil penalty does the Commissioner assess?",
+   "options": {
+    "A": "A penalty equal to the foreign-currency tax (100%)",
+    "B": "A section 31 assessment for double the foreign-currency tax (the 'primary Civil Penalty')",
+    "C": "Interest at 10% per annum only"
+   },
+   "correct": "B",
+   "explanation": "Section 38A (inserted by FA 1/2019) imposes a civil penalty for breach of s 38(4a): the Commissioner serves a s 31 assessment for double the foreign-currency tax (the primary Civil Penalty), with persistent default within the 181-day window an offence (level 10 / six months). This sits on top of ordinary penalty and interest. A understates it (it is double, not 100%). C describes ordinary interest, not the s 38A penalty.",
+   "source_ref": "Section B and C, Sub-concept 5; VAT s 38A",
+   "tags": [
+    "VAT",
+    "section-38A",
+    "double-tax",
+    "civil-penalty",
+    "currency"
+   ]
+  },
+  {
+   "qid": 3121,
+   "qref": "TT-003121",
+   "id": "debtinterestpenalties-q27",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 46 of the VAT Act, how is interest computed where the prescribed rate changes mid-period?",
+   "options": {
+    "A": "The new rate is applied retroactively to the whole period",
+    "B": "The period is split and each rate applied to its own slice — the earlier portion is computed as if the rate had not changed",
+    "C": "Interest stops accruing entirely until a new Schedule is gazetted"
+   },
+   "correct": "B",
+   "explanation": "Section 46 (VAT) provides that where the prescribed rate changes mid-period, the interest for the portion before the change is computed as if the rate had not changed — you split the period and apply each rate to its own slice, never retroactively re-rating the earlier months. A and C both misstate this no-retro-re-rating rule.",
+   "source_ref": "Section B and C, Sub-concept 5; VAT s 46",
+   "tags": [
+    "VAT",
+    "interest",
+    "rate-change",
+    "section-46-vat"
+   ]
+  },
+  {
+   "qid": 3122,
+   "qref": "TT-003122",
+   "id": "debtinterestpenalties-q28",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 72(11), when may the Commissioner waive the consequences of a provisional-tax (QPD) underestimate?",
+   "options": {
+    "A": "Only where the taxpayer paid 100% of the final liability at the first QPD",
+    "B": "In special circumstances, OR where the underestimate falls within a 10% tolerance of the correct figure",
+    "C": "Never — QPD deficits always attract the full penalty"
+   },
+   "correct": "B",
+   "explanation": "Section 72(10) deems a provisional-tax deficit to be unpaid tax (attracting s 71(2) interest), but s 72(11) lets the Commissioner waive the consequences in special circumstances (SZ (Pvt) Ltd 20-HH-142) or where the underestimate is within a 10% tolerance of the correct figure. The discipline is to estimate each QPD to within 10%. A and C ignore the s 72(11) relief valve.",
+   "source_ref": "Section C, Sub-concept 7; s 72(10)-(11)",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "section-72-11",
+    "10-percent-tolerance"
+   ]
+  },
+  {
+   "qid": 3123,
+   "qref": "TT-003123",
+   "id": "debtinterestpenalties-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On what dates and in what proportions do the quarterly payment dates (QPDs) fall under s 72?",
+   "options": {
+    "A": "25 March, 25 June, 25 September and 20 December, in proportions 10%, 25%, 30% and 35%",
+    "B": "31 March, 30 June, 30 September and 31 December, in equal 25% instalments",
+    "C": "25 January, 25 April, 25 July and 25 October, in proportions 30%, 30%, 20% and 20%"
+   },
+   "correct": "A",
+   "explanation": "QPDs fall on 25 March, 25 June, 25 September and 20 December in the proportions 10%, 25%, 30% and 35% (Redan Petroleum 23-HH-637 confirms QPDs are quarterly, not year-end). B and C state incorrect dates and proportions.",
+   "source_ref": "Section C, Sub-concept 7; s 72",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "dates",
+    "proportions"
+   ]
+  },
+  {
+   "qid": 3124,
+   "qref": "TT-003124",
+   "id": "debtinterestpenalties-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "According to GC (Pvt) Ltd v ZIMRA 15-HH-759, what is the effect of acting on professional advice on a s 46(6) remission case?",
+   "options": {
+    "A": "It is a complete defence that always secures remission",
+    "B": "It does not, of itself, lessen the taxpayer's blameworthiness — culpability cannot be fully outsourced to an adviser",
+    "C": "It is irrelevant and may not even be mentioned in a remission application"
+   },
+   "correct": "B",
+   "explanation": "GC 15-HH-759 holds that acting on professional advice does not, by itself, reduce the taxpayer's blameworthiness — the taxpayer remains responsible for the return. A overstates it. C understates it: reliance on advice is relevant context for a s 46(6) application, it just is not a complete answer.",
+   "source_ref": "Section E (GC 15-HH-759); Section C, Sub-concept 4",
+   "tags": [
+    "remission",
+    "professional-advice",
+    "GC",
+    "blameworthiness"
+   ]
+  },
+  {
+   "qid": 3125,
+   "qref": "TT-003125",
+   "id": "debtinterestpenalties-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is interest described as \"symmetric\"?",
+   "options": {
+    "A": "Because the same percentage applies to local and foreign currency",
+    "B": "Because the rate ZIMRA charges on unpaid tax is the same rate ZIMRA pays on amounts it should have refunded (e.g. wrongly-refused refunds, pay-now overpayments)",
+    "C": "Because interest and penalty are always equal in amount"
+   },
+   "correct": "B",
+   "explanation": "Interest is compensatory, so it is symmetric: where ZIMRA over-collects (a wrongly-refused refund or a pay-now overpayment) it must pay interest TO the taxpayer at the same prescribed rate (VAT s 36; ITA s 48(3) 60-day refund interest; Delta v ZIMRA 16-HH-378). A is false — local and foreign rates differ. C confuses interest with penalty.",
+   "source_ref": "Section C, Sub-concept 2; VAT s 36; s 48(3) ITA",
+   "tags": [
+    "interest",
+    "symmetric",
+    "refund-interest"
+   ]
+  },
+  {
+   "qid": 3126,
+   "qref": "TT-003126",
+   "id": "debtinterestpenalties-q32",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 71(3), is a delinquent PAYE remitter or withholding agent liable for interest?",
+   "options": {
+    "A": "No — interest applies only to the principal income taxpayer, not to withholding agents",
+    "B": "Yes — s 71(3) charges interest on unpaid Ninth/Thirteenth/Fifteenth–Eighteenth Schedule taxes from the day after the last day for payment until paid in full",
+    "C": "Only if the agent is also convicted under s 86"
+   },
+   "correct": "B",
+   "explanation": "Section 71(3) closes the gap by charging interest at the ministerially-fixed rate on Schedule (PAYE/withholding) taxes from the day after the last day for payment until paid in full — so a delinquent remitter carries interest on the same footing as an income taxpayer. A and C wrongly exempt or condition the agent's interest liability.",
+   "source_ref": "Section B (s 71(3))",
+   "tags": [
+    "interest",
+    "section-71-3",
+    "PAYE",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 3127,
+   "qref": "TT-003127",
+   "id": "debtinterestpenalties-q33",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A multinational subsidiary understated income tax by USD 500,000 via an incorrect transfer-pricing adjustment and had been assessed additional tax once before. Setting interest aside, what is the additional-tax exposure?",
+   "options": {
+    "A": "USD 500,000 (100%), because transfer-pricing positions are professionally advised",
+    "B": "USD 1,000,000 — the s 46(1)(c) difference of USD 500,000 doubled by the s 46(1a) repeat multiplier",
+    "C": "USD 250,000, halved because the position was disclosed"
+   },
+   "correct": "B",
+   "explanation": "The base additional tax for an incorrect statement is the difference (USD 500,000, i.e. 100%) under s 46(1)(c); the prior additional-tax liability triggers the s 46(1a) repeat multiplier, doubling it to USD 1,000,000 (200%). A ignores the multiplier (and GC 15-HH-759 says professional advice is not a complete answer). C invents a discount.",
+   "source_ref": "Section D (large corporate example); s 46(1)(c), s 46(1a)",
+   "tags": [
+    "scenario",
+    "transfer-pricing",
+    "repeat-multiplier",
+    "additional-tax"
+   ]
+  },
+  {
+   "qid": 3128,
+   "qref": "TT-003128",
+   "id": "debtinterestpenalties-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why should a taxpayer seeking remission of add-ons pay the principal first?",
+   "options": {
+    "A": "Because paying the principal automatically remits the interest and penalty",
+    "B": "Because remission never touches the principal, and paying it stops interest accruing on it while the remission application targets the add-ons",
+    "C": "Because the principal is the only component the Commissioner can remit"
+   },
+   "correct": "B",
+   "explanation": "Since remission reaches only interest, penalty and additional tax — never the principal — the practitioner should concede and pay the principal early (stopping interest on it) and direct the remission application at the add-ons. A is wrong: paying the principal does not remit the add-ons. C inverts the rule — the principal is the one component that cannot be remitted.",
+   "source_ref": "Sections C (Sub-concept 4), F and I",
+   "tags": [
+    "remission-strategy",
+    "principal",
+    "interest-meter"
+   ]
+  }
+ ]
+}

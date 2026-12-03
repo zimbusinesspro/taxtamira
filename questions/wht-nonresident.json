@@ -1,0 +1,996 @@
+{
+ "lesson_slug": "wht-nonresident",
+ "module": "Withholding Taxes",
+ "lesson_title": "Non-resident Withholding Taxes in Zimbabwe — NRST, Fees, Royalties, Remittances and Treaty-Reduced Rates (Income Tax Act [Chapter 23:06]; Finance Act; DTAs)",
+ "generated": "2026-06-19",
+ "questions": [
+  {
+   "qid": 6445,
+   "qref": "TT-006445",
+   "id": "wht-nonresident-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the essential function of a withholding tax (WHT) on payments to non-residents?",
+   "options": {
+    "A": "The payer deducts tax at source from the payment, accounts for it on the recipient's behalf, and remits it to ZIMRA",
+    "B": "The non-resident files a Zimbabwean tax return after year-end and pays the tax directly to ZIMRA",
+    "C": "ZIMRA assesses the foreign recipient on worldwide income and collects through its home revenue authority"
+   },
+   "correct": "A",
+   "explanation": "Correct: a WHT collects tax at source — the payer deducts from the payment, accounts on the recipient's behalf and remits to ZIMRA. B is wrong: the whole point of WHT is that a non-resident cannot realistically be assessed or made to file once the money has left Zimbabwe. C is wrong: Zimbabwe taxes a non-resident only on Zimbabwe-source income, not worldwide income, and does not collect through a foreign authority.",
+   "source_ref": "Executive Summary; Section A; WHT = tax at source",
+   "tags": [
+    "definition",
+    "wht"
+   ]
+  },
+  {
+   "qid": 6446,
+   "qref": "TT-006446",
+   "id": "wht-nonresident-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which taxing principle do the non-resident WHTs primarily protect?",
+   "options": {
+    "A": "Zimbabwe's source taxing right — taxing income arising in Zimbabwe even though it accrues to a foreigner",
+    "B": "Residence taxation — taxing the non-resident on its worldwide income",
+    "C": "Citizenship taxation — taxing persons by nationality regardless of where income arises"
+   },
+   "correct": "A",
+   "explanation": "Correct: the non-resident WHTs protect the source taxing right, taxing Zimbabwe-source passive and service income that accrues to a foreigner. B is wrong: residence taxation applies to residents on worldwide income, not to non-residents. C is wrong: Zimbabwe does not use citizenship-based taxation.",
+   "source_ref": "Section A; source taxation principle",
+   "tags": [
+    "concept",
+    "source"
+   ]
+  },
+  {
+   "qid": 6447,
+   "qref": "TT-006447",
+   "id": "wht-nonresident-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In which Schedule of the Income Tax Act does the Non-Resident Shareholders' Tax (NRST) sit?",
+   "options": {
+    "A": "The Ninth Schedule",
+    "B": "The Fifteenth Schedule",
+    "C": "The Seventeenth Schedule"
+   },
+   "correct": "A",
+   "explanation": "Correct: NRST is charged by section 26 and operated under the Ninth Schedule. B is wrong: the Fifteenth Schedule houses the resident shareholders' tax, a different tax. C is wrong: the Seventeenth Schedule is the non-residents' tax on fees.",
+   "source_ref": "Section B.1/B.2; s 26; Ninth Schedule",
+   "tags": [
+    "nrst",
+    "schedule"
+   ]
+  },
+  {
+   "qid": 6448,
+   "qref": "TT-006448",
+   "id": "wht-nonresident-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which statement about a standalone non-residents' tax on interest is correct under the current Income Tax Act?",
+   "options": {
+    "A": "There is no standalone non-residents' tax on interest — old section 29 was repealed in 2009",
+    "B": "It is charged at 10% under section 29 and the Twentieth Schedule",
+    "C": "It is charged at 15% on all interest paid to any non-resident"
+   },
+   "correct": "A",
+   "explanation": "Correct: old section 29 (non-residents' tax on interest) was repealed by Act 5/2009 w.e.f. 30 September 2009; there is no standalone charge today. B and C both recite a non-resident interest rate that no longer exists — the lesson flags this as the module's most-tested factual trap; cross-border interest is analysed under the residents' tax on interest, exemptions, or source rules.",
+   "source_ref": "Section B.6/F/I; s 29 repealed by Act 5/2009",
+   "tags": [
+    "interest",
+    "trap",
+    "repealed"
+   ]
+  },
+  {
+   "qid": 6449,
+   "qref": "TT-006449",
+   "id": "wht-nonresident-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the Finance Act, what is the NRST rate on a dividend from a security listed on the Victoria Falls Stock Exchange (VFEX)?",
+   "options": {
+    "A": "5%",
+    "B": "10%",
+    "C": "15%"
+   },
+   "correct": "A",
+   "explanation": "Correct: Finance Act section 15 fixes 5% for a VFEX-listed security, a deliberate listing incentive introduced by Act 8/2020. B (10%) is the rate for a security listed on any other registered securities exchange. C (15%) is the rate for any other dividend (unlisted/private).",
+   "source_ref": "Section B.2/D.2; Finance Act s 15; VFEX 5%",
+   "tags": [
+    "nrst",
+    "rate",
+    "vfex"
+   ]
+  },
+  {
+   "qid": 6450,
+   "qref": "TT-006450",
+   "id": "wht-nonresident-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Treaty-reduced WHT rates under a DTA are available to which recipients?",
+   "options": {
+    "A": "Only a beneficial owner resident in the treaty partner who can prove residence (certificate of residence)",
+    "B": "Any non-resident, regardless of where it is resident or whether it owns the income",
+    "C": "Any Zimbabwean resident receiving the income"
+   },
+   "correct": "A",
+   "explanation": "Correct: a DTA caps the source-state tax only where the recipient is a beneficial owner resident in the treaty partner, and ZIMRA practice requires a certificate of residence. B is wrong: a mere conduit or non-resident of a non-treaty state does not qualify. C is wrong: a resident never claims treaty relief against Zimbabwe's tax on Zimbabwe-source income.",
+   "source_ref": "Section C.3/C.5; beneficial ownership; certificate of residence",
+   "tags": [
+    "treaty",
+    "beneficial-owner"
+   ]
+  },
+  {
+   "qid": 6451,
+   "qref": "TT-006451",
+   "id": "wht-nonresident-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By when must NRST be withheld and remitted to ZIMRA following a distribution?",
+   "options": {
+    "A": "Within 30 days of distribution",
+    "B": "Within 10 days of distribution",
+    "C": "Within 6 years of distribution"
+   },
+   "correct": "A",
+   "explanation": "Correct: NRST must be withheld and remitted within 30 days of distribution under the Ninth Schedule. B (10 days) is the deadline for the fees, royalties and remittances taxes, not NRST. C confuses the 6-year refund-claim window with the remittance deadline.",
+   "source_ref": "Section B.2/C.2; Ninth Schedule; 30-day remittance",
+   "tags": [
+    "nrst",
+    "timing"
+   ]
+  },
+  {
+   "qid": 6452,
+   "qref": "TT-006452",
+   "id": "wht-nonresident-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the domestic Finance Act rate of the non-residents' tax on fees for technical, managerial, administrative or consultative services?",
+   "options": {
+    "A": "15%",
+    "B": "5%",
+    "C": "20%"
+   },
+   "correct": "A",
+   "explanation": "Correct: Finance Act section 19 sets the fees rate at 15% (reduced from 20% in 2010). B (5%) is the SA-DTA treaty cap on technical fees, not the domestic rate. C (20%) is the old pre-2010 rate, no longer in force.",
+   "source_ref": "Section B.3/I; s 30; Finance Act s 19; 15%",
+   "tags": [
+    "fees",
+    "rate"
+   ]
+  },
+  {
+   "qid": 6453,
+   "qref": "TT-006453",
+   "id": "wht-nonresident-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 31 (non-residents' tax on remittances), who bears and pays the tax?",
+   "options": {
+    "A": "The non-resident person itself, on its own remittance of allocable expenditure",
+    "B": "The Zimbabwean payer, who withholds it from a payment to the non-resident",
+    "C": "The Zimbabwean bank that processes the outbound transfer"
+   },
+   "correct": "A",
+   "explanation": "Correct: the remittances tax falls on the non-resident person itself, which pays it on its own remittance of allocable head-office expenditure — there is no Zimbabwean payee to withhold from. B describes the fees/royalties mechanism, not remittances. C is not a charging mechanism in the lesson.",
+   "source_ref": "Section B.5/D.7; s 31; Eighteenth Schedule",
+   "tags": [
+    "remittances",
+    "who-bears"
+   ]
+  },
+  {
+   "qid": 6454,
+   "qref": "TT-006454",
+   "id": "wht-nonresident-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When is the WHT trigger fixed for fees, according to Barclays Bank of Zimbabwe v Zimra?",
+   "options": {
+    "A": "When the recipient becomes entitled to the payment, regardless of exchange-control approval",
+    "B": "Only once exchange-control authority to remit the funds has been granted",
+    "C": "Only when the funds physically leave Zimbabwe"
+   },
+   "correct": "A",
+   "explanation": "Correct: Barclays Bank holds that fees are deemed paid on fulfilment of entitlement; the trigger does not depend on the granting of exchange-control authority. B is the very argument the case rejected. C is wrong: entitlement, not the physical transfer, fixes the date.",
+   "source_ref": "Section E/F/I; Barclays Bank 04-HH-162",
+   "tags": [
+    "case-law",
+    "timing",
+    "fees"
+   ]
+  },
+  {
+   "qid": 6455,
+   "qref": "TT-006455",
+   "id": "wht-nonresident-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A fee paid to a non-resident is deemed to be from a Zimbabwean source under the Seventeenth Schedule when:",
+   "options": {
+    "A": "The payer is ordinarily resident in Zimbabwe (even if the work was performed abroad)",
+    "B": "The services were physically performed inside Zimbabwe, regardless of the payer's residence",
+    "C": "The funds are remitted from a Zimbabwean bank account"
+   },
+   "correct": "A",
+   "explanation": "Correct: fees are deemed Zimbabwean-source if the payer is ordinarily resident in Zimbabwe (paragraph 1(2)(a)); the place of performance is irrelevant. B imports a common-law performance test the Schedule does not use. C confuses the remittance mechanics with the statutory source rule.",
+   "source_ref": "Section B.3/C.1/F; Seventeenth Schedule para 1(2)(a)",
+   "tags": [
+    "fees",
+    "source"
+   ]
+  },
+  {
+   "qid": 6456,
+   "qref": "TT-006456",
+   "id": "wht-nonresident-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When are royalties deemed to be from a Zimbabwean source under the Nineteenth Schedule?",
+   "options": {
+    "A": "When the payer is resident OR the property (IP/equipment) is used in Zimbabwe",
+    "B": "Only when the payer is resident in Zimbabwe",
+    "C": "Only when the licensor is resident in Zimbabwe"
+   },
+   "correct": "A",
+   "explanation": "Correct: royalties are Zimbabwean-source if the payer is resident OR the property is used in Zimbabwe (paragraph 1(2)(a)). B is too narrow — use in Zimbabwe is an independent source trigger. C is wrong: the licensor is the non-resident recipient, not the source determinant.",
+   "source_ref": "Section B.4/C.1; Nineteenth Schedule para 1(2)(a)",
+   "tags": [
+    "royalties",
+    "source"
+   ]
+  },
+  {
+   "qid": 6457,
+   "qref": "TT-006457",
+   "id": "wht-nonresident-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For the WHT on fees, if the payer fails to withhold, who is next obliged to account for the tax?",
+   "options": {
+    "A": "An agent who receives the fees on the non-resident's behalf; failing that, the payee itself",
+    "B": "ZIMRA, which must assess the non-resident directly with no penalty",
+    "C": "Nobody — the obligation lapses once the payer has paid the gross fee"
+   },
+   "correct": "A",
+   "explanation": "Correct: under the Seventeenth Schedule the cascade is payer, then agent, then payee — each must account within 10 days if the prior person did not. B is wrong: the Act places the duty on private parties, not ZIMRA, and a 100% penalty applies. C is wrong: the obligation does not lapse; the defaulting payer remains personally liable plus penalty.",
+   "source_ref": "Section B.3/C.4; Seventeenth Schedule paras 2-4",
+   "tags": [
+    "fees",
+    "agent",
+    "payee"
+   ]
+  },
+  {
+   "qid": 6458,
+   "qref": "TT-006458",
+   "id": "wht-nonresident-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the consequence for a payer or agent who fails to withhold a non-resident WHT?",
+   "options": {
+    "A": "Personal liability for the tax plus a 100% penalty, waivable by the Commissioner only where there was no intent to evade",
+    "B": "A fixed administrative fine of US$500 with no liability for the tax itself",
+    "C": "No consequence, provided a certificate is later issued to the payee"
+   },
+   "correct": "A",
+   "explanation": "Correct: a defaulting payer/agent becomes personally liable for the tax plus a 100% penalty, subject to the Commissioner's waiver only for innocent failure (LFCZ Ltd v ZIMRA). B invents a fixed fine not in the lesson. C is wrong: issuing a certificate does not cure a failure to withhold and remit.",
+   "source_ref": "Section B/C.4/F/I; LFCZ 19-HH-164; 100% penalty",
+   "tags": [
+    "penalty",
+    "default"
+   ]
+  },
+  {
+   "qid": 6459,
+   "qref": "TT-006459",
+   "id": "wht-nonresident-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the WHT on fees/royalties operate where the non-resident is also assessable in Zimbabwe through a permanent establishment (PE)?",
+   "options": {
+    "A": "It is creditable against the income tax on the same income under ss 95-96, capped at A - B",
+    "B": "It is an additional final tax on top of the income tax, with no relief",
+    "C": "It is automatically refunded in full regardless of the income tax assessed"
+   },
+   "correct": "A",
+   "explanation": "Correct: ss 95-96 make the fees/royalties WHT creditable against the income tax on the same income, capped by the A - B increment, preventing double taxation within Zimbabwe. B is wrong: it is not stacked without relief. C is wrong: the credit is capped at the income tax attributable to the fees/royalties, not a free refund.",
+   "source_ref": "Section B.8/D.8/I; ss 95-96; A - B cap",
+   "tags": [
+    "credit",
+    "pe",
+    "final-vs-creditable"
+   ]
+  },
+  {
+   "qid": 6460,
+   "qref": "TT-006460",
+   "id": "wht-nonresident-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is excluded from the definition of 'fees' in the Seventeenth Schedule?",
+   "options": {
+    "A": "Services rendered by an employee (other than a director) of the payer",
+    "B": "Management fees paid to a non-resident consultancy by a resident company",
+    "C": "Technical advisory fees paid to a foreign engineering firm"
+   },
+   "correct": "A",
+   "explanation": "Correct: services by an employee (other than a director) of the payer are expressly excluded from 'fees'. B and C are precisely the technical/managerial/consultative services the charge is designed to catch, and are not excluded.",
+   "source_ref": "Section B.3/F; Seventeenth Schedule exclusions",
+   "tags": [
+    "fees",
+    "exclusion"
+   ]
+  },
+  {
+   "qid": 6461,
+   "qref": "TT-006461",
+   "id": "wht-nonresident-q17",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Harare Manufacturing (Pvt) Ltd, resident in Zimbabwe, declares a US$100,000 dividend to its foreign parent (a non-resident company). The shares are unlisted. Which charging head and rate apply?",
+   "options": {
+    "A": "Section 26 NRST, Ninth Schedule, at 15% (any other dividend)",
+    "B": "Section 30 fees tax, Seventeenth Schedule, at 15%",
+    "C": "Section 26 NRST, Ninth Schedule, at 10% (listed rate)"
+   },
+   "correct": "A",
+   "explanation": "Correct: a dividend to a non-resident shareholder is NRST under s 26/Ninth Schedule; unlisted shares attract the 'any other dividend' rate of 15% (Finance Act s 15(c)). B misclassifies a dividend as a fee. C wrongly applies the 10% listed-exchange rate to unlisted shares.",
+   "source_ref": "Section D.1; s 26; Finance Act s 15(c)",
+   "tags": [
+    "nrst",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 6462,
+   "qref": "TT-006462",
+   "id": "wht-nonresident-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Zimbabwe Mining (Pvt) Ltd pays a US$50,000 management and technical-services fee to a non-resident consultancy with no certificate of residence. What rate of WHT on fees applies?",
+   "options": {
+    "A": "15% domestic rate, because no treaty relief can be claimed without a certificate of residence",
+    "B": "5%, because all technical-service providers automatically receive the treaty cap",
+    "C": "0%, because the work was performed by a foreign consultancy"
+   },
+   "correct": "A",
+   "explanation": "Correct: with no certificate of residence the full 15% domestic fees rate is withheld; the recipient may reclaim later if entitled. B is wrong: the 5% SA-DTA cap is conditional on proving residence and beneficial ownership. C is wrong: the fee is Zimbabwean-source (resident payer) and chargeable regardless of where the work was done.",
+   "source_ref": "Section D.4/F; s 30; Finance Act s 19; no certificate -> full rate",
+   "tags": [
+    "fees",
+    "treaty",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 6463,
+   "qref": "TT-006463",
+   "id": "wht-nonresident-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A South African construction company runs a branch in Zimbabwe and remits head-office technical/managerial overhead incurred abroad and allocable to the Zimbabwean trade. Which tax applies and on whom?",
+   "options": {
+    "A": "Non-residents' tax on remittances (s 31), paid by the non-resident itself on the remitted allocable expenditure",
+    "B": "Non-residents' tax on fees (s 30), withheld by the Zimbabwean branch from the payment",
+    "C": "NRST (s 26), because the transfer abroad is treated as a dividend"
+   },
+   "correct": "A",
+   "explanation": "Correct: remitting allocable head-office overhead abroad triggers the s 31 remittances tax, payable by the non-resident itself. B confuses it with the fees tax, which is withheld by a Zimbabwean payer from a payment to a non-resident — a different person and amount. C is wrong: a remittance of overhead is not a dividend.",
+   "source_ref": "Section B.5/D.7/F; s 31; Eighteenth Schedule",
+   "tags": [
+    "remittances",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 6464,
+   "qref": "TT-006464",
+   "id": "wht-nonresident-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the beneficial-ownership requirement in Articles 10-13 of the SA DTA matter?",
+   "options": {
+    "A": "It is the anti-abuse gateway that denies treaty relief to a mere conduit or nominee interposed to capture a lower rate (treaty shopping)",
+    "B": "It requires the recipient to own at least 25% of the payer in every case",
+    "C": "It allows any company in a treaty country to claim the lower rate automatically"
+   },
+   "correct": "A",
+   "explanation": "Correct: beneficial ownership is the anti-abuse gateway; a conduit with no genuine economic substance fails it and gets no relief. B confuses beneficial ownership with the 25% holding test that applies only to the dividend cap. C is wrong: substance, not mere incorporation in a treaty state, is required.",
+   "source_ref": "Section C.3/F; SA DTA Articles 10-13; treaty shopping",
+   "tags": [
+    "treaty",
+    "beneficial-owner",
+    "anti-abuse"
+   ]
+  },
+  {
+   "qid": 6465,
+   "qref": "TT-006465",
+   "id": "wht-nonresident-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Per the Ninth Schedule foreign-receipts apportionment, when is an NRST dividend reduced by the fraction B/C (Zimbabwe receipts / total receipts)?",
+   "options": {
+    "A": "Where the company proves its receipts from outside Zimbabwe exceeded 15% of total receipts in the relevant year",
+    "B": "Where the non-resident shareholder holds less than 15% of the company",
+    "C": "Where the dividend itself exceeds US$15,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: where a company proves receipts from outside Zimbabwe exceeded 15% of total receipts, the dividend is reduced by B/C so NRST bites only on the Zimbabwe-sourced portion. B confuses a shareholding threshold with a receipts threshold. C invents a monetary trigger not in the Schedule.",
+   "source_ref": "Section B.2; Ninth Schedule; foreign-receipts apportionment",
+   "tags": [
+    "nrst",
+    "apportionment"
+   ]
+  },
+  {
+   "qid": 6466,
+   "qref": "TT-006466",
+   "id": "wht-nonresident-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "T M Fee' v COT 91-ITC-1535 concerned the source of royalty-/know-how-type payments. What principle does it support?",
+   "options": {
+    "A": "Source depends on the use/right-to-use in Zimbabwe and the payer's residence, not on where payment is made",
+    "B": "Source is fixed solely by the country in which the cheque is drawn",
+    "C": "Royalties are never Zimbabwean-source if the licensor is foreign"
+   },
+   "correct": "A",
+   "explanation": "Correct: T M Fee' supports the statutory source-deeming for royalties — use/right-to-use in Zimbabwe and payer residence matter, not the place of payment. B is the very proposition the case rejects. C is wrong: a foreign licensor is exactly who the source-deeming and royalties WHT are aimed at.",
+   "source_ref": "Section E/I; T M Fee' 91-ITC-1535; royalty source",
+   "tags": [
+    "case-law",
+    "royalties",
+    "source"
+   ]
+  },
+  {
+   "qid": 6467,
+   "qref": "TT-006467",
+   "id": "wht-nonresident-q23",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "Harare Manufacturing declares a US$100,000 dividend to its non-resident parent on unlisted shares. Compute the NRST withheld.",
+   "options": {
+    "A": "US$15,000",
+    "B": "US$10,000",
+    "C": "US$5,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: unlisted dividends attract 15% NRST, so 100,000 x 15% = US$15,000. B (US$10,000) wrongly applies the 10% registered-exchange rate. C (US$5,000) wrongly applies the 5% VFEX rate.",
+   "source_ref": "Section D.1; s 26; Finance Act s 15(c); 100,000 x 15%",
+   "tags": [
+    "nrst",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6468,
+   "qref": "TT-006468",
+   "id": "wht-nonresident-q24",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "On the same US$100,000 unlisted dividend, what net amount is paid to the non-resident parent after NRST?",
+   "options": {
+    "A": "US$85,000",
+    "B": "US$90,000",
+    "C": "US$95,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: 100,000 - 15,000 (15% NRST) = US$85,000 net. B (US$90,000) results from the 10% listed rate. C (US$95,000) results from the 5% VFEX rate.",
+   "source_ref": "Section D.1/D.2; net after 15% NRST",
+   "tags": [
+    "nrst",
+    "calculation",
+    "net"
+   ]
+  },
+  {
+   "qid": 6469,
+   "qref": "TT-006469",
+   "id": "wht-nonresident-q25",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A US$100,000 dividend is paid to a non-resident on shares listed on a registered securities exchange (e.g. ZSE). Compute the NRST withheld and the net to the shareholder.",
+   "options": {
+    "A": "NRST US$10,000; net US$90,000",
+    "B": "NRST US$15,000; net US$85,000",
+    "C": "NRST US$5,000; net US$95,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: a registered-exchange listing attracts 10% NRST: 100,000 x 10% = US$10,000, net US$90,000. B applies the 15% unlisted rate. C applies the 5% VFEX rate.",
+   "source_ref": "Section D.2; Finance Act s 15; listed 10%",
+   "tags": [
+    "nrst",
+    "calculation",
+    "listed"
+   ]
+  },
+  {
+   "qid": 6470,
+   "qref": "TT-006470",
+   "id": "wht-nonresident-q26",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A US$100,000 dividend is paid to a non-resident on VFEX-listed shares. By how much more does the shareholder net compared with the same dividend on unlisted shares?",
+   "options": {
+    "A": "US$10,000 more (US$95,000 vs US$85,000)",
+    "B": "US$5,000 more (US$90,000 vs US$85,000)",
+    "C": "US$15,000 more (US$100,000 vs US$85,000)"
+   },
+   "correct": "A",
+   "explanation": "Correct: VFEX (5%) gives net US$95,000; unlisted (15%) gives net US$85,000 — a US$10,000 swing per US$100,000. B uses the 10% listed rate as the comparator. C wrongly assumes zero tax on the VFEX dividend.",
+   "source_ref": "Section D.2; VFEX 5% vs unlisted 15%",
+   "tags": [
+    "nrst",
+    "calculation",
+    "vfex"
+   ]
+  },
+  {
+   "qid": 6471,
+   "qref": "TT-006471",
+   "id": "wht-nonresident-q27",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A South African company holding 30% of a Zimbabwean company receives a US$100,000 unlisted dividend and produces a certificate of residence. Compute the NRST under the SA DTA.",
+   "options": {
+    "A": "US$5,000 (Article 10(2)(a) cap of 5% for a holding of at least 25%)",
+    "B": "US$15,000 (full domestic unlisted rate)",
+    "C": "US$10,000 (Article 10(2)(b) portfolio cap of 10%)"
+   },
+   "correct": "A",
+   "explanation": "Correct: a company beneficial owner holding at least 25% is capped at 5% under Article 10(2)(a): 100,000 x 5% = US$5,000. B ignores the available treaty relief and applies the 15% domestic rate. C applies the 10% portfolio cap, which is for holdings below 25%.",
+   "source_ref": "Section D.3; SA DTA Article 10(2)(a); 5% cap",
+   "tags": [
+    "nrst",
+    "treaty",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6472,
+   "qref": "TT-006472",
+   "id": "wht-nonresident-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A non-resident SA shareholder holds less than 25% (a portfolio holding) of a Zimbabwean company and receives a US$100,000 unlisted dividend with a certificate of residence. Compute the NRST and the treaty saving versus the domestic rate.",
+   "options": {
+    "A": "NRST US$10,000; treaty saving US$5,000",
+    "B": "NRST US$5,000; treaty saving US$10,000",
+    "C": "NRST US$15,000; treaty saving US$0"
+   },
+   "correct": "A",
+   "explanation": "Correct: a portfolio holding below 25% is capped at 10% under Article 10(2)(b): 100,000 x 10% = US$10,000; the domestic 15% would be US$15,000, so the saving is US$5,000. B applies the 5% (>=25%) cap, which does not apply here. C ignores treaty relief entirely.",
+   "source_ref": "Section D.3; SA DTA Article 10(2)(b); 10% portfolio cap",
+   "tags": [
+    "nrst",
+    "treaty",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6473,
+   "qref": "TT-006473",
+   "id": "wht-nonresident-q29",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "Zimbabwe Mining pays a US$50,000 technical-services fee to a non-resident consultancy (no treaty relief). Compute the WHT on fees and the net to the consultant.",
+   "options": {
+    "A": "WHT US$7,500; net US$42,500",
+    "B": "WHT US$2,500; net US$47,500",
+    "C": "WHT US$10,000; net US$40,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: 50,000 x 15% = US$7,500 WHT, net US$42,500. B applies the 5% SA-DTA technical-fee cap, which needs a certificate of residence. C uses an incorrect 20% rate.",
+   "source_ref": "Section D.4; s 30; Finance Act s 19; 50,000 x 15%",
+   "tags": [
+    "fees",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6474,
+   "qref": "TT-006474",
+   "id": "wht-nonresident-q30",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "On the same US$50,000 fee, the consultancy is South African with a certificate of residence. Compute the WHT under SA DTA Article 13 and the treaty saving.",
+   "options": {
+    "A": "WHT US$2,500; treaty saving US$5,000",
+    "B": "WHT US$7,500; treaty saving US$0",
+    "C": "WHT US$5,000; treaty saving US$2,500"
+   },
+   "correct": "A",
+   "explanation": "Correct: Article 13(2) caps technical fees at 5%: 50,000 x 5% = US$2,500; versus the domestic 15% (US$7,500) the saving is US$5,000. B ignores the treaty cap. C uses a 10% rate (the royalties cap), not the 5% technical-fees cap.",
+   "source_ref": "Section D.4; SA DTA Article 13(2); 5% technical-fee cap",
+   "tags": [
+    "fees",
+    "treaty",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6475,
+   "qref": "TT-006475",
+   "id": "wht-nonresident-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A contract requires a consultant to receive US$50,000 clear of Zimbabwean tax at the 15% domestic fees rate; the payer bears the WHT. Compute the grossed-up fee (Gross = Net / (1 - rate)).",
+   "options": {
+    "A": "US$58,823.53",
+    "B": "US$57,500.00",
+    "C": "US$50,000.00"
+   },
+   "correct": "A",
+   "explanation": "Correct: Gross = 50,000 / (1 - 0.15) = 50,000 / 0.85 = US$58,823.53. B wrongly adds 15% of the net (50,000 x 1.15 = 57,500) instead of dividing by 0.85 — the classic gross-up error. C ignores the gross-up entirely.",
+   "source_ref": "Section D.5; gross-up formula; net of tax at 15%",
+   "tags": [
+    "fees",
+    "gross-up",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6476,
+   "qref": "TT-006476",
+   "id": "wht-nonresident-q32",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Following the gross-up to US$58,823.53 on a US$50,000 net fee at 15%, what is the extra outlay borne by the payer compared with simply withholding from a US$50,000 headline fee?",
+   "options": {
+    "A": "US$1,323.53 (US$8,823.53 WHT on the grossed-up fee vs US$7,500 on US$50,000)",
+    "B": "US$8,823.53, because the entire WHT is extra cost",
+    "C": "Nil, because the WHT is the same in both cases"
+   },
+   "correct": "A",
+   "explanation": "Correct: WHT on the grossed-up fee is 58,823.53 x 15% = US$8,823.53; on a plain US$50,000 fee it would be US$7,500. The extra cost of the net-of-tax clause is 8,823.53 - 7,500 = US$1,323.53. B mistakes the whole grossed-up WHT for the increment. C wrongly assumes the gross-up has no cost.",
+   "source_ref": "Section D.5; gross-up extra cost",
+   "tags": [
+    "fees",
+    "gross-up",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6477,
+   "qref": "TT-006477",
+   "id": "wht-nonresident-q33",
+   "difficulty": "easy",
+   "type": "calculation",
+   "stem": "A Zimbabwean brewer pays a US$80,000 royalty to a non-resident licensor (no treaty relief). Compute the WHT on royalties and the net to the licensor.",
+   "options": {
+    "A": "WHT US$12,000; net US$68,000",
+    "B": "WHT US$8,000; net US$72,000",
+    "C": "WHT US$16,000; net US$64,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: 80,000 x 15% = US$12,000 WHT, net US$68,000. B applies the 10% SA-DTA royalties cap, which needs a certificate of residence. C uses an incorrect 20% rate.",
+   "source_ref": "Section D.6; s 32; Finance Act s 21; 80,000 x 15%",
+   "tags": [
+    "royalties",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6478,
+   "qref": "TT-006478",
+   "id": "wht-nonresident-q34",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "On the same US$80,000 royalty, the licensor is South African with a certificate of residence. Compute the WHT under SA DTA Article 12 and the treaty saving.",
+   "options": {
+    "A": "WHT US$8,000; treaty saving US$4,000",
+    "B": "WHT US$4,000; treaty saving US$8,000",
+    "C": "WHT US$12,000; treaty saving US$0"
+   },
+   "correct": "A",
+   "explanation": "Correct: Article 12(2) caps royalties at 10%: 80,000 x 10% = US$8,000; versus the domestic 15% (US$12,000) the saving is US$4,000. B applies a 5% rate (the dividend/technical-fee cap), not the 10% royalty cap. C ignores treaty relief.",
+   "source_ref": "Section D.6; SA DTA Article 12(2); 10% royalty cap",
+   "tags": [
+    "royalties",
+    "treaty",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6479,
+   "qref": "TT-006479",
+   "id": "wht-nonresident-q35",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A South African branch in Zimbabwe remits US$200,000 of allocable head-office overhead abroad. Compute the non-residents' tax on remittances payable.",
+   "options": {
+    "A": "US$30,000",
+    "B": "US$20,000",
+    "C": "US$10,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: the remittances tax is 15% (Finance Act s 20): 200,000 x 15% = US$30,000, payable by the non-resident within 10 days. B uses a 10% rate; C uses 5% — neither applies to the remittances charge.",
+   "source_ref": "Section D.7; s 31; Finance Act s 20; 200,000 x 15%",
+   "tags": [
+    "remittances",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6480,
+   "qref": "TT-006480",
+   "id": "wht-nonresident-q36",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A non-resident engineering firm earns US$50,000 of Seventeenth-Schedule fees through a Zimbabwean PE, suffers US$7,500 WHT, and the income tax attributable to the fees (A - B) is US$6,500. What credit is allowed and how much WHT is uncredited this year?",
+   "options": {
+    "A": "Credit US$6,500; uncredited WHT US$1,000",
+    "B": "Credit US$7,500; uncredited WHT US$0",
+    "C": "Credit US$1,000; uncredited WHT US$6,500"
+   },
+   "correct": "A",
+   "explanation": "Correct: the s 95 credit is capped at the income tax on the fees (A - B = US$6,500), so US$6,500 is credited and 7,500 - 6,500 = US$1,000 of WHT is uncredited this year. B ignores the A - B cap and credits the full WHT. C inverts the cap and the residue.",
+   "source_ref": "Section D.8; ss 95-96; A - B cap",
+   "tags": [
+    "credit",
+    "pe",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6481,
+   "qref": "TT-006481",
+   "id": "wht-nonresident-q37",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A foreign streaming platform earns US$2,000,000 from Zimbabwe-resident subscribers (above the US$500,000 threshold). Compute the satellite/e-commerce charge and the quarterly instalment.",
+   "options": {
+    "A": "Total tax US$100,000; quarterly instalment US$25,000",
+    "B": "Total tax US$300,000; quarterly instalment US$75,000",
+    "C": "Total tax US$0; below the threshold so no charge"
+   },
+   "correct": "A",
+   "explanation": "Correct: the charge is 5% on Zimbabwe-source revenue (Finance Act s 14(2)(k)): 2,000,000 x 5% = US$100,000, paid quarterly = US$25,000 x 4. B uses a 15% rate. C is wrong: US$2,000,000 exceeds the US$500,000 threshold, so the charge applies.",
+   "source_ref": "Section D.9; ss 12A; Finance Act s 14(2)(k); 5% above US$500,000",
+   "tags": [
+    "digital",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6482,
+   "qref": "TT-006482",
+   "id": "wht-nonresident-q38",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A Zimbabwean company pays a US$30,000 technical fee to a non-resident (no treaty relief). Compute the WHT on fees and the net.",
+   "options": {
+    "A": "WHT US$4,500; net US$25,500",
+    "B": "WHT US$1,500; net US$28,500",
+    "C": "WHT US$6,000; net US$24,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: 30,000 x 15% = US$4,500 WHT, net US$25,500 (remit within 10 days). B applies the 5% SA-DTA cap without a certificate. C uses an incorrect 20% rate.",
+   "source_ref": "Section G/H Answer 2; s 30; Finance Act s 19; 30,000 x 15%",
+   "tags": [
+    "fees",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6483,
+   "qref": "TT-006483",
+   "id": "wht-nonresident-q39",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A consultant insists on receiving US$85,000 clear of Zimbabwean tax for advisory services at the 15% domestic fees rate. Compute the grossed-up fee, the WHT, and the total cost to the payer.",
+   "options": {
+    "A": "Gross US$100,000; WHT US$15,000; total cost US$100,000",
+    "B": "Gross US$97,750; WHT US$14,663; total cost US$97,750",
+    "C": "Gross US$85,000; WHT US$12,750; total cost US$85,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: Gross = 85,000 / (1 - 0.15) = 85,000 / 0.85 = US$100,000; WHT = 100,000 x 15% = US$15,000; net = US$85,000; total cost to payer = US$100,000. B wrongly multiplies the net by 1.15 (the gross-up error). C ignores the gross-up and withholds from the net figure.",
+   "source_ref": "Section G/H Answer 3; gross-up; net US$85,000 at 15%",
+   "tags": [
+    "fees",
+    "gross-up",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6484,
+   "qref": "TT-006484",
+   "id": "wht-nonresident-q40",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A Zimbabwean private company declares a US$200,000 dividend to its non-resident parent on unlisted shares. Compute the NRST and the net.",
+   "options": {
+    "A": "NRST US$30,000; net US$170,000",
+    "B": "NRST US$20,000; net US$180,000",
+    "C": "NRST US$10,000; net US$190,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: unlisted dividend at 15%: 200,000 x 15% = US$30,000, net US$170,000 (remit within 30 days). B applies the 10% listed rate. C applies the 5% VFEX rate.",
+   "source_ref": "Section G/H Answer 1; s 26; Finance Act s 15(c); 200,000 x 15%",
+   "tags": [
+    "nrst",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6485,
+   "qref": "TT-006485",
+   "id": "wht-nonresident-q41",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On that US$200,000 dividend, the parent is instead a South African company holding 40% with a valid certificate of residence. Compute the NRST and the treaty saving versus the domestic rate.",
+   "options": {
+    "A": "NRST US$10,000; treaty saving US$20,000",
+    "B": "NRST US$30,000; treaty saving US$0",
+    "C": "NRST US$20,000; treaty saving US$10,000"
+   },
+   "correct": "A",
+   "explanation": "Correct: a 40% company holding qualifies for the 5% Article 10(2)(a) cap: 200,000 x 5% = US$10,000; versus the domestic US$30,000 (15%) the saving is US$20,000 — but only with a certificate of residence. B ignores treaty relief. C wrongly applies the 10% portfolio cap to a 40% holding.",
+   "source_ref": "Section G/H Answer 1(c); SA DTA Article 10(2)(a); 5% cap",
+   "tags": [
+    "nrst",
+    "treaty",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 6486,
+   "qref": "TT-006486",
+   "id": "wht-nonresident-q42",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A non-resident routes a Zimbabwean-source royalty through a shell company in a low-rate treaty country that has no genuine economic substance, seeking the lower treaty cap. What is the correct treatment?",
+   "options": {
+    "A": "Treaty relief is denied because the conduit fails the beneficial-ownership test in Articles 10-13; the full domestic rate applies and reassessment may follow",
+    "B": "The lower treaty cap applies automatically because the conduit is incorporated in a treaty state",
+    "C": "No WHT applies at all because the income has been routed offshore"
+   },
+   "correct": "A",
+   "explanation": "Correct: a conduit with no substance fails the beneficial-ownership gateway in Articles 10-13 (treaty shopping); treaty relief is denied and the full domestic 15% applies, inviting reassessment. B is wrong: mere incorporation is not beneficial ownership. C is wrong: Zimbabwean-source royalties remain chargeable.",
+   "source_ref": "Section C.3/F; SA DTA Articles 10-13; treaty shopping",
+   "tags": [
+    "treaty",
+    "anti-abuse",
+    "scenario",
+    "royalties"
+   ]
+  },
+  {
+   "qid": 6487,
+   "qref": "TT-006487",
+   "id": "wht-nonresident-q43",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Standard Chartered Bank Zimbabwe Ltd v Zimra 18-SC-023 is significant for which proposition about the fees WHT?",
+   "options": {
+    "A": "It is Supreme Court authority on what constitutes managerial/administrative services within 'fees' and on when fees are deemed paid",
+    "B": "It held that bank charges are always exempt from the fees WHT",
+    "C": "It established that the fees rate is 20%"
+   },
+   "correct": "A",
+   "explanation": "Correct: Standard Chartered is a Supreme Court authority on the meaning of managerial/administrative services within 'fees' and on the deemed-payment timing. B overstates a different bank-charges case (G Bank, which tested the boundary rather than granting blanket exemption). C is wrong: the rate is fixed by the Finance Act at 15%, not by case law.",
+   "source_ref": "Section E; Standard Chartered 18-SC-023",
+   "tags": [
+    "case-law",
+    "fees"
+   ]
+  },
+  {
+   "qid": 6488,
+   "qref": "TT-006488",
+   "id": "wht-nonresident-q44",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Which statement correctly distinguishes the remittances tax (s 31) from the fees tax (s 30)?",
+   "options": {
+    "A": "The remittances tax is borne by the non-resident on its own remittance of allocable expenditure; the fees tax is withheld by the Zimbabwean payer from a payment to a non-resident",
+    "B": "Both are withheld by the Zimbabwean payer, but the remittances tax is at 5% and the fees tax at 15%",
+    "C": "The remittances tax applies to dividends and the fees tax to interest"
+   },
+   "correct": "A",
+   "explanation": "Correct: the remittances tax falls on the non-resident itself on the amount it remits abroad (no payee to withhold from); the fees tax is withheld by the Zimbabwean payer from a payment to the non-resident. Both are 15% but fall on different persons and amounts. B misstates both mechanism and rate. C misclassifies the heads entirely.",
+   "source_ref": "Section H Answer 5/F; s 31 vs s 30",
+   "tags": [
+    "remittances",
+    "fees",
+    "distinguish"
+   ]
+  },
+  {
+   "qid": 6489,
+   "qref": "TT-006489",
+   "id": "wht-nonresident-q45",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A candidate claims that interest paid to a non-resident suffers a 10% non-resident interest WHT. What is the correct correction?",
+   "options": {
+    "A": "Old s 29 was repealed by Act 5/2009; there is no non-resident interest WHT — cross-border interest is analysed under s 34/exemptions/source rules, and the SA DTA caps interest at 5%",
+    "B": "The rate is actually 15%, not 10%, under the still-current s 29",
+    "C": "The statement is correct; the non-resident interest WHT is 10%"
+   },
+   "correct": "A",
+   "explanation": "Correct: the non-residents' tax on interest (old s 29) was repealed in 2009; no such domestic WHT exists. Cross-border interest is dealt with under the residents' tax on interest (s 34), exemptions, or source rules, and the SA DTA caps interest at 5% (Article 11) but cannot revive a repealed domestic charge. B and C both perpetuate the error by treating s 29 as live.",
+   "source_ref": "Section H Answer 4/B.6/F; s 29 repealed; SA DTA Article 11",
+   "tags": [
+    "interest",
+    "trap",
+    "treaty"
+   ]
+  },
+  {
+   "qid": 6490,
+   "qref": "TT-006490",
+   "id": "wht-nonresident-q46",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A non-resident consultancy earns a fee with no permanent establishment in Zimbabwe and suffers WHT on fees. Is the WHT final or creditable?",
+   "options": {
+    "A": "Final — for a pure non-resident with no Zimbabwe assessment, the WHT is the final cost",
+    "B": "Creditable — it is always credited against income tax under ss 95-96",
+    "C": "Refundable in full automatically because there is no PE"
+   },
+   "correct": "A",
+   "explanation": "Correct: for a pure non-resident with no PE and no Zimbabwe assessment, the WHT on fees is the final cost. B is wrong: ss 95-96 make the WHT creditable only where the non-resident is also assessable (e.g. through a PE). C is wrong: absence of a PE does not generate a refund; it makes the WHT final.",
+   "source_ref": "Section B.8/D.8/I; ss 95-96; final vs creditable",
+   "tags": [
+    "final-vs-creditable",
+    "fees",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 6491,
+   "qref": "TT-006491",
+   "id": "wht-nonresident-q47",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which payment to a non-resident would NOT fall within any of the four live non-resident WHT charging heads?",
+   "options": {
+    "A": "Interest paid to a non-resident lender",
+    "B": "A management fee paid to a non-resident consultancy",
+    "C": "A royalty for the use of a trade mark in Zimbabwe"
+   },
+   "correct": "A",
+   "explanation": "Correct: interest is not a charging head — old s 29 was repealed, so there is no standalone non-resident interest WHT. B is a fee under s 30 and C is a royalty under s 32, both live charging heads.",
+   "source_ref": "Section C.1/B.6; charging heads; interest not a head",
+   "tags": [
+    "interest",
+    "fees",
+    "royalties",
+    "charging-head"
+   ]
+  },
+  {
+   "qid": 6492,
+   "qref": "TT-006492",
+   "id": "wht-nonresident-q48",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "M Safaris (Pvt) Ltd v Zimra 20-HH-331 concerned commissions paid to foreign agents in export-market services. Which Seventeenth-Schedule feature does it illustrate?",
+   "options": {
+    "A": "The export-market-services exclusion and the 5%-of-FOB cap on export-agent fees",
+    "B": "The 30-day remittance deadline for NRST",
+    "C": "The 100% penalty for failure to withhold royalties tax"
+   },
+   "correct": "A",
+   "explanation": "Correct: M Safaris illustrates the export-market-services exclusion and the 5%-of-FOB-value cap on export-agent fees in the Seventeenth Schedule. B relates to NRST timing, not this case. C concerns the penalty (LFCZ) and royalties, not the export-agent exclusion.",
+   "source_ref": "Section E; M Safaris 20-HH-331; export-market-services exclusion",
+   "tags": [
+    "case-law",
+    "fees",
+    "exclusion"
+   ]
+  }
+ ]
+}

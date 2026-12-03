@@ -1,0 +1,721 @@
+{
+ "lesson_slug": "debtclearance",
+ "module": "Tax Debt Management",
+ "lesson_title": "Tax Clearance Certificates",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 2769,
+   "qref": "TT-002769",
+   "id": "debtclearance-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By what number is the Zimbabwean tax clearance certificate commonly known, and what does that number strictly refer to?",
+   "options": {
+    "A": "ITF 263, which is strictly the number of the application form (Income Tax Form 263), though in practice it is used to mean both the application and the certificate",
+    "B": "ITF 12C, which is strictly the company income tax return that doubles as the clearance certificate",
+    "C": "VAT 7, which is the certificate issued once a taxpayer's VAT return is lodged"
+   },
+   "correct": "A",
+   "explanation": "The colloquial name ITF 263 is the number of the application form ('Income Tax Form 263'); strictly the ITF 263 is the application and the document issued in response is the tax clearance certificate, though Zimbabweans use the term for both. B is wrong: ITF 12C is the company income tax return, an item on the compliance grid, not the certificate. C is wrong: VAT 7 is the VAT return, also a grid item, not the certificate.",
+   "source_ref": "Section A / C.1, ITF 263 form number; ITA s 2",
+   "tags": [
+    "definition",
+    "ITF263",
+    "form"
+   ]
+  },
+  {
+   "qid": 2770,
+   "qref": "TT-002770",
+   "id": "debtclearance-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 80(2) of the Income Tax Act, what rate must a paying officer withhold from a payment under a contract where the payee fails to furnish a valid tax clearance certificate?",
+   "options": {
+    "A": "10%",
+    "B": "30%",
+    "C": "15%"
+   },
+   "correct": "B",
+   "explanation": "Section 80(2) requires the paying officer to withhold 30% of each amount payable where no valid certificate is furnished. A (10%) is the old rate, which was increased to 30% by the Finance Act 7/2021 w.e.f. 31 December 2021 — a practitioner still quoting 10% is two amendments out of date. C (15%) appears nowhere in the section 80 mechanism.",
+   "source_ref": "Section B.2, ITA s 80(2); rate raised by Finance Act 7/2021 w.e.f. 31 Dec 2021",
+   "tags": [
+    "section80",
+    "rate",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 2771,
+   "qref": "TT-002771",
+   "id": "debtclearance-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "By when must a paying officer remit an amount withheld under section 80 to the Commissioner?",
+   "options": {
+    "A": "On or before the 10th day of the month following the month in which the payment was made",
+    "B": "Within 24 months of the payment date",
+    "C": "On or before 31 December of the year of assessment"
+   },
+   "correct": "A",
+   "explanation": "Section 80(2) requires remittance on or before the 10th day of the month following that in which the payment was made. B (24 months) is the period within which a payer who has paid the Commissioner may recover the principal from the payee under s 80(11) — a different rule. C (31 December) is the typical certificate expiry date, not a remittance deadline.",
+   "source_ref": "Section B.2, ITA s 80(2)",
+   "tags": [
+    "section80",
+    "remittance",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 2772,
+   "qref": "TT-002772",
+   "id": "debtclearance-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the minimum annual contract value that brings a payment within the definition of a 'contract' for section 80 withholding purposes in the current year of assessment?",
+   "options": {
+    "A": "US$5,000 or more per invoice",
+    "B": "US$1,000 or more aggregated over the year of assessment",
+    "C": "US$20,000 or more over any 12-month period"
+   },
+   "correct": "B",
+   "explanation": "Section 80(1) defines a 'contract' as one obliging payment of amounts totalling US$1,000 or more over the year of assessment (set by Finance Act 13/2023 w.e.f. 29 December 2023); it is an annual aggregate test, not per invoice. A is wrong on both amount and the per-invoice basis. C (US$20,000 over 12 months) is the section 60B bank-credit threshold, not the section 80 contract threshold.",
+   "source_ref": "Section B.2, ITA s 80(1); threshold set by Finance Act 13/2023 w.e.f. 29 Dec 2023",
+   "tags": [
+    "section80",
+    "contract",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 2773,
+   "qref": "TT-002773",
+   "id": "debtclearance-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the nature of the amount withheld from a payee under section 80?",
+   "options": {
+    "A": "A final tax that the payee can never recover",
+    "B": "Provisional tax, credited against the payee's income tax on assessment and refunded if it exceeds the tax payable",
+    "C": "A penalty for non-compliance retained permanently by the Commissioner"
+   },
+   "correct": "B",
+   "explanation": "Under section 80(4) the Commissioner retains the withheld amount until the payee's income tax is assessed, then allows it as a credit, refunds any excess, or refunds/sets off where the taxpayer is exempt — so it is provisional tax, a cash-flow cost not an extra tax cost. A is wrong: it is recoverable on assessment. C is wrong: it is not a penalty and is not retained permanently.",
+   "source_ref": "Section B.2 / C.4, ITA s 80(4)",
+   "tags": [
+    "section80",
+    "provisional-tax",
+    "credit"
+   ]
+  },
+  {
+   "qid": 2774,
+   "qref": "TT-002774",
+   "id": "debtclearance-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statute houses the Commissioner-General's power to actually issue a tax clearance certificate, and how does the Income Tax Act relate to it?",
+   "options": {
+    "A": "The Income Tax Act s 80 houses the issuing power; the Revenue Authority Act merely defines the term",
+    "B": "The Revenue Authority Act [Chapter 23:11] s 34C houses the issuing power; the Income Tax Act s 2 definition points to s 34C(1)(a)-(d)",
+    "C": "The Finance Act [Chapter 23:04] houses the issuing power; the Income Tax Act enforces it through penalties"
+   },
+   "correct": "B",
+   "explanation": "The operative power to issue the certificate is in the Revenue Authority Act [Chapter 23:11] s 34C; the Income Tax Act s 2 defines 'tax clearance certificate' as one issued under s 34C(1)(a),(b),(c) or (d) of the Revenue Authority Act (definition substituted by Finance (No.2) Act 7/2024 w.e.f. 31 December 2024). A is wrong: s 80 enforces the certificate via withholding but does not house the issuing power. C is wrong: the Finance Act sets and amends rates/thresholds, it does not house the issuing power.",
+   "source_ref": "Section B.1, ITA s 2; Revenue Authority Act [Ch 23:11] s 34C",
+   "tags": [
+    "definition",
+    "section34C",
+    "issuing-power"
+   ]
+  },
+  {
+   "qid": 2775,
+   "qref": "TT-002775",
+   "id": "debtclearance-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson conclude that 'virtually every formal business in Zimbabwe' is a paying officer with section 80 obligations toward its own suppliers?",
+   "options": {
+    "A": "Because section 80 applies only to Government departments and parastatals, which most businesses deal with",
+    "B": "Because the definition of 'registered taxpayer' captures every VAT-registered operator and every registered employer, making them paying officers",
+    "C": "Because every business that holds a shop licence is automatically deemed a paying officer under section 80A"
+   },
+   "correct": "B",
+   "explanation": "The definition of 'registered taxpayer' includes a person registered as an employer under the Thirteenth Schedule, a taxpayer in the Commissioner-General's records otherwise than as an employer, a depositary under s 22FA of the CGT Act, or a VAT-registered operator — so virtually every VAT-registered or employing business is a paying officer. A is the common pitfall ('section 80 is a Government thing'), expressly rejected by the lesson. C is wrong: shop licensing is a section 80A gatekeeping matter, not what makes a business a paying officer.",
+   "source_ref": "Section B.2 / C.2 / Pitfall 3, ITA s 80(1) 'registered taxpayer'",
+   "tags": [
+    "section80",
+    "registered-taxpayer",
+    "paying-officer"
+   ]
+  },
+  {
+   "qid": 2776,
+   "qref": "TT-002776",
+   "id": "debtclearance-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80(7), what is the liability of a registered taxpayer that fails to withhold an amount it was required to withhold under section 80?",
+   "options": {
+    "A": "Only the amount it failed to withhold, recoverable as a debt",
+    "B": "The amount it failed to withhold plus a further amount equal to it (a 100% loading)",
+    "C": "The amount it failed to withhold plus a 30% surcharge on that amount"
+   },
+   "correct": "B",
+   "explanation": "Section 80(7) makes the defaulting payer liable for (a) the amount it failed to withhold/pay and (b) a further amount equal to that amount — a 100% loading. A omits the further amount. C invents a 30% surcharge: the 30% is the withholding rate itself, not the loading, which is 100% of the under-withheld amount.",
+   "source_ref": "Section B.2, ITA s 80(7)",
+   "tags": [
+    "section80",
+    "payer-liability",
+    "loading"
+   ]
+  },
+  {
+   "qid": 2777,
+   "qref": "TT-002777",
+   "id": "debtclearance-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A payer who has paid the Commissioner the amount it failed to withhold under section 80(7)(a) wishes to recover from the payee. What may it recover and within what period?",
+   "options": {
+    "A": "Both the principal and the 100% loading, within 12 months",
+    "B": "The principal amount (but not the further amount/loading) from the payee within 24 months",
+    "C": "The full amount only after obtaining a court order, with no time limit"
+   },
+   "correct": "B",
+   "explanation": "Section 80(11) allows the payer to recover the s 80(7)(a) principal from the payee within 24 months of the date payment should have been made, but it may NOT recover the s 80(7)(b) further amount (the penalty is the payer's own cost of its own default). A is wrong on both the loading and the 12-month period. C is wrong: there is a 24-month limit and recovery is not conditioned on a court order in this provision.",
+   "source_ref": "Section B.2 / C.4, ITA s 80(11)",
+   "tags": [
+    "section80",
+    "recovery",
+    "payee"
+   ]
+  },
+  {
+   "qid": 2778,
+   "qref": "TT-002778",
+   "id": "debtclearance-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80(9), in what circumstances may the Commissioner waive the further amount (the 100% loading) imposed on a payer that failed to withhold?",
+   "options": {
+    "A": "Where the payer eventually pays the principal within 24 months",
+    "B": "Where the Commissioner is satisfied the failure was not due to an intent to evade",
+    "C": "Where the payee later produces a valid certificate dated before the payment"
+   },
+   "correct": "B",
+   "explanation": "Section 80(9) lets the Commissioner waive the whole or part of the s 80(7)(b) further amount if satisfied the failure was not due to an intent to evade. A confuses waiver with the s 80(11) recovery right. C is wrong: a later-produced certificate does not retroactively cure a failure to withhold, and waiver turns on absence of evasive intent, not on the payee's later documents.",
+   "source_ref": "Section B.2, ITA s 80(9)",
+   "tags": [
+    "section80",
+    "waiver",
+    "Commissioner"
+   ]
+  },
+  {
+   "qid": 2779,
+   "qref": "TT-002779",
+   "id": "debtclearance-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which document must a payee obtain in order to claim credit for an amount that has been withheld from it under section 80?",
+   "options": {
+    "A": "A fresh ITF 263 application receipt",
+    "B": "The Self-Generating Certificate (SGC) showing the amount withheld, furnished under section 80(3)",
+    "C": "A VAT 7 return endorsed by the paying officer"
+   },
+   "correct": "B",
+   "explanation": "Section 80(3) requires the paying officer who has withheld to furnish the payee with a certificate in an approved form showing the amount withheld — practically the Self-Generating Certificate (SGC). Without it the payee cannot claim the s 80(4) credit. A is wrong: an ITF 263 application receipt does not evidence withholding. C is wrong: a VAT 7 is a VAT return, unrelated to evidencing section 80 withholding.",
+   "source_ref": "Section B.2 / Pitfall 5, ITA s 80(3)",
+   "tags": [
+    "section80",
+    "SGC",
+    "credit"
+   ]
+  },
+  {
+   "qid": 2780,
+   "qref": "TT-002780",
+   "id": "debtclearance-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 80(5) provides protection to a payer. What does that protection consist of?",
+   "options": {
+    "A": "No action lies against the payer/paying officer for withholding, and the withholding is not a breach of contract",
+    "B": "The payer is exempt from withholding altogether if it notifies the payee in advance",
+    "C": "The payer's own tax liability is reduced by the amount it withholds from suppliers"
+   },
+   "correct": "A",
+   "explanation": "Section 80(5) provides that no action lies against the State, statutory body, quasi-Governmental institution, registered taxpayer or paying officer for withholding, and that the withholding is not a breach of contract — this protects the payer who does withhold. B is wrong: notifying the payee (s 80(6)) does not relieve the obligation to withhold. C is wrong: withholding from suppliers does not reduce the payer's own tax liability.",
+   "source_ref": "Section B.2, ITA s 80(5)-(6)",
+   "tags": [
+    "section80",
+    "payer-protection"
+   ]
+  },
+  {
+   "qid": 2781,
+   "qref": "TT-002781",
+   "id": "debtclearance-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Beta (Pvt) Ltd invoices a Government ministry US$100,000 for December deliveries but its ITF 263 has lapsed. Under section 80, how much will Beta actually be paid, and what is the status of the difference?",
+   "options": {
+    "A": "US$100,000 in full, because the contract was concluded before the certificate lapsed",
+    "B": "US$70,000, with US$30,000 withheld and remitted to ZIMRA as a provisional tax credit Beta can recover on assessment",
+    "C": "US$90,000, with US$10,000 withheld at the standard rate and lost permanently"
+   },
+   "correct": "B",
+   "explanation": "Because Beta has no valid certificate, the paying officer must withhold 30% of US$100,000 = US$30,000 and pay Beta US$70,000; the US$30,000 is remitted to ZIMRA and is a provisional credit Beta can recover against year-end income tax (it is gone for the better part of eighteen months). A is wrong: payment status, not contract timing, governs — the certificate must be valid at payment. C uses the outdated 10% rate.",
+   "source_ref": "Section A, Alpha/Beta scenario; ITA s 80(2),(4)",
+   "tags": [
+    "scenario",
+    "section80",
+    "withholding"
+   ]
+  },
+  {
+   "qid": 2782,
+   "qref": "TT-002782",
+   "id": "debtclearance-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rusununguko Civils (Pvt) Ltd, VAT-registered, pays a sub-contractor US$60,000 under a 2026 contract, but the sub-contractor produces no ITF 263 and Rusununguko pays the full amount gross. On a later ZIMRA audit, what is Rusununguko's liability?",
+   "options": {
+    "A": "US$18,000 — only the amount it should have withheld",
+    "B": "US$36,000 — the US$18,000 it failed to withhold plus a further US$18,000 loading, as debts due to the State",
+    "C": "Nothing, because liability falls on the sub-contractor who failed to produce the certificate"
+   },
+   "correct": "B",
+   "explanation": "As a registered taxpayer/paying officer, Rusununguko should have withheld 30% of US$60,000 = US$18,000 (s 80(2)). Having failed, under s 80(7) it is liable for the US$18,000 plus a further US$18,000 (100% loading) = US$36,000, which under s 80(8) are debts due to the State (FMC Finance v ZIMRA 22-HH-311). A omits the loading. C is the tempting wrong answer expressly rejected: s 80(7) places primary liability on the payer for its own failure to withhold.",
+   "source_ref": "Section G/H Answer 1; ITA s 80(2),(7),(8)",
+   "tags": [
+    "scenario",
+    "section80",
+    "payer-liability"
+   ]
+  },
+  {
+   "qid": 2783,
+   "qref": "TT-002783",
+   "id": "debtclearance-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tendai, a consulting engineer (sole trader), is paid US$40,000 by a parastatal in 2026 without producing a certificate. His actual income tax on the engagement is US$7,200. Compute the refund position at assessment under section 80(4).",
+   "options": {
+    "A": "Amount withheld US$12,000; credit US$12,000 exceeds tax of US$7,200, so US$4,800 is refunded after assessment",
+    "B": "Amount withheld US$4,000; no refund because the tax exceeds the credit",
+    "C": "Amount withheld US$12,000; the full US$12,000 is refunded and the US$7,200 tax is waived"
+   },
+   "correct": "A",
+   "explanation": "Withholding = 30% x US$40,000 = US$12,000; Tendai is paid US$28,000. Under s 80(4) the US$12,000 credit exceeds his income tax of US$7,200, so the excess US$12,000 - US$7,200 = US$4,800 is refunded, but only after the 2026 assessment is finalised in 2027. B uses a wrong withholding figure. C is wrong: the US$7,200 tax is not waived — it is paid out of the credit, leaving US$4,800 to refund.",
+   "source_ref": "Section D.1, Tendai scenario; ITA s 80(2),(4)",
+   "tags": [
+    "calculation",
+    "section80",
+    "refund"
+   ]
+  },
+  {
+   "qid": 2784,
+   "qref": "TT-002784",
+   "id": "debtclearance-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Maideyi, an architect and sole trader, is paid US$25,000 by a parastatal in 2026 without producing a certificate; her actual income tax on the engagement is US$3,500. Compute the amount withheld, the net she receives, and the refund position under section 80(4).",
+   "options": {
+    "A": "Withheld US$7,500; net US$17,500; US$4,000 refunded on assessment",
+    "B": "Withheld US$2,500; net US$22,500; US$1,000 refunded on assessment",
+    "C": "Withheld US$7,500; net US$17,500; US$3,500 refunded on assessment"
+   },
+   "correct": "A",
+   "explanation": "Withholding = 30% x US$25,000 = US$7,500; net received = US$25,000 - US$7,500 = US$17,500. Under s 80(4) the US$7,500 credit is set against her income tax of US$3,500; the credit exceeds the tax, so the excess US$7,500 - US$3,500 = US$4,000 is refunded after the 2026 assessment. B uses a 10% rate. C wrongly refunds the tax amount rather than the excess.",
+   "source_ref": "Section G/H Answer 3; ITA s 80(2),(4)",
+   "tags": [
+    "calculation",
+    "section80",
+    "refund"
+   ]
+  },
+  {
+   "qid": 2785,
+   "qref": "TT-002785",
+   "id": "debtclearance-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mhuri Hardware buys US$50,000 of stock in 2026 from a supplier who cannot produce a certificate. If Mhuri fails to withhold, what is its total exposure on the purchase side under section 80(7)?",
+   "options": {
+    "A": "US$15,000 — only the amount it should have withheld",
+    "B": "US$30,000 — US$15,000 it should have withheld plus a further US$15,000 loading",
+    "C": "US$50,000 — the full purchase value is forfeited"
+   },
+   "correct": "B",
+   "explanation": "Mhuri should withhold 30% x US$50,000 = US$15,000 and remit it. If it fails, s 80(7) makes it liable for the US$15,000 plus a further US$15,000 (100% loading) = US$30,000, recoverable as a State debt. A omits the loading. C is wrong: the exposure is the under-withheld amount plus an equal loading, not the entire purchase value.",
+   "source_ref": "Section D.2, Mhuri Hardware worked computation; ITA s 80(7)",
+   "tags": [
+    "calculation",
+    "section80",
+    "loading"
+   ]
+  },
+  {
+   "qid": 2786,
+   "qref": "TT-002786",
+   "id": "debtclearance-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A ZIMRA audit finds that Zvirimo Resources paid US$2,000,000 gross to non-cleared suppliers over a year without withholding. What is its section 80(7) exposure?",
+   "options": {
+    "A": "US$600,000 (30%) only",
+    "B": "US$1,200,000 — US$600,000 it should have withheld plus a further US$600,000 loading",
+    "C": "US$2,000,000 — the entire amount paid is reassessed"
+   },
+   "correct": "B",
+   "explanation": "Required withholding = 30% x US$2,000,000 = US$600,000. Under s 80(7) Zvirimo is liable for that US$600,000 plus a further US$600,000 loading = US$1,200,000, recoverable as a State debt (s 80(8)), with only a discretionary waiver of the loading under s 80(9) if no intent to evade. A omits the loading. C wrongly reassesses the entire payment.",
+   "source_ref": "Section D.3, Zvirimo Resources scenario; ITA s 80(7),(8),(9)",
+   "tags": [
+    "calculation",
+    "section80",
+    "large-corporate"
+   ]
+  },
+  {
+   "qid": 2787,
+   "qref": "TT-002787",
+   "id": "debtclearance-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is an EXCLUDED 'payee' or 'contract' so that no section 80 withholding applies?",
+   "options": {
+    "A": "A registered VAT operator supplying building materials to a local authority for US$120,000",
+    "B": "An employment contract, dealt with through PAYE under the Thirteenth Schedule rather than section 80",
+    "C": "A sub-contractor paid US$60,000 under a construction contract without producing a certificate"
+   },
+   "correct": "B",
+   "explanation": "Among the 'contract' exclusions in s 80(1) is an employment contract, because employment income is dealt with through PAYE under the Thirteenth Schedule, not section 80. A is a paradigm case where withholding DOES apply (registered taxpayer paying US$120,000). C is also a case where withholding applies (US$60,000 contract, no certificate).",
+   "source_ref": "Section B.2, ITA s 80(1) contract exclusion (b)",
+   "tags": [
+    "section80",
+    "exclusions",
+    "employment"
+   ]
+  },
+  {
+   "qid": 2788,
+   "qref": "TT-002788",
+   "id": "debtclearance-q20",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the definition of 'payment' in section 80(1) extend to barter, set-off, crediting a director's loan account and intercompany debits/credits?",
+   "options": {
+    "A": "To allow taxpayers to choose the most tax-efficient form of settlement",
+    "B": "As an anti-avoidance net, so that non-cash settlements cannot dodge the withholding",
+    "C": "Because only non-cash settlements are subject to section 80 withholding"
+   },
+   "correct": "B",
+   "explanation": "'Payment' is broadly defined to include cash, barter, set-off, crediting a director's loan account, intercompany debits/credits or any other settlement of obligations whatsoever and in any form (inserted by Act 1/2014) — this is an anti-avoidance net so that non-cash settlements cannot dodge the withholding. A inverts the purpose. C is wrong: cash payments are equally caught — the breadth ADDS non-cash forms rather than limiting it to them.",
+   "source_ref": "Section B.2, ITA s 80(1) 'payment' (Act 1/2014)",
+   "tags": [
+    "section80",
+    "payment",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 2789,
+   "qref": "TT-002789",
+   "id": "debtclearance-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 80A(2), which of the following cannot be issued or renewed by a licensing authority unless the applicant produces a valid tax clearance certificate?",
+   "options": {
+    "A": "A driver's personal licence for a private motor vehicle",
+    "B": "A Public Service Vehicle operator's licence, a mining-location registration, a shop licence or a tourist-facility licence",
+    "C": "A bank account opened by an individual depositor"
+   },
+   "correct": "B",
+   "explanation": "Section 80A(2) bars a licensing authority from issuing or renewing a PSV operator's licence, a mining-location registration, a Shop Licences Act licence, or a designated tourist-facility licence without a valid certificate. A is wrong: a private driver's licence is not in the section 80A(2) list. C is wrong: opening a bank account is not gatekept — section 60B gates bank CREDIT above US$20,000, not account opening.",
+   "source_ref": "Section B.3, ITA s 80A(2)",
+   "tags": [
+    "section80A",
+    "licensing",
+    "gatekeeper"
+   ]
+  },
+  {
+   "qid": 2790,
+   "qref": "TT-002790",
+   "id": "debtclearance-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80A(3), what condition must be satisfied before the Registrar of Companies may register a company?",
+   "options": {
+    "A": "The company must already hold a VAT registration number",
+    "B": "A valid certificate relating to the appointment of a public officer under section 61 of the Income Tax Act must be produced",
+    "C": "The company must deposit US$20,000 as security with ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "Section 80A(3) provides that the Registrar of Companies may not register a company unless a valid certificate relating to the appointment of a public officer of the company under section 61 of the Income Tax Act is produced — tying new-company formation to the income-tax system from birth. A is wrong: VAT registration is not the condition. C invents a security deposit; the US$20,000 figure is the unrelated section 60B credit threshold.",
+   "source_ref": "Section B.3, ITA s 80A(3); s 61",
+   "tags": [
+    "section80A",
+    "company-registration",
+    "section61"
+   ]
+  },
+  {
+   "qid": 2791,
+   "qref": "TT-002791",
+   "id": "debtclearance-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 80A(4), inserted by the Finance Act 2024 (gazetted 28 October 2024), introduced a distinctive 'freshness' requirement for regulated professionals. What is it?",
+   "options": {
+    "A": "The certificate produced must be valid no earlier than 30 days before its production to the registering body",
+    "B": "The certificate must be renewed every 30 days throughout the year",
+    "C": "The professional must produce a certificate issued at least 30 days before the application"
+   },
+   "correct": "A",
+   "explanation": "Section 80A(4) requires that the certificate produced by a regulated professional (architect, engineer, legal practitioner, etc.) be valid no earlier than 30 days before its production — an ordinary annual certificate produced months later will not satisfy a fresh registration/renewal. B is wrong: it is not a 30-day renewal cycle. C inverts the rule (it must be no OLDER than 30 days, not at least 30 days old).",
+   "source_ref": "Section B.3 / Pitfall 8, ITA s 80A(4) (Finance Act 2024, 28 Oct 2024)",
+   "tags": [
+    "section80A",
+    "professionals",
+    "30-day-rule"
+   ]
+  },
+  {
+   "qid": 2792,
+   "qref": "TT-002792",
+   "id": "debtclearance-q24",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 60B (inserted by the Finance (No.2) Act 7/2024 w.e.f. 1 January 2025), what does a tax clearance certificate condition?",
+   "options": {
+    "A": "A financial institution advancing credit in excess of US$20,000 (cumulatively over any 12 months) to a person",
+    "B": "A financial institution opening any new account for a customer",
+    "C": "A person making any cash deposit above US$1,000"
+   },
+   "correct": "A",
+   "explanation": "Section 60B(2) bars a financial institution from advancing credit in excess of US$20,000 (or local-currency equivalent), in one sum or cumulatively over any uninterrupted 12-month period, to a person who does not produce a valid certificate. B is wrong: account opening is not gated. C is wrong: cash deposits are not the subject, and US$1,000 is the section 80 contract threshold.",
+   "source_ref": "Section B.4, ITA s 60B (Finance (No.2) Act 7/2024 w.e.f. 1 Jan 2025)",
+   "tags": [
+    "section60B",
+    "bank-credit",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 2793,
+   "qref": "TT-002793",
+   "id": "debtclearance-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How may the Commissioner enforce the section 60B bank-credit rule against a financial institution?",
+   "options": {
+    "A": "By revoking the institution's banking licence directly",
+    "B": "By serving a written disclosure notice requiring details of the institution's loan portfolio for the preceding 12 months",
+    "C": "By withholding 30% of every loan the institution advances"
+   },
+   "correct": "B",
+   "explanation": "Under section 60B(3), to enforce the rule the Commissioner may serve a written disclosure notice on a financial institution requiring details of its loan portfolio for the preceding 12 months. A is wrong: section 60B does not give ZIMRA power to revoke a banking licence. C is wrong: the 30% withholding belongs to section 80 on contract payments, not to section 60B credit.",
+   "source_ref": "Section B.4, ITA s 60B(3)",
+   "tags": [
+    "section60B",
+    "disclosure-notice",
+    "enforcement"
+   ]
+  },
+  {
+   "qid": 2794,
+   "qref": "TT-002794",
+   "id": "debtclearance-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does 'up to date' mean for tax clearance purposes, given the ITF 263 compliance grid?",
+   "options": {
+    "A": "The taxpayer is current on its single largest revenue head, even if minor heads are in arrears",
+    "B": "Every return is lodged and every amount due (plus penalty and interest) is paid across every revenue head for which the taxpayer is registered",
+    "C": "The taxpayer's total payments exceed its total liabilities on a net balance basis"
+   },
+   "correct": "B",
+   "explanation": "'Up to date' is exacting: every periodic return (PAYE, VAT, provisional, income tax, WHT, presumptive as applicable) must be lodged and every amount due paid, with penalty and interest, across every registered head. If any single grid item is missing the certificate is withheld — the system is conjunctive, not a balance test. A is wrong: it must be current on EVERY head. C is wrong: it is not a net-balance test, which is precisely why it is an effective collection lever.",
+   "source_ref": "Section C.3 / H Answer 4, ITF 263 compliance grid",
+   "tags": [
+    "compliance-grid",
+    "up-to-date",
+    "conjunctive"
+   ]
+  },
+  {
+   "qid": 2795,
+   "qref": "TT-002795",
+   "id": "debtclearance-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer has filed and paid everything except one PAYE return (P2) for a single month, and applies for an ITF 263 on the SSP to chase a tender. What will happen?",
+   "options": {
+    "A": "The SSP will issue the certificate because only one minor item is outstanding",
+    "B": "The SSP's automated check will find the missing P2 and refuse the certificate until the P2 is filed and any PAYE plus penalty and interest is paid, then re-run",
+    "C": "The SSP will issue a provisional certificate valid for 30 days while the P2 is regularised"
+   },
+   "correct": "B",
+   "explanation": "The SSP runs an automated compliance check across every registered head; finding the one missing P2 it will not issue the certificate and surfaces a Compliance Status panel listing the outstanding return. The taxpayer must file the P2, pay any PAYE plus penalty and interest, then re-run the application. A and C are wrong: clearance requires being up to date on every grid item — the system is conjunctive, with no minor-item allowance and no provisional certificate.",
+   "source_ref": "Section H Answer 4 / C.3, SSP automated compliance check",
+   "tags": [
+    "scenario",
+    "SSP",
+    "compliance-grid"
+   ]
+  },
+  {
+   "qid": 2796,
+   "qref": "TT-002796",
+   "id": "debtclearance-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case is cited in the Income Tax Act itself against sections 80(2) and 80(8) as authority for how the withholding liability is enforced?",
+   "options": {
+    "A": "Delta Beverages v ZIMRA (23-HH-577)",
+    "B": "FMC Finance (Pvt) Ltd v ZIMRA (22-HH-311)",
+    "C": "Mayor Logistics (Pvt) Ltd v ZIMRA (14-CC-007)"
+   },
+   "correct": "B",
+   "explanation": "FMC Finance (Pvt) Ltd v ZIMRA (22-HH-311) is cited in the Act against ss 80(2) and 80(8); it confirms that section 80 liabilities are enforced as civil actions for debts due to the State. A (Delta Beverages) addresses the 'charged, levied and collected' analysis of when tax is imposed. C (Mayor Logistics) is the Constitutional Court authority on 'pay now, argue later'. Both are relevant background but neither is the case cited in the Act against s 80.",
+   "source_ref": "Section E, FMC Finance (Pvt) Ltd v ZIMRA 22-HH-311; ITA s 80(2),(8)",
+   "tags": [
+    "case-law",
+    "FMC-Finance",
+    "section80"
+   ]
+  },
+  {
+   "qid": 2797,
+   "qref": "TT-002797",
+   "id": "debtclearance-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Mayor Logistics (Pvt) Ltd v ZIMRA (14-CC-007) is relevant to tax clearance principally because of which principle?",
+   "options": {
+    "A": "The 'pay now, argue later' principle and the right to administrative justice, where a disputed debt may still block a certificate",
+    "B": "The rule that withholding amounts are final taxes that cannot be refunded",
+    "C": "The requirement that certificates be valid no earlier than 30 days before production"
+   },
+   "correct": "A",
+   "explanation": "Mayor Logistics is the Constitutional Court's treatment of 'pay now, argue later' and the right to administrative justice, directly relevant because a taxpayer disputing an assessment may still find its certificate blocked by the disputed debt unless payment is suspended. B is wrong: withholding amounts are provisional, not final (s 80(4)). C is the section 80A(4) freshness rule, unrelated to this case.",
+   "source_ref": "Section E / Pitfall 10, Mayor Logistics 14-CC-007",
+   "tags": [
+    "case-law",
+    "Mayor-Logistics",
+    "pay-now-argue-later"
+   ]
+  },
+  {
+   "qid": 2798,
+   "qref": "TT-002798",
+   "id": "debtclearance-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must payers verify a counterparty's certificate before each payment rather than relying on the original issue?",
+   "options": {
+    "A": "Because certificates expire monthly and must be re-issued every month",
+    "B": "Because a certificate can be revoked mid-year if the taxpayer falls out of compliance, taking effect from the date of the revocation notice",
+    "C": "Because the 30% rate changes from one payment run to the next"
+   },
+   "correct": "B",
+   "explanation": "Certificates can be revoked mid-year if the taxpayer falls out of compliance (e.g. a missed P2 or VAT 7, an unpaid QPD), with revocation taking effect from the date of the revocation notice; so payers are expected to verify before each payment using the SSP public-verification module. A is wrong: certificates are normally valid for the tax year (to 31 December), not monthly. C is wrong: the 30% rate is fixed by statute, not run-to-run.",
+   "source_ref": "Section C.6 / Pitfall 4, mid-year revocation; SSP verification module",
+   "tags": [
+    "revocation",
+    "verification",
+    "validity"
+   ]
+  },
+  {
+   "qid": 2799,
+   "qref": "TT-002799",
+   "id": "debtclearance-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When are tax clearance certificates normally valid until, and when does ZIMRA historically open the renewal window?",
+   "options": {
+    "A": "Valid to 30 June, renewal window opening in January",
+    "B": "Valid to 31 December (the tax year), renewal window opening from October",
+    "C": "Valid for 24 months, renewal window opening in the last month before expiry"
+   },
+   "correct": "B",
+   "explanation": "The certificate is normally valid for the tax year, expiring 31 December, and ZIMRA historically opens a renewal window from October; prudent taxpayers renew in the last quarter to avoid a gap. A is wrong on both dates. C is wrong: validity is normally 12 months, not 24, and renewal opens around October rather than in the final month.",
+   "source_ref": "Section C.6 / Pitfall 6, validity and renewal timing",
+   "tags": [
+    "validity",
+    "renewal",
+    "Q4"
+   ]
+  },
+  {
+   "qid": 2800,
+   "qref": "TT-002800",
+   "id": "debtclearance-q32",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under the Twenty-Sixth Schedule, when is a person who has furnished a section 37 return NOT entitled to a tax clearance certificate under paragraph 14?",
+   "options": {
+    "A": "Unless he continues to furnish a section 37 return; otherwise he is not entitled to the paragraph 14 clearance",
+    "B": "Unless he pays the full presumptive tax in addition to filing the section 37 return",
+    "C": "Unless he obtains a separate section 80A licence first"
+   },
+   "correct": "A",
+   "explanation": "The Act provides that a person who has furnished a section 37 return is not liable to presumptive tax under the Twenty-Sixth Schedule, or if he pays it shall not be entitled to a tax clearance certificate under paragraph 14 unless he continues to furnish a section 37 return. B is wrong: filing the section 37 return (not additionally paying presumptive tax) is the condition. C is wrong: the paragraph 14 presumptive-tax clearance is a discrete regime, not conditioned on a section 80A licence.",
+   "source_ref": "Section B.5, ITA Twenty-Sixth Schedule para 14; s 37",
+   "tags": [
+    "presumptive-tax",
+    "paragraph14",
+    "informal-sector"
+   ]
+  },
+  {
+   "qid": 2801,
+   "qref": "TT-002801",
+   "id": "debtclearance-q33",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Among the section 80(1) payee exclusions, a person delivering grain to the Grain Marketing Board is excluded only up to a limit. What is that treatment?",
+   "options": {
+    "A": "Wholly excluded regardless of amount",
+    "B": "Excluded for payments not exceeding US$5,000 in the year, with the excess over US$5,000 still caught",
+    "C": "Excluded for payments not exceeding US$1,000 in the year"
+   },
+   "correct": "B",
+   "explanation": "The payee exclusion covers a person delivering grain to the GMB (or other commercial buyers) paid not more than US$5,000 in the year, with the excess over US$5,000 still caught (repealed and substituted by Act 13/2023 w.e.f. 29 December 2023). A overstates the exclusion. C uses the wrong threshold — US$1,000 is the section 80 contract definition figure, not the grain-delivery exclusion cap.",
+   "source_ref": "Section B.2, ITA s 80(1) payee exclusion (c)",
+   "tags": [
+    "section80",
+    "exclusions",
+    "grain"
+   ]
+  },
+  {
+   "qid": 2802,
+   "qref": "TT-002802",
+   "id": "debtclearance-q34",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Identify TWO statutory expansions of the tax-clearance regime enacted by Finance Acts in 2024, with their effect.",
+   "options": {
+    "A": "Section 80A(4)-(5) extending clearance to regulated professionals and omnibus/taxicab operators (Finance Act 2024, 28 Oct 2024); and section 60B barring bank credit above US$20,000 without a certificate (Finance (No.2) Act 7/2024 w.e.f. 1 Jan 2025)",
+    "B": "An increase of the withholding rate from 10% to 30%; and the introduction of the US$1,000 contract threshold",
+    "C": "The repeal of section 80(10); and the condonation of GMB non-withholding for 2013-2019"
+   },
+   "correct": "A",
+   "explanation": "The 2024 expansions are (i) s 80A(4)-(5), inserted by the Finance Act 2024 (gazetted 28 October 2024), extending the clearance precondition to regulated professionals and omnibus/taxicab registration/insurance with the 30-day freshness rule; and (ii) s 60B, inserted by the Finance (No.2) Act 7/2024 w.e.f. 1 January 2025, barring bank credit above US$20,000 over 12 months without a certificate. B is wrong: the 30% rate is from Finance Act 7/2021 and the US$1,000 threshold from Finance Act 13/2023 — both pre-2024. C describes historic provisions, not 2024 expansions of the regime.",
+   "source_ref": "Section H Answer 5, ITA s 80A(4)-(5) and s 60B; 2024 Finance Acts",
+   "tags": [
+    "recent-law",
+    "section80A",
+    "section60B"
+   ]
+  }
+ ]
+}

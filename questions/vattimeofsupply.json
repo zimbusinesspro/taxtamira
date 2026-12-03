@@ -1,0 +1,717 @@
+{
+ "lesson_slug": "vattimeofsupply",
+ "module": "Value Added Tax (VAT)",
+ "lesson_title": "Time of Supply in Zimbabwean VAT",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1676,
+   "qref": "TT-001676",
+   "id": "vattimeofsupply-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which section of the VAT Act [Chapter 23:12] sets the 'time of supply' rules?",
+   "options": {
+    "A": "Section 8",
+    "B": "Section 9",
+    "C": "Section 20"
+   },
+   "correct": "A",
+   "explanation": "Section 8 governs time of supply. Section 9 fixes the value of a supply, and section 20 governs tax invoices (though issuing an invoice is itself a s 8 trigger).",
+   "source_ref": "Executive Summary; Section B; VAT Act s 8",
+   "tags": [
+    "s8",
+    "framework"
+   ]
+  },
+  {
+   "qid": 1677,
+   "qref": "TT-001677",
+   "id": "vattimeofsupply-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The general time-of-supply rule in section 8(1) is best described as:",
+   "options": {
+    "A": "Always the invoice date",
+    "B": "An 'earliest of' test among several candidate events",
+    "C": "Always the payment date"
+   },
+   "correct": "B",
+   "explanation": "Section 8(1) deems the supply to occur at the EARLIEST of the applicable trigger events (invoice, payment, removal, possession, performance). Invoice and payment are only two of several candidate events; the calendar ranks them.",
+   "source_ref": "Section B; Section C.1; VAT Act s 8(1)",
+   "tags": [
+    "s8(1)",
+    "earliest of"
+   ]
+  },
+  {
+   "qid": 1678,
+   "qref": "TT-001678",
+   "id": "vattimeofsupply-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(1), for a supply of MOVABLE goods, which physical event is a time-of-supply trigger (in addition to invoice and payment)?",
+   "options": {
+    "A": "Removal from the place of sale",
+    "B": "The recipient taking possession",
+    "C": "Performance of a service"
+   },
+   "correct": "A",
+   "explanation": "For movable goods the trigger is removal from the place of sale (s 8(1)(c)). 'Taking possession' (d) is for immovable goods; 'performance' (e) is for services.",
+   "source_ref": "Section B; Section C.1; Table 1; VAT Act s 8(1)(c)",
+   "tags": [
+    "s8(1)(c)",
+    "movable goods",
+    "removal"
+   ]
+  },
+  {
+   "qid": 1679,
+   "qref": "TT-001679",
+   "id": "vattimeofsupply-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What material change did the Finance Act 1 of 2019 make to the general time-of-supply rule?",
+   "options": {
+    "A": "It removed payment as a trigger",
+    "B": "It added removal of movable goods, possession of immovable goods, and performance of a service as independent triggers, widening the old 'earlier of invoice or payment' rule",
+    "C": "It made the invoice date the only trigger"
+   },
+   "correct": "B",
+   "explanation": "The 2019 substitution (w.e.f. 1 January 2019) added removal/possession/performance as independent triggers, so the tax point can arise from the physical/performance reality even before any invoice or payment. It did not remove payment or make the invoice the sole trigger.",
+   "source_ref": "Section B; Section C.2; Section H Answer 1; VAT Act s 8(1) (FA 1 of 2019)",
+   "tags": [
+    "s8(1)",
+    "2019 amendment",
+    "physical triggers"
+   ]
+  },
+  {
+   "qid": 1680,
+   "qref": "TT-001680",
+   "id": "vattimeofsupply-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 8(1a), inserted by the Finance Act 13 of 2023, times IMPORTED services at the earliest of:",
+   "options": {
+    "A": "Invoice, payment, or performance",
+    "B": "Removal, possession, or registration",
+    "C": "The date the foreign supplier registers for Zimbabwean VAT"
+   },
+   "correct": "A",
+   "explanation": "Section 8(1a) times imported services at the earliest of invoice issued, payment received, or service performed — tailored to the reverse charge, where the Zimbabwean recipient self-accounts. Removal/possession/registration are not the imported-services triggers.",
+   "source_ref": "Section B; Section D.8; VAT Act s 8(1a) (FA 13 of 2023)",
+   "tags": [
+    "s8(1a)",
+    "imported services",
+    "reverse charge"
+   ]
+  },
+  {
+   "qid": 1681,
+   "qref": "TT-001681",
+   "id": "vattimeofsupply-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the disciplined order of analysis when timing a supply under section 8?",
+   "options": {
+    "A": "Always apply the general 'earliest of' rule and ignore special rules",
+    "B": "First ask whether a special rule (s 8(2)-(7)) applies; if it does it governs; only if none applies use the general 'earliest of' rule",
+    "C": "Apply whichever rule gives the latest tax point"
+   },
+   "correct": "B",
+   "explanation": "The special rules in s 8(2)-(7) override the general rule wherever the Act says so, so the analyst asks the override question first and falls back to the 'earliest of' test only when no special rule applies. You cannot pick the rule that defers the tax most.",
+   "source_ref": "Section B; Section C.3; VAT Act s 8(2)-(7)",
+   "tags": [
+    "override",
+    "displacement principle"
+   ]
+  },
+  {
+   "qid": 1682,
+   "qref": "TT-001682",
+   "id": "vattimeofsupply-q07",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Gweru Hardware (invoice basis) delivers movable goods on 28 November 2025, issues the tax invoice on 3 December 2025, and is paid on 15 December 2025. In which period is the supply timed?",
+   "options": {
+    "A": "December 2025 (invoice date)",
+    "B": "November 2025 (removal/delivery)",
+    "C": "December 2025 (payment date)"
+   },
+   "correct": "B",
+   "explanation": "For movable goods the triggers are invoice (3 Dec), payment (15 Dec) and removal (28 Nov); the earliest is removal on 28 November 2025, so the supply falls in the November period. Keying off the invoice would declare it a month late.",
+   "source_ref": "Section D.1; Section C.2; VAT Act s 8(1)(c)",
+   "tags": [
+    "scenario",
+    "removal",
+    "period allocation"
+   ]
+  },
+  {
+   "qid": 1683,
+   "qref": "TT-001683",
+   "id": "vattimeofsupply-q08",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A monthly filer (invoice basis) removes movable goods worth US$20,000 (excl. VAT) to a customer on 29 December 2025, invoices on 2 January 2026, and is paid on 20 January 2026. What is the output tax and rate? (15% to 31 Dec 2025; 15.5% from 1 Jan 2026.)",
+   "options": {
+    "A": "US$3,100 at 15.5% (January 2026)",
+    "B": "US$3,000 at 15% (December 2025)",
+    "C": "US$3,000 at 15.5% (January 2026)"
+   },
+   "correct": "B",
+   "explanation": "Removal on 29 December 2025 is the earliest trigger, so the supply is timed in December 2025 at 15%: 20,000 × 15% = US$3,000. Using the January invoice would wrongly defer the period and apply 15.5%.",
+   "source_ref": "Section G Q2; Section H Answer 2; VAT Act s 8(1)(c); Table 3",
+   "tags": [
+    "calculation",
+    "rate boundary",
+    "removal"
+   ]
+  },
+  {
+   "qid": 1684,
+   "qref": "TT-001684",
+   "id": "vattimeofsupply-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(1)(b), a deposit or advance payment for a supply:",
+   "options": {
+    "A": "Is never a time-of-supply trigger",
+    "B": "Crystallises the time of supply to the extent of that payment, on the payment date",
+    "C": "Times the whole supply, including the unpaid balance"
+   },
+   "correct": "B",
+   "explanation": "Payment received is a universal trigger, and a deposit times the supply only to the extent of that payment; the balance is timed by the earliest of the remaining events. It does not time the whole supply, nor is it ignored.",
+   "source_ref": "Section C.4; Section D.2; Section F pitfall 2; VAT Act s 8(1)(b)",
+   "tags": [
+    "s8(1)(b)",
+    "deposit",
+    "to the extent"
+   ]
+  },
+  {
+   "qid": 1685,
+   "qref": "TT-001685",
+   "id": "vattimeofsupply-q10",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A customer pays a US$2,000 deposit on 20 December 2025 for furniture (total US$8,000 excl. VAT) delivered and invoiced in January 2026. What is the total output tax across the two periods?",
+   "options": {
+    "A": "US$1,240 (US$8,000 × 15.5%)",
+    "B": "US$1,230 (US$300 on the deposit at 15% + US$930 on the balance at 15.5%)",
+    "C": "US$1,200 (US$8,000 × 15%)"
+   },
+   "correct": "B",
+   "explanation": "The deposit (US$2,000) is timed 20 Dec 2025 at 15% = US$300; the balance (US$6,000) is timed in January 2026 at 15.5% = US$930; total US$1,230, split across two periods and two rates. Applying one rate to the whole US$8,000 is wrong.",
+   "source_ref": "Section D.2; VAT Act s 8(1)(b); Table 3",
+   "tags": [
+    "calculation",
+    "deposit",
+    "rate split"
+   ]
+  },
+  {
+   "qid": 1686,
+   "qref": "TT-001686",
+   "id": "vattimeofsupply-q11",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Harare IT Solutions (invoice basis) completes a network installation on 30 December 2025, invoices US$4,000 (excl. VAT) on 8 January 2026, and is paid on 31 January 2026. When and at what rate is the supply timed?",
+   "options": {
+    "A": "January 2026 at 15.5% (invoice date)",
+    "B": "December 2025 at 15% (performance)",
+    "C": "January 2026 at 15.5% (payment date)"
+   },
+   "correct": "B",
+   "explanation": "For a service the triggers are performance (30 Dec 2025), invoice (8 Jan 2026) and payment (31 Jan 2026); the earliest is performance, so the supply is timed in December 2025 at 15% (4,000 × 15% = US$600). Declaring it in January at 15.5% would be the wrong period and the wrong rate.",
+   "source_ref": "Section D.3; VAT Act s 8(1)(e)",
+   "tags": [
+    "scenario",
+    "service",
+    "performance"
+   ]
+  },
+  {
+   "qid": 1687,
+   "qref": "TT-001687",
+   "id": "vattimeofsupply-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 8(3)(c), goods supplied under an INSTALMENT CREDIT AGREEMENT are timed:",
+   "options": {
+    "A": "Spread across each instalment as it falls due",
+    "B": "At the time of delivery or any payment received, whichever is earlier — so the FULL VAT on the cash value is accounted for up front",
+    "C": "Only when the final instalment is paid"
+   },
+   "correct": "B",
+   "explanation": "Section 8(3)(c) times instalment-credit goods at delivery or first payment, whichever is earlier, and the full VAT on the cash value is accounted for up front — the opposite of a rental. Spreading the VAT over the instalments is a serious early-period under-declaration.",
+   "source_ref": "Section B; Section C.5; Section D.4; Section F pitfall 3; VAT Act s 8(3)(c)",
+   "tags": [
+    "s8(3)(c)",
+    "instalment credit",
+    "up front"
+   ]
+  },
+  {
+   "qid": 1688,
+   "qref": "TT-001688",
+   "id": "vattimeofsupply-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mutare Motors sells a van under an instalment credit agreement: cash value US$24,000 (excl. VAT), 24 monthly instalments, delivered 10 February 2026. What output tax is declared, and when?",
+   "options": {
+    "A": "US$3,720 in full in the February 2026 return",
+    "B": "US$155 per month over 24 months",
+    "C": "US$3,720 spread evenly across the 24 instalments"
+   },
+   "correct": "A",
+   "explanation": "Under s 8(3)(c) the time of supply is delivery (10 Feb 2026), and the full VAT is accounted for up front: 24,000 × 15.5% = US$3,720, declared in full in February 2026 even though the customer pays over two years. Spreading it would under-declare the early periods.",
+   "source_ref": "Section D.4; VAT Act s 8(3)(c)",
+   "tags": [
+    "calculation",
+    "instalment credit",
+    "delivery"
+   ]
+  },
+  {
+   "qid": 1689,
+   "qref": "TT-001689",
+   "id": "vattimeofsupply-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(3)(a), goods supplied under a RENTAL agreement (or services under a periodic-payment agreement) are:",
+   "options": {
+    "A": "A single supply timed at signing",
+    "B": "Successive supplies, each timed when a payment becomes due or is received, whichever is earlier — so VAT is spread",
+    "C": "Timed only when the rental ends"
+   },
+   "correct": "B",
+   "explanation": "Section 8(3)(a) deems a rental a succession of supplies, each timed at the earlier of payment due or received, spreading the VAT one tax point per period. It is neither a single supply at signing nor timed only at the end.",
+   "source_ref": "Section B; Section C.5; Section D.5; Table 2; VAT Act s 8(3)(a)",
+   "tags": [
+    "s8(3)(a)",
+    "rental",
+    "successive",
+    "spread"
+   ]
+  },
+  {
+   "qid": 1690,
+   "qref": "TT-001690",
+   "id": "vattimeofsupply-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Bulawayo Plant Hire rents a generator at US$1,000/month (excl. VAT) for 6 months, each month's rental due on the 1st. What is the output tax per month (2026)?",
+   "options": {
+    "A": "US$155 each month",
+    "B": "US$930 once, up front",
+    "C": "US$150 each month"
+   },
+   "correct": "A",
+   "explanation": "Under s 8(3)(a) each month's rental is a separate supply timed on the 1st (payment due): 1,000 × 15.5% = US$155 per month. The VAT is spread, not accounted for up front; US$150 wrongly uses 15%.",
+   "source_ref": "Section D.5; VAT Act s 8(3)(a)",
+   "tags": [
+    "calculation",
+    "rental",
+    "spread"
+   ]
+  },
+  {
+   "qid": 1691,
+   "qref": "TT-001691",
+   "id": "vattimeofsupply-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A contractor's certified March 2026 progress claim is US$300,000, invoiced 31 March 2026, paid 20 April 2026. Under section 8(3)(b), what is the output tax and period?",
+   "options": {
+    "A": "US$46,500 in March 2026 (invoice is the earliest event for that claim)",
+    "B": "US$46,500 in April 2026 (payment date)",
+    "C": "US$46,500 deferred until project completion"
+   },
+   "correct": "A",
+   "explanation": "Progressive construction is timed per claim at the earliest of payment due/received or the invoice for that payment. For the March claim the earliest is the 31 March invoice: 300,000 × 15.5% = US$46,500, in the March 2026 period — not deferred to the April payment or to completion.",
+   "source_ref": "Section D.6; Section C.3; VAT Act s 8(3)(b)",
+   "tags": [
+    "calculation",
+    "construction",
+    "progress claim"
+   ]
+  },
+  {
+   "qid": 1692,
+   "qref": "TT-001692",
+   "id": "vattimeofsupply-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 8(3)(d), a sale of fixed property (a taxable supply) is timed at:",
+   "options": {
+    "A": "The date of the deed of sale, always",
+    "B": "The date of registration of transfer in the deeds registry or the date any payment is made, whichever is earlier (and, if neither, the agreement date under s 8(3)(e))",
+    "C": "The date the buyer first inspects the property"
+   },
+   "correct": "B",
+   "explanation": "Section 8(3)(d) times a fixed-property sale at the earlier of registration of transfer or payment; s 8(3)(e) uses the agreement date only if neither has occurred. The deed-of-sale date is not the default tax point.",
+   "source_ref": "Section B; Section C.3; Section D.7; Section F; VAT Act s 8(3)(d)-(e)",
+   "tags": [
+    "s8(3)(d)",
+    "fixed property",
+    "transfer/payment"
+   ]
+  },
+  {
+   "qid": 1693,
+   "qref": "TT-001693",
+   "id": "vattimeofsupply-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Commercial premises are sold (taxable) for US$1,000,000 (excl. VAT). A US$200,000 deposit is paid 1 February 2026; transfer is registered 30 April 2026. What is the output tax by period?",
+   "options": {
+    "A": "US$31,000 in February and US$124,000 in April",
+    "B": "US$155,000 all in April (registration)",
+    "C": "US$155,000 all in January (deed of sale)"
+   },
+   "correct": "A",
+   "explanation": "Under s 8(3)(d) the deposit times US$200,000 on 1 Feb 2026: 200,000 × 15.5% = US$31,000 (February); the balance US$800,000 is timed at registration 30 Apr 2026: 800,000 × 15.5% = US$124,000 (April). The tax is split across the two events, not bunched at one date.",
+   "source_ref": "Section D.7; VAT Act s 8(3)(d)",
+   "tags": [
+    "calculation",
+    "fixed property",
+    "split"
+   ]
+  },
+  {
+   "qid": 1694,
+   "qref": "TT-001694",
+   "id": "vattimeofsupply-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Platinum Mining Corp engages a Johannesburg consultancy (non-resident) for a feasibility study used at its Zimbabwean mine. Invoice 5 March 2026, study performed 31 March 2026, paid 10 April 2026. Under section 8(1a), when is the supply timed and who accounts?",
+   "options": {
+    "A": "5 March 2026 (invoice); the Zimbabwean recipient self-accounts under the reverse charge",
+    "B": "10 April 2026 (payment); the South African supplier accounts",
+    "C": "31 March 2026 (performance); no one accounts because it is an import"
+   },
+   "correct": "A",
+   "explanation": "Imported services are timed at the earliest of invoice (5 Mar), performance (31 Mar) or payment (10 Apr) = invoice, 5 March 2026. The Zimbabwean recipient self-accounts (reverse charge) — there is no local supplier to wait for. Output tax = 80,000 × 15.5% = US$12,400 in March.",
+   "source_ref": "Section D.8; VAT Act s 8(1a)",
+   "tags": [
+    "s8(1a)",
+    "imported services",
+    "reverse charge"
+   ]
+  },
+  {
+   "qid": 1695,
+   "qref": "TT-001695",
+   "id": "vattimeofsupply-q20",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A Harare bank (mainly exempt supplies) commissions a London law firm for advice used in Zimbabwe, fee US$50,000. Invoice 10 March 2026, advice delivered 20 March 2026, paid 5 April 2026. What is the reverse-charge output tax, and is it recoverable?",
+   "options": {
+    "A": "US$7,750, timed March 2026; largely irrecoverable, so a real cost because the bank makes mainly exempt supplies",
+    "B": "US$7,750, timed April 2026; fully recoverable as input tax",
+    "C": "US$0, because imported services are not taxable"
+   },
+   "correct": "A",
+   "explanation": "Under s 8(1a) the earliest event is the 10 March invoice → March 2026. The bank self-accounts: 50,000 × 15.5% = US$7,750. Because the bank makes mainly exempt supplies, the matching input tax is largely irrecoverable, so the US$7,750 is a real cost. Waiting for the April payment would be the wrong period.",
+   "source_ref": "Section G Q6; Section H Answer 6; VAT Act s 8(1a)",
+   "tags": [
+    "calculation",
+    "imported services",
+    "exempt recipient"
+   ]
+  },
+  {
+   "qid": 1696,
+   "qref": "TT-001696",
+   "id": "vattimeofsupply-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the section 8(2)(a) connected-persons rule, can related parties defer the tax point by simply withholding the intercompany invoice?",
+   "options": {
+    "A": "Yes — without an invoice there is no time of supply",
+    "B": "No — the supply is timed at removal / availability / performance, unless an invoice is issued or payment made by the return date (the proviso)",
+    "C": "Yes — connected persons are exempt from time-of-supply rules"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(a) is anti-avoidance: connected-party supplies are timed at removal/availability/performance, so withholding the invoice does not defer the tax point. Ordinary timing resumes only if an invoice is issued or payment made by the return date (the proviso).",
+   "source_ref": "Section B; Section C.3; Section F; VAT Act s 8(2)(a)",
+   "tags": [
+    "s8(2)(a)",
+    "connected persons",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 1697,
+   "qref": "TT-001697",
+   "id": "vattimeofsupply-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(2)(d), for consideration received through a coin- or token-operated machine, the time of supply for the SUPPLIER is:",
+   "options": {
+    "A": "When the coin or token is taken from the machine",
+    "B": "When the coin or token is inserted by the recipient",
+    "C": "At the end of the financial year"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(d) times the supplier's supply when the coin/token is taken FROM the machine; the recipient's time of supply is when the coin is inserted. The two parties are timed by different events.",
+   "source_ref": "Section B; VAT Act s 8(2)(d)",
+   "tags": [
+    "s8(2)(d)",
+    "coin machine"
+   ]
+  },
+  {
+   "qid": 1698,
+   "qref": "TT-001698",
+   "id": "vattimeofsupply-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Taxpayer M (Category A, two-month periods) files the Dec 2025/Jan 2026 return. December standard-rated sales US$2,000 (excl. VAT); January sales US$3,000. What is the total lawful output tax?",
+   "options": {
+    "A": "US$765 (US$300 December at 15% + US$465 January at 15.5%)",
+    "B": "US$750 (US$5,000 × 15%)",
+    "C": "US$775 (US$5,000 × 15.5%)"
+   },
+   "correct": "A",
+   "explanation": "The time of supply fixes the rate per month: December at 15% (2,000 × 15% = US$300) and January at 15.5% (3,000 × 15.5% = US$465), total US$765. Keying all values at one rate without the prescribed reconciliation under-declares (or over-declares).",
+   "source_ref": "Section D.9; Section C.7; Table 3; VAT Act s 8",
+   "tags": [
+    "calculation",
+    "Category A",
+    "rate straddle"
+   ]
+  },
+  {
+   "qid": 1699,
+   "qref": "TT-001699",
+   "id": "vattimeofsupply-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Across the 1 January 2026 boundary, which rate applies to a supply?",
+   "options": {
+    "A": "The rate on the invoice date, regardless of the time of supply",
+    "B": "The rate in force at the section 8 time of supply: 15% if timed on/before 31 Dec 2025, 15.5% if timed on/after 1 Jan 2026",
+    "C": "Whichever rate the operator prefers"
+   },
+   "correct": "B",
+   "explanation": "The rate applied is the rate in force at the s 8 time of supply, not the invoice, payment or return date. A supply timed in 2025 bears 15%; one timed in 2026 bears 15.5%. Timing selects the rate.",
+   "source_ref": "Executive Summary; Section C.7; Table 3; Section F; FA No. 7 of 2025",
+   "tags": [
+    "rate",
+    "1 Jan 2026",
+    "timing selects rate"
+   ]
+  },
+  {
+   "qid": 1700,
+   "qref": "TT-001700",
+   "id": "vattimeofsupply-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why can a supplier on the invoice basis and a customer on the payments (cash) basis account for the SAME transaction in DIFFERENT periods?",
+   "options": {
+    "A": "Because section 8 defines two different times of supply",
+    "B": "Because the accounting basis filters the section 8 triggers differently — the invoice-basis supplier accounts on the time of supply, while the cash-basis customer accounts only when it pays",
+    "C": "Because one of them must be wrong"
+   },
+   "correct": "B",
+   "explanation": "Section 8 defines a single statutory time of supply, but the basis decides which trigger dominates: an invoice-basis supplier accounts in the period of the time of supply, while a cash-basis customer claims input tax only when it pays. Both are correct.",
+   "source_ref": "Section C.6; Section H Answer 5; VAT Act s 8; accounting-basis rules",
+   "tags": [
+    "accounting basis",
+    "invoice vs cash"
+   ]
+  },
+  {
+   "qid": 1701,
+   "qref": "TT-001701",
+   "id": "vattimeofsupply-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Whether VAT is spread or accounted for up front depends on:",
+   "options": {
+    "A": "The payment pattern alone",
+    "B": "The statutory characterisation of the agreement — a rental is a succession of supplies (spread); an instalment-credit sale is a single supply timed up front",
+    "C": "Whether the operator is on the cash basis"
+   },
+   "correct": "B",
+   "explanation": "The single-vs-successive distinction turns on how the Act characterises the agreement, not on the payment pattern. A rental (s 8(3)(a)) is many supplies (spread); an instalment-credit sale (s 8(3)(c)) is one supply timed up front, even though both are paid in instalments.",
+   "source_ref": "Section C.5; Section D.4-D.5; VAT Act s 8(3)(a),(c)",
+   "tags": [
+    "single vs successive",
+    "characterisation"
+   ]
+  },
+  {
+   "qid": 1702,
+   "qref": "TT-001702",
+   "id": "vattimeofsupply-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A genuine refundable security deposit that is NOT consideration for the supply is treated how under section 8?",
+   "options": {
+    "A": "It is always a payment that triggers the time of supply",
+    "B": "It is not a 'payment of consideration received', so it does not trigger timing — but the operator bears the burden of showing its true security character",
+    "C": "It is exempt from VAT permanently"
+   },
+   "correct": "B",
+   "explanation": "A genuine refundable security that is not consideration is not a 'payment received' and does not trigger timing; but the burden is on the operator to show that character, because ZIMRA will treat an undocumented 'deposit' as an advance payment that times the supply.",
+   "source_ref": "Section C.4; Section F; VAT Act s 8(1)(b)",
+   "tags": [
+    "security deposit",
+    "burden of proof"
+   ]
+  },
+  {
+   "qid": 1703,
+   "qref": "TT-001703",
+   "id": "vattimeofsupply-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For section 8 purposes, an 'invoice' that triggers the time of supply:",
+   "options": {
+    "A": "Must always be a full section 20 tax invoice",
+    "B": "Is any document that notifies an obligation to pay — it need not be a full tax invoice",
+    "C": "Must be issued only by the recipient"
+   },
+   "correct": "B",
+   "explanation": "For s 8(1)(a) an 'invoice' is any document notifying an obligation to pay; it need not be a full s 20 tax invoice, and it may be issued by supplier or recipient. Under fiscalisation the fiscal tax invoice is generated at the point of sale, making the trigger contemporaneous.",
+   "source_ref": "Section C.1; VAT Act s 8(1)(a), s 20",
+   "tags": [
+    "invoice",
+    "definition",
+    "fiscalisation"
+   ]
+  },
+  {
+   "qid": 1704,
+   "qref": "TT-001704",
+   "id": "vattimeofsupply-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Zimbabwean authority is printed in the Act against the connected-person and fixed-property timing rules?",
+   "options": {
+    "A": "Jinda B & M v Viewbit Investments (Pvt) Ltd & Registrar of Deeds (17-HH-014)",
+    "B": "Packers International v ZIMRA",
+    "C": "Delta Beverages v ZIMRA"
+   },
+   "correct": "A",
+   "explanation": "Jinda B & M v Viewbit Investments (17-HH-014) is printed against the s 8(2)(a) connected-person and s 8(3)(d) fixed-property timing rules; its property-transfer context illustrates registration vs payment as competing tax-point events.",
+   "source_ref": "Section E; Section B; VAT Act s 8(2)/(3)",
+   "tags": [
+    "case law",
+    "Jinda",
+    "fixed property"
+   ]
+  },
+  {
+   "qid": 1705,
+   "qref": "TT-001705",
+   "id": "vattimeofsupply-q30",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An operator declares a supply of movable goods in the period of its invoice date, even though the goods were delivered the previous month. What is the likely ZIMRA outcome?",
+   "options": {
+    "A": "No issue — the invoice date is the correct tax point",
+    "B": "A timing assessment: since 2019 delivery (removal) is the tax point, so the supply was under-declared in the earlier period (additional tax and interest), with no automatic credit for the later over-declaration",
+    "C": "ZIMRA will move the supply forward at the operator's request only"
+   },
+   "correct": "B",
+   "explanation": "Since the 2019 widening, removal of movable goods is frequently the real tax point; declaring by invoice date under-declares the delivery period, which ZIMRA assesses with additional tax and interest, and there is no automatic credit for the over-declared later period. This is the most common post-2019 timing assessment.",
+   "source_ref": "Section A; Section C.2; Section F; VAT Act s 8(1)(c)",
+   "tags": [
+    "audit",
+    "timing assessment",
+    "removal"
+   ]
+  },
+  {
+   "qid": 1706,
+   "qref": "TT-001706",
+   "id": "vattimeofsupply-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(2)(b), a supply to which section 7(3) refers (a right to terminate) is timed at:",
+   "options": {
+    "A": "The day after the last day on which the recipient may exercise the right to terminate",
+    "B": "The first day of the agreement",
+    "C": "The date the goods are manufactured"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(b) times a s 7(3) supply (right to terminate) on the day after the last day the recipient may exercise that right. The agreement date and manufacture date are not the trigger.",
+   "source_ref": "Section B; Table 2; VAT Act s 8(2)(b), s 7(3)",
+   "tags": [
+    "s8(2)(b)",
+    "right to terminate"
+   ]
+  },
+  {
+   "qid": 1707,
+   "qref": "TT-001707",
+   "id": "vattimeofsupply-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 8(6), where a supply is deemed made under section 17(1) (adjustments / change in use), the time of supply is:",
+   "options": {
+    "A": "The time the goods or services are applied as section 17(1) contemplates",
+    "B": "The end of the operator's financial year",
+    "C": "Never — change-of-use supplies have no time of supply"
+   },
+   "correct": "A",
+   "explanation": "Section 8(6) times a s 17(1) deemed supply when the goods/services are applied as that subsection contemplates. Operators that adjust input tax but never recognise this deemed-supply tax point create an exposure.",
+   "source_ref": "Section B; Section F (s 17 feedback); VAT Act s 8(6), s 17(1)",
+   "tags": [
+    "s8(6)",
+    "s17",
+    "change of use"
+   ]
+  },
+  {
+   "qid": 1708,
+   "qref": "TT-001708",
+   "id": "vattimeofsupply-q33",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Time of supply must be read together with which neighbouring provisions?",
+   "options": {
+    "A": "Section 7 (charge/deemed supplies), section 9 (value) and section 20 (tax invoice)",
+    "B": "Only the Customs and Excise Act",
+    "C": "Section 6 alone"
+   },
+   "correct": "A",
+   "explanation": "Section 8 is read with s 7 (whether there is a taxable supply, plus the deeming provisions it cross-refers), s 9 (value), and s 20 (tax invoice — issuing which is itself a s 8 trigger). The four mechanical questions run charge → timing → value → invoice.",
+   "source_ref": "Section A; Section B; VAT Act ss 7, 9, 20",
+   "tags": [
+    "neighbours",
+    "s7",
+    "s9",
+    "s20"
+   ]
+  },
+  {
+   "qid": 1709,
+   "qref": "TT-001709",
+   "id": "vattimeofsupply-q34",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A customer pays a US$3,000 deposit on 18 December 2025 for a service to be performed and invoiced in February 2026 (total US$12,000 excl. VAT). What is the output tax on the deposit and on the balance?",
+   "options": {
+    "A": "Deposit US$450 at 15% (December); balance US$1,395 at 15.5% (February)",
+    "B": "Whole US$12,000 timed in February at 15.5% = US$1,860",
+    "C": "Whole US$12,000 timed in December at 15% = US$1,800"
+   },
+   "correct": "A",
+   "explanation": "The deposit is 'payment received' on 18 Dec 2025, timing US$3,000 at 15% = US$450 (December). The balance US$9,000 is timed by the earliest of performance/invoice/further payment in February 2026 at 15.5% = US$1,395. The portions straddle 1 Jan 2026 and bear different rates.",
+   "source_ref": "Section G Q3; Section H Answer 3; VAT Act s 8(1)(b)",
+   "tags": [
+    "calculation",
+    "deposit",
+    "service",
+    "rate split"
+   ]
+  }
+ ]
+}

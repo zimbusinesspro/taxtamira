@@ -1,0 +1,695 @@
+{
+ "lesson_slug": "tarmsreturnsubmission",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Return Submission",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4295,
+   "qref": "TT-004295",
+   "id": "tarmsreturnsubmission-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the five pages of the Tax Return Management module?",
+   "options": {
+    "A": "Pending Tax Returns, Submitted Tax Returns, E-Agreement, Old Period Documents, Drafts",
+    "B": "Pending, Approved, Rejected, Paid, Archived",
+    "C": "Returns, Payments, Refunds, Notifications, Drafts"
+   },
+   "correct": "A",
+   "explanation": "The module has five pages: Pending Tax Returns, Submitted Tax Returns, E-Agreement, Old Period Documents and Drafts. B and C invent or borrow page names from other modules.",
+   "source_ref": "Executive Summary; Section I; SSP guide",
+   "tags": [
+    "tax-return-management",
+    "five-pages",
+    "module"
+   ]
+  },
+  {
+   "qid": 4296,
+   "qref": "TT-004296",
+   "id": "tarmsreturnsubmission-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does each line on the Pending Tax Returns page show?",
+   "options": {
+    "A": "Document name, year, period and submission deadline (with the document name clickable to open the blank form)",
+    "B": "Only the amount of tax payable",
+    "C": "The taxpayer's bank balance"
+   },
+   "correct": "A",
+   "explanation": "Pending Tax Returns lists every return ZIMRA expects with its document name, year, period and submission deadline; the document name is clickable to open the blank form. B and C are not what the page displays.",
+   "source_ref": "Executive Summary; Section C.1; SSP guide",
+   "tags": [
+    "pending-returns",
+    "deadline",
+    "compliance-radar"
+   ]
+  },
+  {
+   "qid": 4297,
+   "qref": "TT-004297",
+   "id": "tarmsreturnsubmission-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the six-step filing flow, at which step does the return legally bind the taxpayer?",
+   "options": {
+    "A": "At Submit — the return is attributed to the taxpayer and (for self-assessment) becomes an assessment",
+    "B": "At Save Draft — saving the work discharges the duty",
+    "C": "When the blank form first opens"
+   },
+   "correct": "A",
+   "explanation": "Submit is the binding moment: the return is attributed to the taxpayer (s 37(7)), the signatory is deemed cognizant (s 37(6)), and for self-assessment heads it becomes an assessment served that day (s 37A(10)–(11)). Everything before Submit — including a saved draft — is legally inert work-in-progress.",
+   "source_ref": "Sections C.6, H Q1; ITA s 37(6)–(7), s 37A(10)–(11)",
+   "tags": [
+    "submit",
+    "binding-moment",
+    "six-step-flow"
+   ]
+  },
+  {
+   "qid": 4298,
+   "qref": "TT-004298",
+   "id": "tarmsreturnsubmission-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the blank return form opens, where does its header come from, and what should the filer do?",
+   "options": {
+    "A": "It is pre-populated from the taxpayer record; the filer should verify the header (period, taxpayer, head) before completing the body",
+    "B": "It is blank and must be typed in full each time",
+    "C": "It is populated from the previous taxpayer the agent was working on"
+   },
+   "correct": "A",
+   "explanation": "The form opens with the header pre-populated from the taxpayer record; verifying it before touching the body catches a wrong period or wrong taxpayer for the cost of a click rather than an amendment. B ignores the pre-population; C describes the very error the header check prevents.",
+   "source_ref": "Sections C.2, F; SSP guide",
+   "tags": [
+    "pre-populated-header",
+    "verify",
+    "wrong-taxpayer"
+   ]
+  },
+  {
+   "qid": 4299,
+   "qref": "TT-004299",
+   "id": "tarmsreturnsubmission-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the division of labour between the SSP and the taxpayer when completing a return body?",
+   "options": {
+    "A": "The SSP performs every computational subtotal automatically; the taxpayer supplies and classifies the figures and attachments",
+    "B": "The taxpayer does the arithmetic; the SSP decides what is taxable",
+    "C": "The SSP both computes and decides classifications, leaving nothing to the taxpayer"
+   },
+   "correct": "A",
+   "explanation": "The SSP adds, multiplies and carries totals automatically; the taxpayer supplies the inputs and the judgment (what is taxable, what is claimable, which attachments). The s 37(6) cognizance deeming sits on that residue. B inverts the roles; C wrongly removes the taxpayer's declaration responsibility.",
+   "source_ref": "Sections A, C.3; SSP guide; ITA s 37(6)",
+   "tags": [
+    "subtotal-engine",
+    "declaration",
+    "division-of-labour"
+   ]
+  },
+  {
+   "qid": 4300,
+   "qref": "TT-004300",
+   "id": "tarmsreturnsubmission-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "After a return is submitted, what status does it take, and what does that status permit?",
+   "options": {
+    "A": "Waiting for Approval — within which the return can be amended from Submitted Tax Returns",
+    "B": "Processed — after which no correction is ever possible",
+    "C": "Draft — which still requires submission"
+   },
+   "correct": "A",
+   "explanation": "On Submit the return moves to Waiting for Approval (visible under Submitted Tax Returns), and that window permits amendment — the cheap-correction grace before processing. B overstates finality; C confuses the post-submission status with a draft.",
+   "source_ref": "Sections C.6, I, Table; SSP guide",
+   "tags": [
+    "waiting-for-approval",
+    "amend-window",
+    "status"
+   ]
+  },
+  {
+   "qid": 4301,
+   "qref": "TT-004301",
+   "id": "tarmsreturnsubmission-q07",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the keystone effect of section 37A(10)–(11) for a self-assessment return?",
+   "options": {
+    "A": "The furnished return is deemed to be an assessment served on the taxpayer on the date of furnishing",
+    "B": "The return has no effect until a ZIMRA officer signs an assessment",
+    "C": "The return only becomes an assessment after the four-month deadline passes"
+   },
+   "correct": "A",
+   "explanation": "Under s 37A(10)–(11) the furnished return is itself deemed an assessment served on the date of furnishing — no officer touches it first; Submit is the assessment event, and the objection-clock and Single Account consequences run from filing. B and C wrongly defer the assessment to officer action or to the deadline.",
+   "source_ref": "Sections B.2, C.6; ITA s 37A(10)–(11)",
+   "tags": [
+    "self-assessment",
+    "return-as-assessment",
+    "s37A"
+   ]
+  },
+  {
+   "qid": 4302,
+   "qref": "TT-004302",
+   "id": "tarmsreturnsubmission-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Given that a self-assessment return is deemed an assessment, what does section 37A(12) preserve?",
+   "options": {
+    "A": "The Commissioner may still assess — estimated/additional assessments under ss 45–47 survive self-assessment",
+    "B": "Nothing — the self-assessment is final and unchallengeable by ZIMRA",
+    "C": "Only the taxpayer may amend, never the Commissioner"
+   },
+   "correct": "A",
+   "explanation": "Section 37A(12) preserves the Commissioner's power to assess: estimated and additional assessments (ss 45–47) survive self-assessment, so a deemed assessment is not the last word. B and C wrongly treat self-assessment as ousting ZIMRA's assessing power.",
+   "source_ref": "Section B.2; ITA s 37A(12), ss 45–47",
+   "tags": [
+    "s37A(12)",
+    "commissioner-may-assess",
+    "additional-assessment"
+   ]
+  },
+  {
+   "qid": 4303,
+   "qref": "TT-004303",
+   "id": "tarmsreturnsubmission-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 28(1), what three things must a registered operator do by the VAT deadline, and by which day?",
+   "options": {
+    "A": "Furnish the return, calculate the tax and pay it — by the 15th day of the first month after the tax period",
+    "B": "Only furnish the return — payment follows separately by the 25th",
+    "C": "Only pay the tax — the return is filed annually"
+   },
+   "correct": "A",
+   "explanation": "Section 28(1) joins furnish, calculate and pay into one composite duty with one deadline: the 15th day of the first month after the tax period. B and C wrongly split or defer the coupled duties.",
+   "source_ref": "Sections B.4, I; VAT Act s 28(1)",
+   "tags": [
+    "s28(1)",
+    "furnish-calculate-pay",
+    "15th"
+   ]
+  },
+  {
+   "qid": 4304,
+   "qref": "TT-004304",
+   "id": "tarmsreturnsubmission-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What changed about the VAT 7 deadline on 1 January 2025?",
+   "options": {
+    "A": "It was shortened from the 25th to the 15th day by section 33 of the Finance (No. 2) Act 7 of 2024",
+    "B": "It was extended from the 15th to the 25th day",
+    "C": "It became an annual rather than a monthly deadline"
+   },
+   "correct": "A",
+   "explanation": "Section 33 of the Finance (No. 2) Act 7 of 2024 shortened the deadline from the 25th to the 15th day with effect from 1 January 2025 — ten days of working-capital and preparation time gone. B reverses the direction; C misstates the frequency.",
+   "source_ref": "Sections B.4, F, H Q2; VAT Act s 28(1); FA (No. 2) 7/2024 s 33",
+   "tags": [
+    "deadline-change",
+    "25-to-15",
+    "finance-act-2024"
+   ]
+  },
+  {
+   "qid": 4305,
+   "qref": "TT-004305",
+   "id": "tarmsreturnsubmission-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A taxpayer submits its VAT 7 on time but does not pay the tax shown. What is the consequence?",
+   "options": {
+    "A": "Nothing — filing alone satisfies s 28",
+    "B": "The s 39 penalty-and-interest machinery runs on the unpaid balance, because s 28(1) couples filing and payment in one deadline",
+    "C": "The return is treated as never filed"
+   },
+   "correct": "B",
+   "explanation": "Section 28(1) couples furnish-calculate-pay under one deadline, so a filed-but-unpaid VAT 7 leaves the s 39 penalty-and-interest machinery running on the unpaid balance — the Payments module is the companion step, not an afterthought. A ignores the payment limb; C wrongly nullifies a validly filed return.",
+   "source_ref": "Sections C.6, F; VAT Act s 28(1), s 39",
+   "tags": [
+    "filed-but-unpaid",
+    "s39",
+    "payment-coupling"
+   ]
+  },
+  {
+   "qid": 4306,
+   "qref": "TT-004306",
+   "id": "tarmsreturnsubmission-q12",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 28(2), when must a VAT return be furnished?",
+   "options": {
+    "A": "For every tax period, whether or not tax is payable or a refund is due (the nil-return rule)",
+    "B": "Only in periods where tax is payable",
+    "C": "Only once a year"
+   },
+   "correct": "A",
+   "explanation": "Section 28(2) requires a return for every tax period whether or not tax is payable or a refund is due — the nil-return rule, anchored by ZIMRA v Packers International (16-SC-028). B and C would skip mandatory nil periods, each of which is a default that blocks the ITF 263.",
+   "source_ref": "Sections B.4, C.7; VAT Act s 28(2); Packers International 16-SC-028",
+   "tags": [
+    "nil-return",
+    "s28(2)",
+    "packers-international"
+   ]
+  },
+  {
+   "qid": 4307,
+   "qref": "TT-004307",
+   "id": "tarmsreturnsubmission-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson say the Pending Tax Returns list is \"ZIMRA's expectation, not your opinion\"?",
+   "options": {
+    "A": "Because it is generated from the registered profile (revenue heads, categories); a wrong profile manufactures wrong expectations, and unfiled expected returns block the ITF 263",
+    "B": "Because taxpayers can delete lines they disagree with",
+    "C": "Because the list is randomly generated each month"
+   },
+   "correct": "A",
+   "explanation": "The Pending list is profile-generated, so its accuracy depends on the registered heads and categories; a line you disagree with still blocks clearance (and triggers s 80's 30% bleed) until the profile is cured. B is false — you cannot simply delete lines; C misdescribes how the list is built.",
+   "source_ref": "Sections A, C.1, I; profile-generated Pending list",
+   "tags": [
+    "pending-list",
+    "profile-generated",
+    "itf-263",
+    "s80"
+   ]
+  },
+  {
+   "qid": 4308,
+   "qref": "TT-004308",
+   "id": "tarmsreturnsubmission-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A return you know is due does not appear on the Pending list. What follows?",
+   "options": {
+    "A": "The statutory duty (ss 37/37A; s 28) exists independently of the list — system silence does not repeal the Act, so you should file the issue, not just ignore it",
+    "B": "You are excused — if it is not listed, it is not due",
+    "C": "The return automatically files itself"
+   },
+   "correct": "A",
+   "explanation": "A missing line is not absolution: the duties under ss 37/37A and s 28 exist independently of the list's completeness (the s 25D logic generalises), so a known-due return that is unlisted should prompt a query, not silence. B and C wrongly treat the list as the source of the obligation.",
+   "source_ref": "Section C.1; ITA ss 37/37A; VAT Act s 28",
+   "tags": [
+    "missing-line",
+    "duty-independent",
+    "s25D-logic"
+   ]
+  },
+  {
+   "qid": 4309,
+   "qref": "TT-004309",
+   "id": "tarmsreturnsubmission-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer's Pending list shows a P2 expectation for a month in which it had no employees, and the owner ignores it. What is the correct treatment?",
+   "options": {
+    "A": "Ignore it — no employees means no obligation",
+    "B": "File the period nil; and if the employer status has genuinely ended, deregister the PAYE head so future expectations stop",
+    "C": "Pay an estimated PAYE amount to be safe"
+   },
+   "correct": "B",
+   "explanation": "The P2 line exists because the PAYE head is open on the profile; ignoring it leaves the return expected-and-unfiled, failing the compliance check (no ITF 263) and inviting s 80 withholding. The cure is to file the period nil (s 28(2) logic generalised) and, if employment has truly ended, deregister the head. A leaves the gap open; C invents a phantom liability.",
+   "source_ref": "Sections C.7, H Q3; PAYE head; ITA s 80",
+   "tags": [
+    "scenario",
+    "nil-p2",
+    "deregister-head",
+    "itf-263"
+   ]
+  },
+  {
+   "qid": 4310,
+   "qref": "TT-004310",
+   "id": "tarmsreturnsubmission-q16",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "True or false: \"Because the SSP computes all subtotals automatically, a taxpayer cannot be penalised for errors in a submitted return.\"",
+   "options": {
+    "A": "False — automation covers arithmetic, not declaration; s 37(6)–(7) and the s 46/s 39 penalty machinery price omissions and false statements regardless of who did the adding",
+    "B": "True — the system's arithmetic immunises the taxpayer from all penalties",
+    "C": "True for VAT but false for income tax"
+   },
+   "correct": "A",
+   "explanation": "The automation only guarantees correct summation of what was declared; the inputs, classifications and attachments remain the taxpayer's act and risk. The signatory is deemed cognizant (s 37(6)), the return is attributed (s 37(7)), and the s 46 (income tax) / s 39 (VAT) machinery prices omissions and false statements. B and C overstate the protection the subtotal engine gives.",
+   "source_ref": "Sections C.3, H Q5; ITA s 37(6)–(7), s 46; VAT Act s 39",
+   "tags": [
+    "scenario",
+    "automation-vs-declaration",
+    "penalty-machinery"
+   ]
+  },
+  {
+   "qid": 4311,
+   "qref": "TT-004311",
+   "id": "tarmsreturnsubmission-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A net-USD 5,000 VAT 7 is filed and paid 60 days late. Assuming a 100% penalty applies and foreign-currency interest at 10% p.a., what is the approximate total exposure?",
+   "options": {
+    "A": "≈ USD 10,082.19",
+    "B": "≈ USD 10,000.00",
+    "C": "≈ USD 5,082.19"
+   },
+   "correct": "A",
+   "explanation": "Penalty = 100% × 5,000 = USD 5,000 (VAT s 39); interest = 5,000 × 10% × 60/365 ≈ USD 82.19 (Fifth Schedule rate); total ≈ 5,000 + 5,000 + 82.19 = USD 10,082.19. B omits the interest; C omits the penalty.",
+   "source_ref": "Section H Q4; VAT Act s 39; Fifth Schedule (SI 25/2025)",
+   "tags": [
+    "calculation",
+    "penalty",
+    "interest",
+    "late-vat"
+   ]
+  },
+  {
+   "qid": 4312,
+   "qref": "TT-004312",
+   "id": "tarmsreturnsubmission-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An SME misses its April VAT 7 (net VAT USD 8,000) entirely, filing and paying ~3 months (one quarter) late. Assuming a 100% penalty and 10% p.a. foreign-currency interest, what is the approximate total exposure?",
+   "options": {
+    "A": "≈ USD 16,200",
+    "B": "≈ USD 16,000",
+    "C": "≈ USD 8,200"
+   },
+   "correct": "A",
+   "explanation": "Penalty = 100% × 8,000 = USD 8,000; interest = 8,000 × 10% × 3/12 = USD 200; total ≈ 8,000 + 8,000 + 200 = USD 16,200 against an USD 8,000 liability (plus an ITF 263 block for the interval). B omits the interest; C omits the penalty.",
+   "source_ref": "Section D.4; VAT Act s 39; Fifth Schedule",
+   "tags": [
+    "calculation",
+    "missed-cycle",
+    "penalty",
+    "interest"
+   ]
+  },
+  {
+   "qid": 4313,
+   "qref": "TT-004313",
+   "id": "tarmsreturnsubmission-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37, who may sign an income-tax return, and what is the ordinary rhythm for notice-driven returns?",
+   "options": {
+    "A": "The taxpayer or an agent duly authorised in that behalf; the ordinary period is 30 days from the form or notice",
+    "B": "Only a ZIMRA officer; within 7 days",
+    "C": "Only the company secretary; within 6 months"
+   },
+   "correct": "A",
+   "explanation": "Section 37 requires the return to be signed by the taxpayer or by a duly authorised agent, and notice-driven returns ordinarily run on a 30-day rhythm. B and C misstate both the signatory and the period.",
+   "source_ref": "Sections B.1, I; ITA s 37",
+   "tags": [
+    "s37",
+    "signature",
+    "30-days",
+    "agent"
+   ]
+  },
+  {
+   "qid": 4314,
+   "qref": "TT-004314",
+   "id": "tarmsreturnsubmission-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does section 37(15) require for a partnership?",
+   "options": {
+    "A": "A joint return for the partnership, with each partner answerable",
+    "B": "No return at all, since partnerships are tax-transparent",
+    "C": "A separate return only from the senior partner"
+   },
+   "correct": "A",
+   "explanation": "Section 37(15) requires a joint return for the partnership, each partner answerable — the transparency principle in return form. B and C wrongly excuse or narrow the joint-return duty.",
+   "source_ref": "Section B.1; ITA s 37(15)",
+   "tags": [
+    "partnership",
+    "joint-return",
+    "s37(15)"
+   ]
+  },
+  {
+   "qid": 4315,
+   "qref": "TT-004315",
+   "id": "tarmsreturnsubmission-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37A, by when is a self-assessment ITF 12C for YA2025 due?",
+   "options": {
+    "A": "Within four months after the year of assessment — by 30 April 2026",
+    "B": "Within 30 days of year-end — by 31 January 2026",
+    "C": "By the 15th of the following month"
+   },
+   "correct": "A",
+   "explanation": "Section 37A sets a four-month deadline (shape per Finance (No. 2) Act 10 of 2022), so the YA2025 ITF 12C is due by 30 April 2026. B applies the wrong period; C applies the monthly VAT deadline to an annual income-tax return.",
+   "source_ref": "Sections B.2, D.3, Table; ITA s 37A",
+   "tags": [
+    "s37A",
+    "itf-12c",
+    "four-months",
+    "30-april-2026"
+   ]
+  },
+  {
+   "qid": 4316,
+   "qref": "TT-004316",
+   "id": "tarmsreturnsubmission-q22",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 72, what are the QPD dates and the percentages of estimated annual tax due at each?",
+   "options": {
+    "A": "25 March (10%), 25 June (25%), 25 September (30%) and 20 December (35%)",
+    "B": "31 March (25%), 30 June (25%), 30 September (25%) and 31 December (25%)",
+    "C": "25 March (35%), 25 June (30%), 25 September (25%) and 20 December (10%)"
+   },
+   "correct": "A",
+   "explanation": "Section 72 sets QPDs at 25 March (10%), 25 June (25%), 25 September (30%) and 20 December (35%) of estimated annual tax. B uses wrong dates and equal quarters; C reverses the ascending percentage profile.",
+   "source_ref": "Sections B.3, I, Table; ITA s 72",
+   "tags": [
+    "s72",
+    "qpd",
+    "10-25-30-35",
+    "provisional-tax"
+   ]
+  },
+  {
+   "qid": 4317,
+   "qref": "TT-004317",
+   "id": "tarmsreturnsubmission-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does section 37AA require of a taxpayer who earns in both currencies?",
+   "options": {
+    "A": "Separate returns for foreign-currency and local-currency income — the USD and ZiG ledgers never net",
+    "B": "A single blended return converting everything to ZiG",
+    "C": "A return only in the currency of greatest income"
+   },
+   "correct": "A",
+   "explanation": "Section 37AA requires separate returns for foreign-currency and local-currency income — the statutory root of the Single Account's never-net rule. B and C breach the currency-segregation discipline.",
+   "source_ref": "Sections B.2, I; ITA s 37AA",
+   "tags": [
+    "s37AA",
+    "separate-currency-returns",
+    "never-net"
+   ]
+  },
+  {
+   "qid": 4318,
+   "qref": "TT-004318",
+   "id": "tarmsreturnsubmission-q24",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 37B, for how long, and in what language, must records supporting returns be kept?",
+   "options": {
+    "A": "Six years, in English",
+    "B": "Three years, in any language",
+    "C": "Ten years, in English only"
+   },
+   "correct": "A",
+   "explanation": "Section 37B requires records to be kept for six years, in English (with a penalty of the greater of a level-7 fine or 10% of taxable income). B and C misstate the period.",
+   "source_ref": "Section B.2; ITA s 37B",
+   "tags": [
+    "s37B",
+    "six-years",
+    "english",
+    "records"
+   ]
+  },
+  {
+   "qid": 4319,
+   "qref": "TT-004319",
+   "id": "tarmsreturnsubmission-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How should return attachments such as the VAT 7 input-tax schedule or the ITF 12C capital-allowance schedule be regarded?",
+   "options": {
+    "A": "As substantively part of the declaration — the audit trail for the figures claimed; build them before opening the form",
+    "B": "As optional extras that can always be sent later",
+    "C": "As irrelevant once the subtotals compute"
+   },
+   "correct": "A",
+   "explanation": "Attachments are substantively part of the return: an ITF 12C claiming capital allowances without its schedule invites a query or dispute, and the VAT 7 input-tax schedule is the audit trail for every credit. Building them first turns the form session into transcription, not research. B and C understate their substantive role.",
+   "source_ref": "Sections C.4, F; SSP guide attachment pattern",
+   "tags": [
+    "attachments",
+    "input-tax-schedule",
+    "capital-allowance-schedule",
+    "substantiation"
+   ]
+  },
+  {
+   "qid": 4320,
+   "qref": "TT-004320",
+   "id": "tarmsreturnsubmission-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the standing rule about a saved Draft return?",
+   "options": {
+    "A": "A draft discharges nothing — no deadline stops and no compliance check counts a draft; only Submit counts",
+    "B": "A draft is treated as filed once saved",
+    "C": "A draft auto-submits at the deadline"
+   },
+   "correct": "A",
+   "explanation": "A draft discharges nothing: it is work-in-progress, no deadline stops for it, and the compliance check counts it as unfiled. Only Submit counts. B and C wrongly attribute filing effect or auto-submission to a draft.",
+   "source_ref": "Sections C.5, F, Table; Drafts",
+   "tags": [
+    "draft-discharges-nothing",
+    "submit",
+    "status"
+   ]
+  },
+  {
+   "qid": 4321,
+   "qref": "TT-004321",
+   "id": "tarmsreturnsubmission-q27",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 80I, when is an electronic return lodged and when is it received, and what does this imply for timing?",
+   "options": {
+    "A": "Lodged when it leaves the originator's control (s 80I(4)) and received on entry into ZIMRA's computer system (s 80I(5)) — so never plan a submission for the deadline's final hours; s 80K gives a written fallback during downtime",
+    "B": "Lodged only when a ZIMRA officer opens it the next working day",
+    "C": "Received the moment the taxpayer clicks Save Draft"
+   },
+   "correct": "A",
+   "explanation": "Section 80I deems an electronic communication lodged when it leaves the originator's control and received on entry into ZIMRA's system; with s 80K providing a written fallback for downtime, the practice rule is to leave days of margin, not minutes. B and C misstate the lodgment/receipt triggers.",
+   "source_ref": "Sections C.6, F; ITA s 80I, s 80K",
+   "tags": [
+    "s80I",
+    "electronic-timing",
+    "s80K",
+    "margin"
+   ]
+  },
+  {
+   "qid": 4322,
+   "qref": "TT-004322",
+   "id": "tarmsreturnsubmission-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which duties arise outside the standing Pending-list rhythm and must be diarised manually when triggered?",
+   "options": {
+    "A": "A s 29 special return (30 days, deemed s 7(1) supply) and a s 30(2) tender-award return by the 10th of each month",
+    "B": "The monthly VAT 7 and the P2",
+    "C": "The annual ITF 12C only"
+   },
+   "correct": "A",
+   "explanation": "Section 29 special returns (30 days, deemed s 7(1) sales in execution) and s 30(2) tender-award returns (by the 10th of each month) arise ad hoc and sit outside the standing Pending rhythm, so they must be diarised manually. B and C are standing expectations that the Pending list already covers.",
+   "source_ref": "Sections B.5, F, Table; VAT Act s 29, s 30(2)",
+   "tags": [
+    "s29",
+    "s30(2)",
+    "ad-hoc-returns",
+    "diarise"
+   ]
+  },
+  {
+   "qid": 4323,
+   "qref": "TT-004323",
+   "id": "tarmsreturnsubmission-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the section 27 VAT tax-period categories, which category files monthly returns and is used for the large?",
+   "options": {
+    "A": "Category C — monthly periods, for the large",
+    "B": "Category A — annual periods, for the small",
+    "C": "Category D — weekly periods, for exporters"
+   },
+   "correct": "A",
+   "explanation": "Section 27 Category C runs monthly periods for large operators; categories A/B are bi-monthly alternates and D is seasonal/special. The category determines how many VAT 7s the Pending list expects each year. B and C misdescribe the categories.",
+   "source_ref": "Section B.4; VAT Act s 27",
+   "tags": [
+    "s27",
+    "category-c",
+    "monthly",
+    "tax-periods"
+   ]
+  },
+  {
+   "qid": 4324,
+   "qref": "TT-004324",
+   "id": "tarmsreturnsubmission-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the Submitted Tax Returns page, when can a filed return still be amended directly?",
+   "options": {
+    "A": "While it is in Waiting for Approval status; after processing, corrections escalate to the amendment/objection machinery",
+    "B": "At any time, indefinitely, with no escalation",
+    "C": "Never — submitted returns are immutable"
+   },
+   "correct": "A",
+   "explanation": "Submitted Tax Returns lets a return be amended while it is in Waiting for Approval; once processed, corrections must go through the amendment/objection machinery covered in later lessons. B ignores the escalation after processing; C wrongly denies the amend window.",
+   "source_ref": "Sections C.6, I; SSP guide",
+   "tags": [
+    "submitted-returns",
+    "amend",
+    "waiting-for-approval",
+    "escalation"
+   ]
+  },
+  {
+   "qid": 4325,
+   "qref": "TT-004325",
+   "id": "tarmsreturnsubmission-q31",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What do the section 37A authorities (CF, DNS, IAB, Nestlé) establish about a self-assessment return?",
+   "options": {
+    "A": "The deemed assessment created by filing binds and must comply with the law — a self-assessment is not a licence to self-legislate",
+    "B": "A self-assessment return can adopt any position the taxpayer prefers, lawful or not",
+    "C": "A self-assessment return has no legal effect until litigated"
+   },
+   "correct": "A",
+   "explanation": "The s 37A line (CF 18-HH-099, DNS 19-HH-722, IAB 22-HH-032, Nestlé 20-SC-290/23-HH-312) establishes that the filed return binds and must comply with the law — the deemed assessment cannot smuggle in unlawful positions. B and C misread the effect of self-assessment.",
+   "source_ref": "Sections B.2, E; ITA s 37A; CF/DNS/IAB/Nestlé",
+   "tags": [
+    "case-law",
+    "self-assessment",
+    "must-comply",
+    "deemed-assessment"
+   ]
+  },
+  {
+   "qid": 4326,
+   "qref": "TT-004326",
+   "id": "tarmsreturnsubmission-q32",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Pamberi Hardware (Category C) runs its May 2026 VAT 7, submitting and paying USD 4,720 on 10 June. Is it compliant, and what would the old habit have caused?",
+   "options": {
+    "A": "Compliant with five days' margin against the 15 June deadline; aiming at the old 25th would now be ten days late and a penalty generator",
+    "B": "Late — the deadline is the 10th for VAT",
+    "C": "Compliant only if it also pays again by the 25th"
+   },
+   "correct": "A",
+   "explanation": "The VAT 7 and its USD 4,720 payment are due by the 15th (s 28(1) as amended), so filing and paying on 10 June meets the deadline with margin; pacing to the old 25th-day habit would now be late. B applies the PAYE 10th to VAT; C invents a second payment.",
+   "source_ref": "Section D.1 (Pamberi Hardware); VAT Act s 28(1)",
+   "tags": [
+    "scenario",
+    "category-c",
+    "15th-deadline",
+    "margin"
+   ]
+  }
+ ]
+}

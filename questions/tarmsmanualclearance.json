@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsmanualclearance",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Manual Tax Clearance: The Exception Route, the ITF 263 Form and the Officer's Grid",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3989,
+   "qref": "TT-003989",
+   "id": "tarmsmanualclearance-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "According to the ITF 263 guide, when is hard-copy (manual) submission of the ITF 263 accepted?",
+   "options": {
+    "A": "As a freely-chosen alternative to the SSP for any taxpayer",
+    "B": "Only by exception, at the ZIMRA office where the taxpayer is registered",
+    "C": "Only for companies, never for individuals"
+   },
+   "correct": "B",
+   "explanation": "The guide confirms hard-copy submission is 'accepted only by exception, at the ZIMRA office where the taxpayer is registered' — it is the exception pathway for cases the binary automated check cannot fairly decide, not a freely-preferred channel. A and C misstate the rule.",
+   "source_ref": "Executive Summary; Sections A, C.4; ITF 263 guide",
+   "tags": [
+    "manual clearance",
+    "exception route",
+    "ITF 263"
+   ]
+  },
+  {
+   "qid": 3990,
+   "qref": "TT-003990",
+   "id": "tarmsmanualclearance-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the internal decision chain for a manual ITF 263 application?",
+   "options": {
+    "A": "A single officer issues the certificate on request",
+    "B": "Checking Officer works the Section 4 grid → Supervisor countersigns Approved/Disapproved (the authority for issuing) → 'Collected'",
+    "C": "The taxpayer self-certifies the grid and the system issues automatically"
+   },
+   "correct": "B",
+   "explanation": "The Checking Officer ticks the Section 4 grid item by item; once satisfied, a Supervisor countersigns Approved/Disapproved — 'the supervisor's signature is the authority for issuing the certificate' — then the form is 'Collected'. This maker-checker design mirrors segregation of duties. A and C ignore the two-officer chain.",
+   "source_ref": "Executive Summary; Section B.2; ITF 263 guide",
+   "tags": [
+    "Checking Officer",
+    "Supervisor",
+    "decision chain"
+   ]
+  },
+  {
+   "qid": 3991,
+   "qref": "TT-003991",
+   "id": "tarmsmanualclearance-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does the manual route apply a softer compliance test than the automated check?",
+   "options": {
+    "A": "Yes — officers may waive missing returns at the counter",
+    "B": "No — the substance ('in good standing with all tax obligations') is identical; only the evidence aperture is wider because proof of good standing sometimes lives outside the system's records",
+    "C": "Yes — the manual route only checks income tax, not VAT or PAYE"
+   },
+   "correct": "B",
+   "explanation": "The criteria cannot differ in substance: the same 'good standing on every registered head' test applies on both routes; the manual route exists because the evidence of good standing sometimes lives outside ZIMRA's records, not because a friendlier standard applies. A and C wrongly imply a relaxed test.",
+   "source_ref": "Sections B.1, C.4; H(3)",
+   "tags": [
+    "same test",
+    "evidence aperture",
+    "good standing"
+   ]
+  },
+  {
+   "qid": 3992,
+   "qref": "TT-003992",
+   "id": "tarmsmanualclearance-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Is there a statutory 'manual route' prescribed for issuing a tax clearance?",
+   "options": {
+    "A": "No — neither the Income Tax Act nor the VAT Act prescribes how clearance is issued; s 80 presupposes the certificate, and the route (automated or manual) is administrative practice",
+    "B": "Yes — s 80 expressly sets out the manual application procedure",
+    "C": "Yes — the VAT Act prescribes a separate manual clearance regime"
+   },
+   "correct": "A",
+   "explanation": "Neither Act prescribes the issuing route: s 80 presupposes the certificate (the payer withholds 30% 'unless the payee furnishes' it), s 80A demands its production, and s 60B makes it the credit gate — so automated vs manual is administrative practice. B and C invent statutory procedures.",
+   "source_ref": "Section B.1; ITA ss 80, 80A, 60B",
+   "tags": [
+    "no statutory route",
+    "s 80",
+    "administrative practice"
+   ]
+  },
+  {
+   "qid": 3993,
+   "qref": "TT-003993",
+   "id": "tarmsmanualclearance-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Section 1 of the ITF 263 form, what is the classic error in the 'Registered Name of Client' field?",
+   "options": {
+    "A": "Entering the trade name instead of the registered legal name as it appears on ZIMRA's registration",
+    "B": "Entering the TIN",
+    "C": "Leaving it blank because it is office-use only"
+   },
+   "correct": "A",
+   "explanation": "Section 1 requires the registered legal name; the classic error is entering the trade name. The TIN (B) has its own mandatory field; Section 1 is taxpayer-completed, not office-use (C — that is Section 4).",
+   "source_ref": "Sections C.1, H(2); ITF 263 form Section 1",
+   "tags": [
+    "Section 1",
+    "legal name",
+    "trade name"
+   ]
+  },
+  {
+   "qid": 3994,
+   "qref": "TT-003994",
+   "id": "tarmsmanualclearance-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Section 2 of the ITF 263 form, what does the withholding-taxes confirmation actually ask?",
+   "options": {
+    "A": "Whether the taxpayer's own receipts suffer withholding tax",
+    "B": "Whether the taxpayer is a withholding agent (required to withhold and remit), not whether it is a recipient of payments subject to WHT",
+    "C": "Whether the taxpayer has ever paid any tax"
+   },
+   "correct": "B",
+   "explanation": "The withholding-taxes tick asks whether the taxpayer is a withholding agent, not whether its receipts suffer WHT — a classic Section 2 error. ZIMRA cross-checks each tick against its records. A makes that exact mistake; C is unrelated.",
+   "source_ref": "Sections C.1, H(2); ITF 263 form Section 2",
+   "tags": [
+    "Section 2",
+    "withholding agent",
+    "revenue heads"
+   ]
+  },
+  {
+   "qid": 3995,
+   "qref": "TT-003995",
+   "id": "tarmsmanualclearance-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must Section 3 list both USD and ZiG bank accounts where the taxpayer holds them?",
+   "options": {
+    "A": "Because refunds issue in the currency of the overpayment (the never-net doctrine)",
+    "B": "Because ZIMRA converts all refunds into USD",
+    "C": "Because two accounts speed up the certificate's issue"
+   },
+   "correct": "A",
+   "explanation": "Section 3 records the refund account in both currencies where held, because refunds issue in the currency of the overpayment — the never-net (currency-segregation) doctrine. B contradicts segregation; C is not the reason.",
+   "source_ref": "Section C.1; ITF 263 form Section 3",
+   "tags": [
+    "Section 3",
+    "refund account",
+    "currency"
+   ]
+  },
+  {
+   "qid": 3996,
+   "qref": "TT-003996",
+   "id": "tarmsmanualclearance-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who completes Section 4 of the ITF 263 form, and over what look-back period?",
+   "options": {
+    "A": "The taxpayer self-certifies it for the current month only",
+    "B": "The ZIMRA officer completes it, ticking each required filing and payment as confirmed on ZIMRA's records over a look-back of typically the past 12 to 24 months",
+    "C": "The taxpayer's bank completes it annually"
+   },
+   "correct": "B",
+   "explanation": "Section 4 is the office-use grid: the ZIMRA officer ticks each filing/payment as confirmed on ZIMRA's records over a look-back of typically 12 to 24 months — the taxpayer does not self-certify it. A and C misassign the task.",
+   "source_ref": "Sections C.1, H(1); ITF 263 form Section 4",
+   "tags": [
+    "Section 4",
+    "office-use grid",
+    "12-24 months"
+   ]
+  },
+  {
+   "qid": 3997,
+   "qref": "TT-003997",
+   "id": "tarmsmanualclearance-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens when the Section 4 grid shows a missing tick?",
+   "options": {
+    "A": "The application is permanently refused",
+    "B": "The officer hands the application back with a note identifying the gap; the taxpayer closes it (files the return, pays with penalty and interest) and resubmits",
+    "C": "The certificate is issued anyway with a warning"
+   },
+   "correct": "B",
+   "explanation": "Where any tick is missing, the officer hands the application back with a note identifying the gap; the taxpayer cures it and resubmits — an iterative design, not a final refusal. A and C misread 'handed back'.",
+   "source_ref": "Sections B.2, C.1, F(3); ITF 263 guide",
+   "tags": [
+    "handed back",
+    "cure",
+    "resubmit"
+   ]
+  },
+  {
+   "qid": 3998,
+   "qref": "TT-003998",
+   "id": "tarmsmanualclearance-q10",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chipo objects within 30 days to a s 47 additional assessment she believes double-counts income; at renewal the automated check fails on the assessed debt. What is the legal tension?",
+   "options": {
+    "A": "Her objection automatically suspends the debt, so clearance must issue",
+    "B": "Under pay-now-argue-later (s 69 / VAT s 36) the objection does not suspend payment, so the ledger debt is real and refusal is lawful — a manual issue is administrative indulgence, not a right",
+    "C": "ZIMRA must issue clearance because the assessment is disputed"
+   },
+   "correct": "B",
+   "explanation": "Noting an objection does not suspend payment (s 69 / VAT s 36), so the disputed assessment sits as a real ledger debt and the automated refusal is lawful; the manual route is a request for indulgence (objection acknowledgment, reconciliation, an offer on the undisputed core), not an entitlement. A and C wrongly assume the objection suspends the debt.",
+   "source_ref": "Sections B.3, C.2(1), D.1, H(3); ITA ss 62/69",
+   "tags": [
+    "scenario",
+    "objection",
+    "pay-now-argue-later"
+   ]
+  },
+  {
+   "qid": 3999,
+   "qref": "TT-003999",
+   "id": "tarmsmanualclearance-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statutory provision authorises instalment arrangements that may underpin a manual clearance application?",
+   "options": {
+    "A": "Section 71(1) — instalments of equal or varying amounts, at the Commissioner's discretion",
+    "B": "Section 80K — the paper fallback",
+    "C": "Section 56 — the distribute-last rule"
+   },
+   "correct": "A",
+   "explanation": "s 71(1) authorises instalment arrangements ('instalments of equal or varying amounts', Commissioner's discretion); a plan in good standing preserves clearance, invoked at the counter where the automated check reads only the gross arrears. s 80K (B) is the downtime fallback; s 56 (C) is the representative distribute-last rule.",
+   "source_ref": "Sections B.3, C.2(2), D.2; ITA s 71(1)",
+   "tags": [
+    "s 71(1)",
+    "instalment plan",
+    "good standing"
+   ]
+  },
+  {
+   "qid": 4000,
+   "qref": "TT-004000",
+   "id": "tarmsmanualclearance-q12",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tariro Distributors carries a USD 28,000 VAT arrear under an approved 10-month instalment plan, paid punctually for 6 months; the automated check fails on the balance. Why is the manual route's argument essentially circular in the taxpayer's favour?",
+   "options": {
+    "A": "Because the plan automatically issues a certificate",
+    "B": "Because denying clearance starves the business of the gross cash flow the plan depends on (e.g. ~USD 15,000/month unwithheld on USD 50,000 invoicing), so issuing it lets ZIMRA collect in full",
+    "C": "Because the arrear is written off once a plan exists"
+   },
+   "correct": "B",
+   "explanation": "Clearance keeps receipts gross (on USD 50,000 monthly invoicing to registered customers, ~USD 15,000/month of unwithheld cash flow); deny it and the plan fails, issue it and ZIMRA collects in full — the circularity is the argument. The evidence pack is the approved plan, six payment proofs and current returns. A and C overstate the effect.",
+   "source_ref": "Section D.2; ITA ss 71(1), 80",
+   "tags": [
+    "scenario",
+    "instalment plan",
+    "cash flow"
+   ]
+  },
+  {
+   "qid": 4001,
+   "qref": "TT-004001",
+   "id": "tarmsmanualclearance-q13",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer's only blocking item is a 2021 return filed on the legacy platform that did not migrate, showing a false ledger gap. Why is fixing the record usually better than a one-off manual certificate?",
+   "options": {
+    "A": "Because the false gap is a records defect, not a compliance defect — correcting the record (via E-Messaging/Case Management, evidenced by the s 37B archive) restores the automatic route permanently",
+    "B": "Because a manual certificate is more legally valid than an automatic one",
+    "C": "Because ZIMRA refuses all manual certificates for migration issues"
+   },
+   "correct": "A",
+   "explanation": "A false gap is a records defect, so a one-off manual certificate leaves it in the ledger to fail next year's check and distort allocations; correcting the record restores the automatic route permanently — the cheaper, durable cure. B and C are incorrect.",
+   "source_ref": "Sections C.2(3), H(4); ITA s 37B",
+   "tags": [
+    "scenario",
+    "false gap",
+    "record correction"
+   ]
+  },
+  {
+   "qid": 4002,
+   "qref": "TT-004002",
+   "id": "tarmsmanualclearance-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision's logic is the analogue for using the paper channel when the SSP is down?",
+   "options": {
+    "A": "Part VIIIA section 80K — the paper-fallback principle (electronic unavailability does not suspend obligations)",
+    "B": "Section 60B — the credit gate",
+    "C": "Section 46(6) — penalty remission"
+   },
+   "correct": "A",
+   "explanation": "s 80K's paper-fallback principle (system unavailability does not suspend obligations; the paper channel is the safety valve) is the analogue for the downtime trigger. s 60B (B) is the corporate-credit gate; s 46(6) (C) is remission.",
+   "source_ref": "Sections B.3, C.2(5); ITA Part VIIIA s 80K",
+   "tags": [
+    "s 80K",
+    "downtime",
+    "paper fallback"
+   ]
+  },
+  {
+   "qid": 4003,
+   "qref": "TT-004003",
+   "id": "tarmsmanualclearance-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A liquidator of a company in liquidation applies manually for clearance to realise plant. Which statutory roles and personal-liability rules frame the application?",
+   "options": {
+    "A": "The liquidator assumes the public officer's functions (s 61 proviso), is a representative taxpayer (ss 53-54) with personal liability under s 56 (the distribute-last rule), and seeks a clearance scoped to the administration period",
+    "B": "The liquidator has no tax duties and can ignore clearance",
+    "C": "The buyers must pay gross regardless, so no certificate is needed"
+   },
+   "correct": "A",
+   "explanation": "The liquidator assumes the public-officer functions (s 61 proviso), is a representative taxpayer (ss 53-54) personally liable under s 56 for distributing while representative-capacity tax is unpaid, and realistically seeks a clearance scoped to the administration period (supported by the liquidation order and proof admin-period obligations are current). B and C misstate the position — buyers withhold 30% absent a certificate (s 80).",
+   "source_ref": "Sections C.2(4), D.3, H(5); ITA ss 53-56, 61, 80",
+   "tags": [
+    "scenario",
+    "liquidator",
+    "representative taxpayer"
+   ]
+  },
+  {
+   "qid": 4004,
+   "qref": "TT-004004",
+   "id": "tarmsmanualclearance-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the lesson's 'evidence-pack doctrine' recommend bringing to the counter?",
+   "options": {
+    "A": "Just the signed form — officers will look up everything themselves",
+    "B": "The completed form, a self-prepared grid pre-audit with proofs attached, a one-page exception narrative, the supporting instruments, and a minute of the visit afterwards",
+    "C": "A verbal explanation and a promise to file later"
+   },
+   "correct": "B",
+   "explanation": "Because the manual route reintroduces discretion, the defensible pack is: the completed ITF 263 (Sections 1-3), a grid pre-audit doing the Checking Officer's work with proofs attached, a one-page exception narrative, the supporting instruments (objection acknowledgment, plan, legacy evidence, letters of administration), and a minute of the visit. A and C invite refusal.",
+   "source_ref": "Section C.3; F(2)",
+   "tags": [
+    "evidence pack",
+    "grid pre-audit",
+    "exception narrative"
+   ]
+  },
+  {
+   "qid": 4005,
+   "qref": "TT-004005",
+   "id": "tarmsmanualclearance-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson insist on exhausting self-service cures before going to the counter?",
+   "options": {
+    "A": "Because the counter cannot process any returns",
+    "B": "Because an application handed back for a curable gap wastes the queue and labels the file careless — the cure loop (file nils, pay with penalty and interest, re-run) belongs before the counter, not after",
+    "C": "Because self-service is legally required before any manual application"
+   },
+   "correct": "B",
+   "explanation": "The manual route is for context the system cannot read, not compliance you have not done; a curable gap will simply be handed back after a queue, so cure first. A overstates the counter's limits; C invents a legal precondition.",
+   "source_ref": "Sections C.3, C.4, F(1)",
+   "tags": [
+    "exhaust self-service",
+    "cure first",
+    "queue"
+   ]
+  },
+  {
+   "qid": 4006,
+   "qref": "TT-004006",
+   "id": "tarmsmanualclearance-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The ITF 263 guide confirms conditional or shorter-validity certificates exist. How should a taxpayer treat a three-month certificate issued while a plan runs?",
+   "options": {
+    "A": "As a defeat to be appealed",
+    "B": "As a win — three months of gross receipts — whose expiry is a diarised renewal, given the alternative was 30% off everything",
+    "C": "As invalid because it is not full-year"
+   },
+   "correct": "B",
+   "explanation": "Shorter-validity certificates issue for irregular compliance or conditional renewals; a three-month certificate during a plan is three months of gross receipts, and its expiry is a diarised renewal — the alternative was 30% withholding on everything. A and C wrongly treat it as a defeat or invalid.",
+   "source_ref": "Sections C.3, F(5), I",
+   "tags": [
+    "conditional certificate",
+    "short validity",
+    "renewal"
+   ]
+  },
+  {
+   "qid": 4007,
+   "qref": "TT-004007",
+   "id": "tarmsmanualclearance-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Even on the manual route, where does the issued certificate end up?",
+   "options": {
+    "A": "It is handed over only as paper, never appearing online",
+    "B": "It appears in the taxpayer's portal under Taxpayer Certificates and is notified by email — which is why the Section 3 email field is mandatory",
+    "C": "It is posted to the taxpayer's physical address only"
+   },
+   "correct": "B",
+   "explanation": "Even a manual application lands its output in the portal: the certificate appears under Taxpayer Certificates and is notified by email, so a dead mailbox means an issued certificate nobody collects — hence the mandatory email field. A and C ignore the portal delivery.",
+   "source_ref": "Sections C.1, C.4, F(4)",
+   "tags": [
+    "portal delivery",
+    "email",
+    "output"
+   ]
+  },
+  {
+   "qid": 4008,
+   "qref": "TT-004008",
+   "id": "tarmsmanualclearance-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which statement about a manually-issued certificate is correct?",
+   "options": {
+    "A": "It is a weaker object than an automatically-issued one and cannot be revoked",
+    "B": "It is the same live object — portal delivery, verification by certificate number, the same QR machinery, and revocable mid-year from the notice date; the issuance route leaves no trace on its face",
+    "C": "It never expires"
+   },
+   "correct": "B",
+   "explanation": "A manually-issued certificate is the same live object: portal delivery, counterparty verification by certificate number, the same QR/verification machinery, and mid-year revocation from the notice date — the issuance route leaves no trace on the certificate's face. A and C are wrong.",
+   "source_ref": "Sections C.4 (what the manual route is not), I",
+   "tags": [
+    "same object",
+    "revocation",
+    "verification"
+   ]
+  },
+  {
+   "qid": 4009,
+   "qref": "TT-004009",
+   "id": "tarmsmanualclearance-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Who must sign Section 3 of the ITF 263 for a company, and why does it matter on the manual route?",
+   "options": {
+    "A": "Any employee; signature is a formality",
+    "B": "The public officer (s 61) — and on the manual route attribution rides on the ink, because there is no SSP credential trail to repair a defective signature",
+    "C": "The company's bank manager"
+   },
+   "correct": "B",
+   "explanation": "Section 3 demands the public officer for a company (trustee/representative for a trust, the taxpayer for a sole trader); on the manual route there is no SSP credential trail, so attribution rides on the signature — a wrong signatory is a real defect. A and C misidentify the signatory.",
+   "source_ref": "Sections C.1, F(6); ITA s 61",
+   "tags": [
+    "Section 3",
+    "public officer",
+    "signature"
+   ]
+  },
+  {
+   "qid": 4010,
+   "qref": "TT-004010",
+   "id": "tarmsmanualclearance-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the section 80A 'freshness' rule for the professional gate, and what risk does it create for slow manual processing?",
+   "options": {
+    "A": "A certificate must be valid no earlier than 30 days before its production; a manual process taking five weeks can out-age the very certificate it produces, so dependent renewals must be sequenced immediately on issue",
+    "B": "A certificate must be at least one year old to be valid",
+    "C": "There is no freshness requirement for professional renewals"
+   },
+   "correct": "A",
+   "explanation": "The s 80A professional gate (FA 2024) consumes certificates 'valid no earlier than 30 days before its production', so a five-week manual process can out-age the certificate for that purpose — sequence the dependent renewal immediately on issue. B and C misstate the rule.",
+   "source_ref": "Sections B.1, F(7), D.1; ITA s 80A",
+   "tags": [
+    "s 80A",
+    "30-day freshness",
+    "professional gate"
+   ]
+  },
+  {
+   "qid": 4011,
+   "qref": "TT-004011",
+   "id": "tarmsmanualclearance-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which is NOT one of the four sections of the ITF 263 form?",
+   "options": {
+    "A": "Section 1 — Basic information",
+    "B": "Section 4 — For office use (the grid)",
+    "C": "Section 5 — Self-assessed tax computation"
+   },
+   "correct": "C",
+   "explanation": "The ITF 263 form has Sections 1 (basic info), 2 (revenue-head confirmations), 3 (bank details and signature) and 4 (office-use grid). There is no Section 5 tax computation — that belongs to returns like the ITF 12C, not the clearance form.",
+   "source_ref": "Section C.1; H(2)",
+   "tags": [
+    "form sections",
+    "ITF 263",
+    "structure"
+   ]
+  },
+  {
+   "qid": 4012,
+   "qref": "TT-004012",
+   "id": "tarmsmanualclearance-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the ITF 263 form, what identifier replaces the legacy BPN, and where might the BPN still appear?",
+   "options": {
+    "A": "The TIN replaces the BPN, though older printed forms may still reference the BPN field",
+    "B": "The National ID replaces the BPN on all forms",
+    "C": "The VAT number replaces the BPN"
+   },
+   "correct": "A",
+   "explanation": "The TIN is mandatory in Section 1 and replaces the legacy Business Partner Number (BPN); older printed forms may still reference the BPN field. B and C name the wrong identifiers.",
+   "source_ref": "Section C.1; ITF 263 form Section 1",
+   "tags": [
+    "TIN",
+    "BPN",
+    "Section 1"
+   ]
+  },
+  {
+   "qid": 4013,
+   "qref": "TT-004013",
+   "id": "tarmsmanualclearance-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the maker-checker design of the manual route map onto the automatic route?",
+   "options": {
+    "A": "On the manual route the Checking Officer verifies and the Supervisor authorises; on the automatic route the system performs both functions",
+    "B": "The automatic route uses three officers; the manual route uses one",
+    "C": "Both routes require a Supervisor's wet signature"
+   },
+   "correct": "A",
+   "explanation": "The manual route's two-officer design (Checking Officer verifies, Supervisor authorises — a maker-checker control) is performed by the system on the automatic route. B and C misdescribe the mapping.",
+   "source_ref": "Section B.2; Table (automatic vs manual)",
+   "tags": [
+    "maker-checker",
+    "two officers",
+    "automation"
+   ]
+  },
+  {
+   "qid": 4014,
+   "qref": "TT-004014",
+   "id": "tarmsmanualclearance-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on the manual clearance route or refusal of an ITF 263?",
+   "options": {
+    "A": "Yes — several cases set out ZIMRA's acceptance criteria",
+    "B": "No — the lesson states honestly that no reported case in the sources deals with the manual route or clearance refusals; adjacent authorities (Sabeta, Sibanda v Masanga, PPC) provide context only",
+    "C": "Yes — PPC 19-HH-755 was decided on a refused ITF 263"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that no reported case addresses the manual route, acceptance criteria or refusal; adjacent authorities (Sabeta 12-HH-079, Sibanda v Masanga 24-SC-090 on clearance consequences; PPC 19-HH-755 on ordered exercise of powers) are context only. A and C overstate the case law.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "context authorities"
+   ]
+  },
+  {
+   "qid": 4015,
+   "qref": "TT-004015",
+   "id": "tarmsmanualclearance-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the manual route described as 'not faster' than the automatic route?",
+   "options": {
+    "A": "Because the form is longer to fill in",
+    "B": "Because queue latency plus officer workload generally make it slower; its virtue is that it can say yes where the algorithm must say no",
+    "C": "Because ZIMRA charges a premium for speed"
+   },
+   "correct": "B",
+   "explanation": "The manual route reintroduces queue latency and officer workload, so it is generally slower; its value is qualitative — it can issue where the binary algorithm must refuse. A and C are not the reasons given.",
+   "source_ref": "Sections C.4, F; Table (automatic vs manual)",
+   "tags": [
+    "not faster",
+    "queue latency",
+    "discretion"
+   ]
+  },
+  {
+   "qid": 4016,
+   "qref": "TT-004016",
+   "id": "tarmsmanualclearance-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An applicant arrives at the counter asserting an objection but without the Case Management acknowledgment, and invoking an instalment plan without payment proofs. What is the likely result?",
+   "options": {
+    "A": "The certificate issues on the applicant's word",
+    "B": "A strong exception case is converted into a refusal, because officer discretion runs on proof, not assertion",
+    "C": "ZIMRA files the objection on the applicant's behalf"
+   },
+   "correct": "B",
+   "explanation": "Officer discretion runs on proof: an objection asserted without its acknowledgment, or a plan invoked without payment proofs, converts a strong exception case into a refusal — pitfall 2. A and C are not how the counter works.",
+   "source_ref": "Sections C.3, F(2)",
+   "tags": [
+    "scenario",
+    "evidence",
+    "refusal"
+   ]
+  },
+  {
+   "qid": 4017,
+   "qref": "TT-004017",
+   "id": "tarmsmanualclearance-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which legal provisions continue to bite identically while a taxpayer queues for manual clearance?",
+   "options": {
+    "A": "Section 80's 30% withholding, section 80A's licence/professional gates, and section 60B's credit gate",
+    "B": "Only section 71 instalment interest",
+    "C": "None — the obligations are suspended during a manual application"
+   },
+   "correct": "A",
+   "explanation": "The statutory engine — s 80 (30% withholding), s 80A (licence/professional gates) and s 60B (corporate-credit gate above US$20,000) — bites identically while the taxpayer queues; the route does not pause them. B is too narrow; C is false.",
+   "source_ref": "Executive Summary; Section B.1; ITA ss 80, 80A, 60B",
+   "tags": [
+    "s 80",
+    "s 80A",
+    "s 60B"
+   ]
+  },
+  {
+   "qid": 4018,
+   "qref": "TT-004018",
+   "id": "tarmsmanualclearance-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The lesson candidly flags which part of the manual-clearance picture as the least-documented in the sources?",
+   "options": {
+    "A": "The wording of section 80",
+    "B": "ZIMRA's criteria for accepting a manual application, required supporting documents, turnaround times and office-specific practices",
+    "C": "The anatomy of the ITF 263 form"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that ZIMRA's acceptance criteria, required documents, turnaround and office practices are unconfirmed in the sources and flagged [VERIFY]; by contrast the statutory engine (s 80 etc.) and the form's anatomy are confirmed. So A and C are confirmed, not the gap.",
+   "source_ref": "Sections A, I (honest record)",
+   "tags": [
+    "candour",
+    "acceptance criteria",
+    "VERIFY"
+   ]
+  }
+ ]
+}

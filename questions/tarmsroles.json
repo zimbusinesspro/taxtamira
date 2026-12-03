@@ -1,0 +1,699 @@
+{
+ "lesson_slug": "tarmsroles",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Roles & Permissions",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4327,
+   "qref": "TT-004327",
+   "id": "tarmsroles-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the four typical SSP roles confirmed by the local guide?",
+   "options": {
+    "A": "Read-only viewer, return preparer, return submitter, payment authoriser",
+    "B": "Admin, editor, guest, auditor",
+    "C": "Owner, manager, clerk, intern"
+   },
+   "correct": "A",
+   "explanation": "The guide names four typical roles forming an escalating ladder of power: read-only viewer, return preparer, return submitter and payment authoriser. B and C are generic labels, not the SSP's role taxonomy.",
+   "source_ref": "Executive Summary; Section C.1; SSP guide Roles page",
+   "tags": [
+    "roles",
+    "four-roles",
+    "taxonomy"
+   ]
+  },
+  {
+   "qid": 4328,
+   "qref": "TT-004328",
+   "id": "tarmsroles-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What distinguishes a return preparer from a return submitter?",
+   "options": {
+    "A": "A preparer builds returns, attaches and saves drafts but cannot bind the taxpayer; a submitter presses Submit — the act that creates the assessment and binds the taxpayer",
+    "B": "A preparer can pay; a submitter can only view",
+    "C": "They are interchangeable names for the same role"
+   },
+   "correct": "A",
+   "explanation": "The preparer is the maker (builds returns, saves drafts that discharge nothing); the submitter is the checker whose Submit creates the assessment (s 37A(10)–(11)) and binds the taxpayer and signatory (s 37(6)–(7)). B and C misstate the powers and the maker-checker split.",
+   "source_ref": "Sections C.1, H Q1; SSP roles; ITA s 37A(10)–(11)",
+   "tags": [
+    "preparer",
+    "submitter",
+    "maker-checker",
+    "bind"
+   ]
+  },
+  {
+   "qid": 4329,
+   "qref": "TT-004329",
+   "id": "tarmsroles-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the SSP's permissions-hygiene trio?",
+   "options": {
+    "A": "Review the assignees list at least quarterly, restrict permissions to the minimum needed, and never share an SSP user account",
+    "B": "Share one account, grant all permissions, and review annually",
+    "C": "Rotate passwords daily, disable all roles, and avoid logging in"
+   },
+   "correct": "A",
+   "explanation": "The guide states the trio in terms: review the assignees list at least quarterly, restrict permissions to the minimum needed, and never share an SSP user account between people. B inverts every rule; C is impractical and unsupported.",
+   "source_ref": "Executive Summary; Sections A, I; SSP guide hygiene",
+   "tags": [
+    "hygiene",
+    "quarterly-review",
+    "least-privilege",
+    "no-shared-account"
+   ]
+  },
+  {
+   "qid": 4330,
+   "qref": "TT-004330",
+   "id": "tarmsroles-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which part of the Income Tax Act is the electronic-administration code behind the SSP role system, and when was it inserted?",
+   "options": {
+    "A": "Part VIIIA (ss 80B–80L), inserted by the Finance Act 12 of 2006 with effect from 1 January 2007",
+    "B": "Part IIIA (ss 25A–25E), inserted by the Finance (No. 2) Act 10 of 2022",
+    "C": "The Thirteenth Schedule, inserted in 2024"
+   },
+   "correct": "A",
+   "explanation": "Part VIIIA (ss 80B–80L), inserted by the Finance Act 12 of 2006 (w.e.f. 1 January 2007), regulates communication through ZIMRA's computer system and maps onto the role architecture. B is the registration spine (Taxpayer Profile lesson); C is PAYE machinery.",
+   "source_ref": "Section B; ITA Part VIIIA",
+   "tags": [
+    "part-viiia",
+    "finance-act-12-2006",
+    "e-administration"
+   ]
+  },
+  {
+   "qid": 4331,
+   "qref": "TT-004331",
+   "id": "tarmsroles-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the section 80E user agreement cover?",
+   "options": {
+    "A": "Allocation of digital signatures, the user's duty to secure them, ZIMRA's verification/audit access, and electronic record-keeping",
+    "B": "Only the monthly subscription fee for the portal",
+    "C": "Nothing — it is a non-binding courtesy document"
+   },
+   "correct": "A",
+   "explanation": "Section 80E prescribes the user agreement: allocation of digital signatures, the duty to ensure their security, ZIMRA's reasonable access to the user's computer system for verification and audit, and electronic record-keeping. B and C understate its scope and binding effect.",
+   "source_ref": "Section B.1; ITA s 80E",
+   "tags": [
+    "s80E",
+    "user-agreement",
+    "digital-signatures",
+    "audit-access"
+   ]
+  },
+  {
+   "qid": 4332,
+   "qref": "TT-004332",
+   "id": "tarmsroles-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 80F(1), who may communicate with the Commissioner through the computer system?",
+   "options": {
+    "A": "Only a registered user — electronic filing is a privilege of registration, not an open channel",
+    "B": "Anyone with an internet connection",
+    "C": "Only ZIMRA officers"
+   },
+   "correct": "A",
+   "explanation": "Section 80F(1) provides that no person may communicate with the Commissioner through the system unless they are a registered user — electronic filing is a privilege of registration. B and C misstate who may access the channel.",
+   "source_ref": "Section B.2; ITA s 80F(1)",
+   "tags": [
+    "s80F(1)",
+    "registered-user",
+    "privilege"
+   ]
+  },
+  {
+   "qid": 4333,
+   "qref": "TT-004333",
+   "id": "tarmsroles-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80F(3), what must an applicant introduce to be approved as a registered user?",
+   "options": {
+    "A": "Adequate measures to prevent disclosure of the digital signature to anyone not authorised to affix it, and to safeguard data integrity",
+    "B": "A bank guarantee equal to its expected tax",
+    "C": "Nothing beyond paying the fee"
+   },
+   "correct": "A",
+   "explanation": "Section 80F(3) requires the applicant to make regular use of the system and to introduce adequate measures to prevent disclosure of the digital signature to unauthorised persons and to safeguard information integrity. The role-and-permission discipline is precisely these \"adequate measures\" — a shared login breaches the criterion. B and C misstate the approval conditions.",
+   "source_ref": "Section B.2; ITA s 80F(3)",
+   "tags": [
+    "s80F(3)",
+    "adequate-measures",
+    "approval-criteria"
+   ]
+  },
+  {
+   "qid": 4334,
+   "qref": "TT-004334",
+   "id": "tarmsroles-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Which of the following is a ground for suspension or cancellation of a registered user under section 80F(4)?",
+   "options": {
+    "A": "Conviction of an offence involving dishonesty",
+    "B": "Filing a refund claim",
+    "C": "Employing more than ten people"
+   },
+   "correct": "A",
+   "explanation": "Section 80F(4) grounds include non-compliance with the user agreement, false statements, non-use, contravention of the Act, conviction under the Act, conviction of an offence involving dishonesty, sequestration/liquidation, and ceasing the business — so A is a ground. B and C are normal activities, not grounds.",
+   "source_ref": "Section B.2; ITA s 80F(4)",
+   "tags": [
+    "s80F(4)",
+    "suspension",
+    "cancellation",
+    "dishonesty"
+   ]
+  },
+  {
+   "qid": 4335,
+   "qref": "TT-004335",
+   "id": "tarmsroles-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Before suspending or cancelling a registered user, what must the Commissioner do under section 80F(5)?",
+   "options": {
+    "A": "Give notice, provide reasons, and afford a reasonable opportunity to respond and make representations",
+    "B": "Act immediately with no notice",
+    "C": "Obtain a court order first in every case"
+   },
+   "correct": "A",
+   "explanation": "Section 80F(5) builds in administrative justice: the Commissioner shall give notice of the proposal, provide reasons, and afford a reasonable opportunity to respond (the audi alteram partem safeguard). B ignores the safeguard; C invents a universal court-order requirement.",
+   "source_ref": "Sections B.2, H Q4; ITA s 80F(5)",
+   "tags": [
+    "s80F(5)",
+    "audi-alteram-partem",
+    "notice-reasons-hearing"
+   ]
+  },
+  {
+   "qid": 4336,
+   "qref": "TT-004336",
+   "id": "tarmsroles-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 80FF do, and what penalty backs it?",
+   "options": {
+    "A": "It lets the Commissioner require a self-assessment taxpayer to become a registered user; non-compliance attracts a civil penalty of US$1,000 per day up to 181 days",
+    "B": "It bans self-assessment taxpayers from the portal",
+    "C": "It makes registration free of any penalty for non-use"
+   },
+   "correct": "A",
+   "explanation": "Section 80FF (Finance Act 2 of 2017, backdated 1 January 2017) lets the Commissioner require any self-assessment-return taxpayer to become a registered user; s 80FF(4) imposes a civil penalty of US$1,000 per day up to 181 days, making portal use effectively mandatory. B and C contradict the section.",
+   "source_ref": "Section B.3; ITA s 80FF",
+   "tags": [
+    "s80FF",
+    "compulsory-e-registration",
+    "1000-per-day",
+    "181-days"
+   ]
+  },
+  {
+   "qid": 4337,
+   "qref": "TT-004337",
+   "id": "tarmsroles-q11",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 80G(1), a digital signature must be:",
+   "options": {
+    "A": "Unique to the registered user and under the sole control of the registered user, verifiable, and integrity-linked",
+    "B": "Shared across a team for convenience",
+    "C": "Printed on the company letterhead"
+   },
+   "correct": "A",
+   "explanation": "Section 80G(1) requires each digital signature to be unique to the user and under the user's sole control, capable of verification, and linked to the data so that tampering invalidates it. B contradicts sole control; C confuses a digital signature with a physical letterhead.",
+   "source_ref": "Section B.4; ITA s 80G(1)",
+   "tags": [
+    "s80G(1)",
+    "sole-control",
+    "unique",
+    "personal-credential"
+   ]
+  },
+  {
+   "qid": 4338,
+   "qref": "TT-004338",
+   "id": "tarmsroles-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why is section 80G(2) the legal ancestor of per-person SSP accounts?",
+   "options": {
+    "A": "Because it requires the Commissioner to allocate signatures for the user and each employee of the user nominated in the user agreement — the statute contemplates per-person credentials within one organisation",
+    "B": "Because it bans organisations from having more than one user",
+    "C": "Because it allows a single shared signature for a whole company"
+   },
+   "correct": "A",
+   "explanation": "Section 80G(2) obliges the Commissioner to allocate sufficient signatures for the user and each nominated employee, so the statute itself expects individually controlled credentials per person — exactly what the role system operationalises, and why shared/role accounts are anathema. B and C invert the provision.",
+   "source_ref": "Sections B.4, F; ITA s 80G(2)",
+   "tags": [
+    "s80G(2)",
+    "per-employee-signatures",
+    "no-shared-accounts"
+   ]
+  },
+  {
+   "qid": 4339,
+   "qref": "TT-004339",
+   "id": "tarmsroles-q13",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 80J(1), what must a user do when a digital signature's security is compromised?",
+   "options": {
+    "A": "Inform the Commissioner in writing without delay",
+    "B": "Wait until the next return is due, then mention it",
+    "C": "Do nothing — ZIMRA detects compromises automatically"
+   },
+   "correct": "A",
+   "explanation": "Section 80J(1) imposes a duty to inform the Commissioner in writing without delay on any compromise — and that notification is also the act that stops the s 80J(2) authority assumption running forward. B and C breach the without-delay duty.",
+   "source_ref": "Sections B.5, C.4; ITA s 80J(1)",
+   "tags": [
+    "s80J(1)",
+    "notify-without-delay",
+    "compromise"
+   ]
+  },
+  {
+   "qid": 4340,
+   "qref": "TT-004340",
+   "id": "tarmsroles-q14",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 80J(2), what is ZIMRA entitled to assume about data signed with a user's signature received before any compromise notice?",
+   "options": {
+    "A": "That the data was communicated by, or with the authority of, the registered user — and no liability attaches to ZIMRA for the user's security failures",
+    "B": "That the data is invalid until the user confirms it",
+    "C": "That ZIMRA is liable for any misuse"
+   },
+   "correct": "A",
+   "explanation": "Section 80J(2) entitles ZIMRA to assume that signed data received before notification of compromise came with the user's authority, and excludes ZIMRA's liability for the user's security failures. Notification is the event that stops the assumption prospectively. B and C invert the provision.",
+   "source_ref": "Sections B.5, D.3; ITA s 80J(2)",
+   "tags": [
+    "s80J(2)",
+    "authority-assumption",
+    "before-notification"
+   ]
+  },
+  {
+   "qid": 4341,
+   "qref": "TT-004341",
+   "id": "tarmsroles-q15",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does section 80J(3) presume in any proceedings, prosecution or dispute?",
+   "options": {
+    "A": "That the signature was used with the consent and authority of the registered user, in the absence of proof to the contrary",
+    "B": "That the signature was forged unless ZIMRA proves otherwise",
+    "C": "That no one is responsible for electronic acts"
+   },
+   "correct": "A",
+   "explanation": "Section 80J(3) presumes, absent proof to the contrary, that the signature was used with the user's consent and authority — so what happens under your credential is presumptively yours. The presumption is rebuttable, but the burden sits with the user. B reverses the burden; C denies attribution altogether.",
+   "source_ref": "Sections B.5, C.5, H Q2; ITA s 80J(3)",
+   "tags": [
+    "s80J(3)",
+    "presumption",
+    "rebuttable",
+    "attribution"
+   ]
+  },
+  {
+   "qid": 4342,
+   "qref": "TT-004342",
+   "id": "tarmsroles-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When the portal is down on deadline day, what does section 80K provide?",
+   "options": {
+    "A": "The parties revert to written communication in the prescribed manner — downtime is not a defence for doing nothing; the Commissioner may also demand originals",
+    "B": "All deadlines are automatically cancelled",
+    "C": "The taxpayer may simply skip the period"
+   },
+   "correct": "A",
+   "explanation": "Section 80K(1) prescribes a written-communication fallback when ZIMRA's or the user's system is inoperative, so deadlines are met on paper, not missed; s 80K(2) lets the Commissioner demand original documents. B and C wrongly treat downtime as a free pass.",
+   "source_ref": "Sections B.6, F; ITA s 80K",
+   "tags": [
+    "s80K",
+    "paper-fallback",
+    "downtime",
+    "no-defence"
+   ]
+  },
+  {
+   "qid": 4343,
+   "qref": "TT-004343",
+   "id": "tarmsroles-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the penalty under section 80L for using another's digital signature without authority or for electronic falsification?",
+   "options": {
+    "A": "A fine up to level twelve or imprisonment up to ten years, or both",
+    "B": "A fixed US$30 civil penalty",
+    "C": "A written warning only"
+   },
+   "correct": "A",
+   "explanation": "Section 80L makes unauthorised use of another's signature (s 80L(1)) and electronic falsification/dishonest signing (s 80L(2)) an offence punishable by a fine up to level twelve or imprisonment up to ten years, or both — among the heaviest sanctions in the Act. B and C drastically understate it.",
+   "source_ref": "Sections B.6, F; ITA s 80L",
+   "tags": [
+    "s80L",
+    "level-12",
+    "ten-years",
+    "credential-abuse"
+   ]
+  },
+  {
+   "qid": 4344,
+   "qref": "TT-004344",
+   "id": "tarmsroles-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An employee files a false return using a colleague's SSP login. Is it true that only the employer faces consequences?",
+   "options": {
+    "A": "False — the employee personally commits the s 80L(1) offence (level 12 / ten years), while the employer faces the civil consequences of the filed return (s 37(7)/s 37A) and possible s 80F(4) registration consequences",
+    "B": "True — only the employer-taxpayer is ever liable",
+    "C": "True — using a colleague's login is never an offence"
+   },
+   "correct": "A",
+   "explanation": "Both layers run: the employee commits the s 80L(1) offence (using another's signature without authority), and falsifying the record engages s 80L(2); meanwhile the employer carries the civil consequences of the return (s 37(7)/s 37A) until disproved, plus possible s 80F(4) registration consequences if its measures were inadequate. B and C wrongly limit or deny the personal criminal liability.",
+   "source_ref": "Sections H Q5; ITA s 80L, s 37(7), s 80F(4)",
+   "tags": [
+    "scenario",
+    "s80L",
+    "personal-liability",
+    "dual-layers"
+   ]
+  },
+  {
+   "qid": 4345,
+   "qref": "TT-004345",
+   "id": "tarmsroles-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the return-submitter role the one counted by the \"two-deep\" rule?",
+   "options": {
+    "A": "Because only submission binds the taxpayer (s 37A(10)–(11)), so a deadline with zero available submitters is a default already accruing — at least two submission-capable humans are needed at all times",
+    "B": "Because submitters earn the most",
+    "C": "Because preparers cannot log in"
+   },
+   "correct": "A",
+   "explanation": "Submission is the binding act (creates the assessment under s 37A(10)–(11)); if the sole submitter is on leave, locked out or lapsed, the deadline defaults. Hence the two-deep rule: at least two submission-capable humans at all times. B and C are irrelevant to the rule's rationale.",
+   "source_ref": "Sections C.1, F; two-deep rule; ITA s 37A(10)–(11)",
+   "tags": [
+    "two-deep",
+    "submitter",
+    "redundancy",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 4346,
+   "qref": "TT-004346",
+   "id": "tarmsroles-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where does a preparer's half-finished return live, and what is its legal effect?",
+   "options": {
+    "A": "In Drafts — and a draft discharges nothing until a submitter acts",
+    "B": "In Submitted Tax Returns — and it counts as filed",
+    "C": "In the Payments module — and it is treated as paid"
+   },
+   "correct": "A",
+   "explanation": "Preparer output sits in Drafts and is legally inert: a draft discharges nothing, and only a submitter's Submit binds the taxpayer. B and C wrongly attribute filing or payment effect to a draft.",
+   "source_ref": "Section C.1; Drafts; preparer role",
+   "tags": [
+    "drafts",
+    "preparer",
+    "discharges-nothing"
+   ]
+  },
+  {
+   "qid": 4347,
+   "qref": "TT-004347",
+   "id": "tarmsroles-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the payment-authoriser role the strongest candidate for separation from everything else?",
+   "options": {
+    "A": "Because it moves money and stands nearest the fraud-sensitive bank-details/withdrawal cluster — the person who files should not be the person who pays, and neither should solely control banking changes",
+    "B": "Because payment is the least risky activity",
+    "C": "Because payment authorisers cannot see returns"
+   },
+   "correct": "A",
+   "explanation": "The payment authoriser initiates payments and stands nearest the fraud-sensitive cluster (bank details, withdrawals), where outcomes are least reversible; segregating it from filing (and from sole control over banking changes) is the core control. B understates the risk; C is not the reason for separation.",
+   "source_ref": "Sections C.1, H Q1; payment authoriser; fraud-sensitive cluster",
+   "tags": [
+    "payment-authoriser",
+    "segregation",
+    "fraud-sensitive",
+    "money"
+   ]
+  },
+  {
+   "qid": 4348,
+   "qref": "TT-004348",
+   "id": "tarmsroles-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An owner-operator inevitably holds all four roles. What is the correct control design?",
+   "options": {
+    "A": "Compensating controls — a trusted second holding dormant submitter rights (two-deep), bank-detail changes verified before any withdrawal, and disciplined personal credential hygiene",
+    "B": "Ignore segregation entirely since one person does everything",
+    "C": "Share the single login with family so someone can always file"
+   },
+   "correct": "A",
+   "explanation": "Separation is impossible for a one-person business, so the answer is compensating controls: a dormant second submitter (two-deep), verifying bank-detail changes before withdrawals, and treating the owner's own credential hygiene as the whole control environment (since s 80J(3) makes anything done under that login presumptively the owner's). B abandons control; C breaches the no-shared-account rule.",
+   "source_ref": "Sections C.2, D.1; owner-operator design",
+   "tags": [
+    "scenario",
+    "owner-operator",
+    "compensating-controls",
+    "two-deep"
+   ]
+  },
+  {
+   "qid": 4349,
+   "qref": "TT-004349",
+   "id": "tarmsroles-q23",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Design the classic SME grid for a bookkeeper, an external registered tax agent, and one director.",
+   "options": {
+    "A": "Bookkeeper = preparer; agent = submitter; director = payment authoriser + dormant submitter — no one holds preparer + submitter, no outsider holds payment authority",
+    "B": "Everyone holds all four roles for flexibility",
+    "C": "The bookkeeper holds preparer + submitter + payment to work efficiently"
+   },
+   "correct": "A",
+   "explanation": "The classic grid is bookkeeper = preparer (maker), agent = submitter (checker), director = payment authoriser + dormant submitter (money separated from filing, two-deep satisfied). B and C collapse maker-checker and money separation — the very combinations no auditor would pass.",
+   "source_ref": "Sections C.2, H Q3; SME maker-checker",
+   "tags": [
+    "scenario",
+    "sme-grid",
+    "maker-checker",
+    "least-privilege"
+   ]
+  },
+  {
+   "qid": 4350,
+   "qref": "TT-004350",
+   "id": "tarmsroles-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A fraudulent withdrawal is lodged from a payroll clerk's login that still carried a payment role from a previous job rotation. Through the statutory lens, who carries it?",
+   "options": {
+    "A": "The company — s 80J(2) excludes ZIMRA's liability for an application received before any compromise notice, and s 80J(3) fixes the act on the clerk's credential; whether the clerk or an impersonator acted is the company's evidentiary problem",
+    "B": "ZIMRA, for processing the withdrawal",
+    "C": "No one, because it was a system rotation error"
+   },
+   "correct": "A",
+   "explanation": "This is a mover story: the stale payment grant should have been re-scoped. s 80J(2) excludes ZIMRA's liability for data received before notification, and s 80J(3) presumes the credential acted with authority, so the company carries the evidentiary burden. If a colleague used the credential, that is a s 80L(1) offence. B and C wrongly shift the loss off the company.",
+   "source_ref": "Section D.3; ITA s 80J(2)–(3), s 80L",
+   "tags": [
+    "scenario",
+    "mover",
+    "rogue-submission",
+    "s80J",
+    "stale-grant"
+   ]
+  },
+  {
+   "qid": 4351,
+   "qref": "TT-004351",
+   "id": "tarmsroles-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How is the visible module menu determined after shifting into a taxpayer?",
+   "options": {
+    "A": "All modules are available subject to the user's role — a viewer sees reports but no Submit buttons; a preparer sees returns but not Payments",
+    "B": "Every user sees every module and button regardless of role",
+    "C": "The menu is fixed and never changes"
+   },
+   "correct": "A",
+   "explanation": "The guide confirms modules are available \"subject to user role\", so the menu follows the grant — a practice consequence being to diagnose access complaints through roles before suspecting a fault. B and C contradict role-based visibility.",
+   "source_ref": "Section C.3; SSP guide",
+   "tags": [
+    "menu-follows-role",
+    "visibility",
+    "access"
+   ]
+  },
+  {
+   "qid": 4352,
+   "qref": "TT-004352",
+   "id": "tarmsroles-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the fixed sequence of the credential-compromise drill?",
+   "options": {
+    "A": "Contain (reset the password) → notify ZIMRA in writing without delay → review what was done → revoke/re-scope grants → document everything",
+    "B": "Wait and see → tell no one → hope it resolves",
+    "C": "Delete the account and create a new taxpayer"
+   },
+   "correct": "A",
+   "explanation": "The drill is: contain, notify without delay (s 80J(1) — also stopping the s 80J(2) assumption), review acts under the credential, revoke/re-scope grants, and document (the contemporaneous record is the \"proof to the contrary\" s 80J(3) invites). B breaches the duty; C is destructive and unnecessary.",
+   "source_ref": "Section C.4; ITA s 80J",
+   "tags": [
+    "compromise-drill",
+    "contain-notify-review",
+    "documentation"
+   ]
+  },
+  {
+   "qid": 4353,
+   "qref": "TT-004353",
+   "id": "tarmsroles-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which internal change is described as \"the audit finding waiting to happen\" if roles are not reviewed?",
+   "options": {
+    "A": "Movers — staff who change jobs internally and keep old roles, not just leavers",
+    "B": "New joiners who have no access yet",
+    "C": "Auditors performing fieldwork"
+   },
+   "correct": "A",
+   "explanation": "Leavers tend to get revoked, but movers (internal transfers) keep old roles and are forgotten — the rogue-submission scenario is a mover story, not a hacker story. Role review must follow every internal transfer. B and C are not the risk identified.",
+   "source_ref": "Sections C.2, F, I; movers",
+   "tags": [
+    "movers",
+    "joiners-movers-leavers",
+    "role-review"
+   ]
+  },
+  {
+   "qid": 4354,
+   "qref": "TT-004354",
+   "id": "tarmsroles-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An SME's submitter catches a double-counted credit note worth USD 1,840 of input tax before filing. What does the maker-checker split avoid?",
+   "options": {
+    "A": "Filing the over-claim — which, if ZIMRA found it first, would expose the firm to s 46 additional tax of up to 100% of the tax difference (remission only where no intent to evade)",
+    "B": "Nothing — the error would be harmless once filed",
+    "C": "A loss of the firm's SSP registration automatically"
+   },
+   "correct": "A",
+   "explanation": "Because the preparer (maker) and submitter (checker) are different people, the submitter caught the USD 1,840 over-claim before Submit; had one person held both roles, the error would have filed, costing an amendment plus s 46 additional-tax exposure (up to 100% of the difference; s 46(6) remission only where no intent to evade). B understates the consequence; C overstates it.",
+   "source_ref": "Section D.2 (Pamberi Hardware); ITA s 46",
+   "tags": [
+    "scenario",
+    "maker-checker",
+    "over-claim",
+    "s46-additional-tax"
+   ]
+  },
+  {
+   "qid": 4355,
+   "qref": "TT-004355",
+   "id": "tarmsroles-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the rule on sharing SSP user accounts?",
+   "options": {
+    "A": "Never share an SSP user account between people — each human gets their own login and role",
+    "B": "Sharing one \"accounts@\" login is encouraged for efficiency",
+    "C": "Sharing is fine as long as the password is strong"
+   },
+   "correct": "A",
+   "explanation": "The guide states never to share an SSP account; a shared login also fails the s 80F(3)(b) \"adequate measures\" criterion and collapses s 80J(3) attribution into one undifferentiated identity. B and C endorse the very practice the statute has prohibited since 2007.",
+   "source_ref": "Sections F, I; SSP guide; ITA s 80F(3), s 80G(2)",
+   "tags": [
+    "no-shared-account",
+    "per-human-login",
+    "attribution"
+   ]
+  },
+  {
+   "qid": 4356,
+   "qref": "TT-004356",
+   "id": "tarmsroles-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do tax agents receive their SSP access, compared with internal assignees?",
+   "options": {
+    "A": "Tax agents receive predefined roles via Tax Agent Assignment, scoped per the engagement; internal assignees are granted roles on the Assignees page",
+    "B": "Tax agents automatically receive full administrator rights",
+    "C": "Tax agents cannot be granted any access"
+   },
+   "correct": "A",
+   "explanation": "Tax agents are granted predefined role bundles through Tax Agent Assignment, scoped per engagement, while internal assignees are registered and granted on the Assignees page. B over-grants; C wrongly denies agent access entirely.",
+   "source_ref": "Executive Summary; Sections C.2, I; Tax Agent Assignment",
+   "tags": [
+    "tax-agent-assignment",
+    "predefined-roles",
+    "scoped"
+   ]
+  },
+  {
+   "qid": 4357,
+   "qref": "TT-004357",
+   "id": "tarmsroles-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on the SSP role and permission system?",
+   "options": {
+    "A": "There is none in the source materials; adjacent authorities are Hilmax (s 44 — information, not the laptop) and PIL (s 80C — electronic data admissible)",
+    "B": "There is binding Supreme Court precedent on each SSP role",
+    "C": "The role system has been struck down by the courts"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no reported case deals with SSP roles, permissions or the s 80J presumptions; the nearest litigated terrain is Hilmax (s 44) and PIL (s 80C electronic evidence), with the self-assessment line supplying the stakes of submission. B and C are contradicted by the honest position.",
+   "source_ref": "Section E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-roles",
+    "hilmax",
+    "pil"
+   ]
+  },
+  {
+   "qid": 4358,
+   "qref": "TT-004358",
+   "id": "tarmsroles-q32",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which statutory principle explains why even a read-only viewer grant should be minimum-necessary?",
+   "options": {
+    "A": "Section 5 secrecy — even seeing tax information is a guarded privilege, so the secrecy perimeter should be kept tight",
+    "B": "There is no reason; viewers can be granted freely",
+    "C": "Section 80L, because viewing is a criminal offence"
+   },
+   "correct": "A",
+   "explanation": "Section 5 makes even visibility of tax information a guarded privilege, so excess viewers widen the secrecy perimeter — viewers should still be minimum-necessary. B ignores s 5; C wrongly criminalises lawful viewing.",
+   "source_ref": "Sections C.1, B.7, H Q1; ITA s 5",
+   "tags": [
+    "s5",
+    "secrecy",
+    "viewer",
+    "least-privilege"
+   ]
+  }
+ ]
+}

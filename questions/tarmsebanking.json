@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsebanking",
+ "module": "TaRMS Essentials",
+ "lesson_title": "E-Banking Integration in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3809,
+   "qref": "TT-003809",
+   "id": "tarmsebanking-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the SSP glossary define E-Banking?",
+   "options": {
+    "A": "A ZIMRA-operated wallet that holds tax balances until they are due",
+    "B": "A bank-led online payment channel integrated into the SSP for tax payments",
+    "C": "A manual bank-transfer method that ZIMRA discourages"
+   },
+   "correct": "B",
+   "explanation": "The confirmed glossary definition is 'bank-led online payment channel integrated into the SSP for tax payments'. A invents a ZIMRA wallet; C mischaracterises it — e-banking is the integrated statutory channel, not a discouraged manual transfer.",
+   "source_ref": "Executive Summary; Section B (confirmed procedural layer); SSP glossary",
+   "tags": [
+    "e-banking",
+    "definition",
+    "channel"
+   ]
+  },
+  {
+   "qid": 3810,
+   "qref": "TT-003810",
+   "id": "tarmsebanking-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which statute is the legal skeleton of the E-Banking channel — making a listed bank an 'approved financial intermediary'?",
+   "options": {
+    "A": "Section 4B of the Finance Act [Chapter 23:04]",
+    "B": "Section 71 of the Income Tax Act [Chapter 23:06]",
+    "C": "Section 38 of the VAT Act [Chapter 23:12]"
+   },
+   "correct": "A",
+   "explanation": "Finance Act s 4B (inserted by Finance (No. 2) Act 10 of 2022) defines the approved financial intermediary and the remittance duty. s 71 ITA is the payment master clause and VAT s 38 governs payment in full within time — both apply to e-banking payments but neither creates the channel.",
+   "source_ref": "Executive Summary; Section B (s 4B); Finance Act s 4B",
+   "tags": [
+    "s 4B",
+    "Finance Act",
+    "approved intermediary"
+   ]
+  },
+  {
+   "qid": 3811,
+   "qref": "TT-003811",
+   "id": "tarmsebanking-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In statutory terms under s 4B(2), what makes a bank an 'approved financial intermediary'?",
+   "options": {
+    "A": "It has applied to ZIMRA and paid an annual approval fee",
+    "B": "The Commissioner-General holds an account with it (it is a Banking Act institution with which the CG has an account)",
+    "C": "It is the taxpayer's primary bank for its trading account"
+   },
+   "correct": "B",
+   "explanation": "Approval is structural, not ceremonial: a financial intermediary is 'approved' if the Commissioner-General has an account with it, and the E-Banking page is in effect the published register of such banks. A invents a fee/application; C confuses the taxpayer's own banking with the CG-account test.",
+   "source_ref": "Section B (s 4B(2)); Section C (E-Banking page as legal register)",
+   "tags": [
+    "s 4B(2)",
+    "approval",
+    "register"
+   ]
+  },
+  {
+   "qid": 3812,
+   "qref": "TT-003812",
+   "id": "tarmsebanking-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 4B(2), the taxpayer's right to use an approved intermediary is described as 'may'. What does this permissive wording mean?",
+   "options": {
+    "A": "The channel is an entitlement, not an obligation — the post option (s 71(1) proviso) and the SSP card channel survive",
+    "B": "The taxpayer must use e-banking for all tax payments",
+    "C": "Only the Commissioner may decide whether the taxpayer uses the channel"
+   },
+   "correct": "A",
+   "explanation": "'May' makes the channel permissive: an entitlement, not a mandate. The s 71(1) right to pay through the post survives, and card payment inside the SSP is an alternative. B reads 'may' as 'must'; C wrongly removes the taxpayer's choice.",
+   "source_ref": "Section B (s 4B(2), three observations); s 71(1) proviso",
+   "tags": [
+    "s 4B(2)",
+    "permissive",
+    "alternatives"
+   ]
+  },
+  {
+   "qid": 3813,
+   "qref": "TT-003813",
+   "id": "tarmsebanking-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the scope of payments a taxpayer may make through an approved financial intermediary under s 4B(2)?",
+   "options": {
+    "A": "Income tax only",
+    "B": "Any taxes, duties, fees, levies, charges, penalties, fines or other moneys due under any revenue Act",
+    "C": "Only amounts under USD 10,000"
+   },
+   "correct": "B",
+   "explanation": "s 4B(2) covers 'any... moneys due... in terms of any revenue Act', and 'revenue Act' means any Act in the First Schedule to the Revenue Authority Act — so one channel serves income tax, VAT, CGT and the rest, including penalties and fines. A and C invent limits the section does not impose.",
+   "source_ref": "Section B (s 4B(2) — 'the scope is total'); s 4B(1) definitions",
+   "tags": [
+    "s 4B(2)",
+    "scope",
+    "revenue Act"
+   ]
+  },
+  {
+   "qid": 3814,
+   "qref": "TT-003814",
+   "id": "tarmsebanking-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 4B(3), within what time must the approved intermediary ensure the Consolidated Revenue Fund is credited with a taxpayer's payment?",
+   "options": {
+    "A": "No later than 24 hours from the time of payment",
+    "B": "No later than 48 hours from the time of payment",
+    "C": "By the end of the calendar month"
+   },
+   "correct": "A",
+   "explanation": "s 4B(3) requires the CRF to be credited no later than 24 hours from payment. It was 48 hours as enacted in 2022, but Act 7 of 2024 shortened it to 24 hours w.e.f. the year of assessment beginning 1 January 2025 — so 48 (B) is the superseded period, and there is no month-end rule (C).",
+   "source_ref": "Section B (s 4B(3)); Act 7 of 2024",
+   "tags": [
+    "s 4B(3)",
+    "24 hours",
+    "Consolidated Revenue Fund"
+   ]
+  },
+  {
+   "qid": 3815,
+   "qref": "TT-003815",
+   "id": "tarmsebanking-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 4B(3) requires the intermediary to remit the 'full amount'. What does this prohibit?",
+   "options": {
+    "A": "The intermediary netting off its own charges against the tax before remitting",
+    "B": "The taxpayer paying in foreign currency",
+    "C": "ZIMRA allocating the payment oldest-first"
+   },
+   "correct": "A",
+   "explanation": "The 'full amount' requirement means the intermediary cannot net off charges against the tax — the whole sum must reach the Consolidated Revenue Fund (the State's central fund, not a ZIMRA suspense account). B and C are unrelated: currency choice and oldest-first allocation are governed by other rules.",
+   "source_ref": "Section B (s 4B(3))",
+   "tags": [
+    "s 4B(3)",
+    "full amount",
+    "no netting"
+   ]
+  },
+  {
+   "qid": 3816,
+   "qref": "TT-003816",
+   "id": "tarmsebanking-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 4B(4), an approved intermediary that delays remittance without a valid reason is liable for interest. To whom is that interest owed?",
+   "options": {
+    "A": "To the taxpayer, as compensation for the delay",
+    "B": "To the Commissioner-General — it is regulatory discipline on the bank, not a remedy the taxpayer sues on",
+    "C": "To the Reserve Bank of Zimbabwe"
+   },
+   "correct": "B",
+   "explanation": "s 4B(4) makes the intermediary liable to the Commissioner-General; the liability runs bank → CG as regulatory discipline. The taxpayer's protection is indirect: having paid the approved bank in time (provable by dated confirmation), the taxpayer has used the statutory channel. A and C misdirect the liability.",
+   "source_ref": "Section B (s 4B(4)); Section H(4)",
+   "tags": [
+    "s 4B(4)",
+    "interest",
+    "Commissioner-General"
+   ]
+  },
+  {
+   "qid": 3817,
+   "qref": "TT-003817",
+   "id": "tarmsebanking-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 4B(4), what are the interest rates an intermediary owes on amounts not remitted timeously?",
+   "options": {
+    "A": "10% on USD amounts and 10% on local amounts",
+    "B": "15% on USD amounts and the bank policy rate plus 5% on Zimbabwe dollar amounts",
+    "C": "The bank policy rate on both USD and local amounts"
+   },
+   "correct": "B",
+   "explanation": "s 4B(4) sets 15% per annum on USD amounts and the bank policy rate plus 5% on ZiG amounts (the local-currency rate amended by Act 7 of 2024, which also repealed the former proviso). A and C state the wrong rates.",
+   "source_ref": "Section B (s 4B(4)); Act 7 of 2024",
+   "tags": [
+    "s 4B(4)",
+    "interest rate",
+    "bank policy rate"
+   ]
+  },
+  {
+   "qid": 3818,
+   "qref": "TT-003818",
+   "id": "tarmsebanking-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the 'bank policy rate' as defined in s 4B(1) (inserted by Act 7 of 2024)?",
+   "options": {
+    "A": "The average lending rate published by commercial banks",
+    "B": "The rate set by the Monetary Policy Committee established under s 29B of the Reserve Bank of Zimbabwe Act [Chapter 22:15]",
+    "C": "The interbank exchange rate on the day of payment"
+   },
+   "correct": "B",
+   "explanation": "s 4B(1) defines the bank policy rate as the rate set by the Monetary Policy Committee under s 29B of the RBZ Act. A (commercial lending average) and C (interbank exchange rate) are different measures not used by the section.",
+   "source_ref": "Section B (s 4B(1)); RBZ Act s 29B",
+   "tags": [
+    "s 4B(1)",
+    "bank policy rate",
+    "definition"
+   ]
+  },
+  {
+   "qid": 3819,
+   "qref": "TT-003819",
+   "id": "tarmsebanking-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson's central doctrine is 'instruction ≠ payment'. When does the taxpayer's leg of an e-banking payment complete?",
+   "options": {
+    "A": "When the instruction is transmitted through the SSP integration",
+    "B": "When the bank irrevocably debits the taxpayer's account against the correct reference",
+    "C": "When the credit lands in the Single Account and is allocated"
+   },
+   "correct": "B",
+   "explanation": "The taxpayer's leg completes at the irrevocable debit against the correct reference — provable by a dated, referenced bank confirmation. Transmitting an instruction (A) proves only that something was sent; s 80I can show you sent it while your account shows nothing left. The Single Account landing (C) is ZIMRA's machinery, after the taxpayer's leg is already complete.",
+   "source_ref": "Sections C (instruction ≠ payment), F(1); s 80I; s 4B",
+   "tags": [
+    "instruction vs payment",
+    "debit",
+    "taxpayer leg"
+   ]
+  },
+  {
+   "qid": 3820,
+   "qref": "TT-003820",
+   "id": "tarmsebanking-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the taxpayer's key evidence that its leg completed in time when the ledger landing is later than the due date?",
+   "options": {
+    "A": "A screenshot showing the instruction was transmitted",
+    "B": "The dated, referenced bank confirmation of the debit, kept in the six-year archive",
+    "C": "An oral assurance from the bank teller"
+   },
+   "correct": "B",
+   "explanation": "The dated, referenced bank confirmation of the irrevocable debit is the only proof that the taxpayer's leg beat the deadline; the lesson ties this to the six-year archive discipline (s 37B / VAT s 57). A proves only transmission (instruction ≠ payment); C is not durable evidence.",
+   "source_ref": "Sections C, F(4); s 37B; VAT s 57",
+   "tags": [
+    "evidence",
+    "bank confirmation",
+    "archive"
+   ]
+  },
+  {
+   "qid": 3821,
+   "qref": "TT-003821",
+   "id": "tarmsebanking-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80I(1), to whom is an electronic payment instruction attributed if it is fired by the taxpayer's assignee or by the taxpayer's accounting-system integration?",
+   "options": {
+    "A": "To the assignee or software vendor personally",
+    "B": "To the originator (the taxpayer) — a person with authority to act, or a system programmed on the originator's behalf, binds the originator",
+    "C": "To no one until ZIMRA confirms identity"
+   },
+   "correct": "B",
+   "explanation": "s 80I(1) attributes a communication to the originator where sent by the originator, by a person with authority to act on its behalf, or by a system programmed on its behalf to operate automatically — so an assignee- or integration-fired instruction is the taxpayer's. A and C misattribute it.",
+   "source_ref": "Section B (Part VIIIA — s 80I(1))",
+   "tags": [
+    "s 80I(1)",
+    "attribution",
+    "assignee"
+   ]
+  },
+  {
+   "qid": 3822,
+   "qref": "TT-003822",
+   "id": "tarmsebanking-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80I(4)–(5), when is an electronic communication 'lodged' and when is it 'received'?",
+   "options": {
+    "A": "Lodged when typed; received when the taxpayer clicks send",
+    "B": "Lodged when it enters a computer system outside the originator's control; received when it enters a computer at a ZIMRA office",
+    "C": "Lodged and received simultaneously at the moment of transmission"
+   },
+   "correct": "B",
+   "explanation": "s 80I(4) fixes lodgment when the communication leaves the originator's control; s 80I(5) fixes receipt on entry into a ZIMRA office computer (which is the place of receipt). So an instruction stuck in your own gateway at midnight was never lodged. A and C misstate both timing points.",
+   "source_ref": "Section B (s 80I(4)–(5)); Section C (anatomy)",
+   "tags": [
+    "s 80I",
+    "lodgment",
+    "receipt"
+   ]
+  },
+  {
+   "qid": 3823,
+   "qref": "TT-003823",
+   "id": "tarmsebanking-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 80J(3) presume about a communication bearing your digital credentials, and what duty does s 80J(1) impose?",
+   "options": {
+    "A": "It presumes the communication is unauthorised; s 80J(1) requires no reporting",
+    "B": "It presumes the signature was used with your consent and authority absent contrary proof; s 80J(1) requires you to report a compromised credential in writing without delay",
+    "C": "It presumes ZIMRA is liable for your security failures; s 80J(1) requires annual credential renewal"
+   },
+   "correct": "B",
+   "explanation": "s 80J(3) presumes, absent contrary proof, that your signature was used with your consent and authority; s 80J(1) obliges you to notify the Commissioner in writing of a compromise without delay (and under s 80J(2) ZIMRA may assume authenticity until you notify). The written notice is what stops the presumption accruing against you. A and C invert the rules.",
+   "source_ref": "Sections B (s 80J), H(3)",
+   "tags": [
+    "s 80J",
+    "presumption",
+    "compromise notice"
+   ]
+  },
+  {
+   "qid": 3824,
+   "qref": "TT-003824",
+   "id": "tarmsebanking-q16",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Section 80L sets the criminal floor for the electronic platform. What is the maximum sanction for using another's digital signature without authority or falsifying an electronic record?",
+   "options": {
+    "A": "A level 6 fine only",
+    "B": "A fine up to level 12 or imprisonment up to ten years (or both) — the heaviest sanction in the Act",
+    "C": "Suspension of the SSP account for 12 months"
+   },
+   "correct": "B",
+   "explanation": "s 80L punishes unauthorised use of another's digital signature and false electronic records with a fine up to level 12 or up to ten years' imprisonment, or both — the lesson calls it the heaviest sanction in the Act, sitting under every shared token and login. A understates it; C is an administrative, not criminal, sanction.",
+   "source_ref": "Sections B (s 80L), F(5); ITA s 80L",
+   "tags": [
+    "s 80L",
+    "criminal",
+    "shared credentials"
+   ]
+  },
+  {
+   "qid": 3825,
+   "qref": "TT-003825",
+   "id": "tarmsebanking-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80K, when does the written-communication downtime fallback apply?",
+   "options": {
+    "A": "Only when ZIMRA's s 80D system is down",
+    "B": "When the s 80D system OR any other computer system of a registered user is inoperative — including the taxpayer's own outage",
+    "C": "Only during declared national emergencies"
+   },
+   "correct": "B",
+   "explanation": "s 80K(1) triggers on either side's outage — the s 80D system 'or any other computer system of a registered user' — so a bank-side or taxpayer-side outage also switches communications to writing (and s 80K(2) lets the Commissioner demand originals later). A limits it to ZIMRA's system only; C invents an emergency precondition.",
+   "source_ref": "Sections B (s 80K), C (failure modes 4–5); ITA s 80K",
+   "tags": [
+    "s 80K",
+    "downtime",
+    "fallback"
+   ]
+  },
+  {
+   "qid": 3826,
+   "qref": "TT-003826",
+   "id": "tarmsebanking-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A bank delays remitting a USD 5,600 VAT payment by 4 days without valid reason. At the s 4B(4) USD rate of 15% per annum, what interest does the bank owe the Commissioner-General (using a 365-day year)?",
+   "options": {
+    "A": "USD 9.21",
+    "B": "USD 84.00",
+    "C": "USD 33.60"
+   },
+   "correct": "A",
+   "explanation": "5,600 × 15% × 4 ÷ 365 = 5,600 × 0.15 × 4 / 365 = 3,360 / 365 ≈ USD 9.21. B (84.00) wrongly omits the day fraction (5,600 × 15% × 4/... ignoring /365 gives a full-period figure); C (33.60) is 5,600 × 15% × ... mis-scaled. The lesson's worked table confirms USD 9.21.",
+   "source_ref": "Section C (worked table); s 4B(4)",
+   "tags": [
+    "calculation",
+    "s 4B(4)",
+    "USD interest"
+   ]
+  },
+  {
+   "qid": 3827,
+   "qref": "TT-003827",
+   "id": "tarmsebanking-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A bank delays remitting a ZiG 8,400,000 payment by 2 days without valid reason when the bank policy rate is 35%. What is the bank's s 4B(4) liability (365-day year)?",
+   "options": {
+    "A": "ZiG 18,410.96 (at policy rate 35% + 5% = 40% p.a.)",
+    "B": "ZiG 16,109.59 (at 35% p.a.)",
+    "C": "ZiG 9,205.48 (at 20% p.a.)"
+   },
+   "correct": "A",
+   "explanation": "s 4B(4) applies the bank policy rate PLUS 5% on local amounts: 35% + 5% = 40%. 8,400,000 × 40% × 2 ÷ 365 = 6,720,000 / 365 ≈ ZiG 18,410.96. B wrongly uses 35% without the +5%; C uses an incorrect 20% rate.",
+   "source_ref": "Sections H(4) (worked table); s 4B(4)",
+   "tags": [
+    "calculation",
+    "s 4B(4)",
+    "local interest"
+   ]
+  },
+  {
+   "qid": 3828,
+   "qref": "TT-003828",
+   "id": "tarmsebanking-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi releases its USD 5,600 VAT instruction at 15:40 on Friday the 15th (due date); the bank's same-day cut-off was 15:00, so the debit posts Monday the 18th. What is the legal position?",
+   "options": {
+    "A": "Pamberi is compliant because it transmitted the instruction on the due date",
+    "B": "Pamberi's leg completed on the 18th — three days late; s 4B's 24-hour clock disciplines only the bank's leg and never started until the bank was paid, so Fifth Schedule interest runs from the 16th",
+    "C": "The bank is liable to Pamberi under s 4B(4) for the delay"
+   },
+   "correct": "B",
+   "explanation": "The taxpayer's leg completes at the debit, which posted the 18th — three days late. s 4B(3)'s clock starts only 'from the time of such payment' (when the bank is paid), so it offers no shield; Fifth Schedule interest runs from the day after the due date. A confuses instruction with payment; C misdirects s 4B(4), which runs bank → CG, not bank → taxpayer, and only applies once the bank has actually been paid.",
+   "source_ref": "Section D (Pamberi); Sections B, H(2); s 4B(3)",
+   "tags": [
+    "scenario",
+    "cut-off",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 3829,
+   "qref": "TT-003829",
+   "id": "tarmsebanking-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo opens Payments → E-Banking and finds her bank is NOT on the list. Which course best protects her against the orphan-payment risk?",
+   "options": {
+    "A": "Transfer manually through her unlisted bank and hope it is matched",
+    "B": "Pay by card in New Payment, or open an account at a listed bank, so the payment travels the statutory channel with its reference-matching",
+    "C": "Wait until her bank is eventually added to the list before paying anything"
+   },
+   "correct": "B",
+   "explanation": "A non-listed bank is not the s 4B channel — no 24-hour clock, no integrated reference-matching (the 'unallocated-credit factory'). Rudo's safe options are the SSP card channel or opening an account at a listed bank. A invites the orphan-payment risk; C risks missing the due date entirely while interest runs.",
+   "source_ref": "Sections C (E-Banking page as register), D (Rudo), F(2)",
+   "tags": [
+    "scenario",
+    "listed bank",
+    "orphan payment"
+   ]
+  },
+  {
+   "qid": 3830,
+   "qref": "TT-003830",
+   "id": "tarmsebanking-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An instruction is transmitted on the due date but the account is never debited (insufficient funds). What is the legal consequence and the correct cure?",
+   "options": {
+    "A": "The tax is paid because the instruction was sent; no further action needed",
+    "B": "It is not a payment — the debt stands and s 71(2) interest runs; monitor to the debit, re-initiate or pay by card, and document the failure",
+    "C": "s 4B(4) makes the bank liable for the missed payment"
+   },
+   "correct": "B",
+   "explanation": "An instruction that never debits is not a payment: the debt stands and s 71(2) interest runs. The cure is to monitor to the debit (not 'sent'), re-initiate or use the card channel on deadline day, and document the failure (just-cause material for penalty remission, never a defence to interest). A is the core pitfall; C is wrong because s 4B only engages once the bank has actually been paid.",
+   "source_ref": "Sections C (failure mode 1), F(1); s 71(2)",
+   "tags": [
+    "scenario",
+    "failed debit",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3831,
+   "qref": "TT-003831",
+   "id": "tarmsebanking-q23",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "The SSP is down on the morning a QPD falls due. What is the taxpayer's correct course?",
+   "options": {
+    "A": "Treat the deadline as suspended until the portal returns",
+    "B": "Pay at the approved bank directly (referenced to the TIN) before the due date and keep the dated proof; communicate in writing under s 80K and regularise the portal record when service returns",
+    "C": "Wait and pay through any available bank, listed or not"
+   },
+   "correct": "B",
+   "explanation": "Separate the legs: the money leg does not need the portal — pay at the approved bank against the TIN before the date and keep dated proof; s 80K(1) switches communications to writing, and you regularise the portal later (ZIMRA may demand originals, s 80K(2)). Deadlines do not die with the portal. A wrongly suspends the date; C abandons the listed-bank discipline and risks an orphan payment.",
+   "source_ref": "Sections C (failure mode 4), H(5); s 80K",
+   "tags": [
+    "scenario",
+    "downtime",
+    "s 80K"
+   ]
+  },
+  {
+   "qid": 3832,
+   "qref": "TT-003832",
+   "id": "tarmsebanking-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson recommend holding mandates at two listed banks per currency?",
+   "options": {
+    "A": "To split the tax liability across banks and reduce each bank's s 4B duty",
+    "B": "For redundancy — s 80K covers bank-side outages, so a second listed bank ensures no single outage stands between the taxpayer and a statutory date",
+    "C": "Because ZIMRA requires every taxpayer to bank with at least two institutions"
+   },
+   "correct": "B",
+   "explanation": "Redundancy is the rationale: bank outages happen (s 80K even covers them), so a second listed bank per currency means no single failure blocks a statutory date. A misunderstands the s 4B duty (it is not divisible to reduce it); C invents a ZIMRA requirement.",
+   "source_ref": "Sections C (failure mode 5, choosing the bank), F(7)",
+   "tags": [
+    "redundancy",
+    "two banks",
+    "resilience"
+   ]
+  },
+  {
+   "qid": 3833,
+   "qref": "TT-003833",
+   "id": "tarmsebanking-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Part VIIIA and Finance Act s 4B govern different legs of an e-banking payment. Which statement captures the division correctly?",
+   "options": {
+    "A": "Part VIIIA moves the money; s 4B governs the communications",
+    "B": "Part VIIIA governs communications and records (the instruction leg); s 4B governs the movement of funds (the money leg)",
+    "C": "Both govern only the movement of funds, and neither addresses communications"
+   },
+   "correct": "B",
+   "explanation": "The lesson states the precision explicitly: Part VIIIA governs communications and records — the instruction leg (lodgment, attribution, timing) — while the money leg completes under s 4B when the bank is paid and remits. A reverses the two; C ignores the communications role of Part VIIIA.",
+   "source_ref": "Section B (precision note); Section C (anatomy)",
+   "tags": [
+    "Part VIIIA",
+    "s 4B",
+    "two legs"
+   ]
+  },
+  {
+   "qid": 3834,
+   "qref": "TT-003834",
+   "id": "tarmsebanking-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Before Finance Act s 4B, what two recurring failures made bank payment to ZIMRA intolerable at fiscal scale?",
+   "options": {
+    "A": "Float (collected sums sitting in commercial banks before reaching the State) and the orphan-payment problem (money unmatchable to a liability)",
+    "B": "Excessive bank fees and slow internet connections",
+    "C": "Currency shortages and counterfeit notes"
+   },
+   "correct": "A",
+   "explanation": "Section A names the two failures: float (banks holding collected sums, a real wealth transfer in an inflationary economy) and the orphan-payment problem (money that left the taxpayer but could not be matched, leaving the taxpayer out of pocket and in default). s 4B answered float; the Single Account / integrated flow answered orphan payments. B and C are not the failures the lesson identifies.",
+   "source_ref": "Section A (why a payment channel has its own statute)",
+   "tags": [
+    "float",
+    "orphan payment",
+    "rationale"
+   ]
+  },
+  {
+   "qid": 3835,
+   "qref": "TT-003835",
+   "id": "tarmsebanking-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there any reported Zimbabwean case construing Finance Act s 4B or the SSP's e-banking integration?",
+   "options": {
+    "A": "Yes — several Constitutional Court cases interpret s 4B directly",
+    "B": "No — stated honestly, no reported case construes s 4B or the integration; the section dates from December 2022 and its interest mechanism targets banks, who comply rather than litigate",
+    "C": "Yes — Mayor Logistics 14-CC-007 was decided on s 4B"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that no reported case construes s 4B or the e-banking integration; framing authorities (Mayor Logistics on s 71(1); Man Ltd / MR Bank on s 71(2); PIL on electronic records) are cited at annotation level only. A overstates the case law; Mayor Logistics (C) is a s 71(1) authority, not a s 4B decision.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "s 4B"
+   ]
+  },
+  {
+   "qid": 3836,
+   "qref": "TT-003836",
+   "id": "tarmsebanking-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "ZIMRA's ledger shows Mukonde's USD 240,000 instalment landing a day after its due date. Mukonde's dated confirmation shows the debit at 11:02 on the due date. Why does the dispute resolve in Mukonde's favour?",
+   "options": {
+    "A": "Because ZIMRA waives interest for large corporates as a matter of policy",
+    "B": "Because the taxpayer's leg completed at the in-time debit (provable by the dated confirmation); the late landing is the bank's s 4B remittance problem, owed to the CG, not Mukonde's default",
+    "C": "Because s 80L makes the bank criminally liable for the late landing"
+   },
+   "correct": "B",
+   "explanation": "The taxpayer's leg ends at the irrevocable debit, here at 11:02 on the due date and proved by the dated confirmation; the late ledger landing is the bank's s 4B(3) remittance issue (s 4B(4) interest owed to the CG), not Mukonde's default. A invents a policy waiver; C misapplies s 80L, which targets unauthorised signatures/false records, not slow remittance.",
+   "source_ref": "Section D (Mukonde); Sections B, C; s 4B(3)–(4)",
+   "tags": [
+    "scenario",
+    "corporate treasury",
+    "dated proof"
+   ]
+  },
+  {
+   "qid": 3837,
+   "qref": "TT-003837",
+   "id": "tarmsebanking-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which maker-checker discipline does the lesson recommend for operating the bank relationship and SSP payments?",
+   "options": {
+    "A": "One trusted officer should hold all rights to move quickly on deadlines",
+    "B": "The instruction-preparer should differ from the releaser, and the person who can change bank details on the profile should never also release payments",
+    "C": "Only the Commissioner may release payments above a threshold"
+   },
+   "correct": "B",
+   "explanation": "The lesson applies maker-checker: instruction-preparer ≠ releaser (two mandated operators per bank), and crucially the person who can change bank details on the taxpayer profile must not also release payments (the fraud-surface doctrine). A creates a single point of failure and fraud risk; C invents a Commissioner-release rule.",
+   "source_ref": "Sections C (choosing/operating the bank), D (Pamberi, Mukonde), F(5)",
+   "tags": [
+    "maker-checker",
+    "segregation",
+    "fraud surface"
+   ]
+  },
+  {
+   "qid": 3838,
+   "qref": "TT-003838",
+   "id": "tarmsebanking-q30",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer's credentials are compromised and a rogue fires a payment instruction. Applying ss 80J and 80L, what is the correct response and the rogue's exposure?",
+   "options": {
+    "A": "Do nothing — s 80J(3) automatically protects the taxpayer once it reports later",
+    "B": "Notify ZIMRA in writing without delay (s 80J(1)), reset credentials, freeze withdrawal-capable functions and audit assignees to rebut the s 80J(3) presumption; the rogue faces s 80L (level 12 / up to ten years)",
+    "C": "Sue the bank under s 4B(4) for the rogue instruction"
+   },
+   "correct": "B",
+   "explanation": "Because s 80J(3) presumes the credentialled signature was authorised, the taxpayer must act: report compromise in writing without delay (s 80J(1)) — the act that stops the presumption accruing — reset credentials, freeze functions, audit assignees, and assemble contrary proof. The rogue's conduct is a s 80L offence (level 12 / up to ten years). A misreads the presumption (it runs against you until rebutted); C misdirects s 4B(4).",
+   "source_ref": "Sections C (failure mode 6), H(3); ss 80J, 80L",
+   "tags": [
+    "scenario",
+    "compromise",
+    "s 80J/s 80L"
+   ]
+  }
+ ]
+}

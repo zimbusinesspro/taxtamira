@@ -1,0 +1,580 @@
+{
+ "lesson_slug": "itcexemptincome",
+ "module": "Income Tax",
+ "lesson_title": "Exemptions from Gross Income",
+ "generated": "2026-06-15",
+ "questions": [
+  {
+   "qid": 318,
+   "qref": "TT-000318",
+   "id": "itcexemptincome-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 14(1) of the Income Tax Act exempts from income tax:",
+   "options": {
+    "A": "Any amount the Commissioner considers fair to exempt",
+    "B": "The amounts specified in the Third Schedule",
+    "C": "All capital receipts"
+   },
+   "correct": "B",
+   "explanation": "Section 14(1) exempts only the amounts specified in the Third Schedule; there is no general fairness power. Capital receipts are excluded from gross income altogether, not exempted under s 14.",
+   "source_ref": "Section B.1; ITA s 14(1)",
+   "tags": [
+    "exemption",
+    "Third Schedule"
+   ]
+  },
+  {
+   "qid": 319,
+   "qref": "TT-000319",
+   "id": "itcexemptincome-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does an exemption differ from an exclusion (a capital amount)?",
+   "options": {
+    "A": "They are identical",
+    "B": "An exempt amount enters gross income and is then subtracted by section 14; a capital amount is excluded and never enters gross income at all",
+    "C": "An exemption applies only to companies"
+   },
+   "correct": "B",
+   "explanation": "An exempt amount is gross income, then removed by s 14 to reach 'income'; a capital amount never enters gross income (CGT territory). The distinction affects onus and the deductibility of related expenses.",
+   "source_ref": "Section A / C.1; ITA ss 8(1), 14",
+   "tags": [
+    "exemption vs exclusion"
+   ]
+  },
+  {
+   "qid": 320,
+   "qref": "TT-000320",
+   "id": "itcexemptincome-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 14(2), do the entity exemptions in paragraphs 1 and 2 extend to the salaries of people employed by exempt bodies?",
+   "options": {
+    "A": "Yes, employees of exempt bodies are paid tax-free",
+    "B": "No — the exemption attaches to the body's receipts, not to the remuneration it pays, so employees' pay is fully taxable",
+    "C": "Only for employees earning below US$1,200"
+   },
+   "correct": "B",
+   "explanation": "Section 14(2) expressly provides that the paragraph 1/2 exemptions do not extend to employees' salaries, wages, allowances or pensions. So an employee of an exempt charity is taxed on their salary through PAYE.",
+   "source_ref": "Section B.1 / C.3 / F; ITA s 14(2)",
+   "tags": [
+    "section 14(2)",
+    "employee pay"
+   ]
+  },
+  {
+   "qid": 321,
+   "qref": "TT-000321",
+   "id": "itcexemptincome-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For the 2025 year of assessment, an annual bonus is exempt under paragraph 4(o) to the extent the aggregate of bonuses does not exceed:",
+   "options": {
+    "A": "US$700",
+    "B": "US$3,000",
+    "C": "US$15,100"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 4(o) exempts the first US$700 of aggregate annual bonuses; the excess is taxable. US$3,000 is the age-55 rental/interest relief; US$15,100 is the retrenchment cap.",
+   "source_ref": "Section B.3 / Table 3; Third Schedule para 4(o)",
+   "tags": [
+    "bonus exemption"
+   ]
+  },
+  {
+   "qid": 322,
+   "qref": "TT-000322",
+   "id": "itcexemptincome-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Paragraph 9 of the Third Schedule exempts a dividend from a company:",
+   "options": {
+    "A": "Incorporated anywhere in the world",
+    "B": "Incorporated in Zimbabwe and charged or chargeable to income tax",
+    "C": "Only if the shareholder is over 55"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 9 exempts a dividend from a Zimbabwe-incorporated company that is charged or chargeable to income tax, preventing economic double taxation. It is limited to Zimbabwean companies and is not age-conditional.",
+   "source_ref": "Section B.6 / C.4; Third Schedule para 9",
+   "tags": [
+    "local dividend exemption"
+   ]
+  },
+  {
+   "qid": 323,
+   "qref": "TT-000323",
+   "id": "itcexemptincome-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A Zimbabwean company receives a dividend from a foreign-incorporated company. Under paragraph 9 it is:",
+   "options": {
+    "A": "Exempt, like a local dividend",
+    "B": "Not exempt — paragraph 9 is limited to Zimbabwe-incorporated companies, so a foreign dividend is taxable (with credit/DTA relief)",
+    "C": "Exempt only if the foreign company is listed"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 9 exempts only dividends from Zimbabwe-incorporated companies; a foreign dividend is taxable income, charged at the special Finance Act rate, with credit/DTA relief. Listing is irrelevant.",
+   "source_ref": "Section B.6 / C.4 / F; Third Schedule para 9; Finance Act s 14(5)",
+   "tags": [
+    "foreign dividend"
+   ]
+  },
+  {
+   "qid": 324,
+   "qref": "TT-000324",
+   "id": "itcexemptincome-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The retrenchment exemption under paragraph 4(p) is:",
+   "options": {
+    "A": "A flat US$15,100",
+    "B": "The greater of US$3,200 or one-third of the package, capped at US$15,100",
+    "C": "One-third with no cap"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 4(p) exempts the greater of US$3,200 or one-third of the severance package, subject to a US$15,100 cap. It is neither a flat amount nor an uncapped one-third.",
+   "source_ref": "Section B.3 / Table 3; Third Schedule para 4(p)",
+   "tags": [
+    "retrenchment exemption"
+   ]
+  },
+  {
+   "qid": 325,
+   "qref": "TT-000325",
+   "id": "itcexemptincome-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under paragraph 4(v), a taxpayer aged 55 or over is exempt on rental income up to:",
+   "options": {
+    "A": "The first US$3,000",
+    "B": "The first US$700",
+    "C": "The whole amount"
+   },
+   "correct": "A",
+   "explanation": "Paragraph 4(v) exempts the first US$3,000 of rental income accruing to a taxpayer of or over 55. US$700 is the bonus exemption; the rest of the rent is taxable.",
+   "source_ref": "Section B.3 / C.6; Third Schedule para 4(v)",
+   "tags": [
+    "rental relief",
+    "age 55"
+   ]
+  },
+  {
+   "qid": 326,
+   "qref": "TT-000326",
+   "id": "itcexemptincome-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 16(1)(f), expenditure incurred to produce exempt income is:",
+   "options": {
+    "A": "Fully deductible",
+    "B": "Not deductible",
+    "C": "Deductible at half"
+   },
+   "correct": "B",
+   "explanation": "Because exempt income is removed from the computation, the costs of earning it are non-deductible under s 16(1)(f). This is a key knock-on effect of classifying a receipt as exempt rather than fully taxable.",
+   "source_ref": "Section A / C.1; ITA s 16(1)(f)",
+   "tags": [
+    "exempt income",
+    "no deduction"
+   ]
+  },
+  {
+   "qid": 327,
+   "qref": "TT-000327",
+   "id": "itcexemptincome-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does the paragraph 9 exemption apply to a dividend deemed to have been paid under sections 26(2) or 28(2)?",
+   "options": {
+    "A": "Yes, all dividends are exempt",
+    "B": "No — a deemed dividend (e.g. an excess related-party amount re-characterised) is excluded from the paragraph 9 exemption and is taxed",
+    "C": "Only if it is local"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 9 expressly does not exempt a deemed dividend under ss 26(2)/28(2); such amounts remain within charge. The exemption is therefore not universal.",
+   "source_ref": "Section B.6 / C.4 / F; Third Schedule para 9; ITA ss 26(2), 28(2)",
+   "tags": [
+    "deemed dividend"
+   ]
+  },
+  {
+   "qid": 328,
+   "qref": "TT-000328",
+   "id": "itcexemptincome-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 14(3), the dividend and interest exemptions (paragraphs 9, 10 and 11):",
+   "options": {
+    "A": "Carry through to any annuity funded from those amounts",
+    "B": "Do not apply to any portion of an annuity paid out of those amounts",
+    "C": "Apply only to companies"
+   },
+   "correct": "B",
+   "explanation": "Section 14(3) prevents investment income repackaged as an annuity from carrying the exemption through: the exemptions in paras 9-11 do not apply to an annuity paid out of those amounts.",
+   "source_ref": "Section B.1; ITA s 14(3)",
+   "tags": [
+    "annuity",
+    "section 14(3)"
+   ]
+  },
+  {
+   "qid": 329,
+   "qref": "TT-000329",
+   "id": "itcexemptincome-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What did ZIMRA v FC Platinum 22-SC-044 establish about the public-character (charitable/educational) exemption?",
+   "options": {
+    "A": "That all registered companies are exempt",
+    "B": "That a body which registers as a company limited by guarantee can lose its exemption — the exemption depends on its true character and structure",
+    "C": "That charities are never taxable"
+   },
+   "correct": "B",
+   "explanation": "FC Platinum polices the public-character exemption in para 2(e): registering as a company limited by guarantee can take a body outside the exemption. The exemption turns on the body's real character and structure, not merely its objects.",
+   "source_ref": "Section C.2 / E; ZIMRA v FC Platinum 22-SC-044",
+   "tags": [
+    "public character",
+    "case law"
+   ]
+  },
+  {
+   "qid": 330,
+   "qref": "TT-000330",
+   "id": "itcexemptincome-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Paragraph 10A exempts interest from the ordinary computation where:",
+   "options": {
+    "A": "The interest is below US$100",
+    "B": "Residents' tax on interest has been withheld under the Twenty-First Schedule (so it is finally taxed at source)",
+    "C": "The depositor is a company"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 10A removes from the ordinary computation interest already finally taxed at source by residents' tax on interest under the Twenty-First Schedule. It is a source-taxation exemption, not a small-amount or entity rule.",
+   "source_ref": "Section B.7 / C.5; Third Schedule para 10A; Twenty-First Schedule",
+   "tags": [
+    "interest",
+    "source taxation"
+   ]
+  },
+  {
+   "qid": 331,
+   "qref": "TT-000331",
+   "id": "itcexemptincome-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the two age-55 reliefs (US$3,000 of rental income and US$3,000 of deposit interest) interact?",
+   "options": {
+    "A": "They combine into a single US$3,000 allowance",
+    "B": "They are separate per-stream limits (US$3,000 each), age-tested at the start of the year of assessment",
+    "C": "Only one may be claimed in a lifetime"
+   },
+   "correct": "B",
+   "explanation": "The rental relief (para 4(v)) and the deposit-interest relief (para 10(n)/(o)) are separate US$3,000 limits, each applied to its own stream, and the age is tested at the start of the year. Aggregating them, or applying them to someone who turns 55 mid-year, is an error.",
+   "source_ref": "Section C.6 / F; Third Schedule paras 4(v), 10(n)/(o)",
+   "tags": [
+    "age 55",
+    "per stream"
+   ]
+  },
+  {
+   "qid": 332,
+   "qref": "TT-000332",
+   "id": "itcexemptincome-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Non-executive directors' fees are exempt from the ordinary computation under paragraph 4(w) because:",
+   "options": {
+    "A": "They are capital receipts",
+    "B": "They are already taxed at source by withholding under the Thirty-Third Schedule",
+    "C": "Directors are exempt persons"
+   },
+   "correct": "B",
+   "explanation": "NED fees suffer withholding under the Thirty-Third Schedule, so para 4(w) exempts them from the ordinary computation to avoid double taxation. They are not capital, and directors are not exempt persons.",
+   "source_ref": "Section B.3 / D.3; Third Schedule para 4(w); 33rd Schedule",
+   "tags": [
+    "NED fees"
+   ]
+  },
+  {
+   "qid": 333,
+   "qref": "TT-000333",
+   "id": "itcexemptincome-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 8, which employer-provided medical items are exempt?",
+   "options": {
+    "A": "Only cash medical allowances",
+    "B": "The value of medical treatment/travel provided to employees and employer contributions to a medical aid society, plus half the value of a school benefit (limited to 3 children)",
+    "C": "Nothing employer-provided is exempt"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 8 exempts employer-provided medical treatment/travel, employer medical-aid contributions, and half the value of a school benefit (capped at 3 children). It is broader than just cash allowances.",
+   "source_ref": "Section B.5; Third Schedule para 8",
+   "tags": [
+    "medical benefits"
+   ]
+  },
+  {
+   "qid": 334,
+   "qref": "TT-000334",
+   "id": "itcexemptincome-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under paragraph 6(h), a pension paid from a pension fund or the Consolidated Revenue Fund to a taxpayer who attained 55 before the year of assessment is:",
+   "options": {
+    "A": "Taxable in full",
+    "B": "Exempt",
+    "C": "Taxable only above US$3,000"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 6(h) exempts such a pension where the taxpayer attained 55 before the year of assessment. It is part of the age-55 relief cluster and is fully exempt, not capped at US$3,000.",
+   "source_ref": "Section B.4 / C.6; Third Schedule para 6(h)",
+   "tags": [
+    "pension",
+    "age 55"
+   ]
+  },
+  {
+   "qid": 335,
+   "qref": "TT-000335",
+   "id": "itcexemptincome-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a REIT to qualify for the paragraph 3 exemption, it must (among other conditions):",
+   "options": {
+    "A": "Have at least 10 shareholders and distribute 50% of income",
+    "B": "Derive at least 80% of taxable income from real estate, distribute at least 80% as dividends, have at least 100 shareholders, and be listed",
+    "C": "Invest only in foreign property"
+   },
+   "correct": "B",
+   "explanation": "The qualifying-REIT conditions include >=80% real-estate income, >=80% distribution, >=100 shareholders, and listing. Failing any (e.g. distributing only 70%) forfeits the exemption.",
+   "source_ref": "Section B.2 / D.3; Third Schedule para 3",
+   "tags": [
+    "REIT",
+    "conditions"
+   ]
+  },
+  {
+   "qid": 336,
+   "qref": "TT-000336",
+   "id": "itcexemptincome-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Who bears the onus of showing that an amount falls within a Third Schedule exemption?",
+   "options": {
+    "A": "ZIMRA must prove the amount is taxable",
+    "B": "The taxpayer — exempting provisions are construed against the claimant",
+    "C": "The onus is shared equally"
+   },
+   "correct": "B",
+   "explanation": "Exemptions are reliefs, so the taxpayer must bring the amount within a paragraph, and exempting provisions are construed against the claimant (consistent with s 63). The burden is not on ZIMRA.",
+   "source_ref": "Section C.2; ITA s 63",
+   "tags": [
+    "onus",
+    "construction"
+   ]
+  },
+  {
+   "qid": 337,
+   "qref": "TT-000337",
+   "id": "itcexemptincome-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Old Mutual Zimbabwe v Commissioner-General 16-HH-143 supports the broader point that:",
+   "options": {
+    "A": "'Capital' is the same as 'exempt'",
+    "B": "'Capital' is not the same as 'exempt' — a receipt must fit an actual exempting provision to be exempt",
+    "C": "Employee share trusts are always taxable"
+   },
+   "correct": "B",
+   "explanation": "Annotated to the employee share-ownership-trust exemption (para 19), the case underlines that a receipt is exempt only if it fits a real exempting provision; capital and exempt are distinct routes out of tax.",
+   "source_ref": "Section E; Old Mutual 16-HH-143",
+   "tags": [
+    "case law",
+    "capital vs exempt"
+   ]
+  },
+  {
+   "qid": 338,
+   "qref": "TT-000338",
+   "id": "itcexemptincome-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The policy rationale for the paragraph 9 local-dividend exemption is to:",
+   "options": {
+    "A": "Exempt company profits from all tax",
+    "B": "Prevent economic double taxation — company profits bear 25% company tax, so the dividend is not taxed again as income (a second-tier charge is collected via shareholders' tax)",
+    "C": "Encourage companies to retain profits"
+   },
+   "correct": "B",
+   "explanation": "Paragraph 9 integrates with the 25% company tax: profits are taxed once at company level, so distributing them is exempt in the shareholder's hands, with any second-tier charge collected through resident/non-resident shareholders' tax. It does not exempt profits overall.",
+   "source_ref": "Section C.4; Third Schedule para 9; ITA ss 26, 28",
+   "tags": [
+    "double taxation",
+    "integration"
+   ]
+  },
+  {
+   "qid": 339,
+   "qref": "TT-000339",
+   "id": "itcexemptincome-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Grace is the accountant at an exempt charitable school, which also pays her medical-aid contributions. The correct treatment is:",
+   "options": {
+    "A": "Both her salary and the medical-aid contributions are exempt because the school is exempt",
+    "B": "Her salary is fully taxable (s 14(2)), but the employer medical-aid contributions are exempt under paragraph 8(2)",
+    "C": "Neither is taxable"
+   },
+   "correct": "B",
+   "explanation": "Section 14(2) means the school's exemption does not extend to Grace's salary, which is taxable through PAYE; but the employer's medical-aid contributions are exempt under para 8(2). The school's own receipts being exempt does not make her pay exempt.",
+   "source_ref": "Section D.1 Scenario 3 / H Answer 2; ITA s 14(2); Third Schedule para 8(2)",
+   "tags": [
+    "scenario",
+    "employee of exempt body"
+   ]
+  },
+  {
+   "qid": 340,
+   "qref": "TT-000340",
+   "id": "itcexemptincome-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo earns an annual bonus of US$1,500. The taxable portion (after the paragraph 4(o) exemption) is:",
+   "options": {
+    "A": "US$800",
+    "B": "US$1,500",
+    "C": "US$0"
+   },
+   "correct": "A",
+   "explanation": "The first US$700 is exempt, so 1,500 - 700 = 800 is taxable. The whole US$1,500 is not taxable, nor is the whole exempt.",
+   "source_ref": "Section D.1 Scenario 1; Third Schedule para 4(o)",
+   "tags": [
+    "calculation",
+    "bonus"
+   ]
+  },
+  {
+   "qid": 341,
+   "qref": "TT-000341",
+   "id": "itcexemptincome-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo is retrenched with a US$30,000 severance package. The exempt and taxable amounts under paragraph 4(p) are:",
+   "options": {
+    "A": "US$10,000 exempt; US$20,000 taxable",
+    "B": "US$15,100 exempt; US$14,900 taxable",
+    "C": "US$3,200 exempt; US$26,800 taxable"
+   },
+   "correct": "A",
+   "explanation": "The exemption is the greater of US$3,200 or one-third (10,000), capped at US$15,100. One-third (10,000) exceeds 3,200 and is below the cap, so US$10,000 is exempt and US$20,000 taxable.",
+   "source_ref": "Section D.1 Scenario 1; Third Schedule para 4(p)",
+   "tags": [
+    "calculation",
+    "retrenchment"
+   ]
+  },
+  {
+   "qid": 342,
+   "qref": "TT-000342",
+   "id": "itcexemptincome-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mr Banda, aged 60, earns US$4,500 of rental income in 2025. The taxable portion after the paragraph 4(v) relief is:",
+   "options": {
+    "A": "US$1,500",
+    "B": "US$4,500",
+    "C": "US$0"
+   },
+   "correct": "A",
+   "explanation": "The first US$3,000 is exempt for the 55+ taxpayer, so 4,500 - 3,000 = 1,500 is taxable. The whole amount is not taxable, nor is it fully exempt.",
+   "source_ref": "Section D.1 Scenario 2; Third Schedule para 4(v)",
+   "tags": [
+    "calculation",
+    "rental relief"
+   ]
+  },
+  {
+   "qid": 343,
+   "qref": "TT-000343",
+   "id": "itcexemptincome-q26",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mr Banda (aged 60) also earns US$3,500 of deposit interest. The taxable portion after the paragraph 10(n) relief is:",
+   "options": {
+    "A": "US$500",
+    "B": "US$3,500",
+    "C": "US$3,000"
+   },
+   "correct": "A",
+   "explanation": "The first US$3,000 of deposit interest is exempt for the 55+ taxpayer (a separate stream from the rental relief), so 3,500 - 3,000 = 500 is taxable (subject to the interest-withholding regime). US$3,000 is the exempt part, not the taxable part.",
+   "source_ref": "Section D.1 Scenario 2; Third Schedule para 10(n)",
+   "tags": [
+    "calculation",
+    "interest relief"
+   ]
+  },
+  {
+   "qid": 344,
+   "qref": "TT-000344",
+   "id": "itcexemptincome-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An employee receives bonuses totalling US$1,200 in 2025. The taxable portion is:",
+   "options": {
+    "A": "US$500",
+    "B": "US$1,200",
+    "C": "US$0"
+   },
+   "correct": "A",
+   "explanation": "The aggregate bonus exemption is US$700, so 1,200 - 700 = 500 is taxable. The exemption applies to the aggregate of bonuses in the year.",
+   "source_ref": "Section H Answer 3; Third Schedule para 4(o)",
+   "tags": [
+    "calculation",
+    "bonus"
+   ]
+  },
+  {
+   "qid": 345,
+   "qref": "TT-000345",
+   "id": "itcexemptincome-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On retrenchment the same employee receives a US$24,000 severance package. The exempt and taxable amounts are:",
+   "options": {
+    "A": "US$8,000 exempt; US$16,000 taxable",
+    "B": "US$3,200 exempt; US$20,800 taxable",
+    "C": "US$15,100 exempt; US$8,900 taxable"
+   },
+   "correct": "A",
+   "explanation": "The exemption is the greater of US$3,200 or one-third (8,000), within the US$15,100 cap. One-third (8,000) exceeds 3,200, so US$8,000 is exempt and US$16,000 taxable.",
+   "source_ref": "Section H Answer 3; Third Schedule para 4(p)",
+   "tags": [
+    "calculation",
+    "retrenchment"
+   ]
+  },
+  {
+   "qid": 346,
+   "qref": "TT-000346",
+   "id": "itcexemptincome-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "If a retrenchment package were US$60,000, the exempt amount under paragraph 4(p) would be:",
+   "options": {
+    "A": "US$15,100 (the cap), leaving US$44,900 taxable",
+    "B": "US$20,000 (one-third), leaving US$40,000 taxable",
+    "C": "US$3,200, leaving US$56,800 taxable"
+   },
+   "correct": "A",
+   "explanation": "One-third of 60,000 is 20,000, but the exemption is capped at US$15,100, so US$15,100 is exempt and US$44,900 taxable. The uncapped one-third ignores the ceiling.",
+   "source_ref": "Section D.1 / B.3; Third Schedule para 4(p)",
+   "tags": [
+    "calculation",
+    "retrenchment cap"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "cgtdemedsales",
+ "module": "Capital Gains Tax (CGT)",
+ "lesson_title": "Deemed Sales (CGT)",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 2014,
+   "qref": "TT-002014",
+   "id": "cgtdemedsales-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the purpose of the 'deemed sale' code in the Capital Gains Tax Act?",
+   "options": {
+    "A": "To exempt non-cash transfers from CGT",
+    "B": "To treat non-sale events as if they were sales so the accrued gain is brought into charge",
+    "C": "To set the CGT rate"
+   },
+   "correct": "B",
+   "explanation": "If CGT could be avoided by transferring an asset other than by an ordinary sale (gift, distribution, cession), the tax would be trivially escapable. The deemed-sale code (principally s 8(2)(b)-(h), plus ss 13 and 20) treats non-sale events as sales so the gain is taxed.",
+   "source_ref": "Executive Summary; Section A; CGT Act s 8(2)",
+   "tags": [
+    "deemed sale",
+    "anti-avoidance",
+    "purpose"
+   ]
+  },
+  {
+   "qid": 2015,
+   "qref": "TT-002015",
+   "id": "cgtdemedsales-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 8(2)(b), a disposal otherwise than by way of sale is deemed a sale for an amount equal to:",
+   "options": {
+    "A": "Nil, because no price was paid",
+    "B": "The fair market price of the asset (in the Commissioner's opinion) at the time of disposal",
+    "C": "The original acquisition cost"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(b) deems a non-sale disposal (gift, donation, distribution in specie, undervalue) to be a sale at the fair market price in the Commissioner's opinion. This is the anti-avoidance keystone of the deemed-sale code.",
+   "source_ref": "Section B; CGT Act s 8(2)(b)",
+   "tags": [
+    "section 8(2)(b)",
+    "fair market price",
+    "keystone"
+   ]
+  },
+  {
+   "qid": 2016,
+   "qref": "TT-002016",
+   "id": "cgtdemedsales-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is the leading authority that a gift for no cash can still attract CGT on the asset's market value?",
+   "options": {
+    "A": "R (Pvt) Ltd v ZIMRA 19-HH-792",
+    "B": "Sabeta M v Commissioner-General 12-HH-079",
+    "C": "Old Mutual v ZIMRA 16-HH-143"
+   },
+   "correct": "A",
+   "explanation": "R (Pvt) Ltd v ZIMRA 19-HH-792 is the doctrinal anchor for s 8(2)(b): a disposal otherwise than by sale is a deemed sale at fair market price, so a transfer for no (or inadequate) cash is taxable on market value.",
+   "source_ref": "Executive Summary; Section E; CGT Act s 8(2)(b)",
+   "tags": [
+    "case law",
+    "R (Pvt) Ltd",
+    "no-cash gift"
+   ]
+  },
+  {
+   "qid": 2017,
+   "qref": "TT-002017",
+   "id": "cgtdemedsales-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 8(2)(c), an expropriated specified asset is deemed sold for:",
+   "options": {
+    "A": "Its fair market price",
+    "B": "The amount paid by way of compensation for the expropriation",
+    "C": "Nil"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(c) deems a compulsorily acquired asset to be sold for the compensation paid. A proviso (FA 13/2023) excludes persons listed in Schedule 1 to the Global Compensation Deed.",
+   "source_ref": "Section B; CGT Act s 8(2)(c)",
+   "tags": [
+    "expropriation",
+    "compensation",
+    "section 8(2)(c)"
+   ]
+  },
+  {
+   "qid": 2018,
+   "qref": "TT-002018",
+   "id": "cgtdemedsales-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 8(2)(d), when the Sheriff sells a specified asset in execution of a court order, the proceeds are deemed to accrue to:",
+   "options": {
+    "A": "The Sheriff",
+    "B": "The person on whose behalf it was sold (the debtor)",
+    "C": "The judgment creditor"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(d) deems the execution price to accrue to the person on whose behalf the asset was sold — the debtor — who is taxed even though the money discharges his creditors rather than reaching him.",
+   "source_ref": "Section B; Section H Answer 2; CGT Act s 8(2)(d)",
+   "tags": [
+    "sale in execution",
+    "debtor",
+    "section 8(2)(d)"
+   ]
+  },
+  {
+   "qid": 2019,
+   "qref": "TT-002019",
+   "id": "cgtdemedsales-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 8(2)(e) deems a sale when which event occurs to a marketable security?",
+   "options": {
+    "A": "Its maturity or redemption (or a similar event in the Commissioner's opinion)",
+    "B": "Its first listing on an exchange",
+    "C": "A change in its market price"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(e) deems a sale at the amount accruing on the maturity or redemption of a security (or in circumstances of a similar nature in the Commissioner's opinion), even though the security does not change hands by sale.",
+   "source_ref": "Section B; CGT Act s 8(2)(e)",
+   "tags": [
+    "maturity",
+    "redemption",
+    "section 8(2)(e)"
+   ]
+  },
+  {
+   "qid": 2020,
+   "qref": "TT-002020",
+   "id": "cgtdemedsales-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 8(2)(f) (the anti-flipping rule) deems a sale of the underlying asset for what amount when a person transfers his rights under a deed of sale?",
+   "options": {
+    "A": "The whole amount received or accruing on the transfer of the rights",
+    "B": "Only the profit element",
+    "C": "The original deed price"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(f) deems the person to have sold the underlying specified asset for the whole amount received on transferring his deed-of-sale rights, defeating 'flipping' a contract before transfer. The transferee's cost base is the deed amount (s 11(6)).",
+   "source_ref": "Section B; Section D Scenario 4; CGT Act s 8(2)(f)",
+   "tags": [
+    "anti-flipping",
+    "deed of sale",
+    "section 8(2)(f)"
+   ]
+  },
+  {
+   "qid": 2021,
+   "qref": "TT-002021",
+   "id": "cgtdemedsales-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Section 13 of the CGT Act extends deeming to which kind of event?",
+   "options": {
+    "A": "Damage or destruction of a specified asset (e.g. an insurance payout)",
+    "B": "An ordinary cash sale",
+    "C": "A change of the CGT rate"
+   },
+   "correct": "A",
+   "explanation": "Section 13 treats damage or destruction of a specified asset as a deemed sale for the amount of any receipt or accrual (typically insurance proceeds), with relief valves (cost-base reduction and a two-year replacement rollover).",
+   "source_ref": "Section B; Section C; CGT Act s 13",
+   "tags": [
+    "damage/destruction",
+    "section 13",
+    "involuntary"
+   ]
+  },
+  {
+   "qid": 2022,
+   "qref": "TT-002022",
+   "id": "cgtdemedsales-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The deemed-sale code groups into three families. Which lists them correctly?",
+   "options": {
+    "A": "Voluntary non-sale transfers; involuntary transfers; maturity/redemption and recovery",
+    "B": "Cash sales; barter; leases",
+    "C": "Exempt; taxable; deferred"
+   },
+   "correct": "A",
+   "explanation": "The three families are: (1) voluntary non-sale transfers (s 8(2)(b),(f),(g),(h)); (2) involuntary transfers (s 8(2)(c),(d); s 13); and (3) maturity, redemption and recovery (s 8(2)(e); s 20).",
+   "source_ref": "Section C; CGT Act ss 8(2), 13, 20",
+   "tags": [
+    "families",
+    "classification",
+    "deemed sale"
+   ]
+  },
+  {
+   "qid": 2023,
+   "qref": "TT-002023",
+   "id": "cgtdemedsales-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the 'cash-flow trap' of deemed sales?",
+   "options": {
+    "A": "Tax falls due on a transaction that may yield little or no cash (e.g. a gift, expropriation, or execution sale)",
+    "B": "The tax must always be paid in foreign currency",
+    "C": "Deemed sales are taxed twice"
+   },
+   "correct": "A",
+   "explanation": "The defining hazard is that tax falls due on a non-cash or low-cash event: a gift produces no money, execution proceeds go to creditors, and expropriation may pay late. The taxpayer must fund the tax separately. Section 13 offers relief valves for involuntary events; voluntary gifts get none.",
+   "source_ref": "Section A; Section C; CGT Act s 8(2)",
+   "tags": [
+    "cash-flow trap",
+    "gift",
+    "funding"
+   ]
+  },
+  {
+   "qid": 2024,
+   "qref": "TT-002024",
+   "id": "cgtdemedsales-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 8(2)(b) carries a proviso excluding which transaction from the deemed-sale charge?",
+   "options": {
+    "A": "A company's donation of immovable property to an approved employee housing trust fund",
+    "B": "Any gift between spouses",
+    "C": "Any sale below market value"
+   },
+   "correct": "A",
+   "explanation": "The s 8(2)(b) proviso (FA(No.6) 2006) excludes the donation by a company (or group) of immovable property to an approved employee housing trust fund — a policy carve-out encouraging employee housing.",
+   "source_ref": "Section B; Section I; CGT Act s 8(2)(b) proviso",
+   "tags": [
+    "proviso",
+    "employee housing trust",
+    "carve-out"
+   ]
+  },
+  {
+   "qid": 2025,
+   "qref": "TT-002025",
+   "id": "cgtdemedsales-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which persons are excluded from the expropriation deemed sale under the section 8(2)(c) proviso?",
+   "options": {
+    "A": "Any non-resident",
+    "B": "Persons listed in Schedule 1 to the Global Compensation Deed",
+    "C": "Companies only"
+   },
+   "correct": "B",
+   "explanation": "The s 8(2)(c) proviso (substituted by FA 13/2023) excludes persons listed in Schedule 1 to the Global Compensation Deed — the carve-out for former farm owners compensated under that Deed. Applying CGT to them is wrong.",
+   "source_ref": "Section B; Section F Pitfall 3; CGT Act s 8(2)(c) proviso",
+   "tags": [
+    "Global Compensation Deed",
+    "expropriation",
+    "carve-out"
+   ]
+  },
+  {
+   "qid": 2026,
+   "qref": "TT-002026",
+   "id": "cgtdemedsales-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 13(2), where the receipt for damage/destruction does NOT exceed the section 11(2)(a)+(b) cost base:",
+   "options": {
+    "A": "The asset is deemed sold for the receipt",
+    "B": "No sale is deemed; instead the cost base is reduced and the inflation allowance recalculated",
+    "C": "The whole receipt is exempt"
+   },
+   "correct": "B",
+   "explanation": "Section 13(2): if the receipt does not exceed the cost base, the asset is not deemed sold; instead the cost base is reduced from the start of the year of receipt and the inflation allowance is recalculated. No gain crystallises where the payout merely recoups cost.",
+   "source_ref": "Section B; CGT Act s 13(2)",
+   "tags": [
+    "cost-base reduction",
+    "section 13(2)",
+    "damage"
+   ]
+  },
+  {
+   "qid": 2027,
+   "qref": "TT-002027",
+   "id": "cgtdemedsales-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The section 13(3) replacement rollover defers the deemed-sale charge to the extent the receipt is spent, within how long, on a like replacement or repair?",
+   "options": {
+    "A": "Six months",
+    "B": "Two years",
+    "C": "Five years"
+   },
+   "correct": "B",
+   "explanation": "Section 13(3) defers the charge to the extent the receipt is spent within two years on a replacement asset of a like nature or on repairing the asset; only any unspent portion is taxed. Section 13(4) then locks that expenditure out of future s 11 deductions.",
+   "source_ref": "Section B; Section D Scenario 5; CGT Act s 13(3)-(4)",
+   "tags": [
+    "replacement rollover",
+    "two years",
+    "section 13(3)"
+   ]
+  },
+  {
+   "qid": 2028,
+   "qref": "TT-002028",
+   "id": "cgtdemedsales-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 20 deals with a recovery relating to the cost of an UNSOLD asset. What are its two possible outcomes?",
+   "options": {
+    "A": "If the recovery exceeds the cost base, the asset is deemed sold; if not, the cost base is reduced",
+    "B": "The recovery is always exempt; or always taxed in full",
+    "C": "The asset is always deemed sold; or never"
+   },
+   "correct": "A",
+   "explanation": "Section 20: (a) if the amount recovered exceeds the s 11(2)(a)+(b) cost base, the asset (though unsold) is deemed sold for that amount; (b) if it does not exceed the cost base, no sale is deemed and the cost base is reduced (inflation allowance recalculated), the asset deemed sold on the date of the final receipt.",
+   "source_ref": "Section B; Section H Answer 4; CGT Act s 20",
+   "tags": [
+    "recovery",
+    "unsold asset",
+    "section 20"
+   ]
+  },
+  {
+   "qid": 2029,
+   "qref": "TT-002029",
+   "id": "cgtdemedsales-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 14 (fair market price) is described as the valuation backstop because it lets the Commissioner:",
+   "options": {
+    "A": "Substitute the fair market price where a person buys above or sells below market",
+    "B": "Change the CGT rate for connected parties",
+    "C": "Exempt undervalued transfers"
+   },
+   "correct": "A",
+   "explanation": "Section 14 lets the Commissioner substitute the fair market price for determining the capital gain or assessed capital loss where a person buys above or sells below market. It underpins the deemed-sale valuations and can cause friction where values shift (Sommer Ranching; Sibanda v Masanga).",
+   "source_ref": "Section B; Section E; CGT Act s 14",
+   "tags": [
+    "section 14",
+    "fair market price",
+    "backstop"
+   ]
+  },
+  {
+   "qid": 2030,
+   "qref": "TT-002030",
+   "id": "cgtdemedsales-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are the Commissioner's fair-market-price determinations (s 8(2)(b)/(e), s 14) significant to taxpayer protection?",
+   "options": {
+    "A": "They are final and cannot be challenged",
+    "B": "They are Commissioner determinations objectionable under section 25, so an inflated valuation can be challenged",
+    "C": "They only apply to companies"
+   },
+   "correct": "B",
+   "explanation": "Because the valuation directly drives the tax, the Act makes these determinations objectionable under section 25: a taxpayer who thinks the fair-market-price figure is too high (e.g. on a no-cash gift) can object and, failing agreement, appeal — a crucial protection.",
+   "source_ref": "Section C; Section F Pitfall 7; CGT Act s 25",
+   "tags": [
+    "objection",
+    "section 25",
+    "valuation"
+   ]
+  },
+  {
+   "qid": 2031,
+   "qref": "TT-002031",
+   "id": "cgtdemedsales-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does a deemed sale change the ordinary CGT funnel and rate rules?",
+   "options": {
+    "A": "No — the deemed proceeds simply become the gross capital amount, then exemptions, deductions and the acquisition-date rate apply",
+    "B": "Yes — deemed sales are always taxed at a flat 10%",
+    "C": "Yes — deemed sales bypass exemptions and deductions"
+   },
+   "correct": "A",
+   "explanation": "A deemed sale is not a separate tax; it merely supplies the proceeds figure. The deemed proceeds are the gross capital amount (s 8(1)(a)); exemptions (s 10) and deductions (s 11) apply, and the rate (FA s 38) is 5% of gross (pre-22 Feb 2019) or 20% of the gain (on/after), in the currency of the gain.",
+   "source_ref": "Section C; Section F Pitfall 9; CGT Act ss 8(1)(a), 10, 11; Finance Act s 38",
+   "tags": [
+    "funnel",
+    "rate",
+    "deemed proceeds"
+   ]
+  },
+  {
+   "qid": 2032,
+   "qref": "TT-002032",
+   "id": "cgtdemedsales-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A developer cedes his rights in an unregistered residential stand to a buyer for US$25,000. Is this within CGT?",
+   "options": {
+    "A": "No, because title was never registered",
+    "B": "Yes — section 8(2)(g) deems a sale of a specified asset for the whole US$25,000 received, registered or not",
+    "C": "Only if the stand is serviced"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(g) (Act 1/2014) deems a sale where a person transfers rights in a residential, commercial or industrial stand, whether or not serviced and whether or not title is registered. The deemed value is the whole amount received — US$25,000 — to which the rate rules apply.",
+   "source_ref": "Section D; Section H Answer 5; CGT Act s 8(2)(g)",
+   "tags": [
+    "cession",
+    "stand rights",
+    "section 8(2)(g)"
+   ]
+  },
+  {
+   "qid": 2033,
+   "qref": "TT-002033",
+   "id": "cgtdemedsales-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 8(2)(h) brings which disposal within the deemed-sale net?",
+   "options": {
+    "A": "Relinquishment of a membership interest in a condominium",
+    "B": "Sale of trading stock",
+    "C": "Leasing of immovable property"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(h) (Act 1/2014) deems a sale where a person relinquishes a membership interest in a condominium in favour of another, for the whole amount received — bringing sectional-title/condominium disposals within CGT.",
+   "source_ref": "Section B; CGT Act s 8(2)(h)",
+   "tags": [
+    "condominium",
+    "relinquishment",
+    "section 8(2)(h)"
+   ]
+  },
+  {
+   "qid": 2034,
+   "qref": "TT-002034",
+   "id": "cgtdemedsales-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why do the rollover reliefs in sections 15-17 matter for large corporate group reorganisations involving deemed sales?",
+   "options": {
+    "A": "Because an in-specie transfer of a specified asset is prima facie an 8(2)(b) deemed sale at fair market price, which the rollovers can defer",
+    "B": "Because they exempt all corporate gains",
+    "C": "Because they raise the rate to 20% for groups"
+   },
+   "correct": "A",
+   "explanation": "An in-specie transfer of a specified asset in a reorganisation is prima facie a s 8(2)(b) deemed sale at fair market price. The sections 15-17 rollover reliefs exist to defer the charge on qualifying intra-group transfers; a corporate that overlooks 8(2)(b) faces an unexpected 20% charge on full market value.",
+   "source_ref": "Section D; CGT Act ss 8(2)(b), 15-17",
+   "tags": [
+    "group reorganisation",
+    "rollover",
+    "in-specie"
+   ]
+  },
+  {
+   "qid": 2035,
+   "qref": "TT-002035",
+   "id": "cgtdemedsales-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mr Moyo gifts a flat (bought 2021 for US$70,000; FMP now US$150,000) to his daughter. With the 2.5%/yr allowance of US$8,750 on cost, what is the capital gain and CGT (post-2019 USD)?",
+   "options": {
+    "A": "Capital gain US$71,250; CGT US$14,250",
+    "B": "Capital gain US$80,000; CGT US$16,000",
+    "C": "Capital gain nil; CGT nil (no cash received)"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(b) deems proceeds = FMP US$150,000. Gain = 150,000 - 70,000 - 8,750 = US$71,250; CGT at 20% = US$14,250. He owes the tax despite receiving nothing (the R (Pvt) Ltd principle); option C is the classic mistake.",
+   "source_ref": "Section D Scenario 1; CGT Act s 8(2)(b); Finance Act ss 38(b), 39A(9a)",
+   "tags": [
+    "calculation",
+    "gift",
+    "no-cash"
+   ]
+  },
+  {
+   "qid": 2036,
+   "qref": "TT-002036",
+   "id": "cgtdemedsales-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mrs Chari donates a building (bought 2020 for US$80,000) to her son; FMP US$180,000; 2.5%/yr allowance US$12,000. What is the CGT?",
+   "options": {
+    "A": "US$17,600",
+    "B": "US$20,000",
+    "C": "US$36,000"
+   },
+   "correct": "A",
+   "explanation": "Deemed proceeds = FMP US$180,000. Gain = 180,000 - 80,000 - 12,000 = US$88,000; CGT at 20% = US$17,600. The FMP is a Commissioner determination objectionable under s 25 if she considers it excessive.",
+   "source_ref": "Section G Q1; Section H Answer 1; CGT Act s 8(2)(b); Finance Act ss 38(b), 39A(9a)",
+   "tags": [
+    "calculation",
+    "gift",
+    "section 25"
+   ]
+  },
+  {
+   "qid": 2037,
+   "qref": "TT-002037",
+   "id": "cgtdemedsales-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tarisai's debenture (acquired 2020 for US$50,000) matures in 2026 and pays US$65,000; the 2.5%/yr allowance is US$7,500. What is the capital gain and CGT?",
+   "options": {
+    "A": "Capital gain US$7,500; CGT US$1,500",
+    "B": "Capital gain US$15,000; CGT US$3,000",
+    "C": "Capital gain US$65,000; CGT US$13,000"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(e) deems a sale at the maturity amount US$65,000. Gain = 65,000 - 50,000 - 7,500 = US$7,500; CGT at 20% = US$1,500. Option B omits the 2.5% allowance; option C ignores the cost base.",
+   "source_ref": "Section D Scenario 3; CGT Act s 8(2)(e); Finance Act ss 38(b), 39A(9a)",
+   "tags": [
+    "calculation",
+    "maturity",
+    "debenture"
+   ]
+  },
+  {
+   "qid": 2038,
+   "qref": "TT-002038",
+   "id": "cgtdemedsales-q25",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Kuda signs a deed to buy a stand for US$40,000, then on-sells his deed rights to Rumbi for US$55,000 before transfer. What is the deemed sale value, his cost base, and the CGT (post-2019 USD)?",
+   "options": {
+    "A": "Deemed proceeds US$55,000; cost base US$40,000; CGT US$3,000",
+    "B": "Deemed proceeds US$15,000; cost base nil; CGT US$3,000",
+    "C": "No CGT, because no title was transferred"
+   },
+   "correct": "A",
+   "explanation": "Section 8(2)(f) deems Kuda to have sold the stand for the whole US$55,000 received; his cost base (s 11(6)) is the US$40,000 payable under the deed. Gain = 15,000; CGT at 20% = US$3,000. The anti-flipping rule ensures the mark-up is taxed despite no title transfer.",
+   "source_ref": "Section D Scenario 4; CGT Act ss 8(2)(f), 11(6); Finance Act s 38(b)",
+   "tags": [
+    "calculation",
+    "flipping",
+    "deed of sale"
+   ]
+  },
+  {
+   "qid": 2039,
+   "qref": "TT-002039",
+   "id": "cgtdemedsales-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chenai's building (cost base US$90,000) is destroyed by fire in 2026; insurance pays US$140,000 and she rebuilds, spending the full US$140,000 on a like replacement within two years. What is the CGT now?",
+   "options": {
+    "A": "Nil now — section 13(3) defers the charge on the full reinvested amount (and US$140,000 is locked out of future s 11 deductions)",
+    "B": "20% of US$140,000 = US$28,000 immediately",
+    "C": "20% of (140,000 - 90,000) = US$10,000"
+   },
+   "correct": "A",
+   "explanation": "Section 13(1) deems a sale for US$140,000, but s 13(3) defers the charge to the extent reinvested within two years — here the full US$140,000 — so no CGT now. Section 13(4) locks the US$140,000 replacement cost out of future s 11 deductions. Any unspent portion would have been taxed.",
+   "source_ref": "Section D Scenario 5; CGT Act s 13(3)-(4)",
+   "tags": [
+    "calculation",
+    "replacement rollover",
+    "fire"
+   ]
+  },
+  {
+   "qid": 2040,
+   "qref": "TT-002040",
+   "id": "cgtdemedsales-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A factory is destroyed; the owner receives US$200,000 insurance and rebuilds, spending US$150,000 within 18 months. How is the deemed-sale charge handled?",
+   "options": {
+    "A": "The US$150,000 reinvested is deferred (s 13(3)); the unspent US$50,000 is the taxable portion",
+    "B": "The full US$200,000 is taxed now",
+    "C": "The whole US$200,000 is exempt"
+   },
+   "correct": "A",
+   "explanation": "Section 13(1) deems a sale for US$200,000; the s 13(3) rollover defers the charge on the US$150,000 reinvested within two years (and locks it out of future s 11 deductions, s 13(4)). The unspent US$50,000 is brought into charge in the year of destruction (or a later year the Commissioner sets).",
+   "source_ref": "Section G Q3; Section H Answer 3; CGT Act s 13(3)-(4)",
+   "tags": [
+    "calculation",
+    "rollover",
+    "unspent portion"
+   ]
+  },
+  {
+   "qid": 2041,
+   "qref": "TT-002041",
+   "id": "cgtdemedsales-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Farai receives US$30,000 as a recoupment relating to the cost of an asset he still owns (cost base US$100,000). What happens under section 20?",
+   "options": {
+    "A": "No deemed sale — the cost base is reduced to US$70,000 (and the inflation allowance recalculated)",
+    "B": "The asset is deemed sold for US$30,000",
+    "C": "20% of US$30,000 is payable immediately"
+   },
+   "correct": "A",
+   "explanation": "Because the US$30,000 recovery does not exceed the US$100,000 cost base, section 20(b) applies: no deemed sale, but the cost base is reduced to US$70,000 with the inflation allowance recalculated. Had the recovery exceeded the base, s 20(a) would deem a sale.",
+   "source_ref": "Section D Scenario 6; CGT Act s 20",
+   "tags": [
+    "recovery",
+    "cost-base reduction",
+    "section 20"
+   ]
+  },
+  {
+   "qid": 2042,
+   "qref": "TT-002042",
+   "id": "cgtdemedsales-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A person's house is sold in execution by the Sheriff and the entire proceeds go to his creditors. Can he owe CGT?",
+   "options": {
+    "A": "No, because he received no money",
+    "B": "Yes — section 8(2)(d) deems the execution price to accrue to him; the deemed sale taxes the realisation of the gain, not the destination of the cash",
+    "C": "Only if he consented to the sale"
+   },
+   "correct": "B",
+   "explanation": "Section 8(2)(d) deems the execution price to accrue to the debtor (the person on whose behalf the asset is sold). He is taxed even though the money discharges his creditors — the deemed sale taxes the realisation of the gain, not where the cash goes. This is part of the cash-flow trap.",
+   "source_ref": "Section C; Section H Answer 2; CGT Act s 8(2)(d)",
+   "tags": [
+    "sale in execution",
+    "cash-flow trap",
+    "debtor"
+   ]
+  },
+  {
+   "qid": 2043,
+   "qref": "TT-002043",
+   "id": "cgtdemedsales-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does Old Mutual Zimbabwe Ltd v Commissioner-General 16-HH-143 establish that is relevant to expropriation and execution sales?",
+   "options": {
+    "A": "That the purpose or involuntariness of a disposal does not remove it from the CGT charge ('capital is not tax-free')",
+    "B": "That involuntary disposals are always exempt",
+    "C": "That only voluntary sales are taxed"
+   },
+   "correct": "A",
+   "explanation": "Old Mutual 16-HH-143 holds that 'capital is not tax-free' and the purpose or involuntariness of a disposal does not remove it from charge — directly relevant to expropriation (8(2)(c)) and execution sales (8(2)(d)), which are taxed despite being involuntary.",
+   "source_ref": "Section E; CGT Act s 8(2)",
+   "tags": [
+    "case law",
+    "involuntary",
+    "Old Mutual"
+   ]
+  }
+ ]
+}

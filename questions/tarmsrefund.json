@@ -1,0 +1,697 @@
+{
+ "lesson_slug": "tarmsrefund",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Refunds in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4263,
+   "qref": "TT-004263",
+   "id": "tarmsrefund-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the correct \"spine\" that converts an over-payment into cash in the bank?",
+   "options": {
+    "A": "Credit → application → approval → withdrawal",
+    "B": "Credit → automatic payment to bank",
+    "C": "Return → instant refund on filing"
+   },
+   "correct": "A",
+   "explanation": "A credit is not a refund: filing a return in a refund position creates a credit balance that only becomes cash through credit → application → approval → withdrawal. B and C assume the SSP pays automatically, but the refund door has a handle you must turn (apply) and an officer must approve.",
+   "source_ref": "Executive Summary; Sections C.2, I",
+   "tags": [
+    "credit-vs-refund",
+    "spine",
+    "lifecycle"
+   ]
+  },
+  {
+   "qid": 4264,
+   "qref": "TT-004264",
+   "id": "tarmsrefund-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which two pages make up the Refund Management module?",
+   "options": {
+    "A": "Applications and Drafts",
+    "B": "Returns and Payments",
+    "C": "Balance and Withdrawal"
+   },
+   "correct": "A",
+   "explanation": "The module (module 12 of 16) has two pages: Applications (every refund application, including officer-created ones) and Drafts (unsubmitted applications). B and C name other SSP areas, not the two pages of Refund Management.",
+   "source_ref": "Executive Summary; Section C.1; SSP guide §12",
+   "tags": [
+    "module",
+    "applications",
+    "drafts"
+   ]
+  },
+  {
+   "qid": 4265,
+   "qref": "TT-004265",
+   "id": "tarmsrefund-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What single step must always precede a refund application?",
+   "options": {
+    "A": "Filing the return that shows the credit (VAT 7 in a refund position, ITF 12C, or ITF 1)",
+    "B": "Calling the ZIMRA call centre",
+    "C": "Withdrawing the credit to the bank"
+   },
+   "correct": "A",
+   "explanation": "The return is the trigger: no VAT 7 / ITF 12C / ITF 1 showing the credit, no refund. B is not a procedural requirement; C is the final step, which cannot happen until the credit is filed, applied for and approved.",
+   "source_ref": "Sections C.2, F; refund lifecycle",
+   "tags": [
+    "return-is-trigger",
+    "vat-7",
+    "itf-12c",
+    "itf-1"
+   ]
+  },
+  {
+   "qid": 4266,
+   "qref": "TT-004266",
+   "id": "tarmsrefund-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 48(1) of the Income Tax Act, what happens when it is proved a person was charged tax in excess of the amount properly chargeable?",
+   "options": {
+    "A": "The Commissioner shall issue an amended assessment reducing the tax and, if necessary, authorise a refund",
+    "B": "The taxpayer must sue ZIMRA to recover the excess",
+    "C": "The excess is automatically forfeited to the State"
+   },
+   "correct": "A",
+   "explanation": "Section 48(1) obliges the Commissioner to issue an amended assessment reducing the tax and, if necessary, authorise a refund of the excess (subject to its three provisos). B and C contradict the statutory duty to correct an overcharge.",
+   "source_ref": "Section B.1; ITA s 48(1)",
+   "tags": [
+    "s48",
+    "amended-assessment",
+    "income-tax-refund"
+   ]
+  },
+  {
+   "qid": 4267,
+   "qref": "TT-004267",
+   "id": "tarmsrefund-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Within what period must an income-tax refund be claimed under section 48?",
+   "options": {
+    "A": "Within 6 years of the date of the notice of assessment (proviso (iii))",
+    "B": "Within 60 days of the overpayment",
+    "C": "Within 21 days of the tax period end"
+   },
+   "correct": "A",
+   "explanation": "Proviso (iii) to s 48(1) sets a hard 6-year claim window from the notice of assessment; an old overpayment unclaimed for six years is lost. B confuses the claim bar with the 60-day interest trigger; C is unrelated to income-tax refunds.",
+   "source_ref": "Sections B.1, F; ITA s 48(1) proviso (iii)",
+   "tags": [
+    "6-year-bar",
+    "s48",
+    "claim-window"
+   ]
+  },
+  {
+   "qid": 4268,
+   "qref": "TT-004268",
+   "id": "tarmsrefund-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When is the section 48(3) income-tax refund interest mandatory, and when is it lost?",
+   "options": {
+    "A": "It is always paid, with no exceptions",
+    "B": "It is payable if the refund is not made within 60 days of the later of the claim or the assessment's completion, but is forfeited where the overpayment was due to a defective return or taxpayer error",
+    "C": "It is purely at the Minister's discretion"
+   },
+   "correct": "B",
+   "explanation": "Section 48(3) makes interest mandatory where the refund is not made within 60 days of the later of the claim or the completion of the assessment — unless the overpayment was due to an incomplete/defective return or taxpayer error, which forfeits it (Delta Beverages 16-HH-378). A ignores the carve-out; C describes the VAT s 45 position, not income tax.",
+   "source_ref": "Sections B.1, H Q4; ITA s 48(3); Delta 16-HH-378",
+   "tags": [
+    "s48(3)",
+    "60-day-interest",
+    "taxpayer-error-carveout"
+   ]
+  },
+  {
+   "qid": 4269,
+   "qref": "TT-004269",
+   "id": "tarmsrefund-q07",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer's overpayment arose because it filed a defective return overstating income. ZIMRA takes 90 days to refund. Is interest payable?",
+   "options": {
+    "A": "No — s 48(3) excludes interest where the overpayment was due to the taxpayer's own defective return or error; only the principal is refunded",
+    "B": "Yes — 90 days exceeds 60, so interest runs regardless of cause",
+    "C": "Yes, but only half the normal rate"
+   },
+   "correct": "A",
+   "explanation": "Although 90 days exceeds the 60-day trigger, s 48(3) expressly excludes interest where the overpayment was due to an incomplete or defective return or taxpayer error (not a Commissioner error). The principal is still refundable within the 6-year window, but the interest is lost. B ignores the carve-out; C invents a half-rate.",
+   "source_ref": "Section H Q4; ITA s 48(3)",
+   "tags": [
+    "scenario",
+    "defective-return",
+    "interest-forfeit",
+    "s48(3)"
+   ]
+  },
+  {
+   "qid": 4270,
+   "qref": "TT-004270",
+   "id": "tarmsrefund-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does VAT refund interest under section 45 compare with income-tax refund interest under section 48(3)?",
+   "options": {
+    "A": "VAT interest is discretionary (\"the Minister may direct\"); income-tax interest is mandatory",
+    "B": "Both are mandatory within 60 days",
+    "C": "VAT interest is mandatory; income-tax interest is discretionary"
+   },
+   "correct": "A",
+   "explanation": "Section 45 makes VAT refund interest discretionary (\"the Minister may direct\"), in deliberate contrast to the mandatory s 48(3) income-tax interest. B and C invert or flatten this asymmetry.",
+   "source_ref": "Sections B.2, I, Table 3; VAT Act s 45; ITA s 48(3)",
+   "tags": [
+    "s45",
+    "discretionary",
+    "asymmetry",
+    "vat-interest"
+   ]
+  },
+  {
+   "qid": 4271,
+   "qref": "TT-004271",
+   "id": "tarmsrefund-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the section 44(7) outstanding-return freeze do?",
+   "options": {
+    "A": "It freezes the refund while any return is outstanding — even a single unfiled nil return on an unrelated head dams the whole refund",
+    "B": "It freezes the refund for 60 days as a matter of course",
+    "C": "It freezes only the portion of the refund equal to the outstanding tax"
+   },
+   "correct": "A",
+   "explanation": "Section 44(7) freezes the refund while any return is outstanding; a single unfiled nil return can dam a large refund, and filing it is the cheapest unblock. B invents a routine 60-day freeze; C wrongly limits the freeze to a proportionate amount.",
+   "source_ref": "Sections B.2, B.4, F; VAT Act s 44(7)",
+   "tags": [
+    "s44(7)",
+    "freeze",
+    "outstanding-return",
+    "nil-return"
+   ]
+  },
+  {
+   "qid": 4272,
+   "qref": "TT-004272",
+   "id": "tarmsrefund-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 44(6) permit ZIMRA to do before paying a VAT refund in cash?",
+   "options": {
+    "A": "Set off the credit against any amount owing under any Act it administers for the Minister of Finance",
+    "B": "Retain the credit indefinitely without explanation",
+    "C": "Convert the credit to ZiG at a penal rate"
+   },
+   "correct": "A",
+   "explanation": "Section 44(6) lets ZIMRA set off the credit against any amount owing under any Act administered for the Minister of Finance — the State settles your debts to it before handing back cash, so a refund may legitimately be smaller than the credit. B and C misdescribe the set-off mechanism.",
+   "source_ref": "Sections B.2, B.4; VAT Act s 44(6)",
+   "tags": [
+    "s44(6)",
+    "set-off",
+    "oldest-debt-first"
+   ]
+  },
+  {
+   "qid": 4273,
+   "qref": "TT-004273",
+   "id": "tarmsrefund-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the section 44(3)(c) unjust-enrichment guard prevent?",
+   "options": {
+    "A": "Refunding output tax the vendor has already passed on to, and recovered from, the customer who bore it",
+    "B": "Refunding input tax on zero-rated exports",
+    "C": "Claiming any VAT refund within six years"
+   },
+   "correct": "A",
+   "explanation": "Section 44(3)(c) bars refunding output tax already passed on to and recovered from the customer — you cannot be enriched by VAT someone else actually bore. B describes a legitimate exporter refund (not barred); C misstates the rule as a time bar.",
+   "source_ref": "Sections A, B.2, F; VAT Act s 44(3)(c)",
+   "tags": [
+    "s44(3)(c)",
+    "unjust-enrichment",
+    "output-tax-passed-on"
+   ]
+  },
+  {
+   "qid": 4274,
+   "qref": "TT-004274",
+   "id": "tarmsrefund-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 44(5), how is a deregistration final-period VAT credit treated?",
+   "options": {
+    "A": "Refundable in full, notwithstanding the small-amount carry-forward rule",
+    "B": "Always carried forward, never paid",
+    "C": "Forfeited on deregistration"
+   },
+   "correct": "A",
+   "explanation": "Section 44(5) makes a deregistration final-period credit refundable in full, notwithstanding the de-minimis carry-forward rule — there is no future period to carry it to. B and C would strand a genuine credit the taxpayer is entitled to recover.",
+   "source_ref": "Sections B.2, I; VAT Act s 44(5)",
+   "tags": [
+    "s44(5)",
+    "deregistration",
+    "refundable-in-full"
+   ]
+  },
+  {
+   "qid": 4275,
+   "qref": "TT-004275",
+   "id": "tarmsrefund-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 44(8) entitle a taxpayer to, and why does it matter?",
+   "options": {
+    "A": "A written refusal notice on request — the instrument that anchors any objection",
+    "B": "Automatic interest on every refused refund",
+    "C": "A guaranteed re-hearing before a different officer"
+   },
+   "correct": "A",
+   "explanation": "Section 44(8) entitles the taxpayer to a written refusal notice on request — the document that anchors any objection against a refused or partially-approved refund. B and C are not what s 44(8) provides.",
+   "source_ref": "Sections B.2, C.2; VAT Act s 44(8)",
+   "tags": [
+    "s44(8)",
+    "written-refusal",
+    "objection-anchor"
+   ]
+  },
+  {
+   "qid": 4276,
+   "qref": "TT-004276",
+   "id": "tarmsrefund-q14",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mutare Macadamia files a January VAT 7 with input tax USD 9,000 and output tax USD 1,200. It has an unfiled nil REV 5 and an outstanding PAYE debt of USD 600. After filing the nil REV 5, what refund is likely approvable?",
+   "options": {
+    "A": "USD 7,200",
+    "B": "USD 7,800",
+    "C": "USD 8,400"
+   },
+   "correct": "A",
+   "explanation": "Credit = 9,000 − 1,200 = USD 7,800. The s 44(7) freeze lifts once the nil REV 5 is filed; then s 44(6) sets off the USD 600 PAYE debt, leaving USD 7,200 approvable (in USD). B (7,800) forgets the set-off; C (8,400) wrongly adds the debt instead of subtracting it.",
+   "source_ref": "Section D.2 (Mutare Macadamia); VAT Act s 44(1), (6), (7)",
+   "tags": [
+    "calculation",
+    "set-off",
+    "freeze",
+    "exporter-refund"
+   ]
+  },
+  {
+   "qid": 4277,
+   "qref": "TT-004277",
+   "id": "tarmsrefund-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An exporter's VAT 7 shows input tax USD 12,000 and output tax USD 2,000. It has an unfiled nil REV 5 and an outstanding PAYE debt of USD 1,500. After unblocking, what is the likely approvable refund?",
+   "options": {
+    "A": "USD 8,500",
+    "B": "USD 10,000",
+    "C": "USD 11,500"
+   },
+   "correct": "A",
+   "explanation": "Credit = 12,000 − 2,000 = USD 10,000; after filing the nil REV 5 (lifting the s 44(7) freeze), s 44(6) sets off the USD 1,500 PAYE debt, leaving USD 8,500 in USD. B (10,000) ignores the set-off; C (11,500) adds the debt instead of subtracting it.",
+   "source_ref": "Sections G Q2, H Q2; VAT Act s 44(1), (6), (7)",
+   "tags": [
+    "calculation",
+    "set-off",
+    "freeze",
+    "vat-refund"
+   ]
+  },
+  {
+   "qid": 4278,
+   "qref": "TT-004278",
+   "id": "tarmsrefund-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A company paid QPDs of USD 300,000 and its final ITF 12C liability is USD 250,000. What refund does section 48 authorise?",
+   "options": {
+    "A": "USD 50,000",
+    "B": "USD 250,000",
+    "C": "USD 300,000"
+   },
+   "correct": "A",
+   "explanation": "The ITF 12C shows QPDs (300,000) in excess of final tax (250,000), so the reduced assessment authorises a refund of the USD 50,000 excess (claimable within 6 years; s 48(3) interest if unpaid in 60 days, accurate return assumed). B is the final liability (retained, not refunded); C is the total QPDs paid.",
+   "source_ref": "Sections G Q3, H Q3; ITA s 48; s 72",
+   "tags": [
+    "calculation",
+    "qpd-excess",
+    "itf-12c",
+    "s48"
+   ]
+  },
+  {
+   "qid": 4279,
+   "qref": "TT-004279",
+   "id": "tarmsrefund-q17",
+   "difficulty": "medium",
+   "type": "calculation",
+   "stem": "A manufacturer paid QPDs totalling USD 480,000; its final ITF 12C liability is USD 410,000. What is the credit?",
+   "options": {
+    "A": "USD 70,000",
+    "B": "USD 410,000",
+    "C": "USD 890,000"
+   },
+   "correct": "A",
+   "explanation": "Credit = QPDs paid − final liability = 480,000 − 410,000 = USD 70,000. B is the final liability (the tax actually due, not the credit); C wrongly adds the two figures.",
+   "source_ref": "Section D.3; ITA s 48; s 72 QPDs",
+   "tags": [
+    "calculation",
+    "qpd-excess",
+    "credit",
+    "itf-12c"
+   ]
+  },
+  {
+   "qid": 4280,
+   "qref": "TT-004280",
+   "id": "tarmsrefund-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer sees a USD 40,000 credit on the Balance page but the approved refund is only USD 9,000, with nothing having gone wrong. Why?",
+   "options": {
+    "A": "Set-off under s 44(6): the credit was applied to USD 31,000 of other and older debts first, leaving USD 9,000 as cash",
+    "B": "ZIMRA made an error and underpaid the refund",
+    "C": "The two currencies were netted, halving the figure"
+   },
+   "correct": "A",
+   "explanation": "Under s 44(6) and the Single Account allocation engine, the USD 40,000 credit is applied first to other/older liabilities (USD 31,000), leaving USD 9,000 as the approvable cash refund — reading the Summary Report before applying avoids the surprise. B assumes an error where the system worked correctly; C invents currency netting, which the system never does.",
+   "source_ref": "Sections H Q5, F; VAT Act s 44(6)",
+   "tags": [
+    "scenario",
+    "set-off",
+    "summary-report",
+    "residue"
+   ]
+  },
+  {
+   "qid": 4281,
+   "qref": "TT-004281",
+   "id": "tarmsrefund-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A dual-currency taxpayer has a USD overpayment and a ZiG overpayment. How are these refunded?",
+   "options": {
+    "A": "As two separate applications, each refunded in its own currency — USD and ZiG are never netted",
+    "B": "As one blended application paid in whichever currency is convenient",
+    "C": "Netted into a single ZiG figure"
+   },
+   "correct": "A",
+   "explanation": "Currency is segregated (s 37AA / s 38): a USD overpayment refunds in USD and a ZiG overpayment in ZiG, so a dual-currency taxpayer files two applications and withdraws into the matching currency. B and C breach the no-netting rule.",
+   "source_ref": "Sections B.4, F; ITA s 37AA; VAT Act s 38",
+   "tags": [
+    "currency-segregation",
+    "two-applications",
+    "s37AA",
+    "s38"
+   ]
+  },
+  {
+   "qid": 4282,
+   "qref": "TT-004282",
+   "id": "tarmsrefund-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Besides the applications you raise, what else does the Applications page display?",
+   "options": {
+    "A": "Refund applications a ZIMRA officer created directly in TaRMS on the taxpayer's behalf",
+    "B": "Other taxpayers' refund applications",
+    "C": "Only draft applications"
+   },
+   "correct": "A",
+   "explanation": "The Applications page lists every refund application attached to the taxpayer, including those a ZIMRA officer created directly in TaRMS (e.g. after correcting an over-assessment) — you monitor those here rather than re-lodging. B would breach confidentiality; C describes the Drafts page.",
+   "source_ref": "Section C.1; SSP guide §12",
+   "tags": [
+    "applications-page",
+    "officer-created",
+    "tracking"
+   ]
+  },
+  {
+   "qid": 4283,
+   "qref": "TT-004283",
+   "id": "tarmsrefund-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A taxpayer assembles a refund application but leaves it in Drafts. What is its status?",
+   "options": {
+    "A": "It is a valid claim that ZIMRA will process",
+    "B": "It is not a claim — a draft does nothing until submitted",
+    "C": "It is automatically submitted after 7 days"
+   },
+   "correct": "B",
+   "explanation": "A draft is not a claim; it does nothing until submitted. Drafts are for assembling the application (attaching schedules, confirming the referenced return) before submission. A and C wrongly attribute claim status, or auto-submission, to an unsubmitted draft.",
+   "source_ref": "Sections C.1, F; Drafts",
+   "tags": [
+    "drafts",
+    "not-a-claim",
+    "submit"
+   ]
+  },
+  {
+   "qid": 4284,
+   "qref": "TT-004284",
+   "id": "tarmsrefund-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Once a refund is approved, is the money in the taxpayer's bank?",
+   "options": {
+    "A": "No — approval makes it refundable; the taxpayer must still withdraw it via Payments → Withdrawal",
+    "B": "Yes — approval pays it directly to the bank",
+    "C": "No — approval cancels the credit entirely"
+   },
+   "correct": "A",
+   "explanation": "Approval changes the state from credit balance to refundable; the final step is the withdrawal (Payments → Withdrawal) to the pre-loaded bank account, in the currency of the overpayment. B skips the withdrawal step; C is plainly wrong.",
+   "source_ref": "Sections C.2, F, I; Payments → Withdrawal",
+   "tags": [
+    "approval-not-payment",
+    "withdrawal",
+    "final-step"
+   ]
+  },
+  {
+   "qid": 4285,
+   "qref": "TT-004285",
+   "id": "tarmsrefund-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the classic source of a corporate income-tax refund, and on which return does it surface?",
+   "options": {
+    "A": "QPDs in excess of final tax, surfaced on the ITF 12C",
+    "B": "Input tax exceeding output tax, surfaced on the VAT 7",
+    "C": "PAYE over-deduction, surfaced on the P2"
+   },
+   "correct": "A",
+   "explanation": "The classic corporate refund arises where QPDs (estimates) exceed the final ITF 12C liability — the ITF 12C is the return that shows the credit. B is the VAT exporter case; C is settled on the employee's own assessment, not the P2.",
+   "source_ref": "Sections C.3, Table 2; ITF 12C; s 48",
+   "tags": [
+    "itf-12c",
+    "qpd-excess",
+    "corporate-refund"
+   ]
+  },
+  {
+   "qid": 4286,
+   "qref": "TT-004286",
+   "id": "tarmsrefund-q24",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under the Final Deduction System, where is an employee's PAYE over-deduction normally settled?",
+   "options": {
+    "A": "On the employee's own income-tax assessment — not reclaimed by the employer on a P2",
+    "B": "By the employer claiming it back on the P2",
+    "C": "It cannot be recovered at all"
+   },
+   "correct": "A",
+   "explanation": "Under the FDS (Thirteenth Schedule para 18/20A), an employee's PAYE over-deduction is settled on the employee's own assessment, not reclaimed by the employer on a P2. B treats the P2 as the fix (a pitfall); C wrongly denies recovery altogether.",
+   "source_ref": "Sections C.3, F; Thirteenth Schedule para 18/20A",
+   "tags": [
+    "fds",
+    "employee-over-deduction",
+    "own-assessment",
+    "not-p2"
+   ]
+  },
+  {
+   "qid": 4287,
+   "qref": "TT-004287",
+   "id": "tarmsrefund-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is the anchor for mandatory 60-day refund interest on income-tax overpayments?",
+   "options": {
+    "A": "Delta Beverages (Pvt) Ltd v ZIMRA (16-HH-378)",
+    "B": "Packers International (16-SC-028)",
+    "C": "Trek Petroleum (17-SC-056)"
+   },
+   "correct": "A",
+   "explanation": "Delta Beverages (16-HH-378), annotated to s 48(3), establishes that the 60-day refund interest is a right, not a concession, where the delay is ZIMRA's and the return was sound. Packers International (B) concerns nil returns; Trek (C) concerns assessment finality.",
+   "source_ref": "Sections B.1, E; Delta 16-HH-378",
+   "tags": [
+    "case-law",
+    "delta",
+    "s48(3)",
+    "mandatory-interest"
+   ]
+  },
+  {
+   "qid": 4288,
+   "qref": "TT-004288",
+   "id": "tarmsrefund-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does proviso (ii) to section 48(1) (the \"generally prevailing practice\" rule) mean for refunds?",
+   "options": {
+    "A": "Tax paid in accordance with the practice generally prevailing and accepted at the time is deemed properly chargeable, so it cannot be reclaimed",
+    "B": "Any tax ever paid can be reclaimed within six years regardless of practice",
+    "C": "Refunds are only available to taxpayers who followed prevailing practice"
+   },
+   "correct": "A",
+   "explanation": "Proviso (ii) deems tax paid under the settled, generally accepted practice of the day to be properly chargeable — you cannot reclaim tax everyone was correctly paying under that practice. B ignores the proviso; C inverts its effect.",
+   "source_ref": "Section B.1; ITA s 48(1) proviso (ii)",
+   "tags": [
+    "s48",
+    "prevailing-practice",
+    "proviso-ii"
+   ]
+  },
+  {
+   "qid": 4289,
+   "qref": "TT-004289",
+   "id": "tarmsrefund-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the three states of an over-payment, in order?",
+   "options": {
+    "A": "Credit balance → refundable amount → withdrawal",
+    "B": "Withdrawal → credit balance → refundable amount",
+    "C": "Refundable amount → credit balance → withdrawal"
+   },
+   "correct": "A",
+   "explanation": "A credit balance (on processing the return) becomes a refundable amount (taxpayer applies + officer approves), and then a withdrawal (taxpayer moves it to the bank). B and C scramble the sequence; the taxpayer drives two of the three transitions.",
+   "source_ref": "Sections H Q1, Table 1",
+   "tags": [
+    "three-states",
+    "credit-balance",
+    "refundable",
+    "withdrawal"
+   ]
+  },
+  {
+   "qid": 4290,
+   "qref": "TT-004290",
+   "id": "tarmsrefund-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tendai changed jobs mid-year; both employers withheld PAYE as if his pay were annualised, so too much was withheld over the year. How is his over-deduction corrected?",
+   "options": {
+    "A": "On his own income-tax assessment (ITF 1), where s 48(1) authorises a refund of the excess — not by either employer",
+    "B": "By his second employer reclaiming it on the P2",
+    "C": "It is automatically refunded each month by the SSP"
+   },
+   "correct": "A",
+   "explanation": "Tendai's over-deduction is corrected on his own ITF 1: the assessment shows tax overpaid, and under s 48(1) ZIMRA issues an amended assessment and authorises a refund (he then lodges the refund application referencing the ITF 1). B wrongly routes it through the employer's P2; C assumes automatic refunds that the SSP does not make.",
+   "source_ref": "Section D.1; ITA s 48; ITF 1",
+   "tags": [
+    "scenario",
+    "paye-over-deduction",
+    "itf-1",
+    "own-assessment"
+   ]
+  },
+  {
+   "qid": 4291,
+   "qref": "TT-004291",
+   "id": "tarmsrefund-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How are small VAT credit amounts (US$60 or less) treated under section 44?",
+   "options": {
+    "A": "They are carried forward, not paid out",
+    "B": "They are refunded immediately with priority",
+    "C": "They are forfeited to the State"
+   },
+   "correct": "A",
+   "explanation": "Under the de-minimis rule, small amounts (US$60 or less) are carried forward rather than paid — except a deregistration final-period credit, which s 44(5) makes refundable in full. B and C misstate the carry-forward treatment.",
+   "source_ref": "Section B.2; VAT Act s 44",
+   "tags": [
+    "small-amounts",
+    "carry-forward",
+    "de-minimis"
+   ]
+  },
+  {
+   "qid": 4292,
+   "qref": "TT-004292",
+   "id": "tarmsrefund-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on the SSP Refund Management screens themselves?",
+   "options": {
+    "A": "There is none — the screens are statute- and practice-driven; the substantive jurisprudence is on interest and entitlement (e.g. Delta, S.T., AMD Services)",
+    "B": "There is binding precedent governing each screen",
+    "C": "The module has been litigated up to the Constitutional Court"
+   },
+   "correct": "A",
+   "explanation": "The lesson states plainly that no reported Zimbabwean case governs the Refund Management screens; the substantive refund jurisprudence concerns interest and entitlement — Delta Beverages (s 48(3)) and S.T./AMD Services (s 44(9) export-incentive/VAT). B and C are contradicted by the honest position taught.",
+   "source_ref": "Section E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-screens",
+    "delta",
+    "amd-services"
+   ]
+  },
+  {
+   "qid": 4293,
+   "qref": "TT-004293",
+   "id": "tarmsrefund-q31",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "For a large corporate deciding whether to claim a refund or leave the over-payment as a credit, why is claiming usually the better treasury decision?",
+   "options": {
+    "A": "A credit earns nothing and is exposed to set-off and (in ZiG) inflation, so unless a known liability is imminent, claiming and withdrawing is usually better",
+    "B": "A credit earns guaranteed interest, so leaving it is always better",
+    "C": "Credits cannot be claimed once recorded"
+   },
+   "correct": "A",
+   "explanation": "A credit balance earns nothing, is exposed to set-off, and (in ZiG) erodes with inflation; unless a known liability is imminent, claiming the refund and withdrawing is usually the better treasury choice. B wrongly assumes a credit earns interest; C is false — credits are claimed via the refund application.",
+   "source_ref": "Section D.3; withdraw-or-leave",
+   "tags": [
+    "treasury",
+    "credit-earns-nothing",
+    "set-off",
+    "inflation"
+   ]
+  },
+  {
+   "qid": 4294,
+   "qref": "TT-004294",
+   "id": "tarmsrefund-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where excess section 80 withholding tax (30%) has been deducted from a contractor, where is the over-credit resolved?",
+   "options": {
+    "A": "At the recipient/contractor's own assessment, with the refund claimed by application referencing the head and period",
+    "B": "By the withholding agent on its next VAT 7",
+    "C": "It is never recoverable once withheld"
+   },
+   "correct": "A",
+   "explanation": "Excess s 80 30% withheld is resolved at the recipient's own assessment, where the true liability is lower; the credit surfaces on the relevant Tax Type Report and is claimed by application referencing the head and period. B routes it through the wrong party/return; C wrongly denies recovery.",
+   "source_ref": "Sections B.3, C.3; ITA s 80; withholding over-credits",
+   "tags": [
+    "withholding",
+    "s80",
+    "recipient-assessment",
+    "over-credit"
+   ]
+  }
+ ]
+}

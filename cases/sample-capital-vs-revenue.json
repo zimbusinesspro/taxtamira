@@ -1,0 +1,89 @@
+{
+  "slug": "sample-capital-vs-revenue",
+  "sample": true,
+  "name": "Sample Traders (Pvt) Ltd v Commissioner-General, ZIMRA",
+  "citation": "[SAMPLE citation — fictional, for format demonstration only]",
+  "court": "FAC",
+  "court_full": "Fiscal Appeal Court / Special Court for Income Tax Appeals",
+  "judges": "[Judge President, Sample]",
+  "date": "2024",
+  "case_number": "[SAMPLE/2024]",
+  "parties": { "appellant": "Sample Traders (Pvt) Ltd", "respondent": "Commissioner-General, ZIMRA" },
+  "tax_type": ["Income tax"],
+  "category": "Capital vs revenue",
+  "sector": "Property / trading",
+  "outcome": "taxpayer",
+  "good_law": true,
+  "good_law_note": "Illustrative only. A real entry would flag whether the deciding provision has since been amended.",
+
+  "summary_plain": "A company sold a piece of land at a large profit. ZIMRA taxed the profit as ordinary trading income. The company argued the land was a long-term investment it had held for years, not stock it was in the business of buying and selling — so the profit was a capital gain, not taxable income. The tribunal agreed with the company: because the land had been held as an investment and there was no scheme of profit-making by sale, the receipt was capital and fell outside 'gross income'.",
+  "one_line_holding": "The gain was capital, not revenue: the land was a long-held investment rather than trading stock, so it fell outside gross income.",
+
+  "facts": "Sample Traders acquired land in an earlier year and held it, deriving modest rental income. Years later it sold the land at a substantial profit. ZIMRA assessed the profit to income tax as a trading receipt; the taxpayer objected, the objection was disallowed, and the taxpayer appealed.",
+  "procedural_posture": "Assessment → objection to the Commissioner-General (disallowed) → appeal to the Fiscal Appeal Court.",
+
+  "issues": [
+    "Was the profit on the sale of the land of a capital nature (excluded from gross income under s8(1)) or a revenue receipt from a profit-making scheme (taxable)?",
+    "Did the taxpayer discharge the onus of proving the receipt was capital?"
+  ],
+  "arguments_taxpayer": [
+    "The land was acquired and held as a long-term investment, evidenced by board minutes and the years it was held.",
+    "The company's business was not land dealing; the sale was an isolated realisation of a capital asset.",
+    "Rental use during the holding period showed investment, not trading, intention."
+  ],
+  "arguments_zimra": [
+    "The size and nature of the profit pointed to a profit-making scheme.",
+    "The company had the capacity and objects to trade in property.",
+    "The taxpayer had not discharged the onus of proving a capital intention."
+  ],
+  "ratio": "Whether a receipt is capital or revenue turns on the taxpayer's intention at acquisition and the way the asset was held and realised. Where an asset is acquired and held as an investment, and its sale is a mere realisation rather than the carrying out of a profit-making scheme, the receipt is capital and falls outside gross income.",
+  "obiter": "A change of intention (from holding to trading) can convert a capital asset into trading stock, with tax consequences from the date of the change — but that was not established here.",
+  "holding": "Appeal upheld. The assessment was set aside; the profit was of a capital nature and excluded from gross income. No order as to costs.",
+  "points_changed": "The decision applied, rather than changed, the established capital-vs-revenue test — but it is a useful illustration of how documentary evidence of intention decides these appeals.",
+
+  "provisions": [
+    { "act": "ITA", "sec": "8(1)", "why": "Definition of gross income and the exclusion of amounts of a capital nature." },
+    { "act": "ITA", "sec": "15", "why": "Deductions (relevant to the alternative revenue analysis)." },
+    { "act": "ITA", "sec": "16", "why": "Prohibited deductions." },
+    { "act": "ITA", "sec": "63", "why": "Onus of proof rests on the taxpayer in an appeal." }
+  ],
+  "cases_relied_on": ["[Illustrative — the classic capital-vs-revenue authorities would be listed here with citations]"],
+  "later_treatment": ["[Illustrative — cases that later applied or distinguished this decision]"],
+  "principles": ["Intention at acquisition", "Mere realisation vs profit-making scheme", "Onus on the taxpayer", "Substance over form"],
+
+  "takeaways": [
+    "Capital vs revenue is decided on intention and conduct, not the size of the profit.",
+    "Contemporaneous documents — board minutes, financing, how the asset was used — win these appeals.",
+    "The onus to prove a receipt is capital sits squarely on the taxpayer (s63)."
+  ],
+  "onus": "Taxpayer (s63 ITA)",
+  "objection_appeal_lessons": [
+    "State full grounds at the objection stage — you are largely held to them on appeal.",
+    "Assemble your intention evidence before you object, not after.",
+    "Keep paying (or seek a suspension): objecting does not stop the debt."
+  ],
+  "penalties_interest": "Not in issue on these facts; where additional tax is charged, expect a separate 'reasonable cause' analysis.",
+  "what_to_do": [
+    "Document the intended purpose of significant assets at acquisition.",
+    "If intention changes, record the date — it can trigger a deemed disposal at market value.",
+    "For genuine investments, retain evidence of long-term holding and non-trading use."
+  ],
+  "win_loss_factors": ["Documentary evidence of investment intention", "No pattern of similar sales", "Onus discharged"],
+
+  "key_quotes": ["[Illustrative — a memorable line from the judgment would appear here.]"],
+  "glossary": [
+    { "term": "Gross income", "def": "The total amount received or accrued from a Zimbabwean/deemed source, not of a capital nature unless specifically included (ITA s8(1))." },
+    { "term": "Onus", "def": "The burden of proof. In tax appeals it rests on the taxpayer." },
+    { "term": "Ratio decidendi", "def": "The binding legal reason for the decision." }
+  ],
+  "difficulty": "intermediate",
+  "read_minutes": 8,
+  "related_lessons": [
+    { "title": "Gross Income", "href": "itcgrossincome.html" },
+    { "title": "Capital Gains — Calculation", "href": "calculationofcapitalgains.html" }
+  ],
+  "related_cases": ["sample-late-objection-condonation"],
+  "verified": false,
+  "source_url": "",
+  "verification_note": "SAMPLE record — fictional parties and content, for format demonstration. Not verified against any judgment. Replace with a real, source-checked case before publishing."
+}

@@ -1,0 +1,699 @@
+{
+ "lesson_slug": "cgtadministration",
+ "module": "Capital Gains Tax (CGT)",
+ "lesson_title": "The Administration of Capital Gains Tax",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 1812,
+   "qref": "TT-001812",
+   "id": "cgtadministration-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the distinctive design choice of Zimbabwean CGT administration?",
+   "options": {
+    "A": "It enacts a complete, standalone administrative code in the CGT Act",
+    "B": "It imports the Income Tax (Taxes) Act machinery mutatis mutandis, adding only CGT-specific provisions",
+    "C": "It relies entirely on the Finance Act"
+   },
+   "correct": "B",
+   "explanation": "Rather than re-write a full code, the CGT Act imports the Taxes Act machinery (returns, assessments, representative taxpayers, offences, double-tax relief, GAAR) mutatis mutandis and adds CGT-specific provisions (s 26 payment, ss 30A/32 gate, s 31 reporting, Part IIIA). You must read the CGT Act and Taxes Act together.",
+   "source_ref": "Executive Summary; Section A; Section B; CGT Act ss 23-29",
+   "tags": [
+    "mutatis mutandis",
+    "import",
+    "framework"
+   ]
+  },
+  {
+   "qid": 1813,
+   "qref": "TT-001813",
+   "id": "cgtadministration-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which Form is the declaration instrument for CGT, and for which two asset classes is it filed?",
+   "options": {
+    "A": "Form CGT 1 — for immovable property in Zimbabwe and marketable securities",
+    "B": "Form ITF 12 — for all assets",
+    "C": "Form VAT 7 — for property only"
+   },
+   "correct": "A",
+   "explanation": "The Form CGT 1 (Return for Remittance of Capital Gains Tax) is filed per disposal on the SSP for immovable property and marketable securities. ITF 12 is income tax; VAT 7 is VAT.",
+   "source_ref": "Executive Summary; Section B; Section C Function 2; ZIMRA CGT 1 guide",
+   "tags": [
+    "CGT 1",
+    "declaration",
+    "asset classes"
+   ]
+  },
+  {
+   "qid": 1814,
+   "qref": "TT-001814",
+   "id": "cgtadministration-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 26 of the CGT Act, when is CGT due and payable?",
+   "options": {
+    "A": "No later than 30 days from the relevant accrual/transfer date (or the earlier Part IIIA withholding date)",
+    "B": "By 31 March each year",
+    "C": "Within 7 days of signing the deed of sale"
+   },
+   "correct": "A",
+   "explanation": "Section 26 fixes payment no later than 30 days from the s 18(1)/19(1) accrual or the date title is formally transferred, or the earlier Part IIIA withholding date if earlier. It is not an annual or 7-day deadline.",
+   "source_ref": "Executive Summary; Section B; Section C Function 3; CGT Act s 26",
+   "tags": [
+    "s26",
+    "30 days",
+    "payment"
+   ]
+  },
+  {
+   "qid": 1815,
+   "qref": "TT-001815",
+   "id": "cgtadministration-q04",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The ZIMRA CGT 1 guide cites 'section 13' for the 30-day payment deadline. Why is this a known mis-citation?",
+   "options": {
+    "A": "Because section 13 of the CGT Act actually deals with damage/destruction; the operative payment provision is section 26",
+    "B": "Because there is no section 13 in the CGT Act",
+    "C": "Because the deadline is really 60 days under section 13"
+   },
+   "correct": "A",
+   "explanation": "Section 13 of the CGT Act deals with damage/destruction of a specified asset, not payment. The operative payment provision is section 26 (30 days). The guide's 'section 13' is its own shorthand and should not be adopted uncritically.",
+   "source_ref": "Executive Summary; Section B (VERIFY note); Section F pitfall 2; CGT Act s 13, s 26",
+   "tags": [
+    "mis-citation",
+    "s13",
+    "s26"
+   ]
+  },
+  {
+   "qid": 1816,
+   "qref": "TT-001816",
+   "id": "cgtadministration-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Is CGT a self-assessment system?",
+   "options": {
+    "A": "Yes — the CGT 1 is the final self-assessment",
+    "B": "No — Taxes Act s 37A self-assessment is deliberately NOT imported, so CGT is declaration-and-assessment: the taxpayer declares and ZIMRA assesses",
+    "C": "Yes — ZIMRA never assesses CGT"
+   },
+   "correct": "B",
+   "explanation": "Section 23 imports the Taxes Act returns/assessment machinery but NOT s 37A self-assessment, so CGT is declaration-and-assessment. The CGT 1 is a declaration ZIMRA then assesses, and the s 51 notice starts the 30-day objection clock.",
+   "source_ref": "Section B; Section C Function 5; Section F pitfall 1; Section H Answer 1; CGT Act s 23",
+   "tags": [
+    "declaration-and-assessment",
+    "s37A not imported"
+   ]
+  },
+  {
+   "qid": 1817,
+   "qref": "TT-001817",
+   "id": "cgtadministration-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the 'keystone' of CGT administration — the transfer gate under sections 30A and 32?",
+   "options": {
+    "A": "The Registrar of Deeds and a company's share-transfer official may not register the acquisition of a specified asset unless a ZIMRA certificate confirming the CGT is paid is produced",
+    "B": "A rule that CGT is always withheld at 1%",
+    "C": "A requirement that all sales be in USD"
+   },
+   "correct": "A",
+   "explanation": "Sections 30A/32 bar the Registrar of Deeds and the company share-transfer official from registering an acquisition without a ZIMRA CGT-paid certificate — title cannot pass until the tax is paid, which makes payment effectively unavoidable.",
+   "source_ref": "Executive Summary; Section B; Section C Function 4; CGT Act ss 30A, 32",
+   "tags": [
+    "s30A",
+    "s32",
+    "transfer gate"
+   ]
+  },
+  {
+   "qid": 1818,
+   "qref": "TT-001818",
+   "id": "cgtadministration-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does Sabeta M v Commissioner-General, ZIMRA (12-HH-079) establish about the transfer gate?",
+   "options": {
+    "A": "ZIMRA may refuse the certificate at its discretion",
+    "B": "Once the CGT is paid, ZIMRA MUST assess and issue the certificate — it cannot be used to obstruct a compliant seller",
+    "C": "The transfer gate is unconstitutional"
+   },
+   "correct": "B",
+   "explanation": "Sabeta M holds that once the tax is paid, issuing the certificate is a ministerial duty, not a discretionary favour — a seller who has paid can compel issuance. It is the taxpayer's protection against the gate being weaponised.",
+   "source_ref": "Executive Summary; Section E; CGT Act ss 30A/32",
+   "tags": [
+    "case law",
+    "Sabeta M",
+    "certificate duty"
+   ]
+  },
+  {
+   "qid": 1819,
+   "qref": "TT-001819",
+   "id": "cgtadministration-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 31, which third-party reporting is LIVE and which is suspended?",
+   "options": {
+    "A": "The Registrar of Deeds reports property transfers (live); bank/broker reporting on securities (s 31(2)) is suspended until gazetted",
+    "B": "Both are suspended",
+    "C": "Only the bank/broker securities reporting is live"
+   },
+   "correct": "A",
+   "explanation": "Section 31 requires the Registrar of Deeds to report property transfers (names, price) — this is live and gives ZIMRA a cross-check. The bank/building-society/broker securities reporting in s 31(2) is suspended by s 31(3) until the Minister gazettes a date.",
+   "source_ref": "Section B; Section C Function 4; CGT Act s 31",
+   "tags": [
+    "s31",
+    "third-party reporting",
+    "Deeds Registry"
+   ]
+  },
+  {
+   "qid": 1820,
+   "qref": "TT-001820",
+   "id": "cgtadministration-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which CGT Act section imports the Taxes Act returns and assessment machinery (ss 37-52, Part VIIIA, s 97B)?",
+   "options": {
+    "A": "Section 23",
+    "B": "Section 26",
+    "C": "Section 31"
+   },
+   "correct": "A",
+   "explanation": "Section 23 imports the Taxes Act returns/assessment provisions mutatis mutandis (notably excluding s 37A self-assessment). Section 26 is payment; section 31 is third-party reporting.",
+   "source_ref": "Section B; Table 1; CGT Act s 23",
+   "tags": [
+    "s23",
+    "returns and assessments",
+    "import"
+   ]
+  },
+  {
+   "qid": 1821,
+   "qref": "TT-001821",
+   "id": "cgtadministration-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which CGT Act section imports the Taxes Act general anti-avoidance rule (Taxes Act s 98)?",
+   "options": {
+    "A": "Section 29",
+    "B": "Section 28",
+    "C": "Section 24"
+   },
+   "correct": "A",
+   "explanation": "Section 29 imports the Taxes Act GAAR (s 98), so CGT-avoidance schemes can be reconstructed exactly as income-tax schemes are. Section 28 imports double-tax relief (s 91); section 24 imports representative-taxpayer provisions.",
+   "source_ref": "Section B; Table 1; CGT Act s 29",
+   "tags": [
+    "s29",
+    "GAAR",
+    "anti-avoidance"
+   ]
+  },
+  {
+   "qid": 1822,
+   "qref": "TT-001822",
+   "id": "cgtadministration-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which CGT Act section imports the Taxes Act representative-taxpayer and agent provisions (ss 53-61)?",
+   "options": {
+    "A": "Section 24",
+    "B": "Section 27",
+    "C": "Section 30A"
+   },
+   "correct": "A",
+   "explanation": "Section 24 imports the Taxes Act representative-taxpayer and agent provisions (ss 53-56, 58-61), letting ZIMRA look to executors, trustees, public officers and appointed agents for CGT. Section 27 imports offences; section 30A is the transfer gate.",
+   "source_ref": "Section B; Section D (representative taxpayers); CGT Act s 24",
+   "tags": [
+    "s24",
+    "representative taxpayers",
+    "agents"
+   ]
+  },
+  {
+   "qid": 1823,
+   "qref": "TT-001823",
+   "id": "cgtadministration-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Through which CGT Act section are the Taxes Act offences (ss 81-86) and penalties imported?",
+   "options": {
+    "A": "Section 27",
+    "B": "Free-standing CGT sections 65 and 66",
+    "C": "Section 26"
+   },
+   "correct": "A",
+   "explanation": "Offences, evidence, forms/service and regulations are imported via section 27 (Taxes Act ss 81-90). The ZIMRA guide's reference to 'sections 65/66' is its own shorthand; the CGT Act as read has no operative ss 65/66 — cite the imported s 27 basis.",
+   "source_ref": "Section B; Section F pitfall 10; CGT Act s 27",
+   "tags": [
+    "s27",
+    "offences",
+    "imported penalties"
+   ]
+  },
+  {
+   "qid": 1824,
+   "qref": "TT-001824",
+   "id": "cgtadministration-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A depositary acting in the ordinary course of business (conveyancer, estate agent, broker, financial institution) must register:",
+   "options": {
+    "A": "Within 30 days under section 22FA — failure being a criminal offence",
+    "B": "Within 12 months, with no sanction",
+    "C": "Only when first audited"
+   },
+   "correct": "A",
+   "explanation": "Section 22FA requires depositaries to register within 30 days of commencing the business, and failure is a criminal offence (level 3 / 1 month). They must also file monthly s 22G returns accompanied by the tax.",
+   "source_ref": "Executive Summary; Section C Function 1; Section D; Table 3; CGT Act s 22FA",
+   "tags": [
+    "s22FA",
+    "depositary registration",
+    "30 days"
+   ]
+  },
+  {
+   "qid": 1825,
+   "qref": "TT-001825",
+   "id": "cgtadministration-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How often does a depositary file the section 22G return, and what accompanies it?",
+   "options": {
+    "A": "Monthly, accompanied by the withholding tax collected",
+    "B": "Annually, with no payment",
+    "C": "Per disposal, like the CGT 1"
+   },
+   "correct": "A",
+   "explanation": "Section 22G requires a monthly depositary return accompanied by the CGWT collected — the collector's return, distinct from the seller's per-disposal CGT 1. It is not annual and is not per-disposal.",
+   "source_ref": "Section B; Section C; Table 2; CGT Act s 22G",
+   "tags": [
+    "s22G",
+    "monthly return",
+    "depositary"
+   ]
+  },
+  {
+   "qid": 1826,
+   "qref": "TT-001826",
+   "id": "cgtadministration-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo sells ZSE-listed shares for USD 30,000; her broker withholds 1% as the final tax. What must Rudo file?",
+   "options": {
+    "A": "A CGT 1 plus a certificate application",
+    "B": "Nothing — the listed-security 1% withholding (USD 300) is final, so no CGT 1 is normally required",
+    "C": "A monthly s 22G return"
+   },
+   "correct": "B",
+   "explanation": "The 1% withholding on listed shares (30,000 × 1% = USD 300) is the final tax (Finance Act s 39(a)), so the CGT 1 is not normally required — the lightest administrative footprint in the system. The s 22G return is the broker's duty, not Rudo's.",
+   "source_ref": "Section C Function 2; Section D (listed shares); ZIMRA CGT 1 guide",
+   "tags": [
+    "scenario",
+    "listed shares",
+    "1% final",
+    "no CGT 1"
+   ]
+  },
+  {
+   "qid": 1827,
+   "qref": "TT-001827",
+   "id": "cgtadministration-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which disposal does NOT require a Form CGT 1?",
+   "options": {
+    "A": "A disposal of unlisted shares with a taxable gain",
+    "B": "A disposal wholly exempt under section 10",
+    "C": "A sale of immovable property with a taxable gain"
+   },
+   "correct": "B",
+   "explanation": "A wholly s 10-exempt disposal needs no CGT 1. Unlisted shares and all immovable property with any taxable element require a per-disposal CGT 1, even from a taxpayer who files nothing else.",
+   "source_ref": "Section B; Section C Function 2; Section F pitfall 3; ZIMRA CGT 1 guide",
+   "tags": [
+    "CGT 1",
+    "wholly exempt",
+    "no return"
+   ]
+  },
+  {
+   "qid": 1828,
+   "qref": "TT-001828",
+   "id": "cgtadministration-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The Form CGT 1 is filed:",
+   "options": {
+    "A": "Per disposal on the ZIMRA Self-Service Portal (SSP)",
+    "B": "Once a year for all disposals combined",
+    "C": "Only on paper at a ZIMRA branch"
+   },
+   "correct": "A",
+   "explanation": "The CGT 1 is filed per disposal on the SSP — one per property, one per separate unlisted-securities disposal. Bundling disposals onto one form is an administrative error.",
+   "source_ref": "Section C Function 2; Section F pitfall 4; ZIMRA CGT 1 guide",
+   "tags": [
+    "CGT 1",
+    "per disposal",
+    "SSP"
+   ]
+  },
+  {
+   "qid": 1829,
+   "qref": "TT-001829",
+   "id": "cgtadministration-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In what currency are the CGT 1 return and payment made?",
+   "options": {
+    "A": "Always USD",
+    "B": "The currency of the consideration per Finance Act s 39A — USD for foreign-currency sales, ZiG for ZiG sales (mixed sales split)",
+    "C": "Always ZiG"
+   },
+   "correct": "B",
+   "explanation": "Section 39A of the Finance Act fixes the currency: the tax follows the currency of the sale — USD for foreign-currency sales, ZiG for ZiG sales, with mixed sales split. A USD sale declared in ZiG is wrong, and 'purported' ZWL sales are presumed USD (s 39A(11)).",
+   "source_ref": "Section C Function 3; Section F pitfall 5; Finance Act s 39A",
+   "tags": [
+    "s39A",
+    "currency",
+    "USD/ZiG"
+   ]
+  },
+  {
+   "qid": 1830,
+   "qref": "TT-001830",
+   "id": "cgtadministration-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A seller and buyer agree the buyer pays the seller directly and ask the conveyancer only to do the deed of transfer, hoping to avoid CGT. Why does this fail?",
+   "options": {
+    "A": "It succeeds — paying directly avoids the depositary",
+    "B": "Sections 30A/32 bar the Registrar of Deeds from registering the transfer without a ZIMRA CGT-paid certificate, and s 31 reports the transfer — so the buyer cannot get title until the tax is paid",
+    "C": "CGT only applies if a broker is involved"
+   },
+   "correct": "B",
+   "explanation": "Even if the buyer pays directly, the transfer gate (ss 30A/32) blocks registration without a CGT-paid certificate, so the buyer cannot become registered owner until the tax is settled. Section 31 also reports the transfer. If withholding was missed, the duty cascades to the seller (s 22E), who must still file a CGT 1 and pay within 30 days.",
+   "source_ref": "Section G Q2; Section H Answer 2; CGT Act ss 30A/32, 31, 26",
+   "tags": [
+    "scenario",
+    "transfer gate",
+    "unavoidable"
+   ]
+  },
+  {
+   "qid": 1831,
+   "qref": "TT-001831",
+   "id": "cgtadministration-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "ZIMRA issues an additional CGT assessment five years after a disposal, alleging the seller understated the price. Is ZIMRA within time?",
+   "options": {
+    "A": "No — additional assessments must be raised within 12 months",
+    "B": "Yes — imported Taxes Act s 47 (via s 23) permits re-opening within 6 years (and anytime on fraud/misrepresentation/wilful non-disclosure); five years is within the window",
+    "C": "No — CGT assessments can never be re-opened"
+   },
+   "correct": "B",
+   "explanation": "Section 47 (imported via s 23) allows additional assessments within 6 years, and at any time where there is fraud, misrepresentation or wilful non-disclosure. Five years is inside the 6-year window, so ZIMRA is within time.",
+   "source_ref": "Section C Function 5; Section G Q5; Section H Answer 5; CGT Act s 23 (Taxes Act s 47)",
+   "tags": [
+    "s47",
+    "6-year re-opening",
+    "additional assessment"
+   ]
+  },
+  {
+   "qid": 1832,
+   "qref": "TT-001832",
+   "id": "cgtadministration-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On a deceased estate that disposes of the deceased's property, who files the CGT 1 and is the representative taxpayer?",
+   "options": {
+    "A": "The executor of the estate (under the s 24 imported representative-taxpayer machinery)",
+    "B": "The heir personally",
+    "C": "The Registrar of Deeds"
+   },
+   "correct": "A",
+   "explanation": "The executor is the representative taxpayer (imported s 24 / Taxes Act ss 53-61): they file the CGT 1, pay the CGT, and obtain the s 30A certificate. The executor has a s 55 indemnity from estate assets but personal liability (s 56) if they distribute before providing for the tax.",
+   "source_ref": "Section D (deceased estates); CGT Act s 24",
+   "tags": [
+    "executor",
+    "representative taxpayer",
+    "deceased estate"
+   ]
+  },
+  {
+   "qid": 1833,
+   "qref": "TT-001833",
+   "id": "cgtadministration-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a company, who is the point of contact answerable for CGT compliance?",
+   "options": {
+    "A": "The public officer (Taxes Act s 61, imported by s 24)",
+    "B": "The largest shareholder",
+    "C": "The external auditor"
+   },
+   "correct": "A",
+   "explanation": "The public officer (s 61, imported via s 24) is the company's point of contact and the person answerable for its CGT compliance. For a trust it is the trustee; for an absent/non-resident taxpayer ZIMRA may look to an appointed agent (s 58).",
+   "source_ref": "Section D; CGT Act s 24 (Taxes Act s 61)",
+   "tags": [
+    "public officer",
+    "company",
+    "s61"
+   ]
+  },
+  {
+   "qid": 1834,
+   "qref": "TT-001834",
+   "id": "cgtadministration-q23",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Distinguish the s 30A/32 certificate from the s 22C clearance certificate.",
+   "options": {
+    "A": "They are the same certificate",
+    "B": "The s 22C clearance certificate authorises RELEASE OF FUNDS without withholding; the s 30A/32 certificate confirms CGT PAID so the TRANSFER can be registered",
+    "C": "Both authorise release of funds"
+   },
+   "correct": "B",
+   "explanation": "They serve different purposes at different stages: the s 22C(5) clearance certificate lets a depositary release funds without withholding (e.g. small/exempt gain); the s 30A/32 certificate confirms the CGT is paid so the transfer can be registered. Conflating them is a common error.",
+   "source_ref": "Section F pitfall 6; CGT Act ss 22C, 30A, 32",
+   "tags": [
+    "certificates",
+    "s22C clearance vs s30A"
+   ]
+  },
+  {
+   "qid": 1835,
+   "qref": "TT-001835",
+   "id": "cgtadministration-q24",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does 'mutatis mutandis' require the practitioner to do with an imported Taxes Act provision?",
+   "options": {
+    "A": "Apply it word-for-word with no changes",
+    "B": "Translate it into its CGT context — the structure of the duty carries across while the subject shifts from income to capital gains",
+    "C": "Ignore it unless re-enacted in the CGT Act"
+   },
+   "correct": "B",
+   "explanation": "'Mutatis mutandis' means 'with the necessary changes': e.g. Taxes Act s 46 additional tax for understated INCOME becomes additional tax for understated CAPITAL GAIN. The structure (6-year re-opening, 100% additional tax, 30-day objection) carries across; the subject matter shifts.",
+   "source_ref": "Section C (mutatis mutandis); Section H Answer 1; CGT Act ss 23-29",
+   "tags": [
+    "mutatis mutandis",
+    "translation",
+    "import"
+   ]
+  },
+  {
+   "qid": 1836,
+   "qref": "TT-001836",
+   "id": "cgtadministration-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which CGT Act section imports the Taxes Act double-taxation relief (s 91), relevant to cross-border disposals?",
+   "options": {
+    "A": "Section 28",
+    "B": "Section 29",
+    "C": "Section 26"
+   },
+   "correct": "A",
+   "explanation": "Section 28 imports Taxes Act s 91 (relief from double taxation). Section 29 imports the GAAR (s 98); section 26 is the payment provision.",
+   "source_ref": "Section B; Table 1; CGT Act s 28",
+   "tags": [
+    "s28",
+    "double-tax relief",
+    "cross-border"
+   ]
+  },
+  {
+   "qid": 1837,
+   "qref": "TT-001837",
+   "id": "cgtadministration-q26",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tafara, an occasional seller with no TIN, sells his investment flat. How does he get registered?",
+   "options": {
+    "A": "He must register for income tax first and wait 12 months",
+    "B": "Filing the CGT 1 on the SSP triggers CGT registration and the SSP issues him a TIN as part of that registration",
+    "C": "He cannot sell until he registers a company"
+   },
+   "correct": "B",
+   "explanation": "The seller track is light: filing the first CGT 1 on the SSP triggers CGT registration and TIN issuance. The disposal itself triggers registration; occasional sellers are caught at the transfer gate regardless of prior registration.",
+   "source_ref": "Section C Function 1; Section D (Tafara); Table 3; ZIMRA CGT 1 guide",
+   "tags": [
+    "scenario",
+    "occasional seller",
+    "TIN issuance"
+   ]
+  },
+  {
+   "qid": 1838,
+   "qref": "TT-001838",
+   "id": "cgtadministration-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 26, the transfer gate means that for immovable property the conveyancer usually:",
+   "options": {
+    "A": "Pays the CGT a year after transfer",
+    "B": "Withholds and remits the tax BEFORE transfer, because s 30A blocks registration until the tax is paid — so payment often precedes the 30-day deadline",
+    "C": "Never deals with the CGT"
+   },
+   "correct": "B",
+   "explanation": "Because s 30A blocks registration until the CGT is paid, the conveyancer withholds and remits before transfer, so in practice payment usually precedes the formal 30-day s 26 deadline. The gate brings collection forward to the transfer event.",
+   "source_ref": "Section C Function 3; Section A; CGT Act s 26, s 30A",
+   "tags": [
+    "s26",
+    "s30A",
+    "withhold before transfer"
+   ]
+  },
+  {
+   "qid": 1839,
+   "qref": "TT-001839",
+   "id": "cgtadministration-q28",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the corporate seller's CGT 1 need to reconcile to the Deeds Registry record?",
+   "options": {
+    "A": "Because the Registrar reports every transfer (names and price) to ZIMRA under s 31, so a declared price below the registered price is a prime audit flag",
+    "B": "Because the Registrar sets the CGT rate",
+    "C": "Because the CGT 1 is filed at the Deeds Registry"
+   },
+   "correct": "A",
+   "explanation": "Under s 31 the Deeds Registry reports every property transfer to ZIMRA with names and price, giving an independent dataset. A CGT 1 declaring a price below the registered price will not reconcile and is a direct audit flag.",
+   "source_ref": "Section D (large corporates); Section F pitfall 8; CGT Act s 31",
+   "tags": [
+    "s31",
+    "reconciliation",
+    "audit flag"
+   ]
+  },
+  {
+   "qid": 1840,
+   "qref": "TT-001840",
+   "id": "cgtadministration-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case confirms the mutatis mutandis read-across of the Taxes Act machinery into CGT?",
+   "options": {
+    "A": "Sommer Ranching (Pvt) Ltd v Commissioner of Taxes 99-SC-065",
+    "B": "Sabeta M v Commissioner-General, ZIMRA 12-HH-079",
+    "C": "Paperhole Investments v ZIMRA 24-HH-149"
+   },
+   "correct": "A",
+   "explanation": "Sommer Ranching 99-SC-065 confirms the mutatis mutandis read-across of the Taxes Act assessment, agent and enforcement machinery into CGT (the mechanism by which ss 23, 24, 27-29 operate). Sabeta M concerns the certificate; Paperhole concerns assessment validity.",
+   "source_ref": "Section E; CGT Act ss 23-29",
+   "tags": [
+    "case law",
+    "Sommer Ranching",
+    "read-across"
+   ]
+  },
+  {
+   "qid": 1841,
+   "qref": "TT-001841",
+   "id": "cgtadministration-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Three different CGT returns are distinguished in the lesson. Which correctly matches filer to return?",
+   "options": {
+    "A": "Seller files the CGT 1 (declare & pay); depositary files the s 22G monthly return (collect & remit); Registrar files the s 31 notification (third-party report)",
+    "B": "ZIMRA files all three",
+    "C": "The buyer files the CGT 1; the seller files the s 31 notification"
+   },
+   "correct": "A",
+   "explanation": "The seller (or depositary on their behalf) files the CGT 1 to declare and pay; the depositary files the monthly s 22G return to collect and remit; the Registrar of Deeds files the s 31 notification to report transfers. Three filers, three purposes.",
+   "source_ref": "Section C; Table 2; Section H Answer 4; CGT Act ss 22G, 31",
+   "tags": [
+    "three returns",
+    "filers",
+    "comparison"
+   ]
+  },
+  {
+   "qid": 1842,
+   "qref": "TT-001842",
+   "id": "cgtadministration-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The five administrative functions of CGT, in the order the lesson presents them, are:",
+   "options": {
+    "A": "Identification/registration → declaration (CGT 1) → payment/currency → transfer gate & reporting → verification/assessment/enforcement",
+    "B": "Payment → exemption → refund → appeal → closure",
+    "C": "Audit → penalty → prosecution → recovery → write-off"
+   },
+   "correct": "A",
+   "explanation": "The cycle is: register → declare (CGT 1) → pay (s 26, currency s 39A) → gate/report (ss 30A/32, s 31) → verify/assess/enforce (imported s 23/s 27/s 29). Each function maps to specific provisions.",
+   "source_ref": "Section C (five functions); Section I; CGT Act ss 22FA-32",
+   "tags": [
+    "five functions",
+    "administrative cycle"
+   ]
+  },
+  {
+   "qid": 1843,
+   "qref": "TT-001843",
+   "id": "cgtadministration-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the 'policy insight' the lesson gives for why CGT administration is built around the transfer gate?",
+   "options": {
+    "A": "To make the tax voluntary",
+    "B": "It solves the 'episodic tax' problem by anchoring collection to the transfer event and refusing to register title until the tax is paid — turning a one-off, easily-evaded tax into a reliably collected one",
+    "C": "To raise the CGT rate"
+   },
+   "correct": "B",
+   "explanation": "CGT falls on episodic, one-off events that are easy to ignore after the fact. Registration-gating plus third-party reporting plus imported assessment powers anchor collection to the transfer event, making a one-off tax reliably collected.",
+   "source_ref": "Section A; Section I (policy insight); CGT Act ss 30A/32, 31",
+   "tags": [
+    "policy insight",
+    "episodic tax",
+    "transfer gate"
+   ]
+  },
+  {
+   "qid": 1844,
+   "qref": "TT-001844",
+   "id": "cgtadministration-q33",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A depositary that gets its withholding/remittance wrong exposes its partners to which consequence under section 22H?",
+   "options": {
+    "A": "A 15% penalty and personal liability",
+    "B": "No consequence",
+    "C": "Loss of the seller's TIN"
+   },
+   "correct": "A",
+   "explanation": "Getting CGWT withholding/remittance wrong exposes the depositary (e.g. a conveyancing firm's partners) to the 15% penalty and personal liability under s 22H — CGT administration is a continuous monthly compliance cycle with real consequences.",
+   "source_ref": "Section D (depositary's compliance burden); CGT Act s 22H",
+   "tags": [
+    "s22H",
+    "15% penalty",
+    "personal liability"
+   ]
+  }
+ ]
+}

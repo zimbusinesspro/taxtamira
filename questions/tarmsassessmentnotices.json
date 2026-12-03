@@ -1,0 +1,731 @@
+{
+ "lesson_slug": "tarmsassessmentnotices",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Assessment Notices in TaRMS: Reading, Verifying and Responding to ZIMRA Assessments",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3485,
+   "qref": "TT-003485",
+   "id": "tarmsassessmentnotices-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is the date printed on a notice of assessment one of the most consequential dates in Zimbabwean tax practice?",
+   "options": {
+    "A": "It fixes the exchange rate used to convert the liability",
+    "B": "The 30-day objection window runs from it, not from when the taxpayer reads the notice",
+    "C": "It is the date interest stops accruing on the assessed tax"
+   },
+   "correct": "B",
+   "explanation": "The objection window (ITA s 62(1)/s 51(3); VAT s 32(3)/s 31(6)) is 30 days from the date of the notice - not from when it is read or forwarded. A notice unread for five weeks has already extinguished the ordinary right to object. It does not fix an exchange rate (A) or stop interest (C).",
+   "source_ref": "Executive Summary; Section A (the 30-day fuse); s 51(3); s 62(1)",
+   "tags": [
+    "30-day",
+    "objection-window",
+    "notice-date"
+   ]
+  },
+  {
+   "qid": 3486,
+   "qref": "TT-003486",
+   "id": "tarmsassessmentnotices-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In the SSP, ordinary liability assessment notices are found in which module/page?",
+   "options": {
+    "A": "Taxpayer Accounting -> Assessment Notices",
+    "B": "Tax Return Management -> Submitted Tax Returns",
+    "C": "E-Messaging -> Inbox"
+   },
+   "correct": "A",
+   "explanation": "Assessment notices live on the Assessment Notices page of the Taxpayer Accounting module (with a sibling Audit Assessment Notices page for post-audit assessments), and an alert is pushed to Notifications. Submitted Tax Returns (B) is for returns; E-Messaging (C) is for routine queries, not notices or objections.",
+   "source_ref": "Executive Summary; Section C.2 (where notices live)",
+   "tags": [
+    "SSP",
+    "Taxpayer-Accounting",
+    "location"
+   ]
+  },
+  {
+   "qid": 3487,
+   "qref": "TT-003487",
+   "id": "tarmsassessmentnotices-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under ITA s 51(3) (enforced in Barclays Bank v ZIMRA), the notice of assessment itself must tell the taxpayer that:",
+   "options": {
+    "A": "payment is due within 7 days of issue",
+    "B": "any objection must be sent to the Commissioner within 30 days after the date of the notice",
+    "C": "the assessment is automatically final and cannot be challenged"
+   },
+   "correct": "B",
+   "explanation": "Section 51(3) requires the Commissioner to state in the notice that any objection must be sent within 30 days after the date of the notice; a notice silent on the objection right is defective (Barclays Bank of Zimbabwe v ZIMRA 04-HH-162). It does not impose a 7-day payment rule (A) and the assessment is challengeable within the window (C).",
+   "source_ref": "Section B.1 (s 51(3)); Barclays Bank 04-HH-162",
+   "tags": [
+    "s51(3)",
+    "objection-statement",
+    "Barclays"
+   ]
+  },
+  {
+   "qid": 3488,
+   "qref": "TT-003488",
+   "id": "tarmsassessmentnotices-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "ITA s 45(1) lets the Commissioner raise an ESTIMATED assessment in which situations?",
+   "options": {
+    "A": "only where the taxpayer is about to leave Zimbabwe",
+    "B": "where the taxpayer defaults in furnishing a return, the Commissioner is not satisfied with the return/information, or the taxpayer is about to leave Zimbabwe",
+    "C": "only where ZIMRA has completed a full audit"
+   },
+   "correct": "B",
+   "explanation": "Section 45(1) gives three grounds for an estimated assessment: default in furnishing a return or information; the Commissioner is not satisfied with the return/information; or he believes the taxpayer is about to leave Zimbabwe. The leaving-Zimbabwe ground (A) is only one of three; a completed audit (C) is not required.",
+   "source_ref": "Section B.1 (s 45 estimated assessments)",
+   "tags": [
+    "s45",
+    "estimated-assessment"
+   ]
+  },
+  {
+   "qid": 3489,
+   "qref": "TT-003489",
+   "id": "tarmsassessmentnotices-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 46(1a), additional tax for a REPEAT default or omission (after a previous s 46(1) charge) is:",
+   "options": {
+    "A": "remitted entirely as a first-offence concession",
+    "B": "2x the amount otherwise payable - in effect 200% exposure",
+    "C": "capped at 50% of the principal tax"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1a) doubles the additional amount (2x) for a repeat default or omission after a previous s 46(1) charge - in effect a 200% exposure. There is no first-offence remittance (A) or 50% cap (C); s 46(6) remission is discretionary and depends on absence of intent.",
+   "source_ref": "Section B.1 (s 46(1a))",
+   "tags": [
+    "s46(1a)",
+    "additional-tax",
+    "repeat",
+    "200%"
+   ]
+  },
+  {
+   "qid": 3490,
+   "qref": "TT-003490",
+   "id": "tarmsassessmentnotices-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 48(3), the Commissioner must pay refund interest on overpaid tax not refunded within:",
+   "options": {
+    "A": "30 days of the refund claim",
+    "B": "60 days of the later of the refund claim or completion of the assessment",
+    "C": "6 years of the notice of assessment"
+   },
+   "correct": "B",
+   "explanation": "Section 48(3) (rate per SI 212/2022) requires interest where overpaid tax is not refunded within 60 days of the later of the claim or completion of the assessment - unless the overpayment was due to the taxpayer's own incomplete/defective return (Delta Beverages 16-HH-378). 30 days (A) is wrong; 6 years (C) is the s 48 claim period, not the interest trigger.",
+   "source_ref": "Section B.1 (s 48(3)); SI 212/2022; Delta Beverages 16-HH-378",
+   "tags": [
+    "s48(3)",
+    "refund-interest",
+    "60-day"
+   ]
+  },
+  {
+   "qid": 3491,
+   "qref": "TT-003491",
+   "id": "tarmsassessmentnotices-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "An assessment AGREED with the taxpayer under s 45(2) is distinctive because:",
+   "options": {
+    "A": "it carries an automatic 100% additional-tax loading",
+    "B": "no objection or appeal lies against it (sign with care)",
+    "C": "it can be re-opened only by the taxpayer, never by ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "An agreed assessment under s 45(2) (like an agreed additional-tax amount under s 46(7)) is not subject to objection or appeal - its defining feature. There is no automatic penalty (A); and the proviso preserves a ZIMRA re-opening power (subject to s 47) where the taxpayer withheld information, so C is wrong.",
+   "source_ref": "Section B.1 (s 45(2)); Section C.1 family 3; Section F pitfall 6",
+   "tags": [
+    "s45(2)",
+    "agreed-assessment",
+    "non-objectionable"
+   ]
+  },
+  {
+   "qid": 3492,
+   "qref": "TT-003492",
+   "id": "tarmsassessmentnotices-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under Zimbabwe's 'pay-now-argue-later' rule (ITA s 69; VAT s 36), lodging an objection:",
+   "options": {
+    "A": "automatically suspends the obligation to pay the assessed tax",
+    "B": "does NOT by itself suspend collection - the assessed amount still posts and is collectible",
+    "C": "extends the payment due date by 3 months"
+   },
+   "correct": "B",
+   "explanation": "Pay-now-argue-later (s 69; VAT s 36) means an objection does not suspend the obligation to pay unless the Commissioner directs otherwise; the assessed amount sits in the Single Account where oldest-first allocation can divert routine payments. It neither suspends payment (A) nor extends the due date (C).",
+   "source_ref": "Section C.3 step 7; Section F pitfall 5; s 69; VAT s 36",
+   "tags": [
+    "pay-now-argue-later",
+    "s69",
+    "collection"
+   ]
+  },
+  {
+   "qid": 3493,
+   "qref": "TT-003493",
+   "id": "tarmsassessmentnotices-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "VAT s 66 additional tax (for evasion) is chargeable up to what amount, and on what condition?",
+   "options": {
+    "A": "up to 100% of the evaded tax/excess refund, where there is intent to evade or to obtain an excessive refund",
+    "B": "up to 200%, with no requirement of intent",
+    "C": "a flat 15% of the supply value"
+   },
+   "correct": "A",
+   "explanation": "Section 66 charges additional tax not exceeding 100% of the evaded tax or excessive s 44 refund, and requires INTENT to evade or to obtain the excess; the amount is assessed by the Commissioner (s 66(2)) and itemised in the s 31(5) notice. There is no intent-free 200% (B); it is not a 15% supply charge (C).",
+   "source_ref": "Section B.2 (s 66); Section C.1 family 5",
+   "tags": [
+    "VAT",
+    "s66",
+    "evasion",
+    "intent"
+   ]
+  },
+  {
+   "qid": 3494,
+   "qref": "TT-003494",
+   "id": "tarmsassessmentnotices-q10",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "If the Commissioner does not respond to an objection, after what period is the objection 'deemed disallowed', starting the appeal clock?",
+   "options": {
+    "A": "30 days",
+    "B": "3 months",
+    "C": "6 years"
+   },
+   "correct": "B",
+   "explanation": "Under the ITA s 62(4) proviso (and VAT s 32(4)), an objection not answered within 3 months is deemed disallowed, which starts the appeal clock (D Bank; Stanbic; Omnia). 30 days (A) is the objection/appeal-lodging window; 6 years (C) is the re-opening/refund prescription.",
+   "source_ref": "Section B.1 (s 62(4) proviso); Section C.4; Section F pitfall 4",
+   "tags": [
+    "deemed-disallowance",
+    "3-month",
+    "appeal"
+   ]
+  },
+  {
+   "qid": 3495,
+   "qref": "TT-003495",
+   "id": "tarmsassessmentnotices-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which of the following is MANDATORY content of a VAT notice of assessment under s 31(5)?",
+   "options": {
+    "A": "the taxpayer's bank account details and credit rating",
+    "B": "the amount on which tax is payable, the tax payable, any s 66 additional tax, and the tax period",
+    "C": "only the total amount due, with no breakdown required"
+   },
+   "correct": "B",
+   "explanation": "Section 31(5) requires the written notice to state the amount on which tax is payable, the amount of tax payable, the amount of any additional tax under s 66, and the tax period to which the assessment relates (Contitouch Technologies 25-HH-057), plus the 30-day objection statement under s 31(6). Bank/credit details (A) are not required; a bare total (C) is non-compliant.",
+   "source_ref": "Section B.2 (s 31(5)); Section H Answer 2; Contitouch 25-HH-057",
+   "tags": [
+    "VAT",
+    "s31(5)",
+    "notice-content"
+   ]
+  },
+  {
+   "qid": 3496,
+   "qref": "TT-003496",
+   "id": "tarmsassessmentnotices-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 47 proviso (ii), ZIMRA may make an additional assessment MORE than 6 years after the end of the relevant year of assessment only where:",
+   "options": {
+    "A": "the taxpayer consents in writing to the re-opening",
+    "B": "the Commissioner is satisfied the adjustment is necessary as a result of fraud, misrepresentation or wilful non-disclosure of facts - then at any time",
+    "C": "the assessed amount exceeds USD 100,000"
+   },
+   "correct": "B",
+   "explanation": "Section 47 proviso (ii) bars adjustment after 6 years from the end of the relevant year UNLESS the Commissioner is satisfied it is necessary because of fraud, misrepresentation or wilful non-disclosure, in which case it may be made at any time (Deb; Man; Bath; M Safaris; IAB; Zimplats). Taxpayer consent (A) and a dollar threshold (C) are not the trigger.",
+   "source_ref": "Section B.1 (s 47 proviso (ii)); Section C.4",
+   "tags": [
+    "s47",
+    "6-year",
+    "fraud-gate",
+    "prescription"
+   ]
+  },
+  {
+   "qid": 3497,
+   "qref": "TT-003497",
+   "id": "tarmsassessmentnotices-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The s 47 proviso (i) 'prevailing practice' rule operates to:",
+   "options": {
+    "A": "bar an additional assessment where the original assessment followed the practice generally prevailing at the time (XYZ; Astra Holdings)",
+    "B": "allow ZIMRA to re-open any year whenever its practice later changes",
+    "C": "extend the re-opening period from 6 to 10 years"
+   },
+   "correct": "A",
+   "explanation": "Proviso (i) protects the taxpayer: no s 47 adjustment if the original assessment followed the practice generally prevailing at the time (XYZ v CoT; Astra Holdings). It does not let ZIMRA re-open on a later change of practice (B), nor does it touch the time limit (C).",
+   "source_ref": "Section B.1 (s 47 proviso (i)); Section D.3; XYZ; Astra Holdings",
+   "tags": [
+    "s47",
+    "prevailing-practice",
+    "shield"
+   ]
+  },
+  {
+   "qid": 3498,
+   "qref": "TT-003498",
+   "id": "tarmsassessmentnotices-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On the s 46(6) remission discretion, GC (Pvt) Ltd v ZIMRA establishes that:",
+   "options": {
+    "A": "remission is automatic once any penalty is challenged",
+    "B": "acting on professional advice does NOT lessen the taxpayer's blameworthiness",
+    "C": "remission is available only to first-time taxpayers"
+   },
+   "correct": "B",
+   "explanation": "Section 46(6) allows remission where the default was not due to intent to defraud, postpone payment or evade. GC (Pvt) Ltd holds that 'my accountant was handling it' / acting on professional advice does not lessen blameworthiness. Remission is discretionary, not automatic on challenge (A), and is not limited to first-timers (C).",
+   "source_ref": "Section B.1 (s 46(6)); Section D.1; GC (Pvt) Ltd 15-HH-759",
+   "tags": [
+    "s46(6)",
+    "remission",
+    "GC"
+   ]
+  },
+  {
+   "qid": 3499,
+   "qref": "TT-003499",
+   "id": "tarmsassessmentnotices-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer disagrees with an assessment and fires off an E-Message saying so. Why does the lesson treat this as a failed objection?",
+   "options": {
+    "A": "E-Messaging is for routine queries; a formal objection must go through Case Management, in writing, with detailed grounds",
+    "B": "E-Messages are valid objections only if sent within 7 days",
+    "C": "objections can only be made by telephone to the regional office"
+   },
+   "correct": "A",
+   "explanation": "Pitfall 2: E-Messaging is for routine queries (clarification, allocation requests); it is NOT the s 62/s 32 objection channel. A formal objection is lodged via Case Management, in writing, with detailed grounds (s 62(3); VAT s 32(2)). There is no 7-day E-Message rule (B), and objections are not made by phone (C).",
+   "source_ref": "Section C.3 step 7; Section F pitfall 2; s 62(3)",
+   "tags": [
+    "objection-channel",
+    "Case-Management",
+    "E-Messaging"
+   ]
+  },
+  {
+   "qid": 3500,
+   "qref": "TT-003500",
+   "id": "tarmsassessmentnotices-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 62(3) (as applied in GC (Pvt) Ltd), an objection that simply states 'we disagree with the assessment' is:",
+   "options": {
+    "A": "sufficient, because the assessment itself supplies the detail",
+    "B": "not a valid objection in law - the statute demands grounds specified in detail, and appeal grounds are caged by the objection grounds",
+    "C": "valid only for VAT, not income tax"
+   },
+   "correct": "B",
+   "explanation": "Section 62(3) requires objections to be in writing and to specify the grounds in detail (GC (Pvt) Ltd). 'We disagree' is not an objection in law; because appeal grounds are later limited by the objection grounds, the objection should be drafted as if drafting the appeal. The detail requirement applies to both taxes (so A and C are wrong).",
+   "source_ref": "Section B.1 (s 62(3)); Section F pitfall 3; GC 15-HH-759",
+   "tags": [
+    "s62(3)",
+    "detailed-grounds",
+    "objection"
+   ]
+  },
+  {
+   "qid": 3501,
+   "qref": "TT-003501",
+   "id": "tarmsassessmentnotices-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Once an assessment becomes 'final and conclusive' under s 62(5) (no objection, or objection disallowed/withdrawn), the key consequence is that:",
+   "options": {
+    "A": "the merits can still be freely re-argued during recovery proceedings",
+    "B": "the merits cannot be re-argued in recovery proceedings, and the Commissioner's certificate is conclusive evidence (Trek Petroleum 17-SC-056)",
+    "C": "interest is automatically cancelled"
+   },
+   "correct": "B",
+   "explanation": "Under s 62(5)-(6), an unobjected, disallowed or withdrawn assessment is final and conclusive; the merits then cannot be re-argued in recovery proceedings (ITA s 78(2)), and the Commissioner's certificate is conclusive evidence (s 79; VAT s 42; Trek Petroleum 17-SC-056). The merits are NOT re-arguable (A), and interest is not cancelled (C).",
+   "source_ref": "Section A (finality); Section B.1 (s 62(5)-(6)); Trek Petroleum 17-SC-056",
+   "tags": [
+    "finality",
+    "s62(5)",
+    "Trek"
+   ]
+  },
+  {
+   "qid": 3502,
+   "qref": "TT-003502",
+   "id": "tarmsassessmentnotices-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In Paperhole Investments v ZIMRA, the court held that an assessment raised on GROSS rather than taxable income is:",
+   "options": {
+    "A": "valid but subject to a higher penalty",
+    "B": "invalid - though the taxpayer should still lodge a protective objection in time",
+    "C": "valid only for VAT-registered operators"
+   },
+   "correct": "B",
+   "explanation": "Paperhole Investments 24-HH-149 holds an assessment on gross (rather than taxable) income invalid. But the lesson warns against assuming invalidity excuses inaction: object within 30 days AND reserve the validity point (pitfall 9; Linda Shoes on premature objections). It is not merely a higher-penalty matter (A) or VAT-only (C).",
+   "source_ref": "Section C.3 step 5; Section F pitfall 9; Paperhole 24-HH-149",
+   "tags": [
+    "validity",
+    "gross-income",
+    "Paperhole"
+   ]
+  },
+  {
+   "qid": 3503,
+   "qref": "TT-003503",
+   "id": "tarmsassessmentnotices-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On a garnishee order, ZIMRA v Packers International establishes that a garnishee:",
+   "options": {
+    "A": "is itself an assessment that must be objected to within 30 days",
+    "B": "is merely a collecting mechanism - not objectionable itself, and no bar to objecting to the underlying assessment",
+    "C": "permanently extinguishes the right to object to the underlying assessment"
+   },
+   "correct": "B",
+   "explanation": "Packers International 16-SC-028 holds a garnishee is a collecting mechanism, not the substantive assessment: it is not itself objectionable, but it is no bar to objecting to the underlying assessment. It is therefore not an assessment to object to (A), nor does it extinguish the objection right (C).",
+   "source_ref": "Section B.2 (s 32; Packers); Section E",
+   "tags": [
+    "garnishee",
+    "Packers",
+    "collection"
+   ]
+  },
+  {
+   "qid": 3504,
+   "qref": "TT-003504",
+   "id": "tarmsassessmentnotices-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "PPC v ZIMRA establishes which limitation on the s 45(2) agreed-assessment power?",
+   "options": {
+    "A": "it can be exercised only after a court order",
+    "B": "the Commissioner has no power to delegate that authority to junior officers",
+    "C": "it applies only to VAT assessments"
+   },
+   "correct": "B",
+   "explanation": "PPC v ZIMRA 19-HH-755 holds the Commissioner cannot delegate the s 45(2) agreement authority to junior officers. It needs no court order (A) and is an Income Tax Act power, not VAT-only (C).",
+   "source_ref": "Section B.1 (s 45(2); PPC); Section E",
+   "tags": [
+    "s45(2)",
+    "delegation",
+    "PPC"
+   ]
+  },
+  {
+   "qid": 3505,
+   "qref": "TT-003505",
+   "id": "tarmsassessmentnotices-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under ITA s 52, notices of assessment are:",
+   "options": {
+    "A": "open to public inspection by any interested party",
+    "B": "not open to public inspection, but every taxpayer is entitled to certified copies of their OWN notices",
+    "C": "destroyed immediately after the objection window closes"
+   },
+   "correct": "B",
+   "explanation": "Section 52 keeps notices out of public inspection but entitles every taxpayer to certified copies of their own notices - useful where the SSP record is incomplete (e.g. pre-migration periods) or a paper original is needed for court. They are not public (A); s 51(4) allows destruction only after 6 years (C).",
+   "source_ref": "Section B.1 (s 52; s 51(4))",
+   "tags": [
+    "s52",
+    "certified-copies",
+    "privacy"
+   ]
+  },
+  {
+   "qid": 3506,
+   "qref": "TT-003506",
+   "id": "tarmsassessmentnotices-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under ITA s 80I(5), an electronic communication to ZIMRA is treated as received when it:",
+   "options": {
+    "A": "is opened and read by a ZIMRA officer",
+    "B": "enters ZIMRA's computer system",
+    "C": "is acknowledged by return e-mail"
+   },
+   "correct": "B",
+   "explanation": "Section 80I(5) deems an electronic communication received when it enters ZIMRA's computer system - the TaRMS electronic-delivery machinery behind the s 51(2)/s 31(5) delivery point. It is not the moment an officer reads it (A) or acknowledges it (C).",
+   "source_ref": "Section B.3 (s 80I(5))",
+   "tags": [
+    "s80I(5)",
+    "electronic-receipt",
+    "TaRMS"
+   ]
+  },
+  {
+   "qid": 3507,
+   "qref": "TT-003507",
+   "id": "tarmsassessmentnotices-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Because s 47(2) applies ss 45 and 46 to additional assessments, an additional (re-opening) assessment can:",
+   "options": {
+    "A": "never carry any penalty, since penalties attach only to original returns",
+    "B": "itself carry estimated figures and 100% additional tax",
+    "C": "only be raised with the taxpayer's prior agreement"
+   },
+   "correct": "B",
+   "explanation": "Section 47(2) applies ss 45 (estimation) and 46 (additional tax) to additional assessments, so a s 47 re-opening can carry estimated figures and the 100% (or 200% repeat) additional-tax loading. Penalties are therefore not confined to original returns (A), and no prior agreement is needed (C).",
+   "source_ref": "Section B.1 (s 47(2)); Section D.3; Section H Answer 3",
+   "tags": [
+    "s47(2)",
+    "additional-assessment",
+    "100%"
+   ]
+  },
+  {
+   "qid": 3508,
+   "qref": "TT-003508",
+   "id": "tarmsassessmentnotices-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Section 49 of the Income Tax Act provides for an amended assessment where:",
+   "options": {
+    "A": "an assessed loss was understated - the Commissioner shall increase it (non-objectionable; claim within 6 years)",
+    "B": "the Commissioner wishes to add omitted income to a past year",
+    "C": "a partner must receive a joint rather than separate assessment"
+   },
+   "correct": "A",
+   "explanation": "Section 49 mirrors s 48 in the taxpayer's favour for losses: where an assessed loss was understated, the Commissioner shall issue an amended assessment increasing it - not objectionable, subject to prevailing practice, on a claim within 6 years of the notice in which the loss was first determined. Adding omitted income (B) is s 47; separate partner assessments (C) are s 51(5).",
+   "source_ref": "Section B.1 (s 49)",
+   "tags": [
+    "s49",
+    "assessed-loss",
+    "amended"
+   ]
+  },
+  {
+   "qid": 3509,
+   "qref": "TT-003509",
+   "id": "tarmsassessmentnotices-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer misses the 30-day objection window. Under s 62(2), a late objection will be entertained only if the taxpayer:",
+   "options": {
+    "A": "pays double the assessed tax as a precondition",
+    "B": "satisfies the Commissioner that reasonable grounds existed for the delay",
+    "C": "obtains a court order first"
+   },
+   "correct": "B",
+   "explanation": "Section 62(2) (and VAT s 32(3)) allows a late objection only where the taxpayer satisfies the Commissioner that reasonable grounds existed for the delay; on the VAT side the Commissioner's lateness discretion is itself objectionable and appealable. There is no double-payment precondition (A) or court-order requirement (C).",
+   "source_ref": "Section B.1 (s 62(2)); Section H Answer 1",
+   "tags": [
+    "s62(2)",
+    "late-objection",
+    "reasonable-grounds"
+   ]
+  },
+  {
+   "qid": 3510,
+   "qref": "TT-003510",
+   "id": "tarmsassessmentnotices-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A notice of assessment is dated 5 May 2026; the finance manager first sees it on 12 June 2026 and immediately sends an E-Message disputing it. The lesson's correct analysis is:",
+   "options": {
+    "A": "the E-Message is a valid objection lodged in time",
+    "B": "the ordinary 30-day window from 5 May had already closed (~4 June), and an E-Message is not an objection; the move now is a late objection via Case Management with a s 62(2) reasonable-grounds application",
+    "C": "the manager has until 12 July because the clock runs from when the notice is read"
+   },
+   "correct": "B",
+   "explanation": "The 30-day window ran from the notice date of 5 May 2026, expiring on or about 4 June, so by 12 June the ordinary window was closed; and an E-Message is not a s 62 objection. The correct move is a late objection through Case Management with a s 62(2) reasonable-grounds application, while addressing s 69 pay-now. The clock runs from the notice date, not from reading (so A and C are wrong).",
+   "source_ref": "Section G/H Question and Answer 1; s 62(1)-(2)",
+   "tags": [
+    "scenario",
+    "30-day",
+    "late-objection",
+    "E-Messaging"
+   ]
+  },
+  {
+   "qid": 3511,
+   "qref": "TT-003511",
+   "id": "tarmsassessmentnotices-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mbare Hardware's estimated VAT assessment shows estimated standard-rated supplies USD 80,000, output tax at 15% of USD 12,000, and input tax allowed USD 3,500. The tax assessed for the period is:",
+   "options": {
+    "A": "USD 12,000",
+    "B": "USD 8,500",
+    "C": "USD 17,000"
+   },
+   "correct": "B",
+   "explanation": "Tax assessed for the period = output tax USD 12,000 - input tax allowed USD 3,500 = USD 8,500. USD 12,000 (A) is output tax before input credit; USD 17,000 (C) is the total per notice AFTER adding the s 66 100% additional tax of USD 8,500.",
+   "source_ref": "Section D.2 (Mbare Hardware worked example)",
+   "tags": [
+    "VAT",
+    "calculation",
+    "estimated-assessment",
+    "s31(4)"
+   ]
+  },
+  {
+   "qid": 3512,
+   "qref": "TT-003512",
+   "id": "tarmsassessmentnotices-q28",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "On Mbare Hardware's notice, tax assessed for the period is USD 8,500 and s 66 additional tax (intent to evade found) is charged at 100%. The total per notice (before late-payment penalty/interest) is:",
+   "options": {
+    "A": "USD 8,500",
+    "B": "USD 17,000",
+    "C": "USD 12,000"
+   },
+   "correct": "B",
+   "explanation": "S 66 at 100% adds another USD 8,500, so total = 8,500 + 8,500 = USD 17,000. USD 8,500 (A) ignores the s 66 loading; USD 12,000 (C) is the pre-credit output tax. Because s 66 requires intent, an SME whose failure was sloppy rather than dishonest has a genuine objection target on the s 66 line.",
+   "source_ref": "Section D.2 (Mbare Hardware); Section B.2 (s 66)",
+   "tags": [
+    "VAT",
+    "s66",
+    "calculation",
+    "100%"
+   ]
+  },
+  {
+   "qid": 3513,
+   "qref": "TT-003513",
+   "id": "tarmsassessmentnotices-q29",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A company returned taxable income of USD 100,000 but omitted USD 40,000. At a combined rate of 25.75%, the PRINCIPAL tax on the omission (s 46(1)(b) basis) is:",
+   "options": {
+    "A": "USD 10,300",
+    "B": "USD 36,050",
+    "C": "USD 40,000"
+   },
+   "correct": "A",
+   "explanation": "Principal on the omission = tax properly chargeable minus tax on returned income = (140,000 x 25.75%) - (100,000 x 25.75%) = 36,050 - 25,750 = USD 10,300. USD 36,050 (B) is the tax on the full corrected income; USD 40,000 (C) is the omitted income, not the tax.",
+   "source_ref": "Section H Answer 3 (s 46(1)(b))",
+   "tags": [
+    "calculation",
+    "s46(1)(b)",
+    "omission"
+   ]
+  },
+  {
+   "qid": 3514,
+   "qref": "TT-003514",
+   "id": "tarmsassessmentnotices-q30",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Continuing the omission example (principal tax on omission USD 10,300), the TOTAL exposure before interest - principal plus the maximum s 46(1)(b) additional tax, with no prior s 46 charge - is:",
+   "options": {
+    "A": "USD 10,300",
+    "B": "USD 20,600",
+    "C": "USD 30,900"
+   },
+   "correct": "B",
+   "explanation": "Maximum s 46(1)(b) additional tax equals the principal on the omission (USD 10,300), so total = 10,300 + 10,300 = USD 20,600. USD 10,300 (A) omits the additional tax; USD 30,900 (C) is the answer only if a previous s 46 charge triggers the s 46(1a) doubling.",
+   "source_ref": "Section H Answer 3",
+   "tags": [
+    "calculation",
+    "s46(1)(b)",
+    "additional-tax"
+   ]
+  },
+  {
+   "qid": 3515,
+   "qref": "TT-003515",
+   "id": "tarmsassessmentnotices-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Same omission example (principal USD 10,300), but the company had a PREVIOUS s 46 charge in 2022. With s 46(1a) doubling the additional tax, the total exposure becomes:",
+   "options": {
+    "A": "USD 20,600",
+    "B": "USD 30,900",
+    "C": "USD 41,200"
+   },
+   "correct": "B",
+   "explanation": "S 46(1a) doubles the additional tax for a repeat: 2 x USD 10,300 = USD 20,600 additional tax. Total = principal 10,300 + additional 20,600 = USD 30,900. USD 20,600 (A) is the first-offence total; USD 41,200 (C) wrongly doubles the whole exposure rather than only the additional-tax component.",
+   "source_ref": "Section H Answer 3 (s 46(1a))",
+   "tags": [
+    "calculation",
+    "s46(1a)",
+    "repeat",
+    "200%"
+   ]
+  },
+  {
+   "qid": 3516,
+   "qref": "TT-003516",
+   "id": "tarmsassessmentnotices-q32",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "ZIMRA wants in 2026 to raise an additional assessment for the 2018 year (more than 6 years closed). The mining-house playbook and A v COT 00-ICT-1691 indicate that:",
+   "options": {
+    "A": "the 2018 year is always recoverable because there is no prescription for companies",
+    "B": "2018 is barred unless ZIMRA establishes fraud, misrepresentation or wilful non-disclosure; and the taxpayer was under no duty to point out errors in the original assessments",
+    "C": "the taxpayer must itself volunteer corrections to any ZIMRA error or lose the prescription shield"
+   },
+   "correct": "B",
+   "explanation": "S 47 proviso (ii) bars the 2018 re-opening unless fraud, misrepresentation or wilful non-disclosure is established (Bath; Man; SZ; TL; Deb), and A v COT 00-ICT-1691 holds the taxpayer is under no duty to point out errors in assessments - so silence about ZIMRA's own error is not the non-disclosure that unlocks the gateway. Prescription does apply to companies (A), and there is no duty to volunteer corrections of ZIMRA's errors (C).",
+   "source_ref": "Section D.3; Section H Answer 4; A v COT 00-ICT-1691",
+   "tags": [
+    "s47",
+    "prescription",
+    "fraud-gate",
+    "A-v-COT"
+   ]
+  },
+  {
+   "qid": 3517,
+   "qref": "TT-003517",
+   "id": "tarmsassessmentnotices-q33",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Comparing assessment families: which statement about whether an objection lies is CORRECT?",
+   "options": {
+    "A": "A reduced assessment under s 48 is objectionable, but an estimated assessment under s 45(1) is not",
+    "B": "An estimated assessment (s 45(1)) IS objectionable (30 days, onus on taxpayer under s 63), while a reduced assessment (s 48) and an agreed assessment (s 45(2)) are NOT objectionable",
+    "C": "All assessments, including agreed assessments, are objectionable within 30 days"
+   },
+   "correct": "B",
+   "explanation": "An estimated assessment under s 45(1) is objectionable within 30 days, with the onus on the taxpayer under s 63. A reduced assessment under s 48 (in the taxpayer's favour) and an agreed assessment under s 45(2) are NOT objectionable. So A inverts the position and C wrongly includes agreed assessments.",
+   "source_ref": "Section H Answer 5; Section C.1; Summary table",
+   "tags": [
+    "objection",
+    "assessment-families",
+    "s45",
+    "s48"
+   ]
+  },
+  {
+   "qid": 3518,
+   "qref": "TT-003518",
+   "id": "tarmsassessmentnotices-q34",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tendai, a non-filer, receives an estimated assessment of USD 24,000 plus s 46(1)(a) additional tax. The lesson notes that s 46(1)(a) measures the additional tax as the GREATER of the tax chargeable or the s 81(1) maximum fine, so the practical effect is that:",
+   "options": {
+    "A": "a pure non-filing default can lawfully roughly DOUBLE the bill before interest",
+    "B": "the additional tax is capped at the s 81(1) fine, which is always trivial",
+    "C": "no additional tax applies until ZIMRA proves intent to evade"
+   },
+   "correct": "A",
+   "explanation": "Where the tax in line 2 is the greater amount, s 46(1)(a) sets the additional tax equal to that tax, so a pure non-filing default can lawfully double the assessed bill before interest. Tendai's moves: file the true return (onus s 63), object within 30 days with detailed grounds, and seek s 46(6) remission. The fine is not always trivial (B), and s 46 - unlike s 66 - does not require proof of intent to evade for the default to bite (C).",
+   "source_ref": "Section D.1 (Tendai non-filer; s 46(1)(a))",
+   "tags": [
+    "s46(1)(a)",
+    "non-filer",
+    "estimated-assessment",
+    "scenario"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,756 @@
+{
+ "lesson_slug": "debttaxpayeraccount",
+ "module": "Tax Debt Management",
+ "lesson_title": "Taxpayer Account Management",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3261,
+   "qref": "TT-003261",
+   "id": "debttaxpayeraccount-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under the TaRMS Single Account, how many ledgers does a taxpayer have?",
+   "options": {
+    "A": "A separate account for each tax head (income tax, VAT, PAYE)",
+    "B": "One unified ledger per currency (USD and ZiG) across all revenue heads",
+    "C": "One combined ledger netting USD and ZiG into a single balance"
+   },
+   "correct": "B",
+   "explanation": "The Single Account is one unified ledger per taxpayer PER CURRENCY (USD and ZiG) across all revenue heads — replacing the legacy per-head accounts. A describes the pre-TaRMS world; C is wrong because the two currency ledgers never net against each other.",
+   "source_ref": "Sections A and C.1; Single Account",
+   "tags": [
+    "single-account",
+    "TaRMS",
+    "per-currency",
+    "ledger"
+   ]
+  },
+  {
+   "qid": 3262,
+   "qref": "TT-003262",
+   "id": "debttaxpayeraccount-q02",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How does the Single Account allocate a payment?",
+   "options": {
+    "A": "To the specific assessment the taxpayer labels it for",
+    "B": "By ZIMRA's rules — typically oldest debt first within tax type, then by tax-type priority — not by the taxpayer's label",
+    "C": "Equally across every open liability"
+   },
+   "correct": "B",
+   "explanation": "Payments are made to the account, not to a head; ZIMRA's allocation rules apply them oldest-debt-first within a tax type, then by tax-type priority. The taxpayer cannot appropriate a payment to 'March VAT'. A misstates the rule (no taxpayer appropriation); C is not the allocation method.",
+   "source_ref": "Section C.2; SSP allocation rule",
+   "tags": [
+    "allocation",
+    "oldest-first",
+    "single-account",
+    "no-appropriation"
+   ]
+  },
+  {
+   "qid": 3263,
+   "qref": "TT-003263",
+   "id": "debttaxpayeraccount-q03",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the s 72(8) set-off order require once the year's tax is determined?",
+   "options": {
+    "A": "Provisional tax is refunded in full before any set-off",
+    "B": "Provisional tax is set off successively against (i) the tax the person is liable to pay, then (ii) any other tax or amount due and payable to the Commissioner-General, with only the residue refunded",
+    "C": "Provisional tax is ring-fenced to income tax and cannot touch other heads"
+   },
+   "correct": "B",
+   "explanation": "Section 72(8) sets off provisional tax successively against (i) the year's tax and then (ii) any other tax or amount due to the Commissioner-General, refunding only what is not so credited — the statutory ancestor of the Single Account's cross-head allocation. A and C wrongly assume an unconditional refund or ring-fencing; a QPD overpayment is consumed by other debts before any refund.",
+   "source_ref": "Sections B2 and C.2; s 72(8)",
+   "tags": [
+    "set-off",
+    "section-72-8",
+    "successively",
+    "cross-head"
+   ]
+  },
+  {
+   "qid": 3264,
+   "qref": "TT-003264",
+   "id": "debttaxpayeraccount-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(6), against what may the Commissioner set off a refundable amount?",
+   "options": {
+    "A": "Only against unpaid VAT for the same tax period",
+    "B": "Against unpaid VAT-stream amounts OR any amount of tax, interest or penalty under any Act of Parliament administered by the Commissioner",
+    "C": "Nothing — VAT refunds must always be paid out in full"
+   },
+   "correct": "B",
+   "explanation": "Section 44(6) lets the Commissioner set off a refundable amount (or s 45 interest due) against unpaid VAT-stream amounts or any amount under any Act administered by the Commissioner — express cross-head set-off. A is too narrow; C ignores the set-off power entirely.",
+   "source_ref": "Sections A and B6; VAT s 44(6)",
+   "tags": [
+    "VAT",
+    "set-off",
+    "section-44-6",
+    "cross-head"
+   ]
+  },
+  {
+   "qid": 3265,
+   "qref": "TT-003265",
+   "id": "debttaxpayeraccount-q05",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Khami Fabrications has a forgotten US$9,000 PAYE shortfall from Nov 2024. In 2025 it pays each VAT 7 exactly and on time but never reads the Summary Report. What happens?",
+   "options": {
+    "A": "Each VAT payment cleanly settles its own VAT period because it was paid on time",
+    "B": "The oldest-first engine routes the first payment through the old PAYE, leaving the current VAT short, then each successive payment is swept to the now-oldest VAT shortfall — generating rolling 100% VAT penalties",
+    "C": "ZIMRA must refund the misallocated amounts automatically"
+   },
+   "correct": "B",
+   "explanation": "Because allocation is oldest-first within head then cross-head, the first payment clears the old PAYE first, leaving the March VAT short; the next payment is swept to that shortfall, leaving April short — a rolling chain of unpaid VAT periods, each triggering the s 39(2)(a) 100% penalty and interest. Only keeping all heads current stops the chain. A ignores the allocation engine; C invents an automatic refund.",
+   "source_ref": "Section D2; SSP allocation rule; VAT s 39(2)(a)",
+   "tags": [
+    "scenario",
+    "misallocation-cascade",
+    "oldest-first",
+    "VAT-penalty"
+   ]
+  },
+  {
+   "qid": 3266,
+   "qref": "TT-003266",
+   "id": "debttaxpayeraccount-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 48(1), within what period must a claim for a reduced assessment / refund of overcharged income tax be made, and is the amended assessment objectionable?",
+   "options": {
+    "A": "Within 6 years of the notice of assessment; the amended assessment is NOT subject to objection and appeal",
+    "B": "Within 30 days; the amended assessment may be objected to",
+    "C": "Within 12 months; the amended assessment may be appealed"
+   },
+   "correct": "A",
+   "explanation": "Section 48(1) requires the claim within 6 years after the date of the notice of assessment, and its provisos make the amended assessment not subject to objection and appeal (it is relief, not a fresh dispute), with the practice-prevailing shield also applying. B and C state wrong windows and wrongly make the amended assessment objectionable.",
+   "source_ref": "Section B3; s 48(1)",
+   "tags": [
+    "refund",
+    "reduced-assessment",
+    "section-48-1",
+    "6-years"
+   ]
+  },
+  {
+   "qid": 3267,
+   "qref": "TT-003267",
+   "id": "debttaxpayeraccount-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 48(3), when must the Commissioner pay interest on overpaid income tax, and what defeats it?",
+   "options": {
+    "A": "Where not refunded within 60 days of the claim or completion of assessment (whichever is later); unless the overpayment was due to the taxpayer's own error",
+    "B": "Where not refunded within 7 days, regardless of fault",
+    "C": "Never — the Commissioner pays no interest on refunds"
+   },
+   "correct": "A",
+   "explanation": "Section 48(3) makes the Commissioner pay interest on tax overpaid that is not refunded within 60 days of the claim or the completion of the assessment (whichever is later), unless the overpayment was due to an incomplete/defective return or other taxpayer error (Delta 16-HH-378). B states the wrong period and ignores the carve-out; C denies the interest the section confers.",
+   "source_ref": "Section B3; s 48(3); Delta 16-HH-378",
+   "tags": [
+    "refund-interest",
+    "section-48-3",
+    "60-days",
+    "taxpayer-error"
+   ]
+  },
+  {
+   "qid": 3268,
+   "qref": "TT-003268",
+   "id": "debttaxpayeraccount-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(7), what may the Commissioner do where a registered operator has failed to furnish a return?",
+   "options": {
+    "A": "Nothing — refunds must still be paid on time",
+    "B": "Withhold payment of any amount refundable until the operator furnishes the outstanding return",
+    "C": "Cancel the operator's registration immediately"
+   },
+   "correct": "B",
+   "explanation": "Section 44(7) lets the Commissioner withhold any refundable amount until the operator furnishes the outstanding return — so a single unfiled return (even a nil return) can freeze every refund. A ignores the withholding power; C invents an immediate deregistration not in the section.",
+   "source_ref": "Sections B6 and D3; VAT s 44(7)",
+   "tags": [
+    "VAT",
+    "refund-withholding",
+    "section-44-7",
+    "outstanding-return"
+   ]
+  },
+  {
+   "qid": 3269,
+   "qref": "TT-003269",
+   "id": "debttaxpayeraccount-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(1) proviso, what happens to a refundable amount at or below the de minimis threshold (e.g. US$60), and what is the exception?",
+   "options": {
+    "A": "It is always refunded in full regardless of size",
+    "B": "It is carried forward to the next period rather than refunded — except in the final tax period on deregistration (s 44(5)), where it is refunded in full",
+    "C": "It is forfeited to the State"
+   },
+   "correct": "B",
+   "explanation": "Section 44(1) proviso (b) carries a sub-de-minimis refundable amount forward to the next period instead of refunding it; s 44(5) refunds the final-period amount in full on cancellation of registration (there is no next period). A ignores the de minimis rule; C wrongly forfeits the credit.",
+   "source_ref": "Sections A and B6; VAT s 44(1), s 44(5)",
+   "tags": [
+    "VAT",
+    "de-minimis",
+    "section-44-1",
+    "final-period"
+   ]
+  },
+  {
+   "qid": 3270,
+   "qref": "TT-003270",
+   "id": "debttaxpayeraccount-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(3)(c), when is output tax that was borne by another person (e.g. the customer) refundable to the operator?",
+   "options": {
+    "A": "Always, because the operator remitted it",
+    "B": "Only if the operator will pass the refund on — the unjust-enrichment gate",
+    "C": "Never, in any circumstances"
+   },
+   "correct": "B",
+   "explanation": "Section 44(3)(c) refunds output tax borne by someone else only if the operator will pass the refund on — the unjust-enrichment gate, preventing the operator from being enriched at the customer's expense. A ignores the gate; C is too absolute (the refund is available if it will be passed on).",
+   "source_ref": "Section B6; VAT s 44(3)(c)",
+   "tags": [
+    "VAT",
+    "unjust-enrichment",
+    "section-44-3-c",
+    "refund"
+   ]
+  },
+  {
+   "qid": 3271,
+   "qref": "TT-003271",
+   "id": "debttaxpayeraccount-q11",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "An operator's VAT refund of US$12,400 (foreign currency) is paid one part-month after the 30-day window closes. Using the SI 25/2025 forex rate, what is the s 45 interest (per month or part of a month)?",
+   "options": {
+    "A": "≈ US$103.33 (12,400 × 10% × 1/12)",
+    "B": "≈ US$1,240 (12,400 × 10%)",
+    "C": "≈ US$62 (12,400 × 0.5%)"
+   },
+   "correct": "A",
+   "explanation": "VAT refund interest under s 45 + the Regulations runs at the Fifth Schedule forex rate (10% p.a. per SI 25/2025), per month or part of a month: 12,400 × 10% × 1/12 ≈ US$103.33 for one part-month. B applies a full year's interest; C uses an invented half-percent rate.",
+   "source_ref": "Sections B6 and H (Answer 3); s 45; SI 25/2025",
+   "tags": [
+    "calculation",
+    "VAT",
+    "refund-interest",
+    "section-45"
+   ]
+  },
+  {
+   "qid": 3272,
+   "qref": "TT-003272",
+   "id": "debttaxpayeraccount-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the income-tax and VAT refund-interest windows compare?",
+   "options": {
+    "A": "Both are 60 days",
+    "B": "Income tax is 60 days (s 48(3)); VAT is 30 days (s 45 + Regs) — half the income-tax window",
+    "C": "Income tax is 30 days; VAT is 90 days"
+   },
+   "correct": "B",
+   "explanation": "Income tax pays refund interest where the refund is not made within 60 days (s 48(3)); VAT's window is 30 days (s 45 + the VAT Regulations, reduced from 60 to 40 to 30) — half the income-tax window. A and C state incorrect periods.",
+   "source_ref": "Sections B3, B6 and I; s 48(3); s 45",
+   "tags": [
+    "refund-interest",
+    "60-days",
+    "30-days",
+    "comparison"
+   ]
+  },
+  {
+   "qid": 3273,
+   "qref": "TT-003273",
+   "id": "debttaxpayeraccount-q13",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 37AA, how must a taxpayer who earns part of trade-and-investment income in foreign currency file, and what is the currency of account for that part?",
+   "options": {
+    "A": "One combined return converting everything to ZiG",
+    "B": "A separate return for the foreign-currency income, with the United States dollar as the currency of account, the Commissioner assessing tax proportionately in each currency",
+    "C": "Whichever single currency the taxpayer prefers"
+   },
+   "correct": "B",
+   "explanation": "Section 37AA(1)(b) requires a separate return for foreign-currency income with the USD as currency of account, and s 37AA(2) assesses tax proportionately in each currency — the statutory root of the two-ledger Single Account. A and C wrongly collapse the income into one currency.",
+   "source_ref": "Sections B4 and C.3; s 37AA",
+   "tags": [
+    "currency-segregation",
+    "section-37AA",
+    "separate-return",
+    "USD-account"
+   ]
+  },
+  {
+   "qid": 3274,
+   "qref": "TT-003274",
+   "id": "debttaxpayeraccount-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why can a ZiG credit not service a USD VAT debt on the Single Account?",
+   "options": {
+    "A": "Because USD and ZiG ledgers never net against each other; currency follows the underlying liability (s 38(4)/(4a))",
+    "B": "Because ZiG credits are automatically converted to USD daily",
+    "C": "Because the Commissioner always refunds ZiG credits first"
+   },
+   "correct": "A",
+   "explanation": "The Single Account runs two parallel ledgers (USD and ZiG) that never net; VAT s 38(4)/(4a) ties the tax's currency to the payment's currency (Delta 23-HH-577; Inamo 23-SC-096), so a USD-stream tax cannot be paid out of a ZiG balance — the USD ledger stays in arrears with USD-rate interest. B and C misstate the no-netting design.",
+   "source_ref": "Sections B4 and C.3; s 37AA; VAT s 38(4)/(4a)",
+   "tags": [
+    "no-netting",
+    "currency",
+    "section-38-4",
+    "single-account"
+   ]
+  },
+  {
+   "qid": 3275,
+   "qref": "TT-003275",
+   "id": "debttaxpayeraccount-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under Finance Act s 4B, who bears the remittance-delay risk when a taxpayer pays through an approved financial intermediary?",
+   "options": {
+    "A": "The taxpayer, who must chase the bank",
+    "B": "The intermediary, which must credit the CRF within 24 hours and pays interest (15% USD / policy+5% local) if it delays without valid reason",
+    "C": "The Commissioner, who absorbs the delay"
+   },
+   "correct": "B",
+   "explanation": "Section 4B(3) requires the approved intermediary to credit the Consolidated Revenue Fund within 24 hours (shortened from 48 by Act 7/2024); if it delays without valid reason, the intermediary is liable for interest at 15% (USD) or bank policy rate + 5% (local) — the risk sits on the bank, not the taxpayer. The prudent practitioner still keeps proof of payment. A and C misassign the risk.",
+   "source_ref": "Sections B7 and D4; Finance Act s 4B",
+   "tags": [
+    "payment-channel",
+    "intermediary",
+    "section-4B",
+    "24-hours"
+   ]
+  },
+  {
+   "qid": 3276,
+   "qref": "TT-003276",
+   "id": "debttaxpayeraccount-q16",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP page is the monthly reconciliation anchor showing the net balance per tax type?",
+   "options": {
+    "A": "The Summary Report (Taxpayer Accounting module)",
+    "B": "The Withdrawal Application History (Payments module)",
+    "C": "The Overdue Debts list (Debt Management module)"
+   },
+   "correct": "A",
+   "explanation": "The Summary Report in the Taxpayer Accounting module shows the net balance per tax type for a date range and is the monthly reconciliation anchor — reconcile it to the taxpayer's records monthly. B tracks refund withdrawals; C lists arrears for enforcement, not the reconciliation anchor.",
+   "source_ref": "Sections A and C.4; SSP Taxpayer Accounting",
+   "tags": [
+    "SSP",
+    "summary-report",
+    "reconciliation",
+    "taxpayer-accounting"
+   ]
+  },
+  {
+   "qid": 3277,
+   "qref": "TT-003277",
+   "id": "debttaxpayeraccount-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Per the SSP guide, a Summary Report discrepancy almost always indicates one of which two causes?",
+   "options": {
+    "A": "Either a system outage or a forgotten password",
+    "B": "Either an unallocated payment that needs ZIMRA to allocate, or an assessment the taxpayer hasn't received notice of and may want to object to",
+    "C": "Either an overpayment or an exchange-rate rounding error"
+   },
+   "correct": "B",
+   "explanation": "The guide's two-limb diagnosis: a discrepancy almost always means (a) an unallocated payment that needs allocation, or (b) an assessment the taxpayer never received notice of and may want to object to. Limb (a) is fixed via E-Messaging; limb (b) via Case Management (s 62 objection within 30 days). A and C are not the canonical causes.",
+   "source_ref": "Sections C.4 and H (Answer 5); SSP guide",
+   "tags": [
+    "reconciliation",
+    "discrepancy",
+    "unallocated-payment",
+    "unnoticed-assessment"
+   ]
+  },
+  {
+   "qid": 3278,
+   "qref": "TT-003278",
+   "id": "debttaxpayeraccount-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Through which SSP channels are (a) a misallocated-payment query and (b) a formal objection handled?",
+   "options": {
+    "A": "Both through Refund Management",
+    "B": "(a) E-Messaging for the misallocation query; (b) Case Management for the s 62 objection",
+    "C": "(a) Case Management; (b) E-Messaging"
+   },
+   "correct": "B",
+   "explanation": "Routine corrections such as requests to re-allocate a misallocated payment go through E-Messaging, while formal disputes (s 62 objection within 30 days of the notice, with pay-now-argue-later meanwhile) go through Case Management. A and C misroute the two channels.",
+   "source_ref": "Sections C.2 and H (Answer 5); SSP channels",
+   "tags": [
+    "E-Messaging",
+    "case-management",
+    "objection",
+    "misallocation"
+   ]
+  },
+  {
+   "qid": 3279,
+   "qref": "TT-003279",
+   "id": "debttaxpayeraccount-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A company estimates 2025 tax of US$40,000 and pays QPDs on that. Final tax is US$46,000. Is the s 72(11)(b) 10% underestimate waiver available?",
+   "options": {
+    "A": "Yes — the underestimate is within 10%",
+    "B": "No — the underestimate is 6,000 ÷ 46,000 ≈ 13.0%, exceeding the 10% tolerance; waiver remains only under s 72(11)(a) special circumstances or other sufficient cause",
+    "C": "Yes — any underestimate qualifies for the waiver"
+   },
+   "correct": "B",
+   "explanation": "The underestimate is (46,000 − 40,000) ÷ 46,000 ≈ 13.0%, which exceeds the 10% tolerance in s 72(11)(b), so that limb fails; waiver remains possible only under s 72(11)(a) special circumstances or 'any other sufficient cause', which are discretionary. A miscomputes the margin; C ignores the test.",
+   "source_ref": "Section H (Answer 2); s 72(11)",
+   "tags": [
+    "calculation",
+    "QPD",
+    "10-percent-waiver",
+    "section-72-11"
+   ]
+  },
+  {
+   "qid": 3280,
+   "qref": "TT-003280",
+   "id": "debttaxpayeraccount-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(10), how is a quarterly instalment paid below the prescribed percentage of the tax actually due treated?",
+   "options": {
+    "A": "It is excused until year-end with no consequence",
+    "B": "The deficit is deemed an amount of provisional tax remaining unpaid from the quarterly date, attracting s 71(2) interest (via s 72(9))",
+    "C": "It triggers a flat 100% penalty"
+   },
+   "correct": "B",
+   "explanation": "Section 72(10) deems a quarterly shortfall to be provisional tax remaining unpaid from the QPD date, and s 72(9) applies s 71(2) interest mutatis mutandis — so when the final assessment lands the system back-charges interest on each historic shortfall. A wrongly excuses it; C imports the VAT penalty.",
+   "source_ref": "Section B2; s 72(9)-(10)",
+   "tags": [
+    "provisional-tax",
+    "deficit",
+    "section-72-10",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3281,
+   "qref": "TT-003281",
+   "id": "debttaxpayeraccount-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the QPD estimate described as \"the account's debit schedule\" rather than a formality?",
+   "options": {
+    "A": "Because the estimate is ignored once the year ends",
+    "B": "Because each quarter's proper instalment is measured against the tax actually due; a material underestimate back-charges interest on every quarter and may lose the 10% waiver",
+    "C": "Because the estimate fixes the final tax conclusively"
+   },
+   "correct": "B",
+   "explanation": "The estimate drives each quarter's debit: if it materially understates the year, s 72(10) deems each quarterly shortfall unpaid from its date and interest back-fills (s 72(9)), and an underestimate over 10% loses the s 72(11)(b) waiver. A and C misstate the estimate's role — it is not ignored and does not fix the final tax.",
+   "source_ref": "Sections B2 and D1; s 72(10)-(11)",
+   "tags": [
+    "provisional-tax",
+    "estimate",
+    "debit-schedule",
+    "10-percent"
+   ]
+  },
+  {
+   "qid": 3282,
+   "qref": "TT-003282",
+   "id": "debttaxpayeraccount-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 28(2) and Packers International 16-SC-028, must a VAT return be filed where no tax is payable, and what does breach affect?",
+   "options": {
+    "A": "No return is needed where the balance is nil",
+    "B": "A return must be furnished for every tax period whether or not tax is payable; a missing nil return blocks refunds (s 44(7)) and the ITF 263 clearance",
+    "C": "A nil return is optional and has no downstream effect"
+   },
+   "correct": "B",
+   "explanation": "Section 28(2) requires a return for every tax period whether or not tax is payable (Packers 16-SC-028); a single unfiled nil return quietly blocks refunds via s 44(7) and fails the ITF 263 compliance check. A and C wrongly treat the nil return as optional or harmless.",
+   "source_ref": "Sections B5 and F (pitfall 6); VAT s 28(2); Packers 16-SC-028",
+   "tags": [
+    "VAT",
+    "nil-return",
+    "section-28-2",
+    "refund-block"
+   ]
+  },
+  {
+   "qid": 3283,
+   "qref": "TT-003283",
+   "id": "debttaxpayeraccount-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the relationship between a filed self-assessed return and an assessment under s 37A(10)-(11)?",
+   "options": {
+    "A": "The return is provisional until the Commissioner separately assesses",
+    "B": "The taxpayer's filed return IS the assessment (a deemed assessment), so an error in the return creates a real, allocatable debit",
+    "C": "The return has no effect until an audit"
+   },
+   "correct": "B",
+   "explanation": "Under s 37A(10)-(11) the taxpayer's filed return is deemed to be the assessment, so a wrong self-created debit (an error in the return) is a real, allocatable balance, corrected through amendment or the s 48 reduced-assessment route — not by ignoring it. A and C wrongly treat the return as provisional or inert.",
+   "source_ref": "Sections B8 and F (pitfall 5); s 37A(10)-(11)",
+   "tags": [
+    "deemed-assessment",
+    "section-37A",
+    "self-assessment",
+    "debit"
+   ]
+  },
+  {
+   "qid": 3284,
+   "qref": "TT-003284",
+   "id": "debttaxpayeraccount-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the practitioner's defence against the oldest-first allocation trap?",
+   "options": {
+    "A": "Always label payments with the intended period",
+    "B": "Keep every tax head current so the oldest-first layer has nothing to grab, and reconcile the Summary Report monthly",
+    "C": "Pay all liabilities in a single annual lump sum"
+   },
+   "correct": "B",
+   "explanation": "Because allocation ignores the taxpayer's label, the defence is to keep every head current (so no older debt exists to absorb a payment) and reconcile the Summary Report monthly, raising allocation queries promptly. A is futile — labels do not control allocation; C does not address the trap and worsens cash-flow.",
+   "source_ref": "Sections C.2 and F (pitfall 1); allocation rule",
+   "tags": [
+    "allocation-trap",
+    "keep-current",
+    "reconciliation",
+    "defence"
+   ]
+  },
+  {
+   "qid": 3285,
+   "qref": "TT-003285",
+   "id": "debttaxpayeraccount-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What four exits does a credit balance have, per the lesson?",
+   "options": {
+    "A": "Refund, write-off, penalty, prescription",
+    "B": "Leave it as a buffer, set it off, refund it, or lose it (through expired claim windows or silent consumption)",
+    "C": "Convert to ZiG, donate, defer, escalate"
+   },
+   "correct": "B",
+   "explanation": "A credit is a position with four exits: leave it as a buffer (carried forward), set it off against other heads, refund it (via Refund Management within the claim windows), or lose it through neglect (expired 6-year/6-month windows or silent consumption by debits). A and C list unrelated outcomes.",
+   "source_ref": "Section C.6; credit exits",
+   "tags": [
+    "credit-balance",
+    "refund",
+    "set-off",
+    "carry-forward"
+   ]
+  },
+  {
+   "qid": 3286,
+   "qref": "TT-003286",
+   "id": "debttaxpayeraccount-q26",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(3)(a) proviso, how is the refund-claim window shortened where a payment accorded with the practice generally prevailing at the time?",
+   "options": {
+    "A": "It is extended to 12 years",
+    "B": "It is shortened from 6 years to 6 months from payment",
+    "C": "It is unaffected"
+   },
+   "correct": "B",
+   "explanation": "Section 44(3)(a)'s proviso shortens the refund-claim window from 6 years to 6 months from payment where the payment accorded with the practice generally prevailing at the time — a brutal short fuse (the VAT cousin of s 48's practice-prevailing shield). A and C misstate the rule.",
+   "source_ref": "Sections B6 and C.6; VAT s 44(3)(a)",
+   "tags": [
+    "VAT",
+    "refund-window",
+    "practice-prevailing",
+    "6-months"
+   ]
+  },
+  {
+   "qid": 3287,
+   "qref": "TT-003287",
+   "id": "debttaxpayeraccount-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 37AA(2), how does a QPD payer convert amounts where conversion is required to apportion tax between currencies?",
+   "options": {
+    "A": "At the spot rate on the date the return is filed",
+    "B": "At the average auction rate for the quarter",
+    "C": "At a rate of the taxpayer's choosing each month"
+   },
+   "correct": "B",
+   "explanation": "The s 37AA(2) proviso (a) requires QPD payers to convert at the average auction rate for the quarter; non-QPD payers instead make a binding annual election between the year's average auction rate and transaction-date spot rates. A and C misstate the conversion mechanics.",
+   "source_ref": "Sections B4 and C.3; s 37AA(2)",
+   "tags": [
+    "currency-conversion",
+    "section-37AA",
+    "auction-rate",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 3288,
+   "qref": "TT-003288",
+   "id": "debttaxpayeraccount-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is monthly reconciliation described as \"a smoke detector\" for tax debt?",
+   "options": {
+    "A": "Because it eliminates all tax liability",
+    "B": "Because most 'sudden' tax debts are old ledger discrepancies detectable within days by reading the ledger but catastrophic within months if unread",
+    "C": "Because it is required by criminal law"
+   },
+   "correct": "B",
+   "explanation": "Nearly every 'sudden' tax debt is an old ledger discrepancy that was never chased; reconciling the Summary Report to the taxpayer's records monthly detects these account events within days, before they cascade into penalties — finding them in month one is bookkeeping, in month twelve litigation. A overstates it; C is not the rationale.",
+   "source_ref": "Sections A and C.5; reconciliation routine",
+   "tags": [
+    "reconciliation",
+    "debt-prevention",
+    "monthly",
+    "smoke-detector"
+   ]
+  },
+  {
+   "qid": 3289,
+   "qref": "TT-003289",
+   "id": "debttaxpayeraccount-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator's refund is delayed because of its own unfiled s 29 special return (cured 15 August); ZIMRA pays late. From when does the s 45 interest window effectively run?",
+   "options": {
+    "A": "From the original refund application date, regardless of the unfiled return",
+    "B": "From the cured position (15 August) — s 44(7) let ZIMRA withhold the refund while any return was outstanding, so the 30-day window could not close against ZIMRA before the file was cured",
+    "C": "It never runs because the taxpayer was at fault"
+   },
+   "correct": "B",
+   "explanation": "Section 44(7) permitted ZIMRA to withhold the refund while any return was outstanding, so the 30-day processing window effectively ran only from the cured position (15 August); interest then accrues for ZIMRA's delay beyond 30 days. A ignores the withholding power; C is wrong — interest still runs for delay after the file is cured, just not for the period the taxpayer's own gap caused.",
+   "source_ref": "Section H (Answer 3); VAT s 44(7), s 45",
+   "tags": [
+    "scenario",
+    "refund-interest",
+    "section-44-7",
+    "unfiled-return"
+   ]
+  },
+  {
+   "qid": 3290,
+   "qref": "TT-003290",
+   "id": "debttaxpayeraccount-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must refund bank-detail hygiene (verifying the profile bank account before a withdrawal) be treated as a fraud control?",
+   "options": {
+    "A": "Because withdrawals pay to the bank account on the taxpayer profile, and refund redirection through a quietly amended profile is a known attack",
+    "B": "Because the Commissioner chooses the bank account",
+    "C": "Because bank details have no effect on refunds"
+   },
+   "correct": "A",
+   "explanation": "Refund withdrawals pay to the bank account on the taxpayer profile (Taxpayer Information), so confirming any change matches what was intended before requesting a withdrawal is a fraud control — refund redirection through a quietly amended profile is a known attack, countered by the quarterly profile attestation. B and C are wrong: the taxpayer's profile, not the Commissioner, determines the destination, and it materially affects refunds.",
+   "source_ref": "Section C.6; bank-detail hygiene",
+   "tags": [
+    "refund",
+    "bank-details",
+    "fraud-control",
+    "profile"
+   ]
+  },
+  {
+   "qid": 3291,
+   "qref": "TT-003291",
+   "id": "debttaxpayeraccount-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does an approved instalment plan freeze the account?",
+   "options": {
+    "A": "Yes — it stops interest and new liabilities",
+    "B": "No — it reschedules payment but s 71(2) interest continues absent the proviso, new current liabilities still fall due, and each instalment is allocated like any other credit",
+    "C": "Yes — it converts all debt to a single fixed amount"
+   },
+   "correct": "B",
+   "explanation": "An instalment plan reschedules payment but does not freeze the account: s 71(2) interest continues unless the special-circumstances proviso is engaged, new current liabilities still accrue, and each instalment lands in the Single Account and is allocated like any other credit — so a taxpayer servicing a plan AND new liabilities must fund both. A and C overstate the plan's effect.",
+   "source_ref": "Sections C.7 and F (pitfall 9); s 71(1)-(2)",
+   "tags": [
+    "instalment-plan",
+    "interest",
+    "allocation",
+    "section-71"
+   ]
+  },
+  {
+   "qid": 3292,
+   "qref": "TT-003292",
+   "id": "debttaxpayeraccount-q32",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP page should be swept monthly to catch unfiled returns that could block refunds and the ITF 263?",
+   "options": {
+    "A": "The Pending Tax Returns page",
+    "B": "The Payment History page",
+    "C": "The Withdrawal page"
+   },
+   "correct": "A",
+   "explanation": "The Pending Tax Returns page is the radar for anything unfiled; one missing nil return blocks refunds (s 44(7)) and fails the ITF 263 compliance check, so it should be swept monthly. B shows receipts and C handles refund withdrawals — neither flags unfiled returns.",
+   "source_ref": "Sections C.5 and F (pitfall 6); SSP",
+   "tags": [
+    "SSP",
+    "pending-returns",
+    "ITF-263",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 3293,
+   "qref": "TT-003293",
+   "id": "debttaxpayeraccount-q33",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An accountant proposes filing one income-tax return converting all income to ZiG and paying all VAT in ZiG \"since it all ends up in one account anyway.\" What is wrong?",
+   "options": {
+    "A": "Nothing — the Single Account nets everything",
+    "B": "It breaches s 37AA(1)(b) (separate foreign-currency return, USD currency of account), s 37AA(2) (proportionate assessment/payment per currency) and VAT s 38(4)/(4a) (foreign-currency tax paid in foreign currency); and the USD and ZiG ledgers never net",
+    "C": "Only the VAT element is wrong; the income-tax approach is fine"
+   },
+   "correct": "B",
+   "explanation": "The proposal is unlawful on several counts: s 37AA(1)(b) requires a separate foreign-currency return with USD as currency of account; s 37AA(2) requires proportionate assessment and payment in each currency; VAT s 38(4)/(4a) requires foreign-currency tax to be paid in that currency (Delta; Inamo); and the Single Account keeps separate USD and ZiG ledgers that never net, so ZiG payments leave USD liabilities in arrears. A and C miss the income-tax and no-netting errors.",
+   "source_ref": "Section H (Answer 4); ss 37AA, 38(4); Delta 23-HH-577; Inamo 23-SC-096",
+   "tags": [
+    "scenario",
+    "currency",
+    "section-37AA",
+    "no-netting"
+   ]
+  },
+  {
+   "qid": 3294,
+   "qref": "TT-003294",
+   "id": "debttaxpayeraccount-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 71(3), how are withheld taxes (PAYE and the withholding-tax schedules) treated for interest on the account?",
+   "options": {
+    "A": "They bear no interest because they are collected from third parties",
+    "B": "A person who fails to pay over Schedule taxes within the prescribed time incurs the same SI-rate interest from the day after the Schedule's deadline until paid in full",
+    "C": "They bear interest only after a separate assessment is raised"
+   },
+   "correct": "B",
+   "explanation": "Section 71(3) provides that a person responsible for paying over tax under the Ninth/Thirteenth/Fifteenth-Eighteenth Schedules who fails to pay within the Schedule's time incurs the same SI-rate interest from the day after the deadline until paid in full — withheld taxes are first-class account debits bearing interest identically. A and C wrongly exempt or defer the interest.",
+   "source_ref": "Section B1; s 71(3)",
+   "tags": [
+    "withholding",
+    "PAYE",
+    "section-71-3",
+    "interest"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,685 @@
+{
+ "lesson_slug": "tarmsvatapplication",
+ "module": "TaRMS Essentials",
+ "lesson_title": "VAT Registration Application via TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4673,
+   "qref": "TT-004673",
+   "id": "tarmsvatapplication-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the current VAT registration threshold under s 23(1) (FA 13/2023, w.e.f. 1 Jan 2024)?",
+   "options": {
+    "A": "US$25,000 of taxable supplies",
+    "B": "US$60,000 of taxable supplies",
+    "C": "US$240,000 of taxable supplies"
+   },
+   "correct": "A",
+   "explanation": "Finance Act 13/2023 substituted the threshold at US$25,000 with effect from 1 January 2024. US$60,000 and US$240,000 are the bounds from the spent 2017 moratorium, not the current threshold.",
+   "source_ref": "Executive Summary; Section B (s 23(1)); References",
+   "tags": [
+    "threshold",
+    "25000",
+    "FA-13-2023"
+   ]
+  },
+  {
+   "qid": 4674,
+   "qref": "TT-004674",
+   "id": "tarmsvatapplication-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the s 23(1)(a) retrospective test measure?",
+   "options": {
+    "A": "At the end of any month, whether taxable supplies in the trailing 12 months have exceeded US$25,000",
+    "B": "At the start of any month, whether the next 12 months' supplies will exceed US$25,000",
+    "C": "Whether annual profit exceeds US$25,000"
+   },
+   "correct": "A",
+   "explanation": "The retrospective test (s 23(1)(a)) is mechanical: at each month-end, did trailing-12-month taxable supplies exceed US$25,000? The forward-looking belief test is s 23(1)(b) (B), and the threshold is on supplies, not profit (C).",
+   "source_ref": "Section B (s 23(1)(a)); Two-tests table",
+   "tags": [
+    "retrospective-test",
+    "section-23-1-a",
+    "trailing-12"
+   ]
+  },
+  {
+   "qid": 4675,
+   "qref": "TT-004675",
+   "id": "tarmsvatapplication-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the evidential basis of the s 23(1)(b) forward test?",
+   "options": {
+    "A": "Reasonable grounds for believing the next 12 months' taxable supplies will exceed the threshold — judged from contracts, orders, trajectory",
+    "B": "The audited sales ledger for the previous tax year",
+    "C": "The Commissioner's unilateral estimate, with no taxpayer input"
+   },
+   "correct": "A",
+   "explanation": "The forward test turns on reasonable grounds for believing future supplies will exceed the threshold, evidenced by signed contracts, orders and trading trajectory. It is evaluative, not the mechanical historical ledger (B), and not a one-sided estimate (C).",
+   "source_ref": "Section B (s 23(1)(b)); Section H Answer 1",
+   "tags": [
+    "forward-test",
+    "section-23-1-b",
+    "reasonable-grounds"
+   ]
+  },
+  {
+   "qid": 4676,
+   "qref": "TT-004676",
+   "id": "tarmsvatapplication-q04",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A start-up signs a US$60,000 twelve-month supply contract in its first trading month, with near-zero trailing turnover. Which test bites and when?",
+   "options": {
+    "A": "The s 23(1)(b) forward test — liability arises immediately on the reasonable grounds, before (a) could ever trigger",
+    "B": "The s 23(1)(a) retrospective test — liability waits until trailing supplies actually exceed US$25,000",
+    "C": "Neither — a contract is not a supply, so no liability arises until invoices are issued"
+   },
+   "correct": "A",
+   "explanation": "A signed US$60,000 annual contract creates reasonable grounds at once, so s 23(1)(b) fixes liability immediately though trailing turnover is near zero. The retrospective test (B) would lag for months; liability does not wait for invoicing (C).",
+   "source_ref": "Section H Answer 1; Section D.2",
+   "tags": [
+    "forward-test",
+    "scenario",
+    "before-retrospective"
+   ]
+  },
+  {
+   "qid": 4677,
+   "qref": "TT-004677",
+   "id": "tarmsvatapplication-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Within what period must a person who becomes liable apply for VAT registration under s 23(2)?",
+   "options": {
+    "A": "No later than 30 days after becoming liable",
+    "B": "No later than 14 days after becoming liable",
+    "C": "By the end of the tax year in which liability arose"
+   },
+   "correct": "A",
+   "explanation": "Section 23(2) requires application no later than 30 days after becoming liable, in the prescribed form. 14 days is the PAYE/income-tax cessation clock, not VAT registration; a year-end deadline is wrong.",
+   "source_ref": "Section B (s 23(2)); Key takeaways",
+   "tags": [
+    "30-days",
+    "section-23-2",
+    "application-duty"
+   ]
+  },
+  {
+   "qid": 4678,
+   "qref": "TT-004678",
+   "id": "tarmsvatapplication-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the s 23(2) completeness deeming, what is the status of an application missing required particulars or documents?",
+   "options": {
+    "A": "It is deemed not to have been made at all until everything required is provided — the 30-day clock is not stopped",
+    "B": "It counts as a valid application and stops the clock immediately",
+    "C": "It is automatically approved after 30 days regardless of what is missing"
+   },
+   "correct": "A",
+   "explanation": "The completeness deeming (s 23(2) proviso (a)) treats an incomplete application as no application until all particulars/documentation are supplied, so a half-filled form does not stop the clock (Afritrade 21-SC-003). B and C contradict the deeming.",
+   "source_ref": "Section B (s 23(2) proviso (a)); Pitfall 3",
+   "tags": [
+    "completeness-deeming",
+    "incomplete",
+    "section-23-2"
+   ]
+  },
+  {
+   "qid": 4679,
+   "qref": "TT-004679",
+   "id": "tarmsvatapplication-q07",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A non-resident lodges a complete-looking SSP VAT application on day 10, appoints its representative registered operator on day 45, and opens its Zimbabwean bank account on day 60. What is its position?",
+   "options": {
+    "A": "The day-10 lodgement was a nullity — under the s 23(2) proviso (b) the non-resident is deemed not to have applied until BOTH the representative (s 47(1)(f)) and the local bank account exist, so it was in breach from day 31 to day 60",
+    "B": "It applied validly on day 10 and is fully compliant",
+    "C": "It need not appoint a representative because it filed early"
+   },
+   "correct": "A",
+   "explanation": "Proviso (b) deems a non-resident not to have applied until it has both appointed a representative registered operator (s 47(1)(f)) and opened a Zimbabwean trade bank account, furnishing particulars of each — so the deemed application date is day 60, leaving a day 31–60 breach. B and C ignore the deeming.",
+   "source_ref": "Section B (s 23(2) proviso (b)); Section H Answer 3; Pitfall 5",
+   "tags": [
+    "non-resident",
+    "representative-registered-operator",
+    "section-47-1-f",
+    "deeming"
+   ]
+  },
+  {
+   "qid": 4680,
+   "qref": "TT-004680",
+   "id": "tarmsvatapplication-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What must a non-resident have in place FIRST before its VAT application can count?",
+   "options": {
+    "A": "A representative registered operator (s 47(1)(f)) and a Zimbabwean bank account for the trade, with particulars of both furnished",
+    "B": "A Zimbabwean director and an audited financial statement",
+    "C": "A tax clearance certificate from its home country"
+   },
+   "correct": "A",
+   "explanation": "The s 23(2) proviso (b) requires a representative registered operator and a local trade bank account first; without them the application is a deemed non-application. A local director/audit (B) and a foreign clearance (C) are not the statutory prerequisites.",
+   "source_ref": "Section B (s 23(2) proviso (b)); Section D.3",
+   "tags": [
+    "non-resident",
+    "sequencing",
+    "bank-account"
+   ]
+  },
+  {
+   "qid": 4681,
+   "qref": "TT-004681",
+   "id": "tarmsvatapplication-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 23(3), who may register voluntarily, and why is it commonly sought?",
+   "options": {
+    "A": "A person who carries on (or intends to carry on) a trade though under threshold — typically to recover input tax",
+    "B": "Only persons already above the threshold",
+    "C": "Anyone, with no need to satisfy the Commissioner of any trade"
+   },
+   "correct": "A",
+   "explanation": "Section 23(3) lets a person carrying on (or intending) a trade register though not liable, usually to recover input tax (e.g. a start-up or zero-rated exporter). Above-threshold persons register compulsorily (B), and the applicant must satisfy the Commissioner of the trade (C).",
+   "source_ref": "Section B (s 23(3)); Section C.4",
+   "tags": [
+    "voluntary-registration",
+    "section-23-3",
+    "input-tax"
+   ]
+  },
+  {
+   "qid": 4682,
+   "qref": "TT-004682",
+   "id": "tarmsvatapplication-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On which grounds may the Commissioner refuse a s 23(3) voluntary registration (s 23(7))?",
+   "options": {
+    "A": "No fixed place of abode or business; no proper accounting records; no bank account for the trade; or prior registration with unperformed duties",
+    "B": "The applicant's turnover is below US$25,000",
+    "C": "The applicant makes only zero-rated supplies"
+   },
+   "correct": "A",
+   "explanation": "Section 23(7) lists four refusal grounds: no fixed place, no proper records, no trade bank account, or a prior registration with failure to perform duties. Being below threshold (B) is the whole point of voluntary registration, and zero-rating (C) is not a refusal ground.",
+   "source_ref": "Section B (s 23(7)); Section C.4",
+   "tags": [
+    "refusal-grounds",
+    "section-23-7",
+    "substance"
+   ]
+  },
+  {
+   "qid": 4683,
+   "qref": "TT-004683",
+   "id": "tarmsvatapplication-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How does s 23(4) fix the effective date of registration for an applicant versus a non-applicant?",
+   "options": {
+    "A": "(a) for someone who applied, the date the Commissioner determines; (b) for someone who did not apply, the date the person first became liable (backdated), with an equitable-later-date proviso",
+    "B": "Always the date the application is submitted, for both",
+    "C": "Always the first day of the next tax year"
+   },
+   "correct": "A",
+   "explanation": "Section 23(4)(a) gives applicants a Commissioner-determined date; s 23(4)(b) backdates non-applicants to first liability (subject to the equitable-later-date discretion). The submission date (B) and a next-year default (C) are wrong.",
+   "source_ref": "Section B (s 23(4)); Compulsory-vs-voluntary table",
+   "tags": [
+    "effective-date",
+    "section-23-4",
+    "backdating"
+   ]
+  },
+  {
+   "qid": 4684,
+   "qref": "TT-004684",
+   "id": "tarmsvatapplication-q12",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A trader liable from 31 Aug 2024 never applied and made US$92,000 of standard-rated supplies (priced without VAT) before discovery. Using the lesson's 15/115 fraction, what is the embedded output-tax exposure on s 23(4)(b) backdating?",
+   "options": {
+    "A": "US$12,000",
+    "B": "US$13,800",
+    "C": "US$10,435"
+   },
+   "correct": "A",
+   "explanation": "Under s 23(4)(b) the supplies are treated as made by a registered operator and VAT-inclusive: 92,000 × 15/115 = US$12,000 (92,000 ÷ 115 = 800; × 15 = 12,000). B wrongly applies 15% to 92,000; C mis-divides. The US$12,000 comes out of margin, before penalty and interest.",
+   "source_ref": "Section H Answer 2 (worked table)",
+   "tags": [
+    "calculation",
+    "backdating",
+    "15-115",
+    "tax-fraction"
+   ]
+  },
+  {
+   "qid": 4685,
+   "qref": "TT-004685",
+   "id": "tarmsvatapplication-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Discovery in June 2025 shows the retrospective test was crossed at end of June 2024; US$180,000 of standard-rated supplies were priced without VAT since. Using 15/115, the output tax embedded in those supplies is approximately:",
+   "options": {
+    "A": "US$23,478",
+    "B": "US$27,000",
+    "C": "US$15,652"
+   },
+   "correct": "A",
+   "explanation": "180,000 × 15/115 = US$23,478 — the supplies are treated as VAT-inclusive on backdating. B wrongly applies 15% to 180,000 (27,000); C mis-applies the fraction. This output tax comes from the trader's own margin, before penalties and interest.",
+   "source_ref": "Section C.5 (worked table)",
+   "tags": [
+    "calculation",
+    "backdating",
+    "tax-fraction",
+    "margin"
+   ]
+  },
+  {
+   "qid": 4686,
+   "qref": "TT-004686",
+   "id": "tarmsvatapplication-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "On what base are taxable supplies measured for the threshold test (s 23(6))?",
+   "options": {
+    "A": "Standard-rated plus zero-rated supplies, valued VAT-exclusive; exempt supplies are excluded",
+    "B": "All supplies including exempt, valued VAT-inclusive",
+    "C": "Standard-rated supplies only, excluding zero-rated"
+   },
+   "correct": "A",
+   "explanation": "Taxable supplies = standard-rated + zero-rated, valued VAT-exclusive (s 23(6)). Exempt supplies are not taxable supplies, and zero-rated supplies count (so exporters cross the threshold too). B and C use the wrong base.",
+   "source_ref": "Section C.1; Section B (s 23(6)); Pitfall 2",
+   "tags": [
+    "base",
+    "section-23-6",
+    "VAT-exclusive",
+    "zero-rated"
+   ]
+  },
+  {
+   "qid": 4687,
+   "qref": "TT-004687",
+   "id": "tarmsvatapplication-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Are zero-rated supplies counted toward the registration threshold?",
+   "options": {
+    "A": "Yes — zero-rated supplies are taxable supplies, so exporters cross the threshold like anyone else",
+    "B": "No — only standard-rated supplies count",
+    "C": "No — zero-rated supplies are exempt and excluded"
+   },
+   "correct": "A",
+   "explanation": "Zero-rated supplies are taxable supplies (at 0%), so they count toward the threshold. Excluding them (B) is a named pitfall, and zero-rated is not the same as exempt (C).",
+   "source_ref": "Section C.1; Pitfall 2",
+   "tags": [
+    "zero-rated",
+    "taxable-supply",
+    "threshold"
+   ]
+  },
+  {
+   "qid": 4688,
+   "qref": "TT-004688",
+   "id": "tarmsvatapplication-q16",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Kuda Engineering (structurally US$18,000/yr) sells its old workshop plant for US$12,000, pushing trailing supplies to US$28,400. What is its correct course?",
+   "options": {
+    "A": "Document that the crossing arises solely from capital-asset replacement and engage ZIMRA — the s 23(1) proviso (ii) turns on the Commissioner's satisfaction, not self-exemption",
+    "B": "Silently treat itself as exempt under the proviso and not register",
+    "C": "Register immediately and accept backdating to the plant-sale date"
+   },
+   "correct": "A",
+   "explanation": "The proviso (ii) (replacement of plant/capital assets) operates on the Commissioner's satisfaction, so Kuda must document and engage, not self-exempt — a unilateral decision risks s 23(4)(b) backdating if wrong. B is exactly the prohibited self-assessment; C concedes liability the proviso may negate.",
+   "source_ref": "Section D.2; Section B (proviso); Pitfall 4; Section H Answer 4",
+   "tags": [
+    "proviso",
+    "capital-replacement",
+    "commissioner-satisfaction"
+   ]
+  },
+  {
+   "qid": 4689,
+   "qref": "TT-004689",
+   "id": "tarmsvatapplication-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three escape grounds in the s 23(1) proviso, and whose satisfaction operates them?",
+   "options": {
+    "A": "Cessation/substantial permanent scale reduction; replacement of plant/capital assets; abnormal temporary circumstances — on the Commissioner's satisfaction",
+    "B": "Low profit; cash-flow difficulty; first year of trading — on the taxpayer's own assessment",
+    "C": "Export sales; charitable status; small workforce — automatically applied"
+   },
+   "correct": "A",
+   "explanation": "The proviso's three grounds are cessation/permanent scale reduction (i), capital-asset replacement (ii), and abnormal temporary circumstances (iii), each operating on the Commissioner's satisfaction — never self-assessed. B and C invent grounds and an automatic/self-assessed mechanism.",
+   "source_ref": "Section B (proviso); Section H Answer 4",
+   "tags": [
+    "proviso",
+    "three-grounds",
+    "commissioner-satisfaction"
+   ]
+  },
+  {
+   "qid": 4690,
+   "qref": "TT-004690",
+   "id": "tarmsvatapplication-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chipo's grocery trailing-12-month supplies first exceed US$25,000 (reaching US$25,900) at end of October 2024. By when must she apply?",
+   "options": {
+    "A": "By the end of November 2024 — 30 days after liability arose at end-October",
+    "B": "By the end of October 2025 — the next year-end",
+    "C": "Immediately on 1 October 2024, before the month-end total is known"
+   },
+   "correct": "A",
+   "explanation": "Liability arose at end-October 2024 when the trailing total crossed US$25,000, so the s 23(2) 30-day clock runs to end-November 2024. A year-end deadline (B) and a pre-month-end trigger (C) are wrong.",
+   "source_ref": "Section D.1",
+   "tags": [
+    "scenario",
+    "30-days",
+    "liability-date"
+   ]
+  },
+  {
+   "qid": 4691,
+   "qref": "TT-004691",
+   "id": "tarmsvatapplication-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the SSP, how is VAT registration effected for an existing taxpayer?",
+   "options": {
+    "A": "As a revenue-head application on the existing TIN, launched from Taxpayer Information and tracked on the Applications page",
+    "B": "By creating a brand-new TIN for the VAT head",
+    "C": "As an instant self-service toggle on the SSP User Profile"
+   },
+   "correct": "A",
+   "explanation": "VAT registration adds the VAT revenue head to the existing TIN via a Taxpayer Information application, tracked under Applications. It does not create a new TIN (B) and is not a self-service toggle (C — it is an application ZIMRA processes).",
+   "source_ref": "Section C.3; Executive Summary",
+   "tags": [
+    "revenue-head-application",
+    "SSP",
+    "existing-TIN"
+   ]
+  },
+  {
+   "qid": 4692,
+   "qref": "TT-004692",
+   "id": "tarmsvatapplication-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does saving the VAT application as a Draft stop the s 23(2) 30-day clock?",
+   "options": {
+    "A": "No — a draft discharges nothing; only a complete submission stops the clock",
+    "B": "Yes — saving a draft is treated as applying",
+    "C": "Yes — drafts auto-submit after 30 days"
+   },
+   "correct": "A",
+   "explanation": "A draft discharges nothing; the 30-day clock stops only on a complete submission (and even a submitted-but-deficient application may not count under the completeness deeming). B and C are wrong.",
+   "source_ref": "Section C.3 (step 4); Pitfall 3",
+   "tags": [
+    "draft-discharges-nothing",
+    "30-days",
+    "submission"
+   ]
+  },
+  {
+   "qid": 4693,
+   "qref": "TT-004693",
+   "id": "tarmsvatapplication-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Into what does approval slot the new operator, and what governs it?",
+   "options": {
+    "A": "A tax-period category under s 27 — A/B (two-month), C (monthly), or D (special, on application)",
+    "B": "A penalty bracket under s 80",
+    "C": "An income-tax QPD schedule under s 72"
+   },
+   "correct": "A",
+   "explanation": "On approval the operator is placed in an s 27 tax-period category: Category A/B (alternating two-month cycles), C (monthly), or D (other periods by application). Section 80 is the clearance-withholding lever; s 72 is income-tax QPDs.",
+   "source_ref": "Section B (s 27); Section C.3 (step 6)",
+   "tags": [
+    "tax-period",
+    "section-27",
+    "categories"
+   ]
+  },
+  {
+   "qid": 4694,
+   "qref": "TT-004694",
+   "id": "tarmsvatapplication-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 52 do, and why does it matter for the threshold?",
+   "options": {
+    "A": "It deems separate persons carrying on the same trade to be a single person — an anti-fragmentation rule that defeats splitting a business to stay under US$25,000",
+    "B": "It exempts small businesses from VAT entirely",
+    "C": "It allows any group to register each subsidiary separately to lower its threshold"
+   },
+   "correct": "A",
+   "explanation": "Section 52 deems separate persons carrying on the same trade a single person, frustrating fragmentation to dodge the threshold (and s 23(2) cross-references it). It is not an exemption (B), and it works against, not for, threshold-lowering by splitting (C).",
+   "source_ref": "Section B (s 52); Section D.3; Pitfall 6",
+   "tags": [
+    "section-52",
+    "anti-fragmentation",
+    "single-person"
+   ]
+  },
+  {
+   "qid": 4695,
+   "qref": "TT-004695",
+   "id": "tarmsvatapplication-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the intended use of s 23(5) branch/division separate-person registration?",
+   "options": {
+    "A": "An association not for gain carrying on trade in branches/divisions with independent accounting and separate identification",
+    "B": "Any for-profit group wanting each entity under the threshold",
+    "C": "Sole traders who wish to split household and business income"
+   },
+   "correct": "A",
+   "explanation": "Section 23(5) is for an association not for gain with branches/divisions that keep independent accounts and are separately identifiable — not a tool for for-profit threshold-splitting (B, which s 52 polices) nor for sole-trader income splitting (C).",
+   "source_ref": "Section B (s 23(5)); Pitfall 6",
+   "tags": [
+    "section-23-5",
+    "branch-registration",
+    "association-not-for-gain"
+   ]
+  },
+  {
+   "qid": 4696,
+   "qref": "TT-004696",
+   "id": "tarmsvatapplication-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A zero-rated exporter with US$15,000/yr turnover asks whether to register voluntarily. What is the soundest advice?",
+   "options": {
+    "A": "Register under s 23(3): its outputs are zero-rated (nil output tax) while inputs bear VAT, so registration unlocks input-tax refunds — pre-empt the s 23(7) grounds and stand up the compliance machinery first",
+    "B": "Do not register — being under US$25,000 means it can never benefit from VAT",
+    "C": "Register, but expect to pay net output tax on its exports"
+   },
+   "correct": "A",
+   "explanation": "A zero-rated exporter is the strongest voluntary-registration candidate: nil output tax but VAT-bearing inputs, so registration converts the position into recurring refunds — provided it satisfies the s 23(7) substance grounds and is ready for the compliance burden. B ignores input recovery; C misstates zero-rating (no output tax on exports).",
+   "source_ref": "Section C.4; Section H Answer 5",
+   "tags": [
+    "voluntary",
+    "exporter",
+    "zero-rated",
+    "input-recovery"
+   ]
+  },
+  {
+   "qid": 4697,
+   "qref": "TT-004697",
+   "id": "tarmsvatapplication-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why are the consequences of late VAT registration described as “not flat penalties but tax itself”?",
+   "options": {
+    "A": "Because s 23(4)(b) backdates registration to first liability, so output tax is owed on all intervening supplies — out of margin — plus penalties and interest",
+    "B": "Because ZIMRA charges a fixed US$30 late-registration fee only",
+    "C": "Because late registration merely delays the first VAT 7 with no cost"
+   },
+   "correct": "A",
+   "explanation": "Backdating under s 23(4)(b) treats every intervening supply as made by a registered operator, so output tax (typically unrecoverable from customers) comes out of margin, plus penalties and interest. It is far more than a fixed fee (B) or a costless delay (C).",
+   "source_ref": "Section A (second point); Section C.5",
+   "tags": [
+    "backdating",
+    "consequences",
+    "output-tax"
+   ]
+  },
+  {
+   "qid": 4698,
+   "qref": "TT-004698",
+   "id": "tarmsvatapplication-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which two mitigation levers soften an s 23(4)(b) backdating exposure?",
+   "options": {
+    "A": "The s 23(4)(b) equitable-later-date proviso and voluntary disclosure before ZIMRA detection",
+    "B": "An automatic 50% penalty waiver and a payment plan",
+    "C": "Deregistering immediately to cancel the backdated periods"
+   },
+   "correct": "A",
+   "explanation": "The two levers are the Commissioner's discretion to fix a later, equitable effective date (s 23(4)(b) proviso) and voluntary disclosure before detection — both discretionary and stronger with clean contemporaneous workings. There is no automatic waiver (B), and deregistering does not erase backdated liability (C; cf. s 26).",
+   "source_ref": "Section C.5; Section H Answer 2",
+   "tags": [
+    "mitigation",
+    "equitable-date",
+    "voluntary-disclosure"
+   ]
+  },
+  {
+   "qid": 4699,
+   "qref": "TT-004699",
+   "id": "tarmsvatapplication-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How often should a growing business run the liability tests?",
+   "options": {
+    "A": "Monthly — both s 23(1) tests operate month by month, plus a forward-test review whenever a material contract lands",
+    "B": "Annually, at financial year-end",
+    "C": "Only when ZIMRA requests it"
+   },
+   "correct": "A",
+   "explanation": "Both tests operate month by month, so a business that checks only at year-end can be up to eleven months late. The drill is a standing monthly close procedure plus a forward review on each material contract. B and C invite lateness.",
+   "source_ref": "Section C.1; Pitfall 1",
+   "tags": [
+    "monthly-drill",
+    "standing-question",
+    "timing"
+   ]
+  },
+  {
+   "qid": 4700,
+   "qref": "TT-004700",
+   "id": "tarmsvatapplication-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is annotated as the leading registration-liability authority across s 23(1), (2) and (4)?",
+   "options": {
+    "A": "Afritrade International Ltd v ZIMRA (21-SC-003)",
+    "B": "GTO Association v Commissioner-General of ZIMRA (19-HH-464)",
+    "C": "Ice Class Properties (Pvt) Ltd v NMB Bank and ZIMRA (19-HH-028)"
+   },
+   "correct": "A",
+   "explanation": "Afritrade is annotated against s 23(1), (2) and (4) — the leading registration-liability authority. GTO Association is annotated at s 23(4)(b) (non-applicants); Ice Class is annotated at s 23(4)(a) on retrospective effective-date determinations.",
+   "source_ref": "Section E case law",
+   "tags": [
+    "case-law",
+    "afritrade",
+    "section-23"
+   ]
+  },
+  {
+   "qid": 4701,
+   "qref": "TT-004701",
+   "id": "tarmsvatapplication-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The s 23(1) proviso deems a clearing agent to have charged what minimum clearance fee in the preceding 12 months?",
+   "options": {
+    "A": "At least US$50 per bill of entry",
+    "B": "At least US$25 per bill of entry",
+    "C": "At least US$100 per consignment"
+   },
+   "correct": "A",
+   "explanation": "Paragraph (b) of the proviso deems a clearing agent to have charged at least US$50 per bill of entry — an anti-understatement floor for that industry. US$25 and US$100 are not the figure used.",
+   "source_ref": "Section B (proviso, paragraph (b))",
+   "tags": [
+    "clearing-agent",
+    "deeming",
+    "50-per-bill"
+   ]
+  },
+  {
+   "qid": 4702,
+   "qref": "TT-004702",
+   "id": "tarmsvatapplication-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the spent 2017 moratorium (s 27 of Finance Act 2 of 2017) teach about backdated tax?",
+   "options": {
+    "A": "That backdated tax is the default consequence the legislature had to suspend expressly, and that voluntary approach is the well-trodden mitigation route",
+    "B": "That registration is always voluntary and never backdated",
+    "C": "That the threshold has always been US$25,000"
+   },
+   "correct": "A",
+   "explanation": "The moratorium spared penalties and deemed-payable tax for those who voluntarily applied in the window — showing backdated tax is the default Parliament had to suspend, and that voluntary disclosure is the mitigation route. B and C misread it.",
+   "source_ref": "Section B (2017 moratorium)",
+   "tags": [
+    "moratorium",
+    "backdated-tax",
+    "voluntary-disclosure"
+   ]
+  },
+  {
+   "qid": 4703,
+   "qref": "TT-004703",
+   "id": "tarmsvatapplication-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must the threshold figure always be confirmed against the current Finance Act?",
+   "options": {
+    "A": "Because it has moved repeatedly — raised, then lowered, then substituted to US$25,000 by FA 13/2023",
+    "B": "Because it changes every month with inflation",
+    "C": "Because each taxpayer negotiates its own threshold"
+   },
+   "correct": "A",
+   "explanation": "The threshold was raised (FA 10/2020, FA 7/2021), lowered (FA 8/2022), then substituted to US$25,000 (FA 13/2023, w.e.f. 1 Jan 2024) — so it must be checked against the Finance Act in force. It is not monthly-indexed (B) nor individually negotiated (C).",
+   "source_ref": "Executive Summary; Section B (threshold history)",
+   "tags": [
+    "threshold-history",
+    "finance-act",
+    "confirm-current"
+   ]
+  },
+  {
+   "qid": 4704,
+   "qref": "TT-004704",
+   "id": "tarmsvatapplication-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "After approval, what day-one obligations begin for the new registered operator?",
+   "options": {
+    "A": "Charge output tax, issue compliant (fiscalised) tax invoices, file the VAT 7 by category deadline, and diarise the first return — from the effective date",
+    "B": "Nothing until the first anniversary of registration",
+    "C": "Only record-keeping; invoicing and returns start a year later"
+   },
+   "correct": "A",
+   "explanation": "From the effective date the operator must charge output tax, issue fiscal tax invoices, account for input tax with documentary discipline, and file the VAT 7 each period — with the first return diarised immediately. Obligations do not wait a year (B, C).",
+   "source_ref": "Section C.3 (step 6); Pitfall 8",
+   "tags": [
+    "day-one-obligations",
+    "VAT-7",
+    "fiscalisation"
+   ]
+  }
+ ]
+}

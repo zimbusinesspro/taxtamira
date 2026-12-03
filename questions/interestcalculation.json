@@ -1,0 +1,711 @@
+{
+ "lesson_slug": "interestcalculation",
+ "module": "Tax Debt Management",
+ "lesson_title": "Calculation of Interest on Tax Debt",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3397,
+   "qref": "TT-003397",
+   "id": "interestcalculation-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is interest on a tax debt described as \"compensatory\" rather than \"punitive\"?",
+   "options": {
+    "A": "Because it restores to the State the time-value of money it was kept out of; it runs automatically and does not depend on fault or intention",
+    "B": "Because it punishes the taxpayer for dishonesty",
+    "C": "Because it is capped at 100% of the principal"
+   },
+   "correct": "A",
+   "explanation": "Interest compensates the State for the time-value of money lost through late payment; it runs automatically by operation of law and does not depend on fault, intention or culpability — unlike the punitive penalty/additional tax. B describes a penalty; C is the additional-tax cap, not interest.",
+   "source_ref": "Sections A and H (Answer 1); compensatory interest",
+   "tags": [
+    "interest",
+    "compensatory",
+    "automatic",
+    "not-punitive"
+   ]
+  },
+  {
+   "qid": 3398,
+   "qref": "TT-003398",
+   "id": "interestcalculation-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the universal formula for compensatory interest?",
+   "options": {
+    "A": "Interest = Penalty × Rate",
+    "B": "Interest = Outstanding tax × Rate × Time",
+    "C": "Interest = Principal ÷ Time"
+   },
+   "correct": "B",
+   "explanation": "Compensatory interest = Outstanding tax (base) × Rate × Time; every dispute about an interest figure is a dispute about one of those three variables — the base, the rate (and currency), or the time. A and C are not the formula.",
+   "source_ref": "Section C.1; universal formula",
+   "tags": [
+    "interest",
+    "formula",
+    "base-rate-time"
+   ]
+  },
+  {
+   "qid": 3399,
+   "qref": "TT-003399",
+   "id": "interestcalculation-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under income-tax s 71(2), where is the interest rate set, and on what base does interest run?",
+   "options": {
+    "A": "In the Act itself, on the original assessed amount only",
+    "B": "By statutory instrument (SI 212/2022), on so much of the tax as from time to time remains unpaid, from the due date until paid in full",
+    "C": "By the Reserve Bank, on the gross income"
+   },
+   "correct": "B",
+   "explanation": "Section 71(2) sets the rate 'by statutory instrument' (SI 212/2022 — the percentage is in the instrument, not the Act) and runs interest on 'so much of the tax as from time to time remains unpaid' from the due date to the date paid in full — so the base shrinks as capital is paid down. A and C misstate the rate source and base.",
+   "source_ref": "Section B.1; s 71(2)",
+   "tags": [
+    "income-tax",
+    "section-71-2",
+    "rate",
+    "declining-balance"
+   ]
+  },
+  {
+   "qid": 3400,
+   "qref": "TT-003400",
+   "id": "interestcalculation-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 39(3)(b), from what date is interest reckoned?",
+   "options": {
+    "A": "From the original due date of the VAT",
+    "B": "From the first day of the month following the month during which the period allowed for payment ended — not the original due date",
+    "C": "From the date of the assessment"
+   },
+   "correct": "B",
+   "explanation": "Section 39(3)(b) reckons interest from the first day of the month following the month in which the payment period ended — NOT from the original due date. So payment within the same month as the deadline attracts no s 39(3)(b) interest (though the 100% penalty still applies). A and C misdate the start.",
+   "source_ref": "Sections B.3 and C.3; VAT s 39(3)(b)",
+   "tags": [
+    "VAT",
+    "section-39-3-b",
+    "start-date",
+    "first-of-following-month"
+   ]
+  },
+  {
+   "qid": 3401,
+   "qref": "TT-003401",
+   "id": "interestcalculation-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the VAT \"part of a month\" convention, and its practical consequence?",
+   "options": {
+    "A": "Interest is pro-rated to the exact day",
+    "B": "Any fraction of a month counts as a full month, so paying even one day into a new month costs a whole month's interest — pay before month-end where possible",
+    "C": "Interest is charged only for complete months, ignoring part-months"
+   },
+   "correct": "B",
+   "explanation": "Section 39(3)(b) charges interest 'for each month or part of a month', so any fraction of a month rounds up to a full month — a payment one day into a new month incurs a full month's interest, which is why paying before month-end saves a whole month. A and C contradict the rounding-up rule.",
+   "source_ref": "Sections C.3 and F (pitfall 3); VAT s 39(3)(b)",
+   "tags": [
+    "VAT",
+    "part-of-a-month",
+    "rounding-up",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3402,
+   "qref": "TT-003402",
+   "id": "interestcalculation-q06",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A VAT debt's payment period ended in January; the operator pays on 2 March (interest reckoned from 1 February). Using the per-month-or-part-of-a-month rule, how many months of interest are charged?",
+   "options": {
+    "A": "1 month",
+    "B": "2 months (February whole + March part rounded up)",
+    "C": "3 months"
+   },
+   "correct": "B",
+   "explanation": "Interest is reckoned from 1 February; February is a whole month, and 1-2 March is a part of March that rounds up to a full month — so 2 months are charged. Had the operator paid on 28 February, only one month (February) would be charged. A and C miscount the months.",
+   "source_ref": "Section D.3; VAT s 39(3)(b)",
+   "tags": [
+    "calculation",
+    "VAT",
+    "part-of-a-month",
+    "month-counting"
+   ]
+  },
+  {
+   "qid": 3403,
+   "qref": "TT-003403",
+   "id": "interestcalculation-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 46, how is interest handled when the prescribed rate is altered mid-period?",
+   "options": {
+    "A": "The new rate is applied retroactively to the whole period",
+    "B": "The portion (months/part-months) that commenced before the change is calculated as if the rate had not been altered — no retroactive re-rating; segment the period",
+    "C": "Interest stops until a new rate is gazetted"
+   },
+   "correct": "B",
+   "explanation": "Section 46 requires segmentation: the months/part-months before a rate change are charged at the old rate (calculated as if the rate had not been altered), and those after at the new rate — a rate change is never retroactive. A and C misstate the no-retro-re-rating rule.",
+   "source_ref": "Sections B.4 and C.5; VAT s 46",
+   "tags": [
+    "VAT",
+    "section-46",
+    "rate-change",
+    "segmentation"
+   ]
+  },
+  {
+   "qid": 3404,
+   "qref": "TT-003404",
+   "id": "interestcalculation-q08",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A USD 12,000 VAT debt runs 4 months; using illustrative rates of ~0.8333%/month (10% p.a.) for the first 2 months and ~1%/month (12% p.a.) for the last 2 months, what is the interest under s 46 segmentation?",
+   "options": {
+    "A": "USD 440 (12,000 × 0.8333% × 2 = 200, plus 12,000 × 1% × 2 = 240)",
+    "B": "USD 480 (12,000 × 1% × 4, applying the new rate to the whole period)",
+    "C": "USD 400 (12,000 × 0.8333% × 4)"
+   },
+   "correct": "A",
+   "explanation": "Section 46 segments the period: first 2 months at 0.8333% = 12,000 × 0.8333% × 2 = USD 200; last 2 months at 1% = 12,000 × 1% × 2 = USD 240; total USD 440. B wrongly applies the new rate retroactively to all 4 months (over-stating by USD 40); C wrongly applies the old rate throughout.",
+   "source_ref": "Section D.4; VAT s 46",
+   "tags": [
+    "calculation",
+    "VAT",
+    "section-46",
+    "segmentation"
+   ]
+  },
+  {
+   "qid": 3405,
+   "qref": "TT-003405",
+   "id": "interestcalculation-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does currency segregation affect interest on a taxpayer with both USD and ZiG liabilities?",
+   "options": {
+    "A": "The two run as a single merged meter at one blended rate",
+    "B": "Two separate meters run at two different rates (forex rate on USD, local rate on ZiG), computed and settled in their own currencies and never netted",
+    "C": "The ZiG debt is converted to USD and charged at the forex rate"
+   },
+   "correct": "B",
+   "explanation": "A taxpayer with both streams runs two interest meters: the USD debt at the foreign-currency rate, the local-currency debt at the local rate, each computed and settled in its own currency and never netted (Delta 23-HH-577). A and C wrongly merge or convert the currencies.",
+   "source_ref": "Sections C.4 and D.6; Delta 23-HH-577",
+   "tags": [
+    "currency-segregation",
+    "two-meters",
+    "no-netting",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3406,
+   "qref": "TT-003406",
+   "id": "interestcalculation-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does a payment plan stop interest from accruing?",
+   "options": {
+    "A": "Yes — an approved plan freezes interest",
+    "B": "No — interest runs on the declining balance throughout; only the s 71(2) proviso, s 72(11) waiver or VAT s 39(5) remission switches it off",
+    "C": "Yes, but only for VAT debts"
+   },
+   "correct": "B",
+   "explanation": "A payment plan only schedules the capital; under s 71(2) interest runs on whatever remains unpaid, so a plan prolongs the interest meter on the declining balance — it never switches it off. The only switch-offs are the s 71(2) proviso, the s 72(11) waiver, or VAT s 39(5) remission. A and C wrongly assume the plan freezes interest.",
+   "source_ref": "Sections C.6 and F (pitfall 7); s 71(2)",
+   "tags": [
+    "payment-plan",
+    "interest",
+    "does-not-stop",
+    "section-71-2"
+   ]
+  },
+  {
+   "qid": 3407,
+   "qref": "TT-003407",
+   "id": "interestcalculation-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the only way income-tax interest under s 71(2) is switched off (short of paying in full), and what did MR Bank 19-HH-779 hold?",
+   "options": {
+    "A": "The special-circumstances proviso (interest-free extension); a deliberate misapplication of funds is NOT a special circumstance",
+    "B": "Lodging an objection, which automatically suspends interest",
+    "C": "Reaching the 100% cap"
+   },
+   "correct": "A",
+   "explanation": "The only switch-off is the special-circumstances proviso to s 71(2) (an interest-free extension), narrowly construed; MR Bank 19-HH-779 holds a deliberate misapplication of funds is not a special circumstance. B is wrong (objection does not suspend interest — pay-now-argue-later); C confuses interest with the additional-tax cap.",
+   "source_ref": "Sections B.1 and E; s 71(2) proviso; MR Bank 19-HH-779",
+   "tags": [
+    "income-tax",
+    "interest-relief",
+    "special-circumstances",
+    "MR-Bank"
+   ]
+  },
+  {
+   "qid": 3408,
+   "qref": "TT-003408",
+   "id": "interestcalculation-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 39(5), when may interest (and penalty) be remitted?",
+   "options": {
+    "A": "Whenever the operator eventually pays",
+    "B": "Only where there was no financial loss to the State, no financial benefit to the operator, AND no intent to avoid or postpone the tax (VSL 19-HH-023)",
+    "C": "Automatically after six months"
+   },
+   "correct": "B",
+   "explanation": "Section 39(5) allows remission of penalty or interest only where the Commissioner is satisfied there was no financial loss to the State, no financial benefit to the operator, and no intent to avoid or postpone — the cumulative test in VSL 19-HH-023. A and C state insufficient or invented grounds.",
+   "source_ref": "Sections B.3 and E; VAT s 39(5); VSL 19-HH-023",
+   "tags": [
+    "VAT",
+    "remission",
+    "section-39-5",
+    "VSL"
+   ]
+  },
+  {
+   "qid": 3409,
+   "qref": "TT-003409",
+   "id": "interestcalculation-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(10), from when does interest run on a short-paid provisional-tax (QPD) instalment?",
+   "options": {
+    "A": "From the year-end settlement date",
+    "B": "From the quarterly payment date — the deficit is deemed provisional tax remaining unpaid from that QPD, so s 71(2) interest runs from the early date",
+    "C": "From the date the final assessment is issued"
+   },
+   "correct": "B",
+   "explanation": "Section 72(10) deems a short-paid QPD (less than the prescribed percentage of the tax actually due) to be provisional tax remaining unpaid from that QPD, so s 71(2) interest (via s 72(9)) runs from the early date on the deficit. A and C wrongly defer the start to year-end or assessment.",
+   "source_ref": "Sections B.2 and D.5; s 72(9)-(10)",
+   "tags": [
+    "provisional-tax",
+    "QPD",
+    "section-72-10",
+    "interest-start"
+   ]
+  },
+  {
+   "qid": 3410,
+   "qref": "TT-003410",
+   "id": "interestcalculation-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 72(11), on what grounds may the Commissioner waive provisional-tax interest?",
+   "options": {
+    "A": "Where the taxpayer was, through special circumstances, unable to pay, OR under-estimated by not more than 10%, or had other sufficient cause (SZ 20-HH-142)",
+    "B": "Only where the taxpayer paid all four QPDs in full",
+    "C": "Never — provisional-tax interest is non-waivable"
+   },
+   "correct": "A",
+   "explanation": "Section 72(11) lets the Commissioner waive interest where, through special circumstances, the taxpayer could not pay, or under-estimated by not more than 10%, or had other sufficient cause (SZ 20-HH-142) — the provisional-tax analogue of the s 71(2) proviso. B is self-contradictory; C is wrong because the waiver exists.",
+   "source_ref": "Sections B.2 and E; s 72(11); SZ 20-HH-142",
+   "tags": [
+    "provisional-tax",
+    "interest-waiver",
+    "section-72-11",
+    "10-percent"
+   ]
+  },
+  {
+   "qid": 3411,
+   "qref": "TT-003411",
+   "id": "interestcalculation-q15",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A USD 10,000 income-tax debt is due 30 April 2025 and paid in full 31 October 2025 (6 months late). Using the lesson's illustrative rate of 15% p.a., what is the interest?",
+   "options": {
+    "A": "USD 750 (10,000 × 15% × 6/12)",
+    "B": "USD 1,500 (10,000 × 15%)",
+    "C": "USD 375 (10,000 × 15% × 3/12)"
+   },
+   "correct": "A",
+   "explanation": "Income-tax interest is time-proportionate on the balance: 10,000 × 15% × 6/12 = USD 750 (using the lesson's clearly-illustrative 15% rate; the actual rate is in SI 212/2022). B applies a full year; C uses only 3 months.",
+   "source_ref": "Section D.1; s 71(2)",
+   "tags": [
+    "calculation",
+    "income-tax",
+    "time-proportionate",
+    "illustrative-rate"
+   ]
+  },
+  {
+   "qid": 3412,
+   "qref": "TT-003412",
+   "id": "interestcalculation-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A USD 10,000 income-tax debt is paid in two instalments: USD 5,000 at 3 months late and USD 5,000 at 6 months late. Using the lesson's illustrative 15% p.a., how does the interest compare to paying nothing until month 6?",
+   "options": {
+    "A": "USD 562.50 (10,000 × 15% × 3/12 + 5,000 × 15% × 3/12), versus USD 750 if nothing were paid until month 6",
+    "B": "USD 750, the same as paying once at month 6",
+    "C": "USD 1,125, more than paying once at month 6"
+   },
+   "correct": "A",
+   "explanation": "Because the base steps down with each repayment: first 3 months on 10,000 = USD 375; next 3 months on 5,000 = USD 187.50; total USD 562.50 — less than the USD 750 that would accrue if nothing were paid until month 6. Early part-payment shrinks the interest base. B and C miscompute.",
+   "source_ref": "Section D.2; s 71(2)",
+   "tags": [
+    "calculation",
+    "income-tax",
+    "declining-balance",
+    "instalments"
+   ]
+  },
+  {
+   "qid": 3413,
+   "qref": "TT-003413",
+   "id": "interestcalculation-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What charge under VAT s 39(3)(a) is SEPARATE from the s 39(3)(b) interest?",
+   "options": {
+    "A": "A penalty of a prescribed amount not exceeding the tax — the 100% penalty",
+    "B": "A further income-tax assessment",
+    "C": "Nothing — the interest is the only charge"
+   },
+   "correct": "A",
+   "explanation": "Section 39(3)(a) imposes a penalty not exceeding the amount of the tax (the 100% penalty), which is separate from and additional to the s 39(3)(b) interest. B is unrelated; C ignores the penalty.",
+   "source_ref": "Sections B.3 and D.3; VAT s 39(3)(a)",
+   "tags": [
+    "VAT",
+    "penalty",
+    "section-39-3-a",
+    "100-percent"
+   ]
+  },
+  {
+   "qid": 3414,
+   "qref": "TT-003414",
+   "id": "interestcalculation-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A VAT period's payment was due on the 25th and the operator pays on the 30th of the SAME month. Is s 39(3)(b) interest charged?",
+   "options": {
+    "A": "Yes — interest runs from the 25th due date",
+    "B": "No — payment was before the first day of the following month, so no s 39(3)(b) interest arises (though the 100% penalty still applies)",
+    "C": "Yes — a full month's interest is charged"
+   },
+   "correct": "B",
+   "explanation": "Because s 39(3)(b) reckons interest from the first day of the month following the payment period, payment on the 30th of the same month (before that first day) attracts no s 39(3)(b) interest — though the s 39(3)(a) 100% penalty still applies. A and C wrongly start interest from the due date.",
+   "source_ref": "Section C.3; VAT s 39(3)(b)",
+   "tags": [
+    "scenario",
+    "VAT",
+    "start-date",
+    "same-month"
+   ]
+  },
+  {
+   "qid": 3415,
+   "qref": "TT-003415",
+   "id": "interestcalculation-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 73(3), how is interest on late PAYE treated?",
+   "options": {
+    "A": "No interest applies to PAYE",
+    "B": "Interest at the Minister's SI rate runs on the unpaid amount from the day after the prescribed period until paid in full, unless the Commissioner otherwise directs",
+    "C": "Interest only applies after a separate assessment"
+   },
+   "correct": "B",
+   "explanation": "Section 73(3) charges interest on late employees' tax at the Minister-fixed SI rate, on so much as remains unpaid, from the day after the prescribed period until paid in full — unless the Commissioner, having regard to the circumstances, otherwise directs. A and C wrongly exempt or defer the interest.",
+   "source_ref": "Section B.2; s 73(3)",
+   "tags": [
+    "PAYE",
+    "section-73-3",
+    "interest",
+    "commissioner-directs"
+   ]
+  },
+  {
+   "qid": 3416,
+   "qref": "TT-003416",
+   "id": "interestcalculation-q20",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under pay-now-argue-later (Mayor Logistics 14-CC-007), what happens to interest while a dispute runs?",
+   "options": {
+    "A": "Interest is suspended until the objection is decided",
+    "B": "Interest continues to accrue on the disputed-but-unpaid tax; a debtor who loses faces interest for the entire dispute period (subject to a s 69(2)/VAT s 36 adjustment if the assessment is altered)",
+    "C": "Interest is waived for the dispute period"
+   },
+   "correct": "B",
+   "explanation": "Because an objection does not suspend the obligation to pay, interest keeps accruing on disputed-but-unpaid tax throughout the dispute (Mayor Logistics 14-CC-007); a debtor who loses pays interest for the whole period, subject to a due adjustment if the assessment is later altered (s 69(2)/VAT s 36). A and C wrongly suspend or waive interest during the dispute.",
+   "source_ref": "Sections E and F (pitfall 8); Mayor Logistics 14-CC-007",
+   "tags": [
+    "pay-now-argue-later",
+    "interest",
+    "dispute",
+    "Mayor-Logistics"
+   ]
+  },
+  {
+   "qid": 3417,
+   "qref": "TT-003417",
+   "id": "interestcalculation-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the income-tax interest TIME convention differ from the VAT convention?",
+   "options": {
+    "A": "Both round up to whole months",
+    "B": "Income tax runs time-proportionately on the balance (no part-month rounding); VAT charges per month or part of a month (rounds up)",
+    "C": "Both are pro-rated to the exact day"
+   },
+   "correct": "B",
+   "explanation": "Income-tax interest under s 71(2) runs on a time-proportionate basis over the actual period unpaid, with no statutory part-month rounding; VAT interest under s 39(3)(b) is charged for each month or part of a month, rounding any fraction up to a whole month. A and C wrongly equate the two conventions.",
+   "source_ref": "Sections C.2-C.3 and Table 2; s 71(2); VAT s 39(3)(b)",
+   "tags": [
+    "income-tax",
+    "VAT",
+    "time-convention",
+    "comparison"
+   ]
+  },
+  {
+   "qid": 3418,
+   "qref": "TT-003418",
+   "id": "interestcalculation-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where is the income-tax interest rate found, and why is using a rate \"from memory\" a pitfall?",
+   "options": {
+    "A": "In s 71(2) of the Act, which fixes a permanent rate",
+    "B": "In a statutory instrument (SI 212/2022), not the Act — and it changes, so the current SI and the right currency rate must be read each time",
+    "C": "In the Finance Act schedule, which never changes"
+   },
+   "correct": "B",
+   "explanation": "The rate is set by statutory instrument (income tax: SI 212/2022; VAT: the Fifth Schedule to SI 273/2003 as updated), not by the Act, and it changes over time — so the current SI and the right currency rate must be read each time. Using a remembered rate risks applying a superseded figure. A and C wrongly locate the rate in the Act or treat it as permanent.",
+   "source_ref": "Sections B.1, B.5 and F (pitfall 2); SI 212/2022",
+   "tags": [
+    "interest-rate",
+    "statutory-instrument",
+    "pitfall",
+    "currency"
+   ]
+  },
+  {
+   "qid": 3419,
+   "qref": "TT-003419",
+   "id": "interestcalculation-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When does the income-tax interest meter naturally stop under s 71(2)?",
+   "options": {
+    "A": "On the date the tax is paid in full",
+    "B": "On the date the assessment is issued",
+    "C": "After 12 months regardless of payment"
+   },
+   "correct": "A",
+   "explanation": "Section 71(2) runs interest 'ending on the date the tax is paid in full' — the natural terminus is full payment (other endings are the special-circumstances proviso/waiver/remission, or extinction of the principal). B and C invent endings not in the section.",
+   "source_ref": "Sections B.1 and C.6; s 71(2)",
+   "tags": [
+    "interest",
+    "end-date",
+    "paid-in-full",
+    "section-71-2"
+   ]
+  },
+  {
+   "qid": 3420,
+   "qref": "TT-003420",
+   "id": "interestcalculation-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A USD 6,000 VAT debt had a deadline of 15 February and is paid on 1 April (interest reckoned from 1 March). How many months of interest are charged, and why?",
+   "options": {
+    "A": "1 month, because only March is complete",
+    "B": "2 months — March (whole) plus April (1 April is a part of a month, rounded up)",
+    "C": "0 months, because the deadline was in February"
+   },
+   "correct": "B",
+   "explanation": "Interest runs from 1 March (the first day of the month following February); March is a whole month and 1 April is a part of April that rounds up — so 2 months are charged. A ignores the April part-month; C wrongly assumes no interest because the deadline was February (interest starts 1 March, not the deadline).",
+   "source_ref": "Section H (Answer 3); VAT s 39(3)(b)",
+   "tags": [
+    "calculation",
+    "VAT",
+    "month-counting",
+    "part-of-a-month"
+   ]
+  },
+  {
+   "qid": 3421,
+   "qref": "TT-003421",
+   "id": "interestcalculation-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must interest, penalty and additional tax be shown as SEPARATE components on the ledger?",
+   "options": {
+    "A": "Because they are computed differently and remitted under different tests — interest is compensatory/automatic; penalties and additional tax are punitive/discretionary",
+    "B": "Because they all share the same remission test",
+    "C": "Because the law requires them to be merged into one figure"
+   },
+   "correct": "A",
+   "explanation": "Interest (compensatory, automatic) and the punitive penalty/additional tax are computed differently and remitted under different tests (s 71(2) proviso / s 72(11) / s 39(5) for interest; s 46(6) / s 39(5) for penalties), so they must be shown separately. B and C wrongly merge them.",
+   "source_ref": "Sections A and F (pitfall 1); Table 1",
+   "tags": [
+    "components",
+    "interest",
+    "penalty",
+    "ledger"
+   ]
+  },
+  {
+   "qid": 3422,
+   "qref": "TT-003422",
+   "id": "interestcalculation-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 39(4), is interest charged on unpaid VAT s 66 additional tax (evasion)?",
+   "options": {
+    "A": "No — additional tax bears no interest",
+    "B": "Yes — s 39(4) charges interest on unpaid s 66 additional tax for each month or part of a month during which it is not paid",
+    "C": "Only if the operator is convicted"
+   },
+   "correct": "B",
+   "explanation": "Section 39(4) charges interest on unpaid s 66 additional tax 'for each month or part of a month during which the said tax is not paid' — so the evasion additional tax itself accrues interest. A and C wrongly exempt or condition it.",
+   "source_ref": "Section B.3; VAT s 39(4)",
+   "tags": [
+    "VAT",
+    "section-39-4",
+    "additional-tax",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3423,
+   "qref": "TT-003423",
+   "id": "interestcalculation-q27",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A USD 15,000 VAT debt runs 1 March to 30 June (4 months); the rate rises from ~0.8333%/month (10% p.a.) to ~1%/month (12% p.a.) on 1 May. Applying s 46, what is the interest?",
+   "options": {
+    "A": "USD 550 (15,000 × 0.8333% × 2 = 250, plus 15,000 × 1% × 2 = 300)",
+    "B": "USD 600 (15,000 × 1% × 4, new rate throughout)",
+    "C": "USD 500 (15,000 × 0.8333% × 4, old rate throughout)"
+   },
+   "correct": "A",
+   "explanation": "Section 46 forbids retroactive re-rating: Mar-Apr at the old 0.8333%/month = 15,000 × 0.8333% × 2 = USD 250; May-Jun at the new 1%/month = 15,000 × 1% × 2 = USD 300; total USD 550. B wrongly applies the new rate to all 4 months; C wrongly applies the old rate throughout.",
+   "source_ref": "Section H (Answer 4); VAT s 46",
+   "tags": [
+    "calculation",
+    "VAT",
+    "section-46",
+    "rate-change"
+   ]
+  },
+  {
+   "qid": 3424,
+   "qref": "TT-003424",
+   "id": "interestcalculation-q28",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why is interest, not the penalty, called \"a meter that keeps running\"?",
+   "options": {
+    "A": "Because a penalty is a one-time loading, while interest accrues continuously on the unpaid balance until the tax is paid in full",
+    "B": "Because the penalty grows faster than interest",
+    "C": "Because interest is capped after one month"
+   },
+   "correct": "A",
+   "explanation": "A penalty is a one-time loading; interest is a meter that keeps running — it accrues on the unpaid balance continuously (day after day or month after month) until the tax is paid in full, which is why delay is never free. B and C misstate the mechanics.",
+   "source_ref": "Section A; the interest meter",
+   "tags": [
+    "interest",
+    "meter",
+    "one-time-penalty",
+    "continuous"
+   ]
+  },
+  {
+   "qid": 3425,
+   "qref": "TT-003425",
+   "id": "interestcalculation-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What three statutory routes (one each for income tax, provisional tax and VAT) can reduce or cancel interest?",
+   "options": {
+    "A": "The s 71(2) proviso (income tax), the s 72(11) waiver (provisional tax), and VAT s 39(5) remission — each on narrow, evidence-based conditions",
+    "B": "An objection, an appeal, and a payment plan",
+    "C": "A write-off, a garnishee, and a refund"
+   },
+   "correct": "A",
+   "explanation": "The three routes are the special-circumstances proviso to s 71(2) (income-tax interest), the s 72(11) waiver (provisional tax), and VAT s 39(5) remission — each requiring narrow, evidence-based conditions (MR Bank; SZ; VSL). A payment plan is not one of them. B and C list dispute/enforcement tools, not interest-relief routes.",
+   "source_ref": "Sections C.6 and H (Answer 5); s 71(2) proviso; s 72(11); VAT s 39(5)",
+   "tags": [
+    "interest-relief",
+    "three-routes",
+    "section-71-2",
+    "section-39-5"
+   ]
+  },
+  {
+   "qid": 3426,
+   "qref": "TT-003426",
+   "id": "interestcalculation-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A corporate has a USD 100,000 income-tax debt and a ZiG VAT debt, both 4 months late. Can it offset a USD overpayment against the ZiG interest?",
+   "options": {
+    "A": "Yes — all balances net into one account",
+    "B": "No — the USD debt accrues at the forex rate and settles in USD; the ZiG debt accrues at the local rate and settles in ZiG; the meters run and settle in their own currencies and are never netted",
+    "C": "Yes, after converting the ZiG to USD at the auction rate"
+   },
+   "correct": "B",
+   "explanation": "Currency segregation means the USD debt accrues at the forex rate and settles in USD, while the ZiG debt accrues at the local rate and settles in ZiG; the corporate cannot offset a USD overpayment against the ZiG interest, nor vice versa — the meters run and settle separately. A and C wrongly net or convert the currencies.",
+   "source_ref": "Section D.6; currency segregation",
+   "tags": [
+    "scenario",
+    "currency-segregation",
+    "no-netting",
+    "two-meters"
+   ]
+  },
+  {
+   "qid": 3427,
+   "qref": "TT-003427",
+   "id": "interestcalculation-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On what base does income-tax interest accrue when a debtor pays in instalments?",
+   "options": {
+    "A": "On the original full amount, regardless of repayments",
+    "B": "On the balance from time to time remaining unpaid, so the base steps down with each capital repayment",
+    "C": "On the total interest already accrued"
+   },
+   "correct": "B",
+   "explanation": "Section 71(2) charges interest on 'so much of the tax as from time to time remains unpaid', so when a debtor pays capital in instalments the base steps down and the interest for each sub-period is computed on the then-current balance — rewarding early part-payment. A ignores the declining balance; C compounds interest on interest, which is not the rule.",
+   "source_ref": "Sections B.1 and C.2; s 71(2)",
+   "tags": [
+    "income-tax",
+    "declining-balance",
+    "instalments",
+    "section-71-2"
+   ]
+  },
+  {
+   "qid": 3428,
+   "qref": "TT-003428",
+   "id": "interestcalculation-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the VAT Act mean by the \"prescribed rate\" of interest?",
+   "options": {
+    "A": "A rate set annually by Parliament in the Finance Act",
+    "B": "The rate fixed under s 78/regulations (the Fifth Schedule to SI 273/2003), or, where not so prescribed, the rate under the Prescribed Rate of Interest Act [Chapter 8:10]",
+    "C": "The Reserve Bank's overnight rate"
+   },
+   "correct": "B",
+   "explanation": "The VAT Act defines 'prescribed rate' as the rate fixed under s 78/regulations (the Fifth Schedule to SI 273/2003, with a separate foreign-currency rate via SI 53/2021) or, failing that, the rate fixed under the Prescribed Rate of Interest Act [Chapter 8:10]. A and C misidentify the source.",
+   "source_ref": "Section B.5; VAT 'prescribed rate'",
+   "tags": [
+    "VAT",
+    "prescribed-rate",
+    "fifth-schedule",
+    "section-78"
+   ]
+  }
+ ]
+}

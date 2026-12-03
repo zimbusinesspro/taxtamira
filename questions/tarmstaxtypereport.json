@@ -1,0 +1,642 @@
+{
+ "lesson_slug": "tarmstaxtypereport",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Tax Type Reports in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4583,
+   "qref": "TT-004583",
+   "id": "tarmstaxtypereport-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the lesson describe the Tax Type Report in accounting terms?",
+   "options": {
+    "A": "The general ledger — the transaction-level record of one revenue head, in one currency, over a chosen date range",
+    "B": "The trial balance across all heads",
+    "C": "The dated net position of the whole account on a single day"
+   },
+   "correct": "A",
+   "explanation": "The lesson casts the Tax Type Report as the general ledger: every transaction for one head, one currency, over a period. The trial balance is the Summary Report (B); the dated position is the Balance page (C).",
+   "source_ref": "Executive Summary; Section A; Key takeaways",
+   "tags": [
+    "definition",
+    "general-ledger",
+    "drill-down"
+   ]
+  },
+  {
+   "qid": 4584,
+   "qref": "TT-004584",
+   "id": "tarmstaxtypereport-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the three confirmed line species of the Tax Type Report?",
+   "options": {
+    "A": "Assessments, payments and adjustments",
+    "B": "Debits, credits and balances",
+    "C": "Returns, refunds and penalties"
+   },
+   "correct": "A",
+   "explanation": "The guide confirms the report shows “every assessment, payment and adjustment in the period” — the three line species. B describes generic ledger mechanics; C lists only some items (penalties/refunds are adjustments, returns become assessment lines).",
+   "source_ref": "Executive Summary; Section B; Section G Q1",
+   "tags": [
+    "line-species",
+    "three-species"
+   ]
+  },
+  {
+   "qid": 4585,
+   "qref": "TT-004585",
+   "id": "tarmstaxtypereport-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A taxpayer's own filed return appears on the report as which species of line, and under which provision?",
+   "options": {
+    "A": "An assessment line — the deemed assessment under s 37A(10)–(11)",
+    "B": "A payment line — because filing settles the liability",
+    "C": "An adjustment line — under s 48"
+   },
+   "correct": "A",
+   "explanation": "A return is served as a deemed assessment (s 37A(10)–(11)), so it appears as an assessment line. Filing is not a payment (B); s 48 governs reduced assessments, an adjustment, not the return itself (C).",
+   "source_ref": "Section B (assessment lines); Section E",
+   "tags": [
+    "deemed-assessment",
+    "section-37A",
+    "assessment-line"
+   ]
+  },
+  {
+   "qid": 4586,
+   "qref": "TT-004586",
+   "id": "tarmstaxtypereport-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision governs an estimated assessment line raised on a taxpayer's default?",
+   "options": {
+    "A": "s 45(1) for income tax (VAT s 31(3)–(4))",
+    "B": "s 48 reductions for both taxes",
+    "C": "s 71(2) interest postings"
+   },
+   "correct": "A",
+   "explanation": "Estimated assessments on default trace to s 45(1) (income tax) and the VAT s 31(3)–(4) mirror. Section 48 governs reductions (an adjustment); s 71(2) governs interest (an adjustment).",
+   "source_ref": "Section B (assessment lines); Line-species table",
+   "tags": [
+    "estimated-assessment",
+    "section-45",
+    "VAT-section-31"
+   ]
+  },
+  {
+   "qid": 4587,
+   "qref": "TT-004587",
+   "id": "tarmstaxtypereport-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under what rule does the Single Account allocate a payment, as made visible on the Tax Type Report?",
+   "options": {
+    "A": "Oldest debt first within the tax type, then by tax type priority",
+    "B": "To whichever period the taxpayer nominates on payment",
+    "C": "Proportionally across all open liabilities"
+   },
+   "correct": "A",
+   "explanation": "Allocation is the confirmed guide rule: oldest-debt-first within head, then by tax-type priority — not intention-based. The report is where this becomes observable, which is why a payment can land on a period the taxpayer never intended. B and C misstate the engine.",
+   "source_ref": "Section A; Section B (payment lines); Section C",
+   "tags": [
+    "allocation",
+    "oldest-first",
+    "single-account"
+   ]
+  },
+  {
+   "qid": 4588,
+   "qref": "TT-004588",
+   "id": "tarmstaxtypereport-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why can a payment line for a given head only ever appear in one currency's report?",
+   "options": {
+    "A": "Currency segregation under s 37AA (VAT s 38(4)–(4a)) keeps each currency in its own report",
+    "B": "Because the SSP converts all payments to USD before posting",
+    "C": "Because payments are allocated by tax-type priority, not currency"
+   },
+   "correct": "A",
+   "explanation": "Section 37AA (and VAT s 38(4)–(4a)) segregates currencies, so a payment line appears only in its own currency's report. There is no blanket USD conversion (B); allocation priority is a separate matter from currency segregation (C).",
+   "source_ref": "Section B (payment lines); Line-species table",
+   "tags": [
+    "currency-segregation",
+    "section-37AA",
+    "VAT-section-38"
+   ]
+  },
+  {
+   "qid": 4589,
+   "qref": "TT-004589",
+   "id": "tarmstaxtypereport-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A VAT refund is consumed against arrears and appears on the report as movement rather than money paid out. Which provision is this?",
+   "options": {
+    "A": "VAT s 44(6) set-off of a refundable amount against unpaid tax",
+    "B": "VAT s 31 estimated assessment",
+    "C": "s 45(2) agreed assessment"
+   },
+   "correct": "A",
+   "explanation": "A refund set off against arrears is a s 44(6) adjustment — movement, not money. VAT s 31 is an estimate (assessment line); s 45(2) is an agreed assessment (assessment line).",
+   "source_ref": "Section B (adjustment lines); Section H Q5",
+   "tags": [
+    "set-off",
+    "VAT-section-44-6",
+    "adjustment"
+   ]
+  },
+  {
+   "qid": 4590,
+   "qref": "TT-004590",
+   "id": "tarmstaxtypereport-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision underlies an interest line posted on the report?",
+   "options": {
+    "A": "s 71(2) and the Fifth Schedule",
+    "B": "s 48 reductions",
+    "C": "s 51(2)–(3) notice rules"
+   },
+   "correct": "A",
+   "explanation": "Interest postings trace to s 71(2) and the Fifth Schedule. Section 48 governs reductions; s 51(2)–(3) governs assessment notice rules, not interest.",
+   "source_ref": "Section B (adjustment lines); References",
+   "tags": [
+    "interest",
+    "section-71-2",
+    "fifth-schedule"
+   ]
+  },
+  {
+   "qid": 4591,
+   "qref": "TT-004591",
+   "id": "tarmstaxtypereport-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the line-audit method, what should be done with a line that cannot be attached to an instrument or statutory event?",
+   "options": {
+    "A": "Flag it as a finding with a clock and pursue it (objection or E-Messaging) before relying on the balance",
+    "B": "Ignore it — the running balance is computed correctly anyway",
+    "C": "Delete the line from the export to keep the file clean"
+   },
+   "correct": "A",
+   "explanation": "An unattachable line is a finding, not a curiosity: an assessment without a notice carries an objection clock; a payment without a bank debit or an adjustment without a story needs explanation. B is exactly the pitfall that ages species (b) past its window; C is not possible on a system record.",
+   "source_ref": "Section C (line-audit method, step 4); Pitfall 2",
+   "tags": [
+    "line-audit",
+    "unattachable",
+    "finding"
+   ]
+  },
+  {
+   "qid": 4592,
+   "qref": "TT-004592",
+   "id": "tarmstaxtypereport-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the line-audit method insist on recomputing a running balance the system already computes correctly?",
+   "options": {
+    "A": "The recomputation is a forcing device — it compels handling every line in sequence so unattachable lines get noticed",
+    "B": "Because the system frequently adds incorrectly and must be checked",
+    "C": "Because ZIMRA requires a recomputed balance for every objection"
+   },
+   "correct": "A",
+   "explanation": "Recomputation is a forcing device, not an arithmetic check: the system adds correctly, but rebuilding the balance forces every line through your hands so the unfamiliar reference or storyless adjustment is noticed. B misstates the rationale; C is not a stated requirement.",
+   "source_ref": "Section C; Section H Q3",
+   "tags": [
+    "recompute",
+    "forcing-device",
+    "method"
+   ]
+  },
+  {
+   "qid": 4593,
+   "qref": "TT-004593",
+   "id": "tarmstaxtypereport-q11",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A payment line lands and reduces a liability older than the one the taxpayer intended, leaving the intended period part-paid and accruing interest. What pattern is this?",
+   "options": {
+    "A": "The absorbed payment — the first frame of the misallocation cascade",
+    "B": "The split payment",
+    "C": "The interest sandwich"
+   },
+   "correct": "A",
+   "explanation": "An absorbed payment is the credit applied to an older liability than intended — the misallocation cascade's first frame. The split payment is one credit satisfying two periods; the interest sandwich is liability → part-payment → interest → residue.",
+   "source_ref": "Section C (reading allocation); Allocation-patterns table",
+   "tags": [
+    "absorbed-payment",
+    "misallocation",
+    "pattern"
+   ]
+  },
+  {
+   "qid": 4594,
+   "qref": "TT-004594",
+   "id": "tarmstaxtypereport-q12",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi's bookkeeper pays USD 8,000 for January VAT, but the report shows two application entries: USD 3,000 to a prior period and USD 5,000 to January. What happened?",
+   "options": {
+    "A": "One credit was split by oldest-first allocation: an undisplaced old s 31 estimate residue absorbed USD 3,000, leaving January short by exactly that",
+    "B": "ZIMRA charged a USD 3,000 penalty on the January payment",
+    "C": "The taxpayer overpaid by USD 3,000 and earned a credit"
+   },
+   "correct": "A",
+   "explanation": "The single credit was applied oldest-first: an old s 31 estimate residue (never displaced because the back-filed return was filed without an objection) took USD 3,000, leaving January VAT short by that amount. It is allocation, not a penalty (B), and there is no overpayment (C).",
+   "source_ref": "Section D (Pamberi); Section H Q2",
+   "tags": [
+    "split-payment",
+    "estimate-residue",
+    "allocation"
+   ]
+  },
+  {
+   "qid": 4595,
+   "qref": "TT-004595",
+   "id": "tarmstaxtypereport-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "On the report: a liability line, then a part payment, then an interest line, then a residue. How is this sequence finally cleared?",
+   "options": {
+    "A": "Pay the dated residue (principal remnant plus accrued interest at today's date) — the interest line dates the clock",
+    "B": "Object to the interest line within 30 days via Case Management",
+    "C": "Wait — the residue will lapse automatically after the period closes"
+   },
+   "correct": "A",
+   "explanation": "This is the interest sandwich: the interest line dates the clock, and paying the residue (principal remnant + accrued interest at today's date) flattens the sequence. Interest is not an objectionable assessment (B), and residues do not lapse (C).",
+   "source_ref": "Section C (interest sandwich); Allocation-patterns table",
+   "tags": [
+    "interest-sandwich",
+    "residue",
+    "clearance"
+   ]
+  },
+  {
+   "qid": 4596,
+   "qref": "TT-004596",
+   "id": "tarmstaxtypereport-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Tracing a cross-head movement (e.g. a VAT payment that fed PAYE) requires what?",
+   "options": {
+    "A": "Reading two reports — the credit appears as unapplied/absent in one head and as an application in the other",
+    "B": "Reading only the head where the payment was intended",
+    "C": "A single Summary Report, since cross-head moves net to zero"
+   },
+   "correct": "A",
+   "explanation": "Cross-head movements live in two reports: missing/unapplied in one head, applied in the other; the four-hop trace reads across heads before concluding. Single-report conclusions about allocation are guesses (B), and the Summary Report nets rather than showing the movement (C).",
+   "source_ref": "Section C; Pitfall 3; Allocation-patterns table",
+   "tags": [
+    "cross-head",
+    "two-reports",
+    "four-hop"
+   ]
+  },
+  {
+   "qid": 4597,
+   "qref": "TT-004597",
+   "id": "tarmstaxtypereport-q15",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A disputed assessment line must be challenged. What is the correct forum and clock?",
+   "options": {
+    "A": "Objection via Case Management within 30 days of the notice (s 51(3)), with pay-now obligations applying",
+    "B": "An E-Messaging allocation query, which has no statutory clock",
+    "C": "A written explanation request, after which the matter closes"
+   },
+   "correct": "A",
+   "explanation": "An assessment line is fought by objection through Case Management within 30 days of the notice (s 51(3)), subject to pay-now (s 69; VAT s 36). The E-Messaging query (B) is for allocation grievances, not assessments; an explanation request (C) addresses unexplained adjustments.",
+   "source_ref": "Section C (dispute file); Pitfall; Key takeaways",
+   "tags": [
+    "objection",
+    "30-days",
+    "case-management",
+    "section-51-3"
+   ]
+  },
+  {
+   "qid": 4598,
+   "qref": "TT-004598",
+   "id": "tarmstaxtypereport-q16",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer believes a payment was applied to the wrong liability. What is the appropriate channel?",
+   "options": {
+    "A": "An E-Messaging allocation query — not an objection; no statutory clock, but interest accrues while it pends",
+    "B": "An objection via Case Management within 30 days",
+    "C": "A judicial review application to the High Court"
+   },
+   "correct": "A",
+   "explanation": "An allocation grievance is raised by an E-Messaging query with the payment evidence — it is not an objection and has no statutory clock, but interest accrues while pending, so stale queries should be escalated to Case Management. Objection (B) is for assessments; judicial review (C) is not the lesson's route.",
+   "source_ref": "Section C (dispute file); Allocation-patterns table",
+   "tags": [
+    "allocation-query",
+    "e-messaging",
+    "no-clock"
+   ]
+  },
+  {
+   "qid": 4599,
+   "qref": "TT-004599",
+   "id": "tarmstaxtypereport-q17",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "In a dispute heading for recovery proceedings, rank the evidentiary weight of (a) the taxpayer's exported report, (b) a s 52 certified copy, (c) ZIMRA's s 79 certified extract.",
+   "options": {
+    "A": "(c) > (b) > (a): the s 79/VAT s 42 extract is conclusive in recovery; the s 52 copy is the strongest document the taxpayer can hold; the export is informal",
+    "B": "(a) > (b) > (c): the taxpayer's own export is the primary evidence",
+    "C": "All three carry equal weight in recovery proceedings"
+   },
+   "correct": "A",
+   "explanation": "The s 79/VAT s 42 certified extract is conclusive in recovery (Trek Petroleum), with s 78(2) barring challenge to correctness there; the s 52 certified copy is the strongest instrument a taxpayer can hold; the export is informal and evidentially junior. Hence (c) > (b) > (a), making B and C wrong.",
+   "source_ref": "Section B (evidentiary frame); Section H Q4; Pitfall 4",
+   "tags": [
+    "evidence",
+    "section-79",
+    "section-52",
+    "trek-petroleum"
+   ]
+  },
+  {
+   "qid": 4600,
+   "qref": "TT-004600",
+   "id": "tarmstaxtypereport-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the status of the taxpayer's exported Tax Type Report as evidence?",
+   "options": {
+    "A": "Informal — useful to frame a dispute, but at the bottom of the instrument hierarchy",
+    "B": "Conclusive evidence of the amount due, binding on ZIMRA",
+    "C": "Equivalent to a s 52 certified copy"
+   },
+   "correct": "A",
+   "explanation": "The export is informal: dateable and attachable, but evidentially junior — below ITF 263 and s 52 certified copies. The conclusive document is ZIMRA's s 79/VAT s 42 extract (B), and the export is not equal to a s 52 certified copy (C).",
+   "source_ref": "Section B (evidentiary frame); Pitfall 4",
+   "tags": [
+    "export",
+    "informal",
+    "evidence-hierarchy"
+   ]
+  },
+  {
+   "qid": 4601,
+   "qref": "TT-004601",
+   "id": "tarmstaxtypereport-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where do post-audit assessments typically appear, and how are they distinguished?",
+   "options": {
+    "A": "On the Audit Assessment Notices page, typically with a different sequence number and reference",
+    "B": "Hidden inside the Summary Report's net figure only",
+    "C": "Only in the taxpayer's own filed returns"
+   },
+   "correct": "A",
+   "explanation": "Audit assessments surface on the Audit Assessment Notices page with their own sequence number and reference (confirmed). They are not buried solely in the Summary net (B) and are ZIMRA instruments, not taxpayer returns (C).",
+   "source_ref": "Section B (portal layer); Section D (Mukonde)",
+   "tags": [
+    "audit-assessment",
+    "sequence-number",
+    "notices"
+   ]
+  },
+  {
+   "qid": 4602,
+   "qref": "TT-004602",
+   "id": "tarmstaxtypereport-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An audit assessment of USD 240,000 lands on Mukonde's subsidiary. What does the lesson present as best practice for the day-one response file?",
+   "options": {
+    "A": "Export the head's full look-back, attach every line, isolate the audit line against its s 51(3) notice (diarise the window), and request s 52 certified copies for the objection",
+    "B": "Immediately pay the USD 240,000 to stop interest, then object later",
+    "C": "Rely solely on informal exports as the evidence for the objection"
+   },
+   "correct": "A",
+   "explanation": "The Mukonde file is Tax Type Report work end-to-end: full export with every line attached, the audit line isolated against its notice with the window diarised day one, and s 52 certified copies obtained for the objection (lodged via Case Management). Paying immediately (B) is not advised here, and relying on informal exports alone (C) is the very weakness the s 52 step cures.",
+   "source_ref": "Section D (Mukonde)",
+   "tags": [
+    "audit-assessment",
+    "dispute-file",
+    "section-52",
+    "objection"
+   ]
+  },
+  {
+   "qid": 4603,
+   "qref": "TT-004603",
+   "id": "tarmstaxtypereport-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An adjustment line reduces a VAT credit by USD 380 described as “set-off”. Where should the other side of the entry appear?",
+   "options": {
+    "A": "As a settlement line against the absorbed debt in the OTHER head's Tax Type Report (set-off across heads)",
+    "B": "Nowhere — a set-off has only one side",
+    "C": "As a new assessment line in the same VAT report"
+   },
+   "correct": "A",
+   "explanation": "A s 44(6) set-off across heads means the matching entry lives in the other head's report (e.g. the USD 380 appearing as a settlement against a PAYE arrear). A set-off necessarily has a matching side (B is wrong), and it is a movement, not a fresh assessment (C).",
+   "source_ref": "Section H Q5; Section B (adjustment lines)",
+   "tags": [
+    "set-off",
+    "cross-head",
+    "VAT-section-44-6"
+   ]
+  },
+  {
+   "qid": 4604,
+   "qref": "TT-004604",
+   "id": "tarmstaxtypereport-q22",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does any statute name the Tax Type Report or any case construe it?",
+   "options": {
+    "A": "No — no statute names it and no case construes it; its law is the law of its lines",
+    "B": "Yes — s 37A defines the report expressly",
+    "C": "Yes — Trek Petroleum is the leading case on the report"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no statute names the report and no case construes it; its entire force is the law of its individual lines. Section 37A governs deemed assessments, not the report (B); Trek Petroleum concerns s 79 conclusiveness, not the report itself (C).",
+   "source_ref": "Executive Summary; Section E; Key takeaways",
+   "tags": [
+    "no-statute",
+    "no-case",
+    "law-of-lines"
+   ]
+  },
+  {
+   "qid": 4605,
+   "qref": "TT-004605",
+   "id": "tarmstaxtypereport-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which authority is cited for the conclusiveness of ZIMRA's certified extract (s 79) in recovery?",
+   "options": {
+    "A": "Trek Petroleum (Pvt) Ltd v ZIMRA (17-SC-056)",
+    "B": "PPC (19-HH-755)",
+    "C": "NYS v ZIMRA (19-HH-617)"
+   },
+   "correct": "A",
+   "explanation": "Trek Petroleum is the marker for s 79 conclusiveness — the stakes of the export-vs-extract distinction. PPC concerns agreed assessments (s 45(2)); NYS concerns the records duty (s 37B/s 57).",
+   "source_ref": "Section B; Section E; References",
+   "tags": [
+    "case-law",
+    "trek-petroleum",
+    "section-79"
+   ]
+  },
+  {
+   "qid": 4606,
+   "qref": "TT-004606",
+   "id": "tarmstaxtypereport-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo's clean income tax report shows: Q4 provisional liability 3,220 (assessment); 9 Jan payment (3,220); 9 Jan interest line 412 (s 71(2)); 28 Mar payment (412). What does this illustrate?",
+   "options": {
+    "A": "A fully attached, clean head — each line tied to instrument, bank confirmation or statutory event",
+    "B": "An absorbed payment that misallocated her funds",
+    "C": "An unexplained adjustment requiring an E-Messaging query"
+   },
+   "correct": "A",
+   "explanation": "Rudo's four lines each attach cleanly — assessment to her ITF 12B estimate, payments to bank confirmations, interest to s 71(2) — so the head closes; this is what clean looks like at line level. There is no misallocation (B) and no storyless adjustment (C).",
+   "source_ref": "Section D (Rudo)",
+   "tags": [
+    "clean-head",
+    "line-audit",
+    "worked-example"
+   ]
+  },
+  {
+   "qid": 4607,
+   "qref": "TT-004607",
+   "id": "tarmstaxtypereport-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson stress working the report while the objection window and allocation query are still alive?",
+   "options": {
+    "A": "Once 30 days lapse and recovery begins (s 78(2)), a perfectly line-audited account is archaeology — the value is front-loaded",
+    "B": "Because the report disappears from the portal after 30 days",
+    "C": "Because interest stops accruing once an objection is lodged"
+   },
+   "correct": "A",
+   "explanation": "Section 78(2) bars challenging an assessment's correctness once at recovery, so a flawless audit done after the forums close is mere archaeology — the report's value is front-loaded into the month after each posting. The report is not deleted (B), and lodging an objection does not stop interest (C).",
+   "source_ref": "Section B (evidentiary frame); Pitfall 5",
+   "tags": [
+    "timing",
+    "section-78-2",
+    "forums-open"
+   ]
+  },
+  {
+   "qid": 4608,
+   "qref": "TT-004608",
+   "id": "tarmstaxtypereport-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "For how long should dated, filed report exports be archived, and why?",
+   "options": {
+    "A": "Six years (s 37B; s 57) — only dated exports prove what the account showed when the taxpayer acted",
+    "B": "One year, after which the live portal supersedes them",
+    "C": "They need not be archived once the balance is paid"
+   },
+   "correct": "A",
+   "explanation": "The report changes as postings land, so only dated, filed exports prove the account's state when the taxpayer acted; they are kept for six years (s 37B; s 57), filed monthly with the bank statements. B and C ignore the evidentiary purpose of the archive.",
+   "source_ref": "Pitfall 7; Section C; Key takeaways",
+   "tags": [
+    "archive",
+    "six-years",
+    "section-37B",
+    "section-57"
+   ]
+  },
+  {
+   "qid": 4609,
+   "qref": "TT-004609",
+   "id": "tarmstaxtypereport-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 51(2)–(3) require of every assessment line, giving the taxpayer a handle on it?",
+   "options": {
+    "A": "Notice shall be given, and the notice itself must announce the 30-day objection window",
+    "B": "The assessment must be agreed by the taxpayer before it can post",
+    "C": "Interest must be waived on any assessed amount"
+   },
+   "correct": "A",
+   "explanation": "Section 51(2)–(3) is the policing rule: notice shall be given and must announce the 30-day objection window (Nestlé; Barclays) — so an assessment line whose notice cannot be produced is a finding. It does not require taxpayer agreement (B) or interest waiver (C).",
+   "source_ref": "Section B (assessment lines); Section E",
+   "tags": [
+    "section-51",
+    "notice",
+    "objection-window"
+   ]
+  },
+  {
+   "qid": 4610,
+   "qref": "TT-004610",
+   "id": "tarmstaxtypereport-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A migrated (pre-SSP) head is being read for the first time. What does the lesson recommend, and why the urgency?",
+   "options": {
+    "A": "Perform the Old-Period six-step reconciliation at line level early, because VAT s 42 makes ZIMRA's produced record conclusive except on appeal",
+    "B": "Ignore migrated lines until they cause a problem",
+    "C": "Delete migrated lines, as they predate the portal"
+   },
+   "correct": "A",
+   "explanation": "Migrated lines reconcile hardest and harden fastest under VAT s 42 (conclusive except on appeal), so the first read should run the Old-Period routine at line level early. Ignoring them (B) is a named pitfall; deleting system lines (C) is impossible.",
+   "source_ref": "Section C (periodic uses); Pitfall 6",
+   "tags": [
+    "migration",
+    "section-42",
+    "old-period",
+    "reconciliation"
+   ]
+  },
+  {
+   "qid": 4611,
+   "qref": "TT-004611",
+   "id": "tarmstaxtypereport-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Within which SSP module does the Tax Type Report sit, alongside the Summary Report and the notice pages?",
+   "options": {
+    "A": "Taxpayer Accounting",
+    "B": "Case Management",
+    "C": "Taxpayer Registration"
+   },
+   "correct": "A",
+   "explanation": "The Tax Type Report is one of the Taxpayer Accounting pages, beneath the Summary Report and beside the Assessment Notices and Audit Assessment Notices pages. Case Management handles objections; Taxpayer Registration handles registration applications.",
+   "source_ref": "Section B (portal layer)",
+   "tags": [
+    "taxpayer-accounting",
+    "module",
+    "portal"
+   ]
+  },
+  {
+   "qid": 4612,
+   "qref": "TT-004612",
+   "id": "tarmstaxtypereport-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "At year end, what is the confirmed-workflow use of the December Tax Type Report exports per head per currency?",
+   "options": {
+    "A": "They form the year-end pack — tied to the control accounts, they are the tax balances the financial statements assert and the first schedule the auditor requests",
+    "B": "They replace the need to file VAT and income tax returns",
+    "C": "They are discarded once the Summary Report is printed"
+   },
+   "correct": "A",
+   "explanation": "December's exports per head per currency, tied to the control accounts, are the tax balances the financial statements assert — the year-end pack the auditor requests first. They do not replace returns (B) and are archived, not discarded (C).",
+   "source_ref": "Section C (periodic uses beyond dispute)",
+   "tags": [
+    "year-end-pack",
+    "control-accounts",
+    "audit"
+   ]
+  }
+ ]
+}

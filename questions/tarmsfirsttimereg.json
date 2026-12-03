@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsfirsttimereg",
+ "module": "TaRMS Essentials",
+ "lesson_title": "First-Time Registration: Becoming a Taxpayer in TaRMS",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3869,
+   "qref": "TT-003869",
+   "id": "tarmsfirsttimereg-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the difference between an SSP user account and taxpayer registration?",
+   "options": {
+    "A": "They are the same thing — signing up for the SSP issues a TIN",
+    "B": "The SSP user account is a login for one human; taxpayer registration creates the taxpayer (the person against whom returns and the Single Account are kept) and issues a TIN",
+    "C": "Taxpayer registration must be completed before an SSP account can be created"
+   },
+   "correct": "B",
+   "explanation": "The SSP user account is just a login for one human (no TIN, no obligations); taxpayer registration enters a person in ZIMRA's records and issues a TIN. A wrongly equates them; C reverses the order — the user account is the prerequisite, created first.",
+   "source_ref": "Executive Summary; Section A (the three layers); C.4 Step 1",
+   "tags": [
+    "user vs taxpayer",
+    "TIN",
+    "SSP account"
+   ]
+  },
+  {
+   "qid": 3870,
+   "qref": "TT-003870",
+   "id": "tarmsfirsttimereg-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which Part of the Income Tax Act [Chapter 23:06] governs first-time taxpayer registration, and when was it inserted?",
+   "options": {
+    "A": "Part IIIA, inserted by the Finance (No. 2) Act 10 of 2022 (gazetted 30 December 2022)",
+    "B": "Part VIIIA, inserted in 2006",
+    "C": "The Thirteenth Schedule, inserted in 2018"
+   },
+   "correct": "A",
+   "explanation": "Part IIIA ('Registration of Traders as Taxpayers') was inserted by the Finance (No. 2) Act 10 of 2022, gazetted 30 December 2022. Part VIIIA (B) is the electronic-platform regime; the Thirteenth Schedule (C) governs PAYE.",
+   "source_ref": "Executive Summary; Section B.1; ITA Part IIIA",
+   "tags": [
+    "Part IIIA",
+    "Finance Act 10/2022",
+    "registration"
+   ]
+  },
+  {
+   "qid": 3871,
+   "qref": "TT-003871",
+   "id": "tarmsfirsttimereg-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 25A, who is a 'registrable taxpayer'?",
+   "options": {
+    "A": "Only a person actually earning taxable revenue from trade",
+    "B": "A person (a) carrying on any trade, or (b) who has registered a company, trust, pension fund or other juristic person — excluding presumptive taxpayers and 13th-Schedule employers except as prescribed",
+    "C": "Only companies and trusts, never individuals"
+   },
+   "correct": "B",
+   "explanation": "s 25A's two limbs are (a) carrying on any trade and (b) having registered a juristic person — so incorporation alone makes a person registrable, before any revenue. Presumptive taxpayers and pure 13th-Schedule employers are excluded except as a s 25B notice prescribes. A wrongly requires revenue; C wrongly excludes individuals (sole traders are caught by limb (a)).",
+   "source_ref": "Section B.1; H(1); ITA s 25A",
+   "tags": [
+    "s 25A",
+    "registrable taxpayer",
+    "incorporation"
+   ]
+  },
+  {
+   "qid": 3872,
+   "qref": "TT-003872",
+   "id": "tarmsfirsttimereg-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is a newly incorporated, non-trading company already a registrable taxpayer?",
+   "options": {
+    "A": "Because limb (b) of s 25A attaches to the fact of registering a juristic person, not to trading or revenue",
+    "B": "Because every company automatically earns deemed income on incorporation",
+    "C": "It is not — a company is only registrable once it makes its first sale"
+   },
+   "correct": "A",
+   "explanation": "Limb (b) catches a person 'who has registered a company, trust, pension fund or other juristic person' — the act of incorporation triggers registrability, before trading and regardless of revenue. A captures this; B invents deemed income; C contradicts the limb.",
+   "source_ref": "Sections B.1, D.2, H(1); ITA s 25A(b)",
+   "tags": [
+    "s 25A(b)",
+    "incorporation",
+    "shelf company"
+   ]
+  },
+  {
+   "qid": 3873,
+   "qref": "TT-003873",
+   "id": "tarmsfirsttimereg-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 25B(3), within what time must a person who commences trade or becomes qualified as a registrable taxpayer apply for registration?",
+   "options": {
+    "A": "No later than 30 days after commencing trade or becoming qualified",
+    "B": "No later than 14 days",
+    "C": "By the end of the year of assessment"
+   },
+   "correct": "A",
+   "explanation": "s 25B(3) gives 30 days after commencing trade or becoming qualified (e.g. incorporation). The 14-day clock (B) is for notifying changes of address or cessation under s 25B(4) (and PAYE employer registration). There is no year-end rule (C).",
+   "source_ref": "Section B.2; Table (entry clocks); ITA s 25B(3)",
+   "tags": [
+    "s 25B",
+    "30 days",
+    "clocks"
+   ]
+  },
+  {
+   "qid": 3874,
+   "qref": "TT-003874",
+   "id": "tarmsfirsttimereg-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under section 25B(4), within what time must a registered taxpayer notify a change of address or cessation?",
+   "options": {
+    "A": "30 days",
+    "B": "14 days",
+    "C": "90 days"
+   },
+   "correct": "B",
+   "explanation": "s 25B(4) requires notification of a change of address or cessation within 14 days. 30 days (A) is the registration-application window under s 25B(2)-(3); 90 days (C) is the cap period for the s 25C daily penalty.",
+   "source_ref": "Section B.2; ITA s 25B(4)",
+   "tags": [
+    "s 25B(4)",
+    "14 days",
+    "change notice"
+   ]
+  },
+  {
+   "qid": 3875,
+   "qref": "TT-003875",
+   "id": "tarmsfirsttimereg-q07",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "A trader is served a section 25C civil penalty order and ignores it entirely for the full cap period. What is the maximum section 25C exposure?",
+   "options": {
+    "A": "US$2,730 (US$30 fixed on service plus US$30/day for up to 90 days = US$2,700)",
+    "B": "US$900 (US$30 × 30 days)",
+    "C": "US$30 only"
+   },
+   "correct": "A",
+   "explanation": "s 25C is a US$30 fixed penalty on service plus US$30 per day for up to 90 days: 30 + (90 × 30) = 30 + 2,700 = US$2,730 maximum. B uses the wrong period; C omits the daily meter.",
+   "source_ref": "Section B.3; H(2); ITA s 25C",
+   "tags": [
+    "calculation",
+    "s 25C",
+    "civil penalty"
+   ]
+  },
+  {
+   "qid": 3876,
+   "qref": "TT-003876",
+   "id": "tarmsfirsttimereg-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What did the Finance (No. 2) Act 7/2024 add to section 25C with effect from 1 January 2025?",
+   "options": {
+    "A": "An increase of the daily penalty to US$100",
+    "B": "The closure-notice machinery (s 25C(3)-(4)): the Commissioner-General must order the business closed for non-payment/non-compliance, and defying a closure notice is an offence",
+    "C": "Abolition of the civil penalty entirely"
+   },
+   "correct": "B",
+   "explanation": "From 1 January 2025, s 25C(3) adds the closure notice — for failure to pay within 30 days of service or persistent non-compliance the CG shall order the business closed until compliance, and defiance is an offence under s 25C(4) (fine to level 14 / up to 12 months). A and C misstate the amendment.",
+   "source_ref": "Section B.3; ITA s 25C(3)-(4); FA(No.2) 7/2024",
+   "tags": [
+    "s 25C",
+    "closure notice",
+    "FA 7/2024"
+   ]
+  },
+  {
+   "qid": 3877,
+   "qref": "TT-003877",
+   "id": "tarmsfirsttimereg-q09",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the effect of section 25D ('Savings for noncompliance with this Part')?",
+   "options": {
+    "A": "A person's tax obligations and liabilities are unaffected by a failure to register — registration determines visibility and process, not liability",
+    "B": "Tax is only owed once a person is registered",
+    "C": "Registration extinguishes all prior tax liability"
+   },
+   "correct": "A",
+   "explanation": "s 25D preserves all obligations and liabilities regardless of failure to register: the charge in ss 6 and 8 never depends on registration, and estimation (s 45), additional tax (s 46) and reassessment (s 47) reach the unregistered. Registration is evidentiary, not constitutive. B and C both wrongly tie liability to registration.",
+   "source_ref": "Sections B.4, C.5, H(3); ITA s 25D",
+   "tags": [
+    "s 25D",
+    "liability vs registration",
+    "savings"
+   ]
+  },
+  {
+   "qid": 3878,
+   "qref": "TT-003878",
+   "id": "tarmsfirsttimereg-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 25E (w.e.f. 1 January 2025), what happens to a person carrying on a Thirty-Eighth Schedule trade who is neither registered nor applied-for on a QPD date?",
+   "options": {
+    "A": "They are given a further 90 days to register with no consequence",
+    "B": "They become a 'deemed corporate income taxpayer' liable for the scheduled amount as if it were that day's provisional tax instalment, by a notice operating as a final and conclusive estimate / final assessment",
+    "C": "They are simply removed from the Schedule"
+   },
+   "correct": "B",
+   "explanation": "s 25E(2)-(4) makes such a person a deemed corporate income taxpayer liable for the second-column amount as if it were the QPD instalment, served with a notice that operates as a final and conclusive estimate under s 72(4) and as a final assessment — the figure cannot be re-argued on actual results. A and C invent leniencies the section does not provide.",
+   "source_ref": "Section B.5; H(2); ITA s 25E(2)-(4)",
+   "tags": [
+    "s 25E",
+    "deemed corporate income taxpayer",
+    "final assessment"
+   ]
+  },
+  {
+   "qid": 3879,
+   "qref": "TT-003879",
+   "id": "tarmsfirsttimereg-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 25E(5), can a deemed-tax amount be recovered against the taxpayer's eventual proper provisional tax?",
+   "options": {
+    "A": "Yes — it is treated as a prepayment of provisional tax",
+    "B": "No — the deemed taxpayer is not entitled to any offset, credit or refund, even after registering and paying proper provisional tax; the deemed amounts are a dead loss",
+    "C": "Only 50% is creditable"
+   },
+   "correct": "B",
+   "explanation": "s 25E(5) denies the deemed taxpayer 'the benefit of any offset, credit or refund' under s 72 or any other provision, even if after registering he pays proper provisional tax — the deemed amounts are a dead loss, never a prepayment. A and C wrongly allow credit.",
+   "source_ref": "Sections B.5, F(3), H(2); ITA s 25E(5)",
+   "tags": [
+    "s 25E(5)",
+    "no credit",
+    "dead loss"
+   ]
+  },
+  {
+   "qid": 3880,
+   "qref": "TT-003880",
+   "id": "tarmsfirsttimereg-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the only safe harbour in section 25E(6) for a deemed corporate income taxpayer?",
+   "options": {
+    "A": "Paying the full deemed amount no later than the next QPD date averts business closure and other civil or criminal penalty under the Part",
+    "B": "Lodging an objection to the deemed assessment within 30 days",
+    "C": "Showing the actual profit was lower than the deemed amount"
+   },
+   "correct": "A",
+   "explanation": "s 25E(6) spares a deemed taxpayer who pays the full deemed amount by the next QPD date from closure and other penalties — but it does not return the money (s 25E(5) still denies credit/refund). B and C are unavailable because the notice operates as a final and conclusive estimate / final assessment.",
+   "source_ref": "Sections B.5, F(3), H(2); ITA s 25E(6)",
+   "tags": [
+    "s 25E(6)",
+    "safe harbour",
+    "closure"
+   ]
+  },
+  {
+   "qid": 3881,
+   "qref": "TT-003881",
+   "id": "tarmsfirsttimereg-q13",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Under the Thirty-Eighth Schedule, what is the per-QPD and annual deemed provisional tax for a hardware operator?",
+   "options": {
+    "A": "US$9,000 per QPD; US$36,000 per year",
+    "B": "US$15,000 per QPD; US$60,000 per year",
+    "C": "US$5,000 per QPD; US$20,000 per year"
+   },
+   "correct": "B",
+   "explanation": "Hardware operators are scheduled at US$15,000 per QPD, and with four QPDs that is US$60,000 per year. US$9,000/US$36,000 (A) is the spare-parts/grocery figure; US$5,000/US$20,000 (C) is the lodges figure.",
+   "source_ref": "Section B.5 (38th Schedule table); D.2; Tables",
+   "tags": [
+    "calculation",
+    "38th Schedule",
+    "hardware"
+   ]
+  },
+  {
+   "qid": 3882,
+   "qref": "TT-003882",
+   "id": "tarmsfirsttimereg-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which Thirty-Eighth Schedule category carries the LOWEST deemed quarterly provisional tax?",
+   "options": {
+    "A": "Car dealers (US$15,000)",
+    "B": "Lodges (US$5,000)",
+    "C": "Clothing merchandisers / boutiques (US$12,000)"
+   },
+   "correct": "B",
+   "explanation": "Lodges (Tourism Act premises) carry US$5,000 per QPD, the lowest in the Schedule. Car dealers and hardware operators are highest at US$15,000; fabric and clothing merchandisers/boutiques are US$12,000; spare-parts and grocery/kitchenware are US$9,000.",
+   "source_ref": "Section B.5 (38th Schedule table)",
+   "tags": [
+    "38th Schedule",
+    "lodges",
+    "amounts"
+   ]
+  },
+  {
+   "qid": 3883,
+   "qref": "TT-003883",
+   "id": "tarmsfirsttimereg-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does a non-resident registrable taxpayer satisfy Part IIIA under section 25B(6)-(8)?",
+   "options": {
+    "A": "By registering directly from abroad with no local agent",
+    "B": "By appointing a resident representative to secure registration and act as agent, and notifying the Commissioner-General in writing; on default the CG may appoint a representative and/or cause work permits to be cancelled",
+    "C": "Non-residents are exempt from registration"
+   },
+   "correct": "B",
+   "explanation": "s 25B(6)-(8) require a non-resident registrable taxpayer to appoint a resident representative and notify the CG in writing; on default after written demand the CG may appoint a representative himself and, additionally or alternatively, cause work permits held by the taxpayer, its directors or employees to be cancelled — the regime's cross-border tooth. A and C ignore these duties.",
+   "source_ref": "Sections B.2, D.3, H(4); ITA s 25B(6)-(8)",
+   "tags": [
+    "non-resident",
+    "resident representative",
+    "work permit"
+   ]
+  },
+  {
+   "qid": 3884,
+   "qref": "TT-003884",
+   "id": "tarmsfirsttimereg-q16",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "The TIN issued on registration replaced which legacy identifier?",
+   "options": {
+    "A": "The Business Partner Number (BPN)",
+    "B": "The National Registration ID",
+    "C": "The ITF 263 number"
+   },
+   "correct": "A",
+   "explanation": "The TIN replaced the legacy Business Partner Number (BPN) when TaRMS replaced the old e-services platform, and is cited on every return and certificate thereafter. The National ID (B) is a personal identity document; the ITF 263 (C) is the tax-clearance certificate.",
+   "source_ref": "Executive Summary; Section A; C.1",
+   "tags": [
+    "TIN",
+    "BPN",
+    "identifier"
+   ]
+  },
+  {
+   "qid": 3885,
+   "qref": "TT-003885",
+   "id": "tarmsfirsttimereg-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The Taxpayer Registration module covers four registrant classes. Which set is correct?",
+   "options": {
+    "A": "Individuals; companies and other juristic persons; trusts and partnerships; non-residents with Zimbabwean obligations",
+    "B": "Employees; employers; importers; exporters",
+    "C": "VAT operators; PAYE operators; QPD payers; withholding agents"
+   },
+   "correct": "A",
+   "explanation": "The local SSP guide lists four registrant classes: individuals; companies and other juristic persons; trusts and partnerships; and non-residents with Zimbabwean obligations. B and C describe roles or heads, not the registration branches.",
+   "source_ref": "Executive Summary; Section C.2",
+   "tags": [
+    "taxpayer type",
+    "registrant classes",
+    "module"
+   ]
+  },
+  {
+   "qid": 3886,
+   "qref": "TT-003886",
+   "id": "tarmsfirsttimereg-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo (an employed accountant) starts selling imported fabrics online, making her first sales on 1 July 2026. When must she register, and what risk does she face if she trades unregistered past 25 September 2026?",
+   "options": {
+    "A": "She has until 31 July 2026 (30 days, s 25B(3)(a)); as a fabric merchandiser she risks a s 25E US$12,000 deemed final assessment per QPD with no credit ever",
+    "B": "She need not register because her employer handles her PAYE",
+    "C": "She has until year-end and faces only a US$30 fine"
+   },
+   "correct": "A",
+   "explanation": "On 1 July she commences trade (s 25A(a)), so s 25B(3)(a) gives her until 31 July 2026. Fabric merchandisers are a 38th-Schedule category at US$12,000/QPD, so trading unregistered past the 25 September QPD risks a s 25E deemed final assessment of US$12,000 with no offset/credit/refund (s 25E(5)). B ignores her separate trade; C understates the timing and the s 25E exposure.",
+   "source_ref": "Section D.1; ITA ss 25A, 25B(3), 25E",
+   "tags": [
+    "scenario",
+    "side-hustle",
+    "s 25E"
+   ]
+  },
+  {
+   "qid": 3887,
+   "qref": "TT-003887",
+   "id": "tarmsfirsttimereg-q19",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Three partners incorporate Mutare Hardware Solutions (Pvt) Ltd on 10 February 2026; the shop opens in May. When should the company register and why register before the 25 March QPD?",
+   "options": {
+    "A": "Only when the shop opens in May, since no trade has begun",
+    "B": "By 12 March 2026 (30 days from incorporation under s 25A(b)/s 25B(3)(b)); registering before the 25 March QPD avoids US$15,000 of s 25E deemed tax even though it has not yet sold anything",
+    "C": "Within 14 days of incorporation, or it is automatically dissolved"
+   },
+   "correct": "B",
+   "explanation": "Limb (b) bites at incorporation, so the company is registrable from 10 February — apply within 30 days, by 12 March 2026. As a hardware operator (US$15,000/QPD), registering or applying before the 25 March QPD averts a s 25E deemed assessment despite no sales. A waits too long; C states the wrong clock and an invented dissolution consequence.",
+   "source_ref": "Section D.2; ITA ss 25A(b), 25B(3)(b), 25E",
+   "tags": [
+    "scenario",
+    "incorporation",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 3888,
+   "qref": "TT-003888",
+   "id": "tarmsfirsttimereg-q20",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tapiwa opens a spare-parts shop on 4 August 2026 unregistered; ZIMRA serves a s 25C order on 1 October which he ignores for 90 days, and he is still unregistered on the 25 September QPD. Which combination is correct?",
+   "options": {
+    "A": "Max s 25C exposure US$2,730; s 25E deemed amount US$9,000 (spare-parts), operating as a final assessment, and neither is creditable against eventual assessed tax",
+    "B": "s 25C US$900; s 25E US$15,000; both fully creditable",
+    "C": "s 25C US$30 only; no s 25E because he can object on actual profit"
+   },
+   "correct": "A",
+   "explanation": "s 25C: US$30 + (90 × US$30) = US$2,730 maximum (with a closure notice for 30-day non-payment). s 25E: spare-parts dealers are scheduled at US$9,000, served as a final and conclusive estimate / final assessment, and s 25E(5) makes it non-creditable; the s 25C penalty is also not tax. B and C state wrong figures and wrongly allow credit/objection.",
+   "source_ref": "Sections G(2), H(2); ITA ss 25C, 25E, 38th Schedule",
+   "tags": [
+    "scenario",
+    "s 25C",
+    "s 25E"
+   ]
+  },
+  {
+   "qid": 3889,
+   "qref": "TT-003889",
+   "id": "tarmsfirsttimereg-q21",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does a submitted-but-unapproved registration application protect against section 25E, while a complete-but-unsubmitted draft does not?",
+   "options": {
+    "A": "Because s 25E(2) deems status only for a person who has 'not been registered or applied' on the QPD date — a submitted application is an 'application', a draft is not",
+    "B": "Because drafts are automatically submitted after 30 days",
+    "C": "Because ZIMRA treats drafts and submissions identically"
+   },
+   "correct": "A",
+   "explanation": "s 25E(2) attaches deemed status to a person who has neither registered nor applied; a submitted application (even under verification) is an 'application' that takes the person outside the deeming, whereas a draft reaches no one and discharges nothing — the recurring TaRMS doctrine that a draft discharges nothing. B and C are false.",
+   "source_ref": "Sections C.4 Step 5, F(4), H(5); ITA s 25E(2)",
+   "tags": [
+    "draft vs submitted",
+    "s 25E(2)",
+    "application"
+   ]
+  },
+  {
+   "qid": 3890,
+   "qref": "TT-003890",
+   "id": "tarmsfirsttimereg-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the VAT Act's completeness-deeming rule (s 23(2)) contrast with Part IIIA on the 'submitted application' point?",
+   "options": {
+    "A": "VAT s 23(2) deems an application 'not made' until all required particulars and documents are furnished, so even a submitted-but-incomplete VAT application can fail to stop the clock — Part IIIA has no equivalent completeness deeming in the source text",
+    "B": "VAT has no completeness rule, but Part IIIA does",
+    "C": "Both Acts treat any draft as a valid application"
+   },
+   "correct": "A",
+   "explanation": "VAT s 23(2) contains a completeness deeming — an application is deemed not made until complete — so a submitted-but-incomplete VAT application may not stop the clock, while Part IIIA has no such completeness deeming in the source text (though the practical counsel is identical: submit complete applications early). B reverses the position; C is wrong on both.",
+   "source_ref": "Sections C.3, H(5); VAT Act s 23(2)",
+   "tags": [
+    "VAT s 23(2)",
+    "completeness deeming",
+    "contrast"
+   ]
+  },
+  {
+   "qid": 3891,
+   "qref": "TT-003891",
+   "id": "tarmsfirsttimereg-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson warn against over-registering revenue heads 'to be safe' at registration?",
+   "options": {
+    "A": "Because ZIMRA charges per head registered",
+    "B": "Because every registered head generates expected returns forever until deregistered — an idle head (e.g. a VAT head for a below-threshold trader) creates nil-return obligations and ITF 263 exposure for nothing",
+    "C": "Because only one head may legally be registered at a time"
+   },
+   "correct": "B",
+   "explanation": "Each registered head generates expected returns until deregistered, so a VAT head registered 'just in case' by a below-threshold trader creates nil-return duties and ITF 263 exposure for nothing. The discipline is to register what the law requires and monitor the rest. A and C invent rules.",
+   "source_ref": "Sections C.3, F(7)",
+   "tags": [
+    "over-registration",
+    "expected returns",
+    "ITF 263"
+   ]
+  },
+  {
+   "qid": 3892,
+   "qref": "TT-003892",
+   "id": "tarmsfirsttimereg-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Correct the statement: 'Once I register, I'll owe tax even in loss years.'",
+   "options": {
+    "A": "It is correct — registration itself creates a tax charge",
+    "B": "It is wrong — registration creates process obligations (returns are due, even nil/loss returns), but the tax amount follows taxable income, which in a loss year is nil; an assessed loss is in fact valuable (carries forward under s 15(3))",
+    "C": "It is wrong — a registered taxpayer never has to file in a loss year"
+   },
+   "correct": "B",
+   "explanation": "Registration is procedural: returns (including nil/loss returns) are due, but tax follows taxable income, which is nil in a loss year — and an assessed loss carries forward under s 15(3), so filing is valuable. A wrongly says registration creates tax; C wrongly says no return is needed (a loss return is still due).",
+   "source_ref": "Sections C.5, H(3); ITA ss 6/8, 15(3)",
+   "tags": [
+    "registration vs liability",
+    "loss return",
+    "s 15(3)"
+   ]
+  },
+  {
+   "qid": 3893,
+   "qref": "TT-003893",
+   "id": "tarmsfirsttimereg-q25",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A South African engineering group wins a two-year Zimbabwean construction contract creating a s 19B permanent establishment, but has no Zimbabwean presence. Why is registration treated as a condition precedent to mobilisation?",
+   "options": {
+    "A": "Because without a TIN and ITF 263, every contract payment from the Zimbabwean principal suffers the section 80 30% withholding — a financing cost that dwarfs the registration formalities",
+    "B": "Because non-residents cannot legally enter Zimbabwe without registering",
+    "C": "Because registration is optional and only affects VAT"
+   },
+   "correct": "A",
+   "explanation": "Without the TIN and ITF 263, the s 80 30% withholding bites every contract receipt — on a two-year contract a financing cost that dwarfs every registration formality, so group tax functions treat registration as a condition precedent to mobilisation. B overstates immigration effects (the s 25B(8) work-permit lever is a default consequence, not an entry bar); C wrongly trivialises it.",
+   "source_ref": "Sections D.3, F(8); ITA s 80",
+   "tags": [
+    "scenario",
+    "non-resident",
+    "s 80 withholding"
+   ]
+  },
+  {
+   "qid": 3894,
+   "qref": "TT-003894",
+   "id": "tarmsfirsttimereg-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "After receiving the TIN, what should a new taxpayer immediately configure (per the lesson)?",
+   "options": {
+    "A": "Nothing further — the TIN completes registration",
+    "B": "Confirm the Taxpayer Profile, set up at least two submission-capable assignees, diarise the compliance calendar, file first returns, and apply for the ITF 263",
+    "C": "Delete the SSP user account now that the taxpayer exists"
+   },
+   "correct": "B",
+   "explanation": "The TIN is the start line, not the finish: confirm the profile, set up two submission-capable assignees, diarise the head-by-head calendar, file first (possibly nil) returns and apply for the ITF 263. A and C ignore the configuration step and would recreate the earlier lessons' failure drills.",
+   "source_ref": "Sections C.4 Step 6, F(9), I",
+   "tags": [
+    "post-registration",
+    "configuration",
+    "ITF 263"
+   ]
+  },
+  {
+   "qid": 3895,
+   "qref": "TT-003895",
+   "id": "tarmsfirsttimereg-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on Part IIIA (ss 25A-25E)?",
+   "options": {
+    "A": "Yes — several decisions interpret s 25E directly",
+    "B": "No — Part IIIA is too young (inserted end-2022, sharpest provisions effective 2025); the registration cases decided so far arose on the VAT side (e.g. Afritrade 21-SC-003) and are only persuasive context",
+    "C": "Yes — GTO Association was decided on s 25A"
+   },
+   "correct": "B",
+   "explanation": "The lesson states honestly that Part IIIA is too young for reported case law; the decided registration disputes (Afritrade 21-SC-003; S.T 16-HH-696; Ice Class 19-HH-028; GTO Association 19-HH-464) arose on the VAT side and are persuasive context only. A and C overstate the case law — those are VAT-side authorities, not s 25 decisions.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "VAT authorities"
+   ]
+  },
+  {
+   "qid": 3896,
+   "qref": "TT-003896",
+   "id": "tarmsfirsttimereg-q28",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer forgets their existing TIN from a previous registration. What is the correct cure?",
+   "options": {
+    "A": "Submit a fresh first-time registration application to get a new TIN",
+    "B": "Recover the existing TIN through ZIMRA — a TIN is issued once per person and a duplicate-TIN application is a classic rejection-and-delay scenario",
+    "C": "Use the SSP user account number as the TIN instead"
+   },
+   "correct": "B",
+   "explanation": "A TIN is issued once per person; a living record is never duplicated, so the cure for a forgotten TIN is recovery through ZIMRA, not a second registration (a duplicate-TIN application causes rejection and delay). A creates a duplicate; C confuses the user account with the TIN.",
+   "source_ref": "Section A; F(6)",
+   "tags": [
+    "scenario",
+    "duplicate TIN",
+    "recovery"
+   ]
+  },
+  {
+   "qid": 3897,
+   "qref": "TT-003897",
+   "id": "tarmsfirsttimereg-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which entry clock applies to PAYE registration, and how does it differ from the Part IIIA income-tax clock?",
+   "options": {
+    "A": "PAYE within 14 days of becoming an employer (13th Sch para 2(1)); income-tax registrable-taxpayer registration within 30 days under s 25B",
+    "B": "Both PAYE and income-tax registration share a single 30-day clock",
+    "C": "PAYE within 90 days; income tax within 14 days"
+   },
+   "correct": "A",
+   "explanation": "PAYE registration runs on the Thirteenth Schedule's own para 2(1) — 14 days from becoming an employer — while Part IIIA gives 30 days for registrable-taxpayer registration. B and C state the wrong periods.",
+   "source_ref": "Sections B.1, B.6, C.3; 13th Sch para 2(1); ITA s 25B",
+   "tags": [
+    "PAYE",
+    "14 days",
+    "companion clocks"
+   ]
+  },
+  {
+   "qid": 3898,
+   "qref": "TT-003898",
+   "id": "tarmsfirsttimereg-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why does the lesson say 'a draft discharges nothing'?",
+   "options": {
+    "A": "Because a draft application has not reached the Commissioner-General, so no s 25B duty is discharged and the s 25B/s 25E clocks keep running until the application is submitted",
+    "B": "Because drafts are deleted automatically every 24 hours",
+    "C": "Because ZIMRA cannot see any application until it is approved"
+   },
+   "correct": "A",
+   "explanation": "A draft reaches no one, so it discharges no s 25B duty and neither stops the 30-day clock nor averts s 25E deeming — you must submit (and perfect under query if needed). B invents auto-deletion; C confuses submission with approval (a submitted, not yet approved, application does protect).",
+   "source_ref": "Sections C.4 Step 5, F(4), I",
+   "tags": [
+    "draft discharges nothing",
+    "submission",
+    "clocks"
+   ]
+  }
+ ]
+}

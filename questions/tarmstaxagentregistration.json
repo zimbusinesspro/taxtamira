@@ -1,0 +1,692 @@
+{
+ "lesson_slug": "tarmstaxagentregistration",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Tax Agent Registration",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4519,
+   "qref": "TT-004519",
+   "id": "tarmstaxagentregistration-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Who may be selected on the SSP's Tax Agent Assignment page?",
+   "options": {
+    "A": "Only persons already registered via the ZIMRA Tax Agents Registration process — the taxpayer cannot confer tax-agent status, only select someone who holds it",
+    "B": "Any SSP user the taxpayer chooses, registered or not",
+    "C": "Only ZIMRA officers"
+   },
+   "correct": "A",
+   "explanation": "Tax Agent Assignment accepts only persons registered through the ZIMRA Tax Agents Registration process; the taxpayer can select but not confer tax-agent status — registration is a real gate. B describes Assignee Management (no status check); C is wrong.",
+   "source_ref": "Executive Summary; Sections A, B.7; Tax Agent Assignment",
+   "tags": [
+    "tax-agent-assignment",
+    "zimra-registration",
+    "gate"
+   ]
+  },
+  {
+   "qid": 4520,
+   "qref": "TT-004520",
+   "id": "tarmstaxagentregistration-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does becoming a tax agent differ from becoming a taxpayer's assignee?",
+   "options": {
+    "A": "Tax-agent status is a separate ZIMRA-side registration that exists before any client; an assignee is any existing SSP user granted a role with no professional-status check — two gates, two processes",
+    "B": "They are the same process",
+    "C": "An assignee must be ZIMRA-registered; a tax agent need not be"
+   },
+   "correct": "A",
+   "explanation": "Assignee access (Assignee Management) grants any existing SSP user a role with no status check; tax-agent assignment requires a prior ZIMRA-side registration. Two distinct gates. B conflates them; C reverses which gate checks registration.",
+   "source_ref": "Sections A, F; assignee vs tax agent",
+   "tags": [
+    "assignee",
+    "tax-agent",
+    "two-gates"
+   ]
+  },
+  {
+   "qid": 4521,
+   "qref": "TT-004521",
+   "id": "tarmstaxagentregistration-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does s 2 of the Income Tax Act define \"agent\"?",
+   "options": {
+    "A": "Inclusively — any partnership, company or body of persons when acting as an agent, plus any person the Commissioner declares to be another's agent",
+    "B": "Only a natural person holding a power of attorney",
+    "C": "Only a licensed legal practitioner"
+   },
+   "correct": "A",
+   "explanation": "Section 2(1) defines \"agent\" inclusively: partnerships/companies/bodies acting as agents, and persons declared agents by the Commissioner — so agency is not confined to natural persons and folds in the declared agent. B and C are far too narrow.",
+   "source_ref": "Section B.1; ITA s 2(1)",
+   "tags": [
+    "s2-definition",
+    "agent",
+    "inclusive"
+   ]
+  },
+  {
+   "qid": 4522,
+   "qref": "TT-004522",
+   "id": "tarmstaxagentregistration-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 37(5), who may sign a return, and what level of authority must an agent hold?",
+   "options": {
+    "A": "The taxpayer or an agent duly authorized in that behalf — a general business relationship is not enough; authority must exist for the tax function",
+    "B": "Anyone the taxpayer knows, with no authority needed",
+    "C": "Only a ZIMRA officer"
+   },
+   "correct": "A",
+   "explanation": "Section 37(5) allows signature by the taxpayer or by an agent duly authorized \"in that behalf\" — the authority must be for the tax function specifically, not a general business relationship. B and C misstate the requirement.",
+   "source_ref": "Section B.2; ITA s 37(5)",
+   "tags": [
+    "s37(5)",
+    "duly-authorized",
+    "in-that-behalf"
+   ]
+  },
+  {
+   "qid": 4523,
+   "qref": "TT-004523",
+   "id": "tarmstaxagentregistration-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 37(6)–(7), what is the position of an agent-signed return?",
+   "options": {
+    "A": "The signatory is deemed cognizant of all statements in it (s 37(6)), and it is deemed the taxpayer's return unless the taxpayer proves it was not made on their behalf (s 37(7))",
+    "B": "The agent alone is liable and the taxpayer is never bound",
+    "C": "The return has no effect until ZIMRA re-signs it"
+   },
+   "correct": "A",
+   "explanation": "Section 37(6) deems the signatory cognizant of all statements (preparer accountability), and s 37(7) deems the return the taxpayer's unless the taxpayer proves otherwise — so an agent-filed return is presumptively the taxpayer's. B and C misstate the deemings.",
+   "source_ref": "Section B.2; ITA s 37(6)–(7)",
+   "tags": [
+    "s37(6)",
+    "s37(7)",
+    "cognizant",
+    "deemed-taxpayers-return"
+   ]
+  },
+  {
+   "qid": 4524,
+   "qref": "TT-004524",
+   "id": "tarmstaxagentregistration-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 37(8) allow where a person fails to render a return?",
+   "options": {
+    "A": "The Commissioner may appoint a person to make the return on their behalf, and it is for all purposes the return of the person liable",
+    "B": "Nothing — the Commissioner must wait indefinitely",
+    "C": "The taxpayer is automatically deregistered"
+   },
+   "correct": "A",
+   "explanation": "Section 37(8) is a compulsory-agency backstop: the Commissioner may appoint someone to make the return on the defaulter's behalf, and that return is for all purposes the return of the person liable. B and C misstate the power.",
+   "source_ref": "Section B.2; ITA s 37(8)",
+   "tags": [
+    "s37(8)",
+    "commissioner-appointed-return-maker",
+    "compulsory-agency"
+   ]
+  },
+  {
+   "qid": 4525,
+   "qref": "TT-004525",
+   "id": "tarmstaxagentregistration-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 65(9), how may an appellant be represented before the Special Court?",
+   "options": {
+    "A": "In person, by a legal practitioner, or by an agent authorized by them in writing",
+    "B": "Only by a legal practitioner",
+    "C": "By any person, with no written authority"
+   },
+   "correct": "A",
+   "explanation": "Section 65(9) allows appearance in person, by a legal practitioner, or by an agent authorized in writing — so tax agents (not only lawyers) have audience, provided the authority is written. B excludes agents; C drops the written-authority requirement.",
+   "source_ref": "Section B.2; ITA s 65(9)",
+   "tags": [
+    "s65(9)",
+    "special-court",
+    "written-authority"
+   ]
+  },
+  {
+   "qid": 4526,
+   "qref": "TT-004526",
+   "id": "tarmstaxagentregistration-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does s 25B(6) require of a non-resident registrable taxpayer?",
+   "options": {
+    "A": "It must appoint a resident representative to secure registration and act as its agent for all purposes of Part IIIA",
+    "B": "It need not appoint anyone if it has no office in Zimbabwe",
+    "C": "It must appoint a ZIMRA officer as its agent"
+   },
+   "correct": "A",
+   "explanation": "Section 25B(6) compels a non-resident registrable taxpayer to appoint a resident representative to secure registration and act as its agent for all Part IIIA purposes — often a registered tax agent. B denies the duty; C misidentifies who is appointed.",
+   "source_ref": "Section B.3; ITA s 25B(6)",
+   "tags": [
+    "s25B(6)",
+    "non-resident",
+    "resident-representative"
+   ]
+  },
+  {
+   "qid": 4527,
+   "qref": "TT-004527",
+   "id": "tarmstaxagentregistration-q09",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "If a non-resident ignores a written demand for its resident representative's particulars, what may the Commissioner-General do under s 25B(8)?",
+   "options": {
+    "A": "Appoint a resident representative for it, and/or request the Chief Immigration Officer to cancel forthwith any work permit held by the taxpayer, its directors or employees",
+    "B": "Only issue a reminder letter",
+    "C": "Nothing until the next tax year"
+   },
+   "correct": "A",
+   "explanation": "Section 25B(8) lets the Commissioner-General appoint a representative himself and/or cause work permits of the taxpayer or its directors/employees to be cancelled forthwith — immigration consequences riding on the default (also feeding the s 25C penalty engine). B and C understate the powers.",
+   "source_ref": "Sections B.3, D.3, H Q3; ITA s 25B(8)",
+   "tags": [
+    "s25B(8)",
+    "commissioner-appointment",
+    "work-permit-cancellation"
+   ]
+  },
+  {
+   "qid": 4528,
+   "qref": "TT-004528",
+   "id": "tarmstaxagentregistration-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the nature of a Commissioner-declared agent under ITA s 58 / VAT s 48?",
+   "options": {
+    "A": "A collection device — the declared agent must pay over moneys it holds for or owes to the taxpayer; it acquires a liability, not a mandate to act",
+    "B": "A service appointment giving the agent authority to file returns",
+    "C": "A voluntary professional engagement"
+   },
+   "correct": "A",
+   "explanation": "Sections 58/48 are garnishee-style collection devices: ZIMRA declares a person (typically a bank or debtor) an agent and requires it to pay over moneys held for or due to the taxpayer — an imposed liability, never a mandate to act. B and C confuse it with chosen professional agency.",
+   "source_ref": "Sections B.4, C.1; ITA s 58; VAT s 48",
+   "tags": [
+    "s58",
+    "s48",
+    "declared-agent",
+    "collection-device"
+   ]
+  },
+  {
+   "qid": 4529,
+   "qref": "TT-004529",
+   "id": "tarmstaxagentregistration-q11",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Whom does the VAT s 48(1) definition of \"person\" expressly include as a potential declared agent?",
+   "options": {
+    "A": "A bank, building society or savings bank; a partnership; any officer in the Civil Service; and any prescribed person for a prescribed service",
+    "B": "Only the taxpayer's spouse",
+    "C": "Only other registered operators"
+   },
+   "correct": "A",
+   "explanation": "Section 48(1) expressly includes banks/building societies/savings banks, partnerships, civil servants, and prescribed persons — which is why banks are the classic target of a declaration. B and C are far narrower than the statute.",
+   "source_ref": "Section B.4; VAT Act s 48(1)",
+   "tags": [
+    "s48(1)",
+    "person-includes",
+    "banks"
+   ]
+  },
+  {
+   "qid": 4530,
+   "qref": "TT-004530",
+   "id": "tarmstaxagentregistration-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under VAT s 49(6), when does personal liability attach to a representative registered operator?",
+   "options": {
+    "A": "If, while tax is unpaid, it alienates/charges/disposes of money in respect of which the tax is chargeable, or parts with the represented person's funds from which the tax could have been paid — the distribute-last discipline",
+    "B": "Never — a representative is always shielded",
+    "C": "Only if it personally signs the return"
+   },
+   "correct": "A",
+   "explanation": "Section 49(6) imposes personal liability where the representative, while tax is unpaid, alienates or disposes of money in respect of which the tax is chargeable or parts with the represented person's funds from which tax could have been paid — the distribute-last rule (TG v ZIMRA). B and C deny the personal-liability sting.",
+   "source_ref": "Sections B.5, F; VAT Act s 49(6)",
+   "tags": [
+    "s49(6)",
+    "personal-liability",
+    "distribute-last"
+   ]
+  },
+  {
+   "qid": 4531,
+   "qref": "TT-004531",
+   "id": "tarmstaxagentregistration-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 49(7), what deadline applies when a person becomes a representative registered operator?",
+   "options": {
+    "A": "They must notify the Commissioner within 30 days (except for companies/public/local authorities or s 48 appointees)",
+    "B": "There is no notification duty",
+    "C": "They must notify within 24 hours"
+   },
+   "correct": "A",
+   "explanation": "Section 49(7) requires a person who becomes a representative registered operator to notify the Commissioner within 30 days (with the stated exceptions) — a separate, easily forgotten deadline alongside the engagement paperwork. B and C misstate the duty.",
+   "source_ref": "Sections B.5, F; VAT Act s 49(7)",
+   "tags": [
+    "s49(7)",
+    "30-day-notification",
+    "representative-operator"
+   ]
+  },
+  {
+   "qid": 4532,
+   "qref": "TT-004532",
+   "id": "tarmstaxagentregistration-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 49(3), to what is recovery from a representative registered operator capped, and what proviso applies to companies?",
+   "options": {
+    "A": "Capped at the represented person's assets in the representative's possession or control; a company's tax is not recoverable from the public officer but from the company",
+    "B": "Unlimited — the representative is liable from personal wealth",
+    "C": "Capped at the representative's own salary"
+   },
+   "correct": "A",
+   "explanation": "Section 49(3) caps recovery at the represented person's assets in the representative's possession/control, with a proviso that a company's tax is recoverable from the company, not its public officer. B and C misstate the cap and proviso.",
+   "source_ref": "Section B.5; VAT Act s 49(3)",
+   "tags": [
+    "s49(3)",
+    "asset-cap",
+    "public-officer-proviso"
+   ]
+  },
+  {
+   "qid": 4533,
+   "qref": "TT-004533",
+   "id": "tarmstaxagentregistration-q15",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A VAT withholding agent appointed under s 50A must withhold and remit how?",
+   "options": {
+    "A": "Withhold the portion of output tax specified in the Charging Act, in the currency of the purchase, and remit by the 15th of the following month",
+    "B": "Withhold any amount it chooses, in any currency, once a year",
+    "C": "Withhold nothing — the supplier remits everything"
+   },
+   "correct": "A",
+   "explanation": "Section 50A requires the appointed purchasing operator to withhold the Charging-Act-specified portion of output tax in the currency of the purchase and remit by the 15th of the following month; wrong-currency remittance is deemed non-withholding. B and C ignore the specified portion, currency rule and deadline.",
+   "source_ref": "Sections B.6, D.4; VAT Act s 50A",
+   "tags": [
+    "s50A",
+    "withholding-agent",
+    "currency-of-purchase",
+    "15th"
+   ]
+  },
+  {
+   "qid": 4534,
+   "qref": "TT-004534",
+   "id": "tarmstaxagentregistration-q16",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mega Retail, a s 50A withholding agent, withholds USD 1,500 on a March purchase but remits it in ZiG. What is its exposure under s 50A(6)?",
+   "options": {
+    "A": "USD 3,000 (the USD 1,500 plus a further equal amount)",
+    "B": "USD 1,500",
+    "C": "USD 4,500"
+   },
+   "correct": "A",
+   "explanation": "Remitting in a currency other than the purchase currency is deemed non-withholding (s 50A(2)(b)), so s 50A(6) makes Mega personally liable for the amount (USD 1,500) plus a further equal amount (USD 1,500) = USD 3,000, plus the s 50A(7) offence. B counts only the tax; C over-multiplies.",
+   "source_ref": "Section D.4 (Mega Retail); VAT Act s 50A(2)(b), (6)",
+   "tags": [
+    "calculation",
+    "s50A",
+    "wrong-currency",
+    "amount-plus-equal"
+   ]
+  },
+  {
+   "qid": 4535,
+   "qref": "TT-004535",
+   "id": "tarmstaxagentregistration-q17",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Mega Retail withholds USD 2,400 on an April purchase but remits on 20 May in ZiG. What is its s 50A(6) personal liability?",
+   "options": {
+    "A": "USD 4,800 (USD 2,400 plus a further equal amount)",
+    "B": "USD 2,400",
+    "C": "USD 7,200"
+   },
+   "correct": "A",
+   "explanation": "Wrong-currency remittance is deemed non-withholding (s 50A(2)(b)), so s 50A(6) liability is the tax (USD 2,400) plus a further equal amount (USD 2,400) = USD 4,800, payable by the date it should have been (15 May), plus the s 50A(7) offence. B omits the equal-amount penalty; C over-multiplies.",
+   "source_ref": "Sections G Q4, H Q4; VAT Act s 50A(6)",
+   "tags": [
+    "calculation",
+    "s50A",
+    "deemed-non-withholding",
+    "4800"
+   ]
+  },
+  {
+   "qid": 4536,
+   "qref": "TT-004536",
+   "id": "tarmstaxagentregistration-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 50A(2)(b), what is the effect of a withholding agent remitting in the wrong currency?",
+   "options": {
+    "A": "It is deemed not to have withheld at all — breaking the supplier's credit chain and triggering the amount-plus-equal-amount liability",
+    "B": "It is treated as a minor rounding issue with no consequence",
+    "C": "The supplier becomes solely liable"
+   },
+   "correct": "A",
+   "explanation": "Section 50A(2)(b) deems wrong-currency remittance to be non-withholding, which breaks the s 50A(3)–(4) credit chain to the supplier and exposes the agent to s 50A(6) liability (amount plus an equal further amount). B trivialises it; C misplaces the liability.",
+   "source_ref": "Sections B.6, H Q4; VAT Act s 50A(2)(b)",
+   "tags": [
+    "s50A(2)(b)",
+    "deemed-non-withholding",
+    "currency"
+   ]
+  },
+  {
+   "qid": 4537,
+   "qref": "TT-004537",
+   "id": "tarmstaxagentregistration-q19",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of the following is NOT one of the five statutory senses of \"agent\" the lesson distinguishes?",
+   "options": {
+    "A": "A social-media influencer endorsing a brand",
+    "B": "A Commissioner-declared agent (collection device)",
+    "C": "A non-resident's compelled resident representative"
+   },
+   "correct": "A",
+   "explanation": "The five senses are the professional tax agent, the representative taxpayer/registered operator, the Commissioner-declared agent, the compelled resident representative, and special-purpose agents (s 50A withholding/clearing). A brand endorser is not among them. B and C are two of the five.",
+   "source_ref": "Sections Executive Summary, C.1, Table; five senses",
+   "tags": [
+    "taxonomy",
+    "five-senses",
+    "declared-agent"
+   ]
+  },
+  {
+   "qid": 4538,
+   "qref": "TT-004538",
+   "id": "tarmstaxagentregistration-q20",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Why must a would-be tax agent first become a taxpayer itself?",
+   "options": {
+    "A": "Because earning fees is trade income, making the firm a registrable taxpayer (s 25A) — it needs its own SSP account, TIN and revenue heads before acting for others",
+    "B": "Because agents are exempt from registration",
+    "C": "Because ZIMRA registers the agent's clients automatically"
+   },
+   "correct": "A",
+   "explanation": "An agent earns fees (trade income), so under s 25A it is a registrable taxpayer and must complete its own entry arc — SSP account, TIN, revenue heads (income tax, PAYE on employment, VAT once fees exceed US$25,000) — before acting for others. A non-compliant agent feels the s 80 30% bleed on its own fees. B and C are false.",
+   "source_ref": "Section C.2; ITA s 25A",
+   "tags": [
+    "agent-is-taxpayer",
+    "s25A",
+    "own-tin"
+   ]
+  },
+  {
+   "qid": 4539,
+   "qref": "TT-004539",
+   "id": "tarmstaxagentregistration-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo commences trade, becoming a registrable taxpayer with 30 days to register, but applies 12 days late. What is her s 25C exposure?",
+   "options": {
+    "A": "US$390",
+    "B": "US$360",
+    "C": "US$30"
+   },
+   "correct": "A",
+   "explanation": "Section 25C = fixed US$30 + US$30 per day: 30 + (12 × 30) = US$390. B (360) omits the fixed US$30; C (30) counts only the fixed penalty and ignores the 12 days of delay.",
+   "source_ref": "Section D.1 (Rudo); ITA s 25C",
+   "tags": [
+    "calculation",
+    "s25C",
+    "late-registration",
+    "agent-as-taxpayer"
+   ]
+  },
+  {
+   "qid": 4540,
+   "qref": "TT-004540",
+   "id": "tarmstaxagentregistration-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does tax-agent registration by itself authorise?",
+   "options": {
+    "A": "Nothing for any particular taxpayer — it only makes the agent eligible to be assigned; authority for a client comes from the assignment (and engagement letter)",
+    "B": "Full access to every taxpayer's record automatically",
+    "C": "The power to assess and collect tax"
+   },
+   "correct": "A",
+   "explanation": "Registration makes the agent eligible to be assigned; it confers no authority over any client until a taxpayer raises an assignment (s 37(5)'s \"duly authorized in that behalf\", with written mandates tracking the SSP roles). B and C wildly overstate what registration grants.",
+   "source_ref": "Section C.4; registration vs authority",
+   "tags": [
+    "eligible-to-be-assigned",
+    "authority-from-assignment",
+    "engagement-letter"
+   ]
+  },
+  {
+   "qid": 4541,
+   "qref": "TT-004541",
+   "id": "tarmstaxagentregistration-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Does engaging a tax agent transfer the taxpayer's tax liability?",
+   "options": {
+    "A": "No — agency moves the work, not the debt; the s 6 charge never moves and the taxpayer remains liable",
+    "B": "Yes — once an agent files, the agent owes the tax",
+    "C": "Yes — liability is shared equally"
+   },
+   "correct": "A",
+   "explanation": "Outsourcing compliance outsources the work, not the debt: the s 6 charge never moves (the s 25D logic), so the taxpayer remains liable (and bears s 46 additional tax) even where an agent filed. The taxpayer's remedy against a negligent agent is contractual/professional. B and C misallocate the liability.",
+   "source_ref": "Sections C.4, F; ITA s 6, s 25D",
+   "tags": [
+    "liability-stays",
+    "s6-charge",
+    "agency-moves-work"
+   ]
+  },
+  {
+   "qid": 4542,
+   "qref": "TT-004542",
+   "id": "tarmstaxagentregistration-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does a tax agent become the public officer or a representative taxpayer simply by being assigned?",
+   "options": {
+    "A": "No — representative status flows from an office (executor, liquidator, public officer, non-resident's agent), not from a tax-agent registration or assignment, though the two can coincide",
+    "B": "Yes — assignment automatically makes the agent the public officer",
+    "C": "Yes — every assigned agent is a representative taxpayer"
+   },
+   "correct": "A",
+   "explanation": "Representative status (ITA ss 53–56/61; VAT ss 47/49) arises from holding an office, not from a tax-agent registration or SSP assignment; the two can coincide (and then the personal-liability rules ride along), but assignment alone does not confer it. B and C wrongly equate assignment with office.",
+   "source_ref": "Sections B.5, C.4; representative status vs assignment",
+   "tags": [
+    "not-public-officer",
+    "representative-status",
+    "office"
+   ]
+  },
+  {
+   "qid": 4543,
+   "qref": "TT-004543",
+   "id": "tarmstaxagentregistration-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What prerequisites must a would-be tax agent secure before applying for registration?",
+   "options": {
+    "A": "Its own SSP user account, its own taxpayer registration (TIN) with revenue heads, and its own compliance in good standing",
+    "B": "Only a client willing to assign it",
+    "C": "Only a bank account"
+   },
+   "correct": "A",
+   "explanation": "The applicant needs an SSP user account for the administering human, the practice's own taxpayer registration and TIN with the right heads, and its own compliance in good standing — a visibly non-compliant practice invites refusal. B and C omit the essential prerequisites.",
+   "source_ref": "Section C.3 (Step 1); prerequisites",
+   "tags": [
+    "prerequisites",
+    "own-ssp-account",
+    "own-tin"
+   ]
+  },
+  {
+   "qid": 4544,
+   "qref": "TT-004544",
+   "id": "tarmstaxagentregistration-q26",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A business engages an unregistered \"consultant\" who files its returns through the business's own SSP login. What is wrong with this?",
+   "options": {
+    "A": "It destroys the attribution architecture (one-person-one-login, s 5 secrecy), leaves no agent accountable, and breaches credential discipline — if the person cannot be assigned as a registered tax agent, that is information",
+    "B": "Nothing — sharing a login with a consultant is efficient",
+    "C": "It is fine as long as the consultant is cheap"
+   },
+   "correct": "A",
+   "explanation": "The \"ghost consultant\" filing through the client's login collapses attribution (one-person-one-login; s 5 secrecy), leaves no accountable registered agent, and shares credentials in breach of every prior lesson's discipline. The inability to be assigned as a registered agent is itself a warning sign. B and C ignore the legal and security failure.",
+   "source_ref": "Sections A, F; ghost consultant",
+   "tags": [
+    "scenario",
+    "ghost-consultant",
+    "attribution",
+    "credential-sharing"
+   ]
+  },
+  {
+   "qid": 4545,
+   "qref": "TT-004545",
+   "id": "tarmstaxagentregistration-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is holding client tax money in a trust account dangerous for a tax agent?",
+   "options": {
+    "A": "Money held \"for\" a defaulting client is exactly what ITA s 58 / VAT s 48 reach — ZIMRA can declare the agent an agent and require it to pay over; the fix is to pay tax funds into the Single Account promptly",
+    "B": "Trust accounts are illegal for tax agents",
+    "C": "It is harmless because trust money is untouchable"
+   },
+   "correct": "A",
+   "explanation": "An agent holding funds for a tax-indebted client is precisely the person ZIMRA can declare an agent under s 58/s 48 and require to pay over; parting with a represented person's funds while tax is unpaid also triggers personal liability (VAT s 49(6)/ITA s 56). The protocol is to remit tax funds promptly, never warehouse them. B and C misstate the risk.",
+   "source_ref": "Sections B.4, D.2, F; ITA s 58; VAT s 48, s 49(6)",
+   "tags": [
+    "client-money",
+    "s58",
+    "s48",
+    "pay-over-promptly"
+   ]
+  },
+  {
+   "qid": 4546,
+   "qref": "TT-004546",
+   "id": "tarmstaxagentregistration-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What happens if a tax-agent firm's own ITF 263 lapses?",
+   "options": {
+    "A": "It suffers the s 80 30% withholding on its own fee receipts from registered clients above the annual threshold — an agent under withholding is commercially hobbled",
+    "B": "Nothing — agents are exempt from withholding on their fees",
+    "C": "Its clients automatically lose their clearances too"
+   },
+   "correct": "A",
+   "explanation": "A firm whose own ITF 263 lapses faces the s 80 30% withholding on its fee receipts from registered clients above the US$1,000 annual threshold — practitioner discipline begins at home. B is false; C wrongly extends the consequence to clients.",
+   "source_ref": "Sections C.2, F; ITA s 80; ITF 263",
+   "tags": [
+    "itf-263",
+    "s80",
+    "own-fees",
+    "practitioner-discipline"
+   ]
+  },
+  {
+   "qid": 4547,
+   "qref": "TT-004547",
+   "id": "tarmstaxagentregistration-q29",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case anchors the Commissioner's declared-agent (garnishee) power under VAT s 48?",
+   "options": {
+    "A": "Afritrade International Ltd v ZIMRA (21-SC-003)",
+    "B": "Packers International (16-SC-028)",
+    "C": "Trek Petroleum (17-SC-056)"
+   },
+   "correct": "A",
+   "explanation": "Afritrade International Ltd v ZIMRA (21-SC-003) is annotated to VAT s 48(2), anchoring the declared-agent/garnishee power in the Supreme Court. Packers International (B) concerns the breadth of \"person\"; Trek (C) concerns conclusive extracts in recovery.",
+   "source_ref": "Sections B.4, E; Afritrade 21-SC-003",
+   "tags": [
+    "case-law",
+    "afritrade",
+    "s48",
+    "declared-agent"
+   ]
+  },
+  {
+   "qid": 4548,
+   "qref": "TT-004548",
+   "id": "tarmstaxagentregistration-q30",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on tax agent registration itself?",
+   "options": {
+    "A": "There is none in the source Acts — the litigated terrain is the imposed-agency and representative provisions (Afritrade, Packers International, Embassy Time, TG v ZIMRA)",
+    "B": "There is binding precedent on the registration eligibility criteria",
+    "C": "The Supreme Court has struck down tax-agent registration"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no reported case addresses tax-agent registration as such; the annotated litigation concerns imposed agency and representative liability (Afritrade on s 48, Packers International/Embassy Time on \"person\", TG v ZIMRA on s 49). B and C are contradicted by the honest position.",
+   "source_ref": "Sections Executive Summary, E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-registration",
+    "imposed-agency"
+   ]
+  },
+  {
+   "qid": 4549,
+   "qref": "TT-004549",
+   "id": "tarmstaxagentregistration-q31",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "If a non-resident's s 25B registration default stretched to the full s 25C cap, what is the maximum civil penalty, and does registration affect underlying liability?",
+   "options": {
+    "A": "US$2,730 (US$30 + 90 × US$30); and no — under s 25D liability for tax on Zimbabwe-source income continues regardless of registration",
+    "B": "US$2,700; and registration removes the liability",
+    "C": "US$900; and liability is suspended until registration"
+   },
+   "correct": "A",
+   "explanation": "The s 25C cap is the fixed US$30 plus US$30/day for up to 90 days: 30 + (90 × 30) = US$2,730; and s 25D confirms liability for tax on Zimbabwe-source income continues regardless of registration status. B omits the fixed amount and misstates s 25D; C uses the wrong day count and wrongly suspends liability.",
+   "source_ref": "Sections D.3, H Q3; ITA s 25C, s 25D",
+   "tags": [
+    "calculation",
+    "s25C-cap",
+    "2730",
+    "s25D"
+   ]
+  },
+  {
+   "qid": 4550,
+   "qref": "TT-004550",
+   "id": "tarmstaxagentregistration-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does TG v ZIMRA (19-HH-578) illustrate about representative registered operators?",
+   "options": {
+    "A": "A liquidator of a defunct company can be personally answerable as a representative registered operator in his representative capacity (VAT s 49(2)) — the cautionary tale behind the distribute-last rule",
+    "B": "That liquidators are never liable for a company's VAT",
+    "C": "That representative status requires a tax-agent registration"
+   },
+   "correct": "A",
+   "explanation": "TG v ZIMRA (19-HH-578) is annotated to s 49(2): the liquidator of a defunct carpet-factory company was personally answerable in his representative capacity — the warning behind the s 49(6) distribute-last rule. B denies the liability; C confuses representative office with tax-agent registration.",
+   "source_ref": "Sections B.5, E; VAT s 49(2); TG v ZIMRA 19-HH-578",
+   "tags": [
+    "case-law",
+    "tg-v-zimra",
+    "s49(2)",
+    "liquidator"
+   ]
+  }
+ ]
+}

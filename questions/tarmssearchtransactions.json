@@ -1,0 +1,695 @@
+{
+ "lesson_slug": "tarmssearchtransactions",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Searching Transactions: Finding, Reading and Archiving What the Single Account Says Happened",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4391,
+   "qref": "TT-004391",
+   "id": "tarmssearchtransactions-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP page answers \"what was my position as at a past date Y?\"",
+   "options": {
+    "A": "Payments → Balance, using its historical-date search field",
+    "B": "Tax Return Management → Pending",
+    "C": "Notifications"
+   },
+   "correct": "A",
+   "explanation": "The Balance page shows the position today or for any earlier date entered in the search field — the \"time machine\" for reconstruction. B lists expected returns; C carries correspondence, neither of which reconstructs a past balance.",
+   "source_ref": "Sections C.1, C.3; Payments → Balance",
+   "tags": [
+    "balance",
+    "historical-date",
+    "reconstruction"
+   ]
+  },
+  {
+   "qid": 4392,
+   "qref": "TT-004392",
+   "id": "tarmssearchtransactions-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the Single Account Transactions page display?",
+   "options": {
+    "A": "Transactions in both USD and ZWG (ZiG) for a date range",
+    "B": "Only USD transactions",
+    "C": "Only the current month's VAT"
+   },
+   "correct": "A",
+   "explanation": "Single Account Transactions shows transactions in both USD and ZWG (ZiG) for a chosen date range — which is why every search must be read per currency. B and C understate its scope.",
+   "source_ref": "Sections C.1, F; Payments → Single Account Transactions",
+   "tags": [
+    "single-account-transactions",
+    "both-currencies",
+    "date-range"
+   ]
+  },
+  {
+   "qid": 4393,
+   "qref": "TT-004393",
+   "id": "tarmssearchtransactions-q03",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why is Payment History not the place to confirm where a payment was applied?",
+   "options": {
+    "A": "Because it confirms what you paid per return, not what the allocation engine did — allocation truth lives in the Tax Type Report",
+    "B": "Because Payment History only shows refunds",
+    "C": "Because Payment History is always inaccurate"
+   },
+   "correct": "A",
+   "explanation": "Payment History confirms what was remitted against each return, but not how the allocation engine applied it; allocation truth lives in the Tax Type Report, so you trace there before declaring a payment \"applied.\" B and C misdescribe the page.",
+   "source_ref": "Sections C.1, C.2, F; Payment History vs Tax Type Report",
+   "tags": [
+    "payment-history",
+    "allocation",
+    "tax-type-report"
+   ]
+  },
+  {
+   "qid": 4394,
+   "qref": "TT-004394",
+   "id": "tarmssearchtransactions-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the Summary Report (Taxpayer Accounting) show?",
+   "options": {
+    "A": "The net balance per tax type for a date range",
+    "B": "A line-by-line list of every assessment and payment",
+    "C": "The taxpayer's bank statement"
+   },
+   "correct": "A",
+   "explanation": "The Summary Report gives the net balance per tax type for the date range — the monthly reconciliation anchor. The line-level drill-down (every assessment, payment and adjustment) is the Tax Type Report (B); C is a bank document, not an SSP report.",
+   "source_ref": "Sections C.1, C.5; Summary Report",
+   "tags": [
+    "summary-report",
+    "net-balance",
+    "per-tax-type"
+   ]
+  },
+  {
+   "qid": 4395,
+   "qref": "TT-004395",
+   "id": "tarmssearchtransactions-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the Tax Type Report provide that the Summary Report does not?",
+   "options": {
+    "A": "A line-level drill-down showing every assessment, payment and adjustment in the period for that head",
+    "B": "Only the closing balance with no detail",
+    "C": "The list of pending returns"
+   },
+   "correct": "A",
+   "explanation": "The Tax Type Report is the drill-down showing every assessment, payment and adjustment in the period for a given head — where allocation truth is read. The Summary Report gives only the net position; B and C misstate the report.",
+   "source_ref": "Sections C.1, C.2; Tax Type Report",
+   "tags": [
+    "tax-type-report",
+    "drill-down",
+    "line-level"
+   ]
+  },
+  {
+   "qid": 4396,
+   "qref": "TT-004396",
+   "id": "tarmssearchtransactions-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Where are filed returns searched, and in what format can a copy be obtained?",
+   "options": {
+    "A": "Tax Return Management → Submitted Tax Returns; exported to PDF",
+    "B": "Payments → Balance; exported to Excel only",
+    "C": "Notifications; printed as a letter"
+   },
+   "correct": "A",
+   "explanation": "Filed returns are searched under Submitted Tax Returns, where they can be viewed and exported to PDF for the archive. B and C name the wrong page and format.",
+   "source_ref": "Sections C.1, C.4; Submitted Tax Returns",
+   "tags": [
+    "submitted-tax-returns",
+    "pdf-export",
+    "archive"
+   ]
+  },
+  {
+   "qid": 4397,
+   "qref": "TT-004397",
+   "id": "tarmssearchtransactions-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the Withdrawal Application History page show?",
+   "options": {
+    "A": "Refund-withdrawal applications and their status",
+    "B": "Every supplier invoice",
+    "C": "The PAYE tables"
+   },
+   "correct": "A",
+   "explanation": "Withdrawal Application History lists refund-withdrawal applications and their status — the application status trail for refunds. B and C are unrelated to the page.",
+   "source_ref": "Sections C.1, Table; Withdrawal Application History",
+   "tags": [
+    "withdrawal-application-history",
+    "refund",
+    "status"
+   ]
+  },
+  {
+   "qid": 4398,
+   "qref": "TT-004398",
+   "id": "tarmssearchtransactions-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under ITA s 37B, for how long and from when must records be retained, and which document does it expressly name?",
+   "options": {
+    "A": "Six years from the date of the last entry, in English; bank statements are expressly named",
+    "B": "Three years from the transaction date, in any language",
+    "C": "Six years from the assessment date, with no document list"
+   },
+   "correct": "A",
+   "explanation": "Section 37B(1) requires English-language books kept for six years from the date of the last entry, expressly listing ledgers, cash-books, journals, paid cheques, bank statements, deposit slips, stock sheets and invoices. B and C misstate the period, start point or content.",
+   "source_ref": "Sections B.1, H Q1; ITA s 37B(1)",
+   "tags": [
+    "s37B",
+    "six-years",
+    "last-entry",
+    "bank-statements"
+   ]
+  },
+  {
+   "qid": 4399,
+   "qref": "TT-004399",
+   "id": "tarmssearchtransactions-q09",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Who is excluded from the ITA s 37B record-keeping duty?",
+   "options": {
+    "A": "A person whose gross income consists solely of salary, wages or similar employment compensation",
+    "B": "Every company",
+    "C": "Every VAT-registered operator"
+   },
+   "correct": "A",
+   "explanation": "Section 37B(1) excludes pure employees (gross income solely salary/wages); every trader, professional, landlord and company is inside it. B and C are squarely within the duty, not excluded.",
+   "source_ref": "Section B.1; ITA s 37B(1)",
+   "tags": [
+    "s37B",
+    "exclusion",
+    "pure-employee"
+   ]
+  },
+  {
+   "qid": 4400,
+   "qref": "TT-004400",
+   "id": "tarmssearchtransactions-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What penalty does section 37B(2) impose for a record-keeping failure, and what is notable about it?",
+   "options": {
+    "A": "A fine of the greater of level seven or 10% of taxable income, or imprisonment up to three months, or both — the \"greater-of\" structure makes it income-indexed",
+    "B": "A flat level-three fine only",
+    "C": "A fixed US$30 plus US$30 per day"
+   },
+   "correct": "A",
+   "explanation": "Section 37B(2) imposes a fine of the greater of level seven or 10% of the person's taxable income, or imprisonment up to three months, or both; for a profitable taxpayer the 10%-of-income limb can dwarf the level-seven scale, so the penalty is income-indexed rather than capped. B understates it; C is the s 25C registration penalty, a different provision.",
+   "source_ref": "Sections B.1, H Q4; ITA s 37B(2)",
+   "tags": [
+    "s37B(2)",
+    "greater-of",
+    "10-percent",
+    "income-indexed"
+   ]
+  },
+  {
+   "qid": 4401,
+   "qref": "TT-004401",
+   "id": "tarmssearchtransactions-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 57(3), how is the six-year retention period computed?",
+   "options": {
+    "A": "From the date of the last entry where kept in book form; otherwise six years after completion of the transactions to which the records relate",
+    "B": "Always exactly six years from the date of registration",
+    "C": "Three years from the VAT return"
+   },
+   "correct": "A",
+   "explanation": "Section 57(3) sets six-year retention, running from the date of the last entry where records are kept in book form, and otherwise from completion of the transactions to which they relate. B and C misstate the period or its start.",
+   "source_ref": "Sections B.2, H Q1; VAT Act s 57(3)",
+   "tags": [
+    "s57(3)",
+    "six-years",
+    "book-vs-non-book"
+   ]
+  },
+  {
+   "qid": 4402,
+   "qref": "TT-004402",
+   "id": "tarmssearchtransactions-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "A VAT operator wants to scan all records and destroy the originals. What does s 57(4) allow?",
+   "options": {
+    "A": "The Commissioner may authorise retention in an acceptable alternative form — except ledgers, cash books, journals and paid cheques, which must stay in original form",
+    "B": "Any records may be scanned and originals destroyed without authorisation",
+    "C": "No records may ever be kept other than in original paper form"
+   },
+   "correct": "A",
+   "explanation": "Section 57(4) lets the Commissioner authorise retention in a form acceptable to him in lieu of originals, but expressly excludes ledgers, cash books, journals and paid cheques (and s 57(1) requires computer-generated books as print-outs). So authorisation is needed for the scannable categories, and the excluded categories stay original. B ignores the carve-out and the authorisation requirement; C is too absolute.",
+   "source_ref": "Sections B.2, H Q5; VAT Act s 57(4)",
+   "tags": [
+    "s57(4)",
+    "alternative-form",
+    "excluded-categories",
+    "authorisation"
+   ]
+  },
+  {
+   "qid": 4403,
+   "qref": "TT-004403",
+   "id": "tarmssearchtransactions-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does VAT s 57(1)(c) require beyond the transaction data itself?",
+   "options": {
+    "A": "The charts and codes of account, accounting instruction manuals, and system and programme documentation describing the accounting system used each tax period",
+    "B": "Only the VAT 7 returns",
+    "C": "Nothing beyond bank statements"
+   },
+   "correct": "A",
+   "explanation": "Section 57(1)(c) requires documentation of the accounting system itself — charts/codes of account, instruction manuals, and system/programme documentation per tax period — a detail audited entities often forget (and must update on any system change). B and C omit the systems-documentation duty.",
+   "source_ref": "Sections B.2, C.4, F; VAT Act s 57(1)(c)",
+   "tags": [
+    "s57(1)(c)",
+    "systems-documentation",
+    "accounting-system"
+   ]
+  },
+  {
+   "qid": 4404,
+   "qref": "TT-004404",
+   "id": "tarmssearchtransactions-q14",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under VAT s 57(2), when must records be open for inspection?",
+   "options": {
+    "A": "At all reasonable times during the relevant period, by any person acting under the Commissioner's authority",
+    "B": "Only once a year, by appointment",
+    "C": "Never — records are private to the operator"
+   },
+   "correct": "A",
+   "explanation": "Section 57(2) opens the records to inspection at all reasonable times by anyone acting under the Commissioner's authority — so inspection-readiness should be the steady state. B and C wrongly limit or deny the inspection right.",
+   "source_ref": "Sections B.2, F; VAT Act s 57(2)",
+   "tags": [
+    "s57(2)",
+    "inspection",
+    "all-reasonable-times"
+   ]
+  },
+  {
+   "qid": 4405,
+   "qref": "TT-004405",
+   "id": "tarmssearchtransactions-q15",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does the conclusive-evidence rule make searching a defensive necessity, and in which forums can a taxpayer still correct ZIMRA's ledger?",
+   "options": {
+    "A": "Because in recovery a certified extract from ZIMRA's records is conclusive (s 79; VAT s 42) and s 78(2) bars challenging the assessment there; corrections must be made via the objection (30 days, Case Management) and the allocation query (E-Messaging)",
+    "B": "Because ZIMRA's records can always be overturned in the recovery court itself",
+    "C": "Because there is no way to ever correct ZIMRA's ledger"
+   },
+   "correct": "A",
+   "explanation": "In a recovery action ZIMRA's certified extract is conclusive (s 79; VAT s 42 twin) and s 78(2) bars challenging the assessment's correctness there (Trek Petroleum 17-SC-056), so errors must be found and fought earlier — via the 30-day objection (Case Management) and the allocation-query channel (E-Messaging), both of which depend on searching to find the error in time. B and C misstate the asymmetry.",
+   "source_ref": "Sections B.3, H Q3; ITA s 79, s 78(2); VAT Act s 42; Trek 17-SC-056",
+   "tags": [
+    "conclusive-evidence",
+    "s79",
+    "objection-window",
+    "allocation-query"
+   ]
+  },
+  {
+   "qid": 4406,
+   "qref": "TT-004406",
+   "id": "tarmssearchtransactions-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the correct order of the four-hop trace method for locating a payment?",
+   "options": {
+    "A": "Payment History → Single Account Transactions → Tax Type Report → resolve via E-Messaging/Case Management",
+    "B": "Balance → Notifications → Pending → Drafts",
+    "C": "Tax Type Report → Payment History → Withdrawal Application History → Summary Report"
+   },
+   "correct": "A",
+   "explanation": "The canonical trace runs: Payment History (was it paid, against which return?) → Single Account Transactions (did the credit land, correct currency?) → Tax Type Report (where was it allocated?) → resolve (E-Messaging allocation query or Case Management objection), exporting at each hop. B and C scramble the method.",
+   "source_ref": "Sections C.2, H Q2; four-hop trace",
+   "tags": [
+    "four-hop-trace",
+    "method",
+    "allocation"
+   ]
+  },
+  {
+   "qid": 4407,
+   "qref": "TT-004407",
+   "id": "tarmssearchtransactions-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company paid USD 12,000 intending VAT, but the VAT head still shows USD 12,000 outstanding. What does the trace most likely reveal?",
+   "options": {
+    "A": "The allocation engine applied the payment to an older open item on another head; opening that head's Tax Type Report for the same range reveals the absorbing debit (oldest-first allocation)",
+    "B": "ZIMRA lost the payment and it is gone",
+    "C": "The payment was refunded automatically"
+   },
+   "correct": "A",
+   "explanation": "If the VAT head still shows the full amount outstanding after the credit landed (confirmed in Single Account Transactions), the oldest-first allocation engine has applied the money to an older open item on another head; that head's Tax Type Report for the same range shows the absorbing debit, and a disputed allocation goes to E-Messaging. B and C assume loss or refund without tracing.",
+   "source_ref": "Sections C.2, G Q2, H Q2; oldest-first allocation",
+   "tags": [
+    "scenario",
+    "misallocation",
+    "oldest-first",
+    "tax-type-report"
+   ]
+  },
+  {
+   "qid": 4408,
+   "qref": "TT-004408",
+   "id": "tarmssearchtransactions-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does the Balance page's historical-date search support debt-origin dating?",
+   "options": {
+    "A": "By stepping the date back until the disputed balance disappears — the first date it appears brackets the posting, which you then identify via the Tax Type Report",
+    "B": "By guessing the origin from memory",
+    "C": "By deleting the disputed balance directly"
+   },
+   "correct": "A",
+   "explanation": "Stepping the Balance date back until the disputed balance disappears brackets the posting date; pulling the Tax Type Report for that window identifies the instrument (assessment, penalty, interest, migrated balance), and since s 71(2) interest runs from due dates, dating the origin also scopes the interest exposure. B abandons the method; C is not a taxpayer capability.",
+   "source_ref": "Sections C.3, F; Balance historical date",
+   "tags": [
+    "reconstruction",
+    "debt-origin-dating",
+    "balance-time-machine"
+   ]
+  },
+  {
+   "qid": 4409,
+   "qref": "TT-004409",
+   "id": "tarmssearchtransactions-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why must a taxpayer keep its own archive rather than relying on the SSP?",
+   "options": {
+    "A": "Because the portal is ZIMRA's record displayed at ZIMRA's pleasure; s 37B/s 57 place the six-year retention duty on the taxpayer, so monthly exports must be filed with the bank statements",
+    "B": "Because the SSP automatically retains everything for the taxpayer for six years",
+    "C": "Because ZIMRA emails a full archive each year"
+   },
+   "correct": "A",
+   "explanation": "The portal is ZIMRA's record, shown at its pleasure; the statutory retention duty (s 37B / s 57) is the taxpayer's, so exports should be filed monthly with the bank statements the statutes name and retained six years. B and C wrongly shift the retention duty to ZIMRA.",
+   "source_ref": "Sections C.4, F, I; s 37B/s 57 retention",
+   "tags": [
+    "archive",
+    "portal-is-zimra-record",
+    "retention-duty"
+   ]
+  },
+  {
+   "qid": 4410,
+   "qref": "TT-004410",
+   "id": "tarmssearchtransactions-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the pitfall of searching only one currency, and the fix?",
+   "options": {
+    "A": "A clean USD search proves nothing about ZiG; every search must run twice, per currency",
+    "B": "There is no issue — one currency search covers both",
+    "C": "Only ZiG needs to be searched; USD is automatic"
+   },
+   "correct": "A",
+   "explanation": "Because the account holds two sealed currencies, a clean search in USD says nothing about the ZiG position; every search (and the Summary Report position) must be established per currency. B and C ignore the currency segregation.",
+   "source_ref": "Sections F, I; per-currency search",
+   "tags": [
+    "per-currency",
+    "search-twice",
+    "pitfall"
+   ]
+  },
+  {
+   "qid": 4411,
+   "qref": "TT-004411",
+   "id": "tarmssearchtransactions-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Rudo pays a USD 1,750 QPD on 24 June, but her QPD head later shows short by USD 1,750. The trace shows the credit landed but was applied to a prior-year balance. What should she do?",
+   "options": {
+    "A": "Export the four screens and raise an E-Messaging allocation query (and, if the migrated entry is wrong, pursue the record correction)",
+    "B": "Re-pay the USD 1,750 and ignore the misallocation",
+    "C": "Do nothing — the allocation engine is always correct"
+   },
+   "correct": "A",
+   "explanation": "Payment History, Single Account Transactions, the income-tax Tax Type Report and the Balance time machine together show the credit was applied to a (possibly wrong) migrated prior-year balance; she exports the screens and raises an E-Messaging allocation query, pursuing record correction if the migrated entry is erroneous. B double-pays; C ignores a curable error before s 72(10) prices a deemed-unpaid QPD.",
+   "source_ref": "Section D.1 (Rudo); E-Messaging allocation query",
+   "tags": [
+    "scenario",
+    "misallocation",
+    "e-messaging",
+    "qpd"
+   ]
+  },
+  {
+   "qid": 4412,
+   "qref": "TT-004412",
+   "id": "tarmssearchtransactions-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Pamberi Hardware faces an 18-month VAT inspection and answers the officer's allocation queries in minutes. Why?",
+   "options": {
+    "A": "Because its monthly archive holds, per month, the VAT 7 PDF, input-tax schedule, tax invoices, bank statement and the Summary/Tax Type/Single Account Transactions reports — so everything reconciles on the spot",
+    "B": "Because the inspector waived the records requirement",
+    "C": "Because ZIMRA cannot inspect VAT records"
+   },
+   "correct": "A",
+   "explanation": "The monthly search-and-archive routine means each month's file already contains the exported return, schedules, invoices, bank statement and SSP reports, so inspection queries (e.g. allocation dates differing from bank dates) are answered from the file at once. B and C contradict the s 57(2) inspection right and the value of the archive.",
+   "source_ref": "Section D.2 (Pamberi Hardware); VAT s 57(2); archive discipline",
+   "tags": [
+    "scenario",
+    "inspection",
+    "archive",
+    "reconcile-on-spot"
+   ]
+  },
+  {
+   "qid": 4413,
+   "qref": "TT-004413",
+   "id": "tarmssearchtransactions-q23",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mukonde Holdings receives a USD 240,000 audit assessment. Why must its objection carry the full evidentiary load, built from searches?",
+   "options": {
+    "A": "Because in any later recovery action ZIMRA's certified extract is conclusive (s 79; Trek Petroleum), so the company must fight on documented evidence within the 30-day objection window, not on recollection",
+    "B": "Because the audit assessment is automatically void",
+    "C": "Because ZIMRA must prove its case afresh in the recovery court"
+   },
+   "correct": "A",
+   "explanation": "Group tax knows the recovery forum treats ZIMRA's certified extract as conclusive (s 79; Trek Petroleum 17-SC-056) and s 78(2) bars challenging the assessment there, so the objection (lodged via Case Management within 30 days) must carry the evidence — Balance reconstruction, Tax Type Report, Payment History, exported returns and the six-year archive. The company fights on evidence, not recollection. B and C misstate the recovery asymmetry.",
+   "source_ref": "Section D.3 (Mukonde Holdings); ITA s 79; Trek 17-SC-056",
+   "tags": [
+    "scenario",
+    "audit-assessment",
+    "evidence",
+    "conclusive-extract"
+   ]
+  },
+  {
+   "qid": 4414,
+   "qref": "TT-004414",
+   "id": "tarmssearchtransactions-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where does a disputed allocation go, versus a disputed underlying assessment?",
+   "options": {
+    "A": "A disputed allocation goes to E-Messaging (allocation query); a disputed assessment goes to Case Management within the 30-day objection window",
+    "B": "Both go to the Payments module",
+    "C": "Both are resolved automatically without taxpayer action"
+   },
+   "correct": "A",
+   "explanation": "An allocation you dispute is raised via E-Messaging (the guide names \"requests to allocate a misallocated payment\"); an underlying assessment you dispute goes to Case Management within the 30-day objection window. B and C misroute or deny the actions.",
+   "source_ref": "Sections C.2, F; E-Messaging vs Case Management",
+   "tags": [
+    "e-messaging",
+    "case-management",
+    "objection",
+    "allocation-query"
+   ]
+  },
+  {
+   "qid": 4415,
+   "qref": "TT-004415",
+   "id": "tarmssearchtransactions-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is annotated in the source Act to the ITA s 37B record-keeping duty?",
+   "options": {
+    "A": "NYS v ZIMRA (19-HH-617)",
+    "B": "Trek Petroleum (17-SC-056)",
+    "C": "Delta Beverages (16-HH-378)"
+   },
+   "correct": "A",
+   "explanation": "NYS v ZIMRA (19-HH-617) is annotated to s 37B (the record-keeping duty). Trek Petroleum (B) concerns the conclusive certified extract in recovery; Delta Beverages (C) concerns refund interest.",
+   "source_ref": "Sections B.1, E; NYS 19-HH-617",
+   "tags": [
+    "case-law",
+    "nys",
+    "s37B"
+   ]
+  },
+  {
+   "qid": 4416,
+   "qref": "TT-004416",
+   "id": "tarmssearchtransactions-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which case is annotated to VAT s 57/s 58 (records and information powers)?",
+   "options": {
+    "A": "PIL (Pvt) Ltd v ZIMRA (17-HH-213)",
+    "B": "Packers International (16-SC-028)",
+    "C": "Nestlé Zimbabwe (21-SC-148)"
+   },
+   "correct": "A",
+   "explanation": "PIL (Pvt) Ltd v ZIMRA (17-HH-213) is annotated to VAT Part X (ss 57–58, records and information powers). Packers International (B) concerns nil returns; Nestlé (C) concerns an assessment \"subject to an audit.\"",
+   "source_ref": "Sections B.2, E; PIL 17-HH-213",
+   "tags": [
+    "case-law",
+    "pil",
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "qid": 4417,
+   "qref": "TT-004417",
+   "id": "tarmssearchtransactions-q27",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does Trek Petroleum (17-SC-056) establish about ZIMRA's records in a recovery action?",
+   "options": {
+    "A": "A certified extract from ZIMRA's records is conclusive evidence (s 79), and s 78(2) bars challenging the assessment's correctness in the recovery action even while an objection is pending",
+    "B": "ZIMRA's records carry no special weight and must be proved like any other evidence",
+    "C": "The recovery court must stay all proceedings until any objection is decided"
+   },
+   "correct": "A",
+   "explanation": "Trek Petroleum (17-SC-056) confirms that a certified extract from ZIMRA's records is conclusive evidence (s 79; VAT s 42 twin) and that s 78(2) makes the assessment's correctness unchallengeable in the recovery forum even with an objection pending — the reason errors must be caught earlier. B and C contradict the holding.",
+   "source_ref": "Sections B.3, E; ITA s 79, s 78(2); Trek 17-SC-056",
+   "tags": [
+    "case-law",
+    "trek",
+    "conclusive-extract",
+    "s78(2)"
+   ]
+  },
+  {
+   "qid": 4418,
+   "qref": "TT-004418",
+   "id": "tarmssearchtransactions-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Searching the ledger serves which four distinct jobs?",
+   "options": {
+    "A": "Reconciliation, tracing, reconstruction and evidence",
+    "B": "Filing, paying, refunding and deregistering",
+    "C": "Logging in, viewing, printing and logging out"
+   },
+   "correct": "A",
+   "explanation": "Searching supports reconciliation (marrying ZIMRA's ledger to your books), tracing (where a payment went), reconstruction (the position as at a past date) and evidence (building the six-year archive). B and C list unrelated activities.",
+   "source_ref": "Section A; four jobs",
+   "tags": [
+    "four-jobs",
+    "reconciliation",
+    "tracing",
+    "reconstruction",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 4419,
+   "qref": "TT-004419",
+   "id": "tarmssearchtransactions-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why does dating a debt's origin via the Balance page also scope the interest exposure?",
+   "options": {
+    "A": "Because interest under s 71(2) (and the VAT Fifth Schedule rates) runs from due dates, so pinning the origin date fixes the period over which interest has accrued",
+    "B": "Because interest is a flat fee unrelated to time",
+    "C": "Because interest only starts when the taxpayer notices the debt"
+   },
+   "correct": "A",
+   "explanation": "Interest under s 71(2) (and the VAT Fifth Schedule rates per SI 25/2025) runs from due dates, so dating the origin of the disputed balance also scopes how much interest has accrued. B and C misstate how interest accrues.",
+   "source_ref": "Section C.3; ITA s 71(2)",
+   "tags": [
+    "interest",
+    "s71(2)",
+    "debt-origin",
+    "exposure"
+   ]
+  },
+  {
+   "qid": 4420,
+   "qref": "TT-004420",
+   "id": "tarmssearchtransactions-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the pitfall of finding an error and \"sitting on it\"?",
+   "options": {
+    "A": "The objection window is only 30 days from the assessment notice and interest keeps accruing while the error stands; the search routine should end with E-Messaging/Case Management action in the same sitting",
+    "B": "There is no time pressure — errors can be raised any time",
+    "C": "Errors resolve themselves automatically after a year"
+   },
+   "correct": "A",
+   "explanation": "The objection window is 30 days from the notice, and allocation queries age badly as interest accrues, so the search routine should end with the E-Messaging or Case Management action (exports attached) in the same sitting. B and C wrongly assume there is no urgency.",
+   "source_ref": "Sections F, C.5; 30-day window",
+   "tags": [
+    "pitfall",
+    "30-day-window",
+    "act-immediately"
+   ]
+  },
+  {
+   "qid": 4421,
+   "qref": "TT-004421",
+   "id": "tarmssearchtransactions-q31",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the lesson say about reported case law on the SSP search pages themselves?",
+   "options": {
+    "A": "There is none — the search construct is administrative; the annotated authorities (NYS, PIL, Trek) bear on the governing record-keeping and evidence duties, not the screens",
+    "B": "There is binding precedent on each search page",
+    "C": "The search pages have been declared unlawful"
+   },
+   "correct": "A",
+   "explanation": "The lesson states honestly that no reported case addresses the SSP search pages; the relevant authorities (NYS on s 37B, PIL on VAT s 57/58, Trek on the conclusive extract) bear on the duties the pages help discharge. B and C contradict the honest position.",
+   "source_ref": "Section E; case law",
+   "tags": [
+    "case-law",
+    "no-case-on-search",
+    "honest-grounding"
+   ]
+  },
+  {
+   "qid": 4422,
+   "qref": "TT-004422",
+   "id": "tarmssearchtransactions-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "If a payment is absent from Payment History entirely, what does that indicate?",
+   "options": {
+    "A": "The problem is upstream — at the bank or intermediary (the FA s 4B 24-hour remittance leg) rather than in ZIMRA's allocation",
+    "B": "ZIMRA deliberately hid the payment",
+    "C": "The payment was definitely allocated correctly"
+   },
+   "correct": "A",
+   "explanation": "If the remittance is absent from Payment History, the issue is upstream — the bank or intermediary leg (FA s 4B's 24-hour rule) — not the allocation engine, which only acts on credits that have landed. B and C misread the absence.",
+   "source_ref": "Sections C.2, H Q2; Finance Act s 4B",
+   "tags": [
+    "payment-history",
+    "upstream",
+    "s4B",
+    "intermediary"
+   ]
+  }
+ ]
+}

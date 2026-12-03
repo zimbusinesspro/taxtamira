@@ -1,0 +1,686 @@
+{
+ "lesson_slug": "tarmstinderegistration",
+ "module": "TaRMS Essentials",
+ "lesson_title": "TIN Deregistration in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4613,
+   "qref": "TT-004613",
+   "id": "tarmstinderegistration-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does TIN deregistration close?",
+   "options": {
+    "A": "The entire taxpayer record, extinguishing the Taxpayer Identification Number itself",
+    "B": "A single revenue head, leaving the TIN active",
+    "C": "Only the taxpayer's SSP login, leaving the record intact"
+   },
+   "correct": "A",
+   "explanation": "TIN deregistration closes the whole taxpayer record — the TIN itself — not any single head. Removing one head is tax type deregistration (B); closing only a login is neither (C).",
+   "source_ref": "Executive Summary; Section A; Section C.1",
+   "tags": [
+    "definition",
+    "TIN",
+    "whole-record"
+   ]
+  },
+  {
+   "qid": 4614,
+   "qref": "TT-004614",
+   "id": "tarmstinderegistration-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which of these is a genuine trigger for TIN deregistration?",
+   "options": {
+    "A": "Death of an individual, liquidation and dissolution of a company, or permanent cessation of all taxable activity",
+    "B": "A fall in turnover below the VAT threshold for one head",
+    "C": "A company going dormant for two seasons but intending to resume"
+   },
+   "correct": "A",
+   "explanation": "TIN deregistration follows existential events — death, dissolution, permanent exit. A below-threshold head is a tax type deregistration matter (B); a dormant-but-reviving company should be deactivated/inactivated (C), not TIN-deregistered.",
+   "source_ref": "Executive Summary; Section C.2; Section A",
+   "tags": [
+    "triggers",
+    "death",
+    "liquidation",
+    "cessation"
+   ]
+  },
+  {
+   "qid": 4615,
+   "qref": "TT-004615",
+   "id": "tarmstinderegistration-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 25B(4) of the Income Tax Act, within what period must a registrable taxpayer notify ceasing to be registrable?",
+   "options": {
+    "A": "Within 14 days of the cessation event",
+    "B": "Within 21 days of the cessation event",
+    "C": "Within 90 days of the cessation event"
+   },
+   "correct": "A",
+   "explanation": "Section 25B(4) gives a 14-day clock from the cessation event. The 21-day clock is the VAT cessation rule (s 24(3)); 90 days is the cap on the s 25C daily penalty, not a notification deadline.",
+   "source_ref": "Section B.1 (s 25B(4))",
+   "tags": [
+    "section-25B-4",
+    "14-days",
+    "notification"
+   ]
+  },
+  {
+   "qid": 4616,
+   "qref": "TT-004616",
+   "id": "tarmstinderegistration-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the s 25C civil penalty for failing to notify timeously?",
+   "options": {
+    "A": "US$30 fixed plus US$30 per day for up to 90 days, with closure-notice machinery since 1 Jan 2025",
+    "B": "A flat US$300 one-off penalty",
+    "C": "Automatic imprisonment of the representative"
+   },
+   "correct": "A",
+   "explanation": "Section 25C imposes US$30 fixed + US$30/day (up to 90 days), backed by the s 25C(3)–(4) closure-notice machinery from 1 January 2025 (FA (No. 2) 7/2024). It is not a flat US$300 (B) nor automatic imprisonment (C).",
+   "source_ref": "Section B.1 (s 25C); References",
+   "tags": [
+    "section-25C",
+    "civil-penalty",
+    "closure-notice"
+   ]
+  },
+  {
+   "qid": 4617,
+   "qref": "TT-004617",
+   "id": "tarmstinderegistration-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What governing principle do s 25D (ITA) and s 26 (VAT Act) establish about deregistration?",
+   "options": {
+    "A": "Obligations and liabilities are not affected by ceasing to be registered — deregistration never erases history",
+    "B": "All debts and unfiled returns are extinguished on closure",
+    "C": "The Commissioner's reassessment window closes immediately on deregistration"
+   },
+   "correct": "A",
+   "explanation": "Sections 25D and 26 preserve all obligations and liabilities for things done while registered — deregistration is prospective housekeeping. It does not erase debts (B) nor close the s 47 reassessment window (C).",
+   "source_ref": "Section B.1 (s 25D); Section C.5; Pitfall 4",
+   "tags": [
+    "savings",
+    "section-25D",
+    "section-26",
+    "prospective"
+   ]
+  },
+  {
+   "qid": 4618,
+   "qref": "TT-004618",
+   "id": "tarmstinderegistration-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The s 2 definition of “trustee” expressly includes which of the following?",
+   "options": {
+    "A": "The executor of a deceased estate, the trustee/assignee of an insolvent estate, and the liquidator of a company being wound up",
+    "B": "Only the registered public officer of a company",
+    "C": "Any director of a solvent trading company"
+   },
+   "correct": "A",
+   "explanation": "Section 2 defines “trustee” to include the administrator/executor of a deceased estate, the trustee/assignee of an insolvent estate, and the liquidator/judicial manager of a company being wound up (among others). B and C are too narrow/incorrect.",
+   "source_ref": "Section B.2 (s 2 trustee)",
+   "tags": [
+    "trustee",
+    "section-2",
+    "representative"
+   ]
+  },
+  {
+   "qid": 4619,
+   "qref": "TT-004619",
+   "id": "tarmstinderegistration-q07",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An executor pays the estate residue to heirs in December while a USD 6,400 income tax assessment (raised October) is unpaid; the estate account held USD 9,000 at distribution. What is the executor's position?",
+   "options": {
+    "A": "Personally liable for the USD 6,400 under s 56 — he parted with a fund from which the tax could lawfully have been paid",
+    "B": "Not liable — once distributed, the debt is the heirs' problem",
+    "C": "Not liable — s 53(2) relieves the representative of personal exposure"
+   },
+   "correct": "A",
+   "explanation": "Section 56 makes a representative personally liable for unpaid representative-capacity tax where he parts with a fund from which it could have been paid. All elements are met (executor = trustee under s 2/s 53(f); USD 9,000 > USD 6,400 unpaid). Section 53(2) offers no relief — it adds an answerable person, it never relieves liability (C). The heirs' enrichment is between them and the executor (B is wrong).",
+   "source_ref": "Section B.2 (s 56); Section H Answer 3",
+   "tags": [
+    "section-56",
+    "personal-liability",
+    "executor"
+   ]
+  },
+  {
+   "qid": 4620,
+   "qref": "TT-004620",
+   "id": "tarmstinderegistration-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under the s 61 proviso, what role does a duly appointed liquidator assume during a company's liquidation?",
+   "options": {
+    "A": "All the functions and responsibilities of a public officer",
+    "B": "The role of an external auditor only",
+    "C": "No tax role at all — that ends at liquidation"
+   },
+   "correct": "A",
+   "explanation": "The s 61 proviso requires the liquidator to exercise all the functions and assume all the responsibilities of a public officer during the liquidation. It is not an audit role (B), and far from ending the tax role, it conscripts the liquidator into it (C).",
+   "source_ref": "Section B.2 (s 61); Section B.5",
+   "tags": [
+    "section-61",
+    "public-officer",
+    "liquidator"
+   ]
+  },
+  {
+   "qid": 4621,
+   "qref": "TT-004621",
+   "id": "tarmstinderegistration-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A VAT-registered sole trader dies and the executor keeps the shop trading while seeking a buyer. Who is the VAT-registered person, and under what provision?",
+   "options": {
+    "A": "The estate, as represented by the executor, deemed the same registered operator under VAT s 55(1)(a)–(b)",
+    "B": "Nobody — VAT registration ends at death and no returns are due",
+    "C": "The heirs jointly, as new voluntary registrants under s 23(3)"
+   },
+   "correct": "A",
+   "explanation": "Section 55 deems the deceased's estate (executor/trustee) to be a registered operator and treats operator and estate as one and the same person while the trade continues or is being terminated. VAT therefore does not end at death (B), and no new voluntary registration arises (C).",
+   "source_ref": "Section B.3 (s 55); Section H Answer 2; Pitfall 3",
+   "tags": [
+    "section-55",
+    "death",
+    "estate-continuation"
+   ]
+  },
+  {
+   "qid": 4622,
+   "qref": "TT-004622",
+   "id": "tarmstinderegistration-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the effect of VAT s 55 on the s 7(2) exit charge when a registered operator dies?",
+   "options": {
+    "A": "The exit charge does not fire at death — it is deferred until the estate itself exits the register",
+    "B": "The exit charge is triggered immediately on the date of death",
+    "C": "The exit charge is permanently cancelled by death"
+   },
+   "correct": "A",
+   "explanation": "Because s 55 keeps the registration alive in the estate, the s 7(2) deemed supply waits until the estate finally exits the register (typically via s 24(3) on wind-up or sale). It is neither triggered at death (B) nor permanently cancelled (C).",
+   "source_ref": "Section B.3; Section C.2(a)",
+   "tags": [
+    "section-7-2",
+    "exit-charge",
+    "deferral",
+    "section-55"
+   ]
+  },
+  {
+   "qid": 4623,
+   "qref": "TT-004623",
+   "id": "tarmstinderegistration-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How does death split the income tax picture?",
+   "options": {
+    "A": "Into the deceased (1 Jan to date of death), the deceased estate as a person in its own right, and ascertained beneficiaries taxed directly under s 11",
+    "B": "Into the heirs only, who inherit all the deceased's filing obligations as one return",
+    "C": "Into nothing — all income tax obligations cease at death"
+   },
+   "correct": "A",
+   "explanation": "Death can create three taxpayers: the deceased (final pre-death return), the estate (post-death income not belonging to ascertained beneficiaries, via s 53(f)), and ascertained beneficiaries taxed directly under s 11. So closing the deceased's TIN often means opening the estate's. B and C misstate the split.",
+   "source_ref": "Section B.4 (ss 11, 53(f)); Key takeaways",
+   "tags": [
+    "death",
+    "income-tax-split",
+    "section-11",
+    "section-53-f"
+   ]
+  },
+  {
+   "qid": 4624,
+   "qref": "TT-004624",
+   "id": "tarmstinderegistration-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the correct critical-path sequence for closing a company's TIN?",
+   "options": {
+    "A": "Deregister every head → file every return → settle the Single Account in both currencies → apply for TIN deregistration",
+    "B": "Apply for TIN deregistration first, then tidy up heads, returns and balances afterwards",
+    "C": "Settle balances first, then close the TIN, then file the outstanding returns"
+   },
+   "correct": "A",
+   "explanation": "The sequencing is heads → returns → balances → TIN, each step statute-driven; a TIN cannot cleanly close while a head is registered, a return unfiled, or a balance unsettled. B and C invert the critical path and guarantee rejection or a query loop.",
+   "source_ref": "Section C.3; Pitfall 1; Section H Answer 1",
+   "tags": [
+    "critical-path",
+    "sequencing",
+    "order-of-operations"
+   ]
+  },
+  {
+   "qid": 4625,
+   "qref": "TT-004625",
+   "id": "tarmstinderegistration-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "During wind-up the Single Account shows a USD 4,800 PAYE debt and a USD 1,200 VAT credit. Can the liquidator simply net them to owe USD 3,600 across the board?",
+   "options": {
+    "A": "No — the USD and ZiG ledgers never net, and within a currency allocation is oldest-debt-first; reconcile the Tax Type Reports and settle before any distribution",
+    "B": "Yes — all balances across heads and currencies net automatically to a single figure",
+    "C": "Yes — the VAT credit is refunded in cash and the PAYE debt written off"
+   },
+   "correct": "A",
+   "explanation": "The two currency ledgers never net, and within a currency the engine allocates oldest-debt-first; the liquidator must reconcile the Tax Type Reports and settle the residual before distributing (else a s 56(b) trap). Automatic cross-everything netting (B) and automatic refund/write-off (C) are wrong.",
+   "source_ref": "Section D.2; Section C.3; Pitfall 5",
+   "tags": [
+    "both-currencies",
+    "no-netting",
+    "allocation",
+    "single-account"
+   ]
+  },
+  {
+   "qid": 4626,
+   "qref": "TT-004626",
+   "id": "tarmstinderegistration-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A dissolving company must pay a final dividend (NRST) before closing. What is the correct order for its withholding heads?",
+   "options": {
+    "A": "Account for the final withholding event first, then deregister the withholding head — closing the head first strands the remittance",
+    "B": "Deregister all withholding heads immediately, then remit afterwards",
+    "C": "Withholding heads close automatically when the dividend is declared"
+   },
+   "correct": "A",
+   "explanation": "Heads close after their final event, not before: deregistering a withholding head before the last remittance leaves the remittance with no live head to receive it. B reverses the order; C invents an automatic closure.",
+   "source_ref": "Section D.3; Pitfall 6",
+   "tags": [
+    "withholding",
+    "order-of-operations",
+    "NRST"
+   ]
+  },
+  {
+   "qid": 4627,
+   "qref": "TT-004627",
+   "id": "tarmstinderegistration-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why should a wound-down business collect outstanding contract receipts BEFORE closing its TIN?",
+   "options": {
+    "A": "A closed TIN holds no ITF 263, so the receipt would suffer the s 80 30% withholding",
+    "B": "Because receipts cannot be banked after closure",
+    "C": "Because the s 56 personal liability ends once the TIN closes"
+   },
+   "correct": "A",
+   "explanation": "A deregistered person can no longer hold an ITF 263, so a late contract receipt suffers the s 80 30% withholding — collect first, close second. Banking is not the issue (B), and s 56 exposure already incurred survives closure (C).",
+   "source_ref": "Section C.5; Pitfall 7",
+   "tags": [
+    "ITF-263",
+    "section-80",
+    "timing"
+   ]
+  },
+  {
+   "qid": 4628,
+   "qref": "TT-004628",
+   "id": "tarmstinderegistration-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does TIN deregistration delete the taxpayer's historical record?",
+   "options": {
+    "A": "No — it is a status transition; filed returns, assessments and the ledger survive because s 37B, s 47 and ss 25D/26 presuppose their survival",
+    "B": "Yes — the record is permanently expunged on closure",
+    "C": "Yes — only the Single Account ledger is retained, everything else is deleted"
+   },
+   "correct": "A",
+   "explanation": "Deregistration closes the record going forward but does not delete it; the six-year record and reassessment windows make true expungement impossible, and the history is archived. B and C overstate the deletion.",
+   "source_ref": "Section C.1; Section B.6; Section C.5",
+   "tags": [
+    "status-transition",
+    "not-erasure",
+    "archive"
+   ]
+  },
+  {
+   "qid": 4629,
+   "qref": "TT-004629",
+   "id": "tarmstinderegistration-q17",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which TaRMS action suits a dormant company that intends to resume trading after two seasons?",
+   "options": {
+    "A": "A taxpayer status change (deactivation/inactivation) — not TIN deregistration",
+    "B": "TIN deregistration, since it has stopped trading",
+    "C": "Tax type deregistration of every head one by one"
+   },
+   "correct": "A",
+   "explanation": "Suspension states (deactivation/inactivation) suit a taxpayer that still exists and may resume; TIN deregistration is for those that will never resume. Closing the TIN of a revivable company (B) means fresh registration and explaining the gap forever; piecemeal head closure (C) is not the point for a reviving entity.",
+   "source_ref": "Section C.1; Pitfall 8; Section H Answer 5(b)",
+   "tags": [
+    "status-change",
+    "deactivation",
+    "revivable"
+   ]
+  },
+  {
+   "qid": 4630,
+   "qref": "TT-004630",
+   "id": "tarmstinderegistration-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "On the August going-concern sale of the deceased's shop to a registered operator (written agreement signed), how are the transferred trading assets treated for VAT?",
+   "options": {
+    "A": "Zero-rated under s 10(1)(e) (s 7(6) supply) — no s 7(2) deemed supply on the assets that pass under the sale",
+    "B": "Standard-rated at full value because going-concern sales cannot be zero-rated",
+    "C": "Exempt, with no VAT consequences at all"
+   },
+   "correct": "A",
+   "explanation": "A compliant written s 7(6)/s 10(1)(e) going-concern disposal to a registered operator is zero-rated, so the assets leave under an actual supply and the s 7(2) deemed supply has nothing to bite on. Such disposals are precisely what s 10(1)(e) zero-rates (B is wrong); they are zero-rated, not exempt (C).",
+   "source_ref": "Section D.1 (steps 5–6); Section B.3",
+   "tags": [
+    "going-concern",
+    "zero-rating",
+    "section-10-1-e"
+   ]
+  },
+  {
+   "qid": 4631,
+   "qref": "TT-004631",
+   "id": "tarmstinderegistration-q19",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Mrs Ncube (VAT-registered) dies 3 May 2026; her executor keeps the boutique trading, runs a closing-down sale ending 31 October 2026, then closes permanently. By when must ZIMRA be notified of the cessation of trade, and what must the notice state?",
+   "options": {
+    "A": "Within 21 days (by 21 November 2026) under s 24(3); the s 24(4) notice must be in writing, state the cessation date, and state the 12-month resumption intention",
+    "B": "Within 14 days under s 25B(4), stating only the TIN",
+    "C": "Within 90 days, stating the value of closing stock"
+   },
+   "correct": "A",
+   "explanation": "Having ceased all trades on 31 October, the estate must give the s 24(3) VAT cessation notice within 21 days (by 21 November 2026); s 24(4) requires writing, the cessation date and the 12-month intention. The 14-day s 25B(4) clock is the income-tax registrable-status notice, not the VAT cessation notice (B); 90 days is not a notice deadline (C).",
+   "source_ref": "Section H Answer 2; Section D.1 step 6",
+   "tags": [
+    "section-24-3",
+    "21-days",
+    "VAT-cessation"
+   ]
+  },
+  {
+   "qid": 4632,
+   "qref": "TT-004632",
+   "id": "tarmstinderegistration-q20",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "“Once the companies registry confirms dissolution, ZIMRA can demand no return, raise no assessment and require no record.” How many errors does this contain?",
+   "options": {
+    "A": "Three — liabilities survive (s 25D/s 26), assessments can still be raised (s 47, six years/unlimited for fraud), and records remain compellable (s 37B, six years)",
+    "B": "None — it is a correct statement of the law",
+    "C": "One — only the record-keeping point is wrong"
+   },
+   "correct": "A",
+   "explanation": "The statement is wrong in three ways: s 25D/s 26 preserve liabilities; s 47 preserves reassessment (six years, unlimited for fraud); s 37B keeps records compellable for six years. Only the prospective machinery ends, so B and C are wrong.",
+   "source_ref": "Section H Answer 4; Pitfall 4",
+   "tags": [
+    "dissolution",
+    "survival",
+    "section-47",
+    "section-37B"
+   ]
+  },
+  {
+   "qid": 4633,
+   "qref": "TT-004633",
+   "id": "tarmstinderegistration-q21",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A security company loses its sole guarding contract and dismisses all guards but continues a smaller consultancy trade. Correct TaRMS action?",
+   "options": {
+    "A": "Tax type deregistration — only the PAYE head dies; the company, its TIN and other heads continue",
+    "B": "TIN deregistration — the company has effectively ended",
+    "C": "Taxpayer status change — deactivate the whole record"
+   },
+   "correct": "A",
+   "explanation": "Only the employment activity ends, so just the PAYE head is removed (13th Schedule machinery); the company continues. It is neither a TIN closure (B — the company lives) nor a whole-record suspension (C — it is still trading).",
+   "source_ref": "Section H Answer 5(a)",
+   "tags": [
+    "classification",
+    "tax-type-deregistration",
+    "PAYE"
+   ]
+  },
+  {
+   "qid": 4634,
+   "qref": "TT-004634",
+   "id": "tarmstinderegistration-q22",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A partnership has dissolved, distributed its assets and filed all final returns. Correct TaRMS action for the partnership record?",
+   "options": {
+    "A": "TIN deregistration — the partnership business has ended permanently; the partners' own individual TINs continue",
+    "B": "Taxpayer status change — deactivate it in case it revives",
+    "C": "Tax type deregistration of one head only"
+   },
+   "correct": "A",
+   "explanation": "A permanently dissolved partnership with all final returns filed is a TIN-closure case; the partners' individual TINs continue (the partnership being transparent). Deactivation (B) is for revivable entities; removing one head (C) does not close the ended record.",
+   "source_ref": "Section H Answer 5(c)",
+   "tags": [
+    "classification",
+    "TIN-deregistration",
+    "partnership"
+   ]
+  },
+  {
+   "qid": 4635,
+   "qref": "TT-004635",
+   "id": "tarmstinderegistration-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the SSP treat tax type deregistration, status changes and TIN deregistration?",
+   "options": {
+    "A": "All three are applications processed by ZIMRA, never self-service edits",
+    "B": "All three are instant self-service edits the taxpayer makes alone",
+    "C": "Only TIN deregistration is an application; the others are edits"
+   },
+   "correct": "A",
+   "explanation": "The SSP treats all three as applications processed by ZIMRA, launched from Taxpayer Information against the TIN — never self-service edits. B and C misstate this.",
+   "source_ref": "Section A; Section C.4",
+   "tags": [
+    "application-not-edit",
+    "SSP",
+    "taxpayer-information"
+   ]
+  },
+  {
+   "qid": 4636,
+   "qref": "TT-004636",
+   "id": "tarmstinderegistration-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Before launching the TIN deregistration application, what must the SSP pre-flight checks confirm?",
+   "options": {
+    "A": "Pending Tax Returns empty; Balance/Summary zero in both currencies; every head already deregistered with a decided application",
+    "B": "Only that the death certificate has been uploaded",
+    "C": "Only that the taxpayer has logged in within the last 24 hours"
+   },
+   "correct": "A",
+   "explanation": "Step 2 requires Pending Tax Returns to be empty, both-currency balances at zero, and every revenue head already deregistered with a decided application. B and C are not the pre-flight gates the lesson lists.",
+   "source_ref": "Section C.4 Step 2",
+   "tags": [
+    "pre-flight",
+    "pending-returns",
+    "both-currencies"
+   ]
+  },
+  {
+   "qid": 4637,
+   "qref": "TT-004637",
+   "id": "tarmstinderegistration-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What documentary proof supports a TIN deregistration on the death of an individual?",
+   "options": {
+    "A": "Death certificate and letters of administration",
+    "B": "A board resolution and audited accounts",
+    "C": "A dissolution deed from the companies registry"
+   },
+   "correct": "A",
+   "explanation": "Death cases are supported by the death certificate and letters of administration. Board resolutions/accounts and a registry dissolution deed belong to company/entity wind-ups, not an individual's death.",
+   "source_ref": "Section C.4 Step 4; Section C.2(a)",
+   "tags": [
+    "documents",
+    "death",
+    "letters-of-administration"
+   ]
+  },
+  {
+   "qid": 4638,
+   "qref": "TT-004638",
+   "id": "tarmstinderegistration-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the SSP application, what is the significance of stating the operative (cessation) date precisely?",
+   "options": {
+    "A": "It anchors the final periods on every head and the s 25B(4) clock",
+    "B": "It determines the SSP login password expiry",
+    "C": "It has no legal effect and is purely cosmetic"
+   },
+   "correct": "A",
+   "explanation": "The operative date anchors the final periods on every head and the s 25B(4) notification clock, so it must be stated precisely. It is not a login matter (B) and is far from cosmetic (C).",
+   "source_ref": "Section C.4 Step 3",
+   "tags": [
+    "operative-date",
+    "final-periods",
+    "section-25B-4"
+   ]
+  },
+  {
+   "qid": 4639,
+   "qref": "TT-004639",
+   "id": "tarmstinderegistration-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does submitting a TIN deregistration application as a saved draft discharge the s 25B(4) duty?",
+   "options": {
+    "A": "No — a draft discharges nothing; the 14-day clock does not pause and s 25C is the price of letting it sit",
+    "B": "Yes — saving a draft stops the clock",
+    "C": "Yes — drafts are automatically submitted after 14 days"
+   },
+   "correct": "A",
+   "explanation": "Only submission discharges the s 25B(4) duty; a draft discharges nothing and the 14-day clock keeps running, with s 25C penalties accruing. Drafts neither stop the clock (B) nor auto-submit (C).",
+   "source_ref": "Section C.4 Step 5",
+   "tags": [
+    "draft-discharges-nothing",
+    "section-25B-4",
+    "section-25C"
+   ]
+  },
+  {
+   "qid": 4640,
+   "qref": "TT-004640",
+   "id": "tarmstinderegistration-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a non-resident registrable taxpayer who defaults, what power does s 25B(8) give the Commissioner-General?",
+   "options": {
+    "A": "To appoint a representative and even procure cancellation of work permits",
+    "B": "To waive all the non-resident's Zimbabwean tax automatically",
+    "C": "To close the TIN without any notification or proof"
+   },
+   "correct": "A",
+   "explanation": "Section 25B(8) lets the Commissioner-General appoint a representative (and reach work permits) where the non-resident defaults — a policing power over the departing. It is not an automatic waiver (B) nor a proof-free closure (C).",
+   "source_ref": "Section B.1; Section D.3",
+   "tags": [
+    "non-resident",
+    "resident-representative",
+    "section-25B-8"
+   ]
+  },
+  {
+   "qid": 4641,
+   "qref": "TT-004641",
+   "id": "tarmstinderegistration-q29",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Kwekwe Logistics resolves on voluntary winding-up. Before any distribution to members, what does s 56(b) require of the liquidator regarding the residual balance?",
+   "options": {
+    "A": "Settle (or properly rank in insolvency) ZIMRA's position first — distributing to members while assessed tax payable from the fund is unpaid is a textbook personal-liability trap",
+    "B": "Distribute to members immediately; ZIMRA ranks last regardless",
+    "C": "Pay only the VAT credit back to members, ignoring the PAYE debt"
+   },
+   "correct": "A",
+   "explanation": "Section 56(b) converts paying others from a fund from which the tax could have been paid into the liquidator's personal debt; ZIMRA must be settled or properly ranked before members see a cent. B and C invite exactly the personal-liability the section creates.",
+   "source_ref": "Section D.2; Section B.2 (s 56)",
+   "tags": [
+    "section-56-b",
+    "liquidation",
+    "distribution"
+   ]
+  },
+  {
+   "qid": 4642,
+   "qref": "TT-004642",
+   "id": "tarmstinderegistration-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which case caption is annotated as illustrating that ZIMRA enforcement continues against a company in liquidation?",
+   "options": {
+    "A": "Embassy Time Security (Pvt) Ltd (in Liquidation) v ZIMRA & 4 Ors (18-HH-248)",
+    "B": "Afritrade International Ltd v ZIMRA (21-SC-003)",
+    "C": "Triangle Ltd & Hippo Valley Estates v ZIMRA (20-HMA-028)"
+   },
+   "correct": "A",
+   "explanation": "Embassy Time Security (in Liquidation) is annotated in the recovery/garnishee region — its caption alone shows enforcement continuing against a company in liquidation. Afritrade is annotated at s 53(a) on the representative taxpayer; Triangle/Hippo Valley is the s 9(5) deemed-supply valuation annotation.",
+   "source_ref": "Section E case law",
+   "tags": [
+    "case-law",
+    "embassy-time-security",
+    "liquidation"
+   ]
+  },
+  {
+   "qid": 4643,
+   "qref": "TT-004643",
+   "id": "tarmstinderegistration-q31",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A retiring sole trader will still receive Zimbabwe-source rental income after closing his business. What should happen to his TIN?",
+   "options": {
+    "A": "The TIN must stay open — TIN deregistration is only for a person with no continuing obligations",
+    "B": "Close the TIN; rental income is never taxable after retirement",
+    "C": "Close the TIN and open a fresh one for each rent payment"
+   },
+   "correct": "A",
+   "explanation": "TIN deregistration is only for a person with no continuing obligations; where rental (or pension or other source) income continues, the record stays open. Rental income remains taxable (B is wrong), and there is no per-payment re-registration (C).",
+   "source_ref": "Section C.2(d)",
+   "tags": [
+    "continuing-income",
+    "keep-TIN-open",
+    "rental"
+   ]
+  },
+  {
+   "qid": 4644,
+   "qref": "TT-004644",
+   "id": "tarmstinderegistration-q32",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "After the TIN closes, who should take custody of the six-year records archive, and why?",
+   "options": {
+    "A": "The representative (executor/liquidator/trustee) — the taxpayer no longer exists to keep them (s 37B)",
+    "B": "Nobody — records may be destroyed once the TIN closes",
+    "C": "ZIMRA automatically removes the duty to keep records"
+   },
+   "correct": "A",
+   "explanation": "Because the taxpayer no longer exists, the representative must formally take custody of the six-year archive (returns, ledgers, the deregistration confirmation) under s 37B. Records may not be destroyed (B), and the duty is not removed by closure (C).",
+   "source_ref": "Section C.3 step 5; Pitfall 9",
+   "tags": [
+    "records",
+    "section-37B",
+    "custody"
+   ]
+  }
+ ]
+}

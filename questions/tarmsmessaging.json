@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsmessaging",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Messaging & Notifications in TaRMS — How ZIMRA Talks To You, and You To ZIMRA",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4019,
+   "qref": "TT-004019",
+   "id": "tarmsmessaging-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the difference in direction between the Notifications and E-Messaging modules?",
+   "options": {
+    "A": "Notifications is ZIMRA's inbound-to-you channel; E-Messaging is the taxpayer's outbound routine channel to ZIMRA",
+    "B": "Notifications is outbound to ZIMRA; E-Messaging is inbound from ZIMRA",
+    "C": "Both are purely internal ZIMRA tools the taxpayer cannot see"
+   },
+   "correct": "A",
+   "explanation": "Notifications is how ZIMRA reaches you (inbound to you — the authoritative in-portal inbox); E-Messaging is how you reach ZIMRA for routine matters (outbound). B reverses the directions; C is wrong — both are taxpayer-facing.",
+   "source_ref": "Executive Summary; Sections A, C; Table 1",
+   "tags": [
+    "Notifications",
+    "E-Messaging",
+    "direction"
+   ]
+  },
+  {
+   "qid": 4020,
+   "qref": "TT-004020",
+   "id": "tarmsmessaging-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the two pages of the Notifications module?",
+   "options": {
+    "A": "Messages and Drafts",
+    "B": "Taxpayer Notifications (visible after shifting to a taxpayer) and User Notifications (visible in User mode)",
+    "C": "Inbox and Outbox"
+   },
+   "correct": "B",
+   "explanation": "Notifications has Taxpayer Notifications (messages to the taxpayer, seen after shifting in) and User Notifications (to the SSP user personally, seen in User mode). Messages/Drafts (A) are the E-Messaging pages; Inbox/Outbox (C) is not the structure.",
+   "source_ref": "Executive Summary; Section C.1",
+   "tags": [
+    "Taxpayer Notifications",
+    "User Notifications",
+    "pages"
+   ]
+  },
+  {
+   "qid": 4021,
+   "qref": "TT-004021",
+   "id": "tarmsmessaging-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which kinds of event does the guide say flow through Notifications?",
+   "options": {
+    "A": "Only system maintenance messages",
+    "B": "Assessment notices, refund approvals, certificate availability, audit findings, debt-management alerts, payment confirmations and system messages",
+    "C": "Only marketing communications from ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "The guide lists assessment notices, refund approvals, certificate availability, audit findings, debt-management alerts, payment confirmations and system messages — almost every legally significant event ZIMRA initiates, making this module the trigger for nearly every deadline. A and C are far too narrow.",
+   "source_ref": "Executive Summary; Section C.1; Table 1",
+   "tags": [
+    "Notifications content",
+    "deadline trigger",
+    "events"
+   ]
+  },
+  {
+   "qid": 4022,
+   "qref": "TT-004022",
+   "id": "tarmsmessaging-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the guide's single most important operational instruction about Notifications?",
+   "options": {
+    "A": "Print every notification and file it physically",
+    "B": "Configure email forwarding so notifications also arrive in your inbox; do not rely on logging in to the SSP daily to catch them",
+    "C": "Disable notifications to reduce clutter"
+   },
+   "correct": "B",
+   "explanation": "The guide's load-bearing instruction is to configure email forwarding so notifications also reach your inbox, rather than relying on daily logins — because the objection clock runs from the notice date, so delivery (not reading) starts the deadline. A and C are not the instruction.",
+   "source_ref": "Executive Summary; Sections C.1, F(1), I",
+   "tags": [
+    "email forwarding",
+    "instruction",
+    "risk management"
+   ]
+  },
+  {
+   "qid": 4023,
+   "qref": "TT-004023",
+   "id": "tarmsmessaging-q05",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the proper use of E-Messaging, and its hard boundary?",
+   "options": {
+    "A": "For routine queries (clarification on assessments, follow-up on instalment plans, requests to allocate a misallocated payment) — but formal objections still go through Case Management",
+    "B": "For lodging objections and appeals",
+    "C": "For making payments and filing returns"
+   },
+   "correct": "A",
+   "explanation": "E-Messaging is the routine-query channel (clarifying assessments, following up plans, fixing allocations); the guide's boundary is that formal objections still go through Case Management. B and C describe statutory acts that belong in their own modules — E-Messaging only asks about them.",
+   "source_ref": "Executive Summary; Sections C.2, F(3)-(4)",
+   "tags": [
+    "E-Messaging",
+    "routine queries",
+    "objection boundary"
+   ]
+  },
+  {
+   "qid": 4024,
+   "qref": "TT-004024",
+   "id": "tarmsmessaging-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80I(5), when is an electronic communication treated as 'received'?",
+   "options": {
+    "A": "When the taxpayer personally opens and reads it",
+    "B": "At the time it enters the computer system (per the user agreement) — which fixes when a notice is delivered and when a deadline begins",
+    "C": "Seven days after it is sent, regardless of entry"
+   },
+   "correct": "B",
+   "explanation": "s 80I(5) fixes the time of receipt as when the communication enters the computer system (per the user agreement) — the anchor that decides when a notice is delivered and therefore when the 30-day clock starts, not when the taxpayer happens to open it. A and C misstate the rule.",
+   "source_ref": "Sections B.1, H(2); ITA s 80I(5)",
+   "tags": [
+    "s 80I",
+    "time of receipt",
+    "deadline"
+   ]
+  },
+  {
+   "qid": 4025,
+   "qref": "TT-004025",
+   "id": "tarmsmessaging-q07",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 80J(3), what does the law presume about a communication authenticated by a registered user's digital signature?",
+   "options": {
+    "A": "That it was used without the user's authority unless ZIMRA proves otherwise",
+    "B": "That it was used with the consent and authority of the registered user, in the absence of proof to the contrary — so acts under your login bind you",
+    "C": "That it is invalid unless co-signed by ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "s 80J(3) presumes, absent proof to the contrary, that the signature was used with the user's consent and authority; combined with s 80I(1)(b) (attribution of authorised senders), an E-Message under your credentials binds you even if a staff member typed it. A reverses the presumption; C is incorrect.",
+   "source_ref": "Sections B.2, H(3); ITA s 80J(3)",
+   "tags": [
+    "s 80J(3)",
+    "presumption",
+    "credentials"
+   ]
+  },
+  {
+   "qid": 4026,
+   "qref": "TT-004026",
+   "id": "tarmsmessaging-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How can a registered user displace the section 80J presumption that an act under their login was authorised?",
+   "options": {
+    "A": "By simply denying they sent it",
+    "B": "By proving the contrary AND having reported the compromise to the Commissioner in writing without delay (s 80J(1)) — failing which ZIMRA may assume the act was authorised (s 80J(2))",
+    "C": "It cannot be displaced under any circumstances"
+   },
+   "correct": "B",
+   "explanation": "To rebut the presumption the user must prove the signature was used without authority and must have reported the compromise to the Commissioner in writing without delay (s 80J(1)); otherwise ZIMRA is entitled to assume the communication was authorised (s 80J(2)). A (bare denial) is insufficient; C overstates the rule.",
+   "source_ref": "Sections B.2, C.4, H(3); ITA s 80J(1)-(3)",
+   "tags": [
+    "s 80J",
+    "rebut presumption",
+    "report compromise"
+   ]
+  },
+  {
+   "qid": 4027,
+   "qref": "TT-004027",
+   "id": "tarmsmessaging-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80K, what happens to obligations when the SSP is inoperative?",
+   "options": {
+    "A": "All deadlines are automatically suspended until the system returns",
+    "B": "The user and the Commissioner must communicate in writing in the prescribed manner — obligations continue; only the channel changes",
+    "C": "ZIMRA waives all returns due during the downtime"
+   },
+   "correct": "B",
+   "explanation": "s 80K reverts communication to writing when the system is inoperative; the obligation continues, only the channel changes, and the Commissioner may still require originals. A and C wrongly treat downtime as suspending or waiving obligations.",
+   "source_ref": "Sections B.3, H(4); ITA s 80K",
+   "tags": [
+    "s 80K",
+    "downtime",
+    "written fallback"
+   ]
+  },
+  {
+   "qid": 4028,
+   "qref": "TT-004028",
+   "id": "tarmsmessaging-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 80L make an offence, and what is the maximum penalty?",
+   "options": {
+    "A": "Filing a late return — a level 3 fine",
+    "B": "Using another person's digital signature without authority (and falsifying electronic records) — a fine up to level 12 or imprisonment up to 10 years",
+    "C": "Forwarding notifications to email — a level 6 fine"
+   },
+   "correct": "B",
+   "explanation": "s 80L criminalises a non-user using a registered user's digital signature without authority and falsifying electronic records — up to a level 12 fine or 10 years' imprisonment. This is why sharing logins puts both parties on the wrong side of the law. A and C are not s 80L offences.",
+   "source_ref": "Sections B.3, F(7); ITA s 80L",
+   "tags": [
+    "s 80L",
+    "offence",
+    "shared logins"
+   ]
+  },
+  {
+   "qid": 4029,
+   "qref": "TT-004029",
+   "id": "tarmsmessaging-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 89(5), when is service of a notice by post deemed effected?",
+   "options": {
+    "A": "Only when the taxpayer signs for it",
+    "B": "Unless the contrary is proved, at the time the notice would be delivered in the ordinary course of post",
+    "C": "Exactly 21 days after posting in all cases"
+   },
+   "correct": "B",
+   "explanation": "s 89(5) provides that, unless the contrary is proved, service is deemed effected at the time the notice would be delivered in the ordinary course of post — fixing a moment of delivery that starts deadlines. A and C state the wrong rule.",
+   "source_ref": "Sections B.4, I; ITA s 89(5)",
+   "tags": [
+    "s 89",
+    "service",
+    "deemed post"
+   ]
+  },
+  {
+   "qid": 4030,
+   "qref": "TT-004030",
+   "id": "tarmsmessaging-q12",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Chipo receives an assessment in Taxpayer Notifications dated 2 March 2026 but, without email forwarding, reads it on 6 April and argues the objection clock should run from 6 April. Is she right?",
+   "options": {
+    "A": "Yes — the clock runs from the date she actually read it",
+    "B": "No — the 30-day clock runs from the notice date (2 March) under s 62, with receipt fixed by s 80I(5) on entry into the system, not on reading; the assessment is now final and conclusive (s 62(5)) absent reasonable grounds for delay",
+    "C": "Yes — ZIMRA must restart the clock because she lacked email forwarding"
+   },
+   "correct": "B",
+   "explanation": "The 30-day objection window (s 62) runs from the notice date (2 March), and s 80I(5) fixes receipt on entry into the system, not on personal opening; her failure to configure forwarding does not extend the statutory window, so reading on 6 April is too late and the assessment is final (s 62(5); Trek 17-SC-056). A and C wrongly tie the clock to reading.",
+   "source_ref": "Sections D.1, H(2); ITA ss 62, 80I(5), 51",
+   "tags": [
+    "scenario",
+    "objection clock",
+    "notice date"
+   ]
+  },
+  {
+   "qid": 4031,
+   "qref": "TT-004031",
+   "id": "tarmsmessaging-q13",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Chipo finds a PAYE payment posted to the wrong tax type. Which channel and approach is correct?",
+   "options": {
+    "A": "Lodge an objection in Case Management",
+    "B": "Send a Taxpayer-mode E-Message asking ZIMRA to reallocate the misposted payment, attaching the payment reference — a routine allocation query, not a statutory act",
+    "C": "File a fresh return to override the allocation"
+   },
+   "correct": "B",
+   "explanation": "A misallocated payment is a routine allocation query — exactly the guide's E-Messaging use; she sends a Taxpayer-mode message (attributed to her under s 80I(1)) asking for reallocation with the reference. There is nothing to object to (A), and filing a return (C) does not fix an allocation.",
+   "source_ref": "Sections C.2, D.1; ITA s 80I(1)",
+   "tags": [
+    "scenario",
+    "allocation query",
+    "E-Messaging"
+   ]
+  },
+  {
+   "qid": 4032,
+   "qref": "TT-004032",
+   "id": "tarmsmessaging-q14",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A multi-taxpayer agent checks notifications while shifted into Client B and concludes Client A has nothing pending. What is the blind spot?",
+   "options": {
+    "A": "None — notifications for all clients appear together",
+    "B": "Each client's notices appear only in that client's Taxpayer Notifications (reached by shifting into each taxpayer), so a notice for Client A is invisible while shifted into Client B — the agent must shift into and check every client",
+    "C": "Client A's notices appear only in User Notifications"
+   },
+   "correct": "B",
+   "explanation": "Taxpayer Notifications are visible only after shifting into that taxpayer, so a notice for Client A cannot be seen while shifted into Client B; the discipline is to shift into and check every client (with per-taxpayer email forwarding as a safety net). A and C misdescribe where the notices appear.",
+   "source_ref": "Sections C.1, D.2, F(5)",
+   "tags": [
+    "scenario",
+    "multi-taxpayer",
+    "shift"
+   ]
+  },
+  {
+   "qid": 4033,
+   "qref": "TT-004033",
+   "id": "tarmsmessaging-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the lesson's 'watch / chat / act' discipline?",
+   "options": {
+    "A": "Notifications is where you watch; E-Messaging is where you chat; Case Management and the transactional modules are where you act",
+    "B": "E-Messaging is where you watch; Notifications is where you act",
+    "C": "All three are interchangeable channels for any purpose"
+   },
+   "correct": "A",
+   "explanation": "The discipline: Notifications is where you watch (ZIMRA's authoritative inbox); E-Messaging is where you chat (routine queries); Case Management and the transactional modules are where you act (statutory acts) — confusing chat with act is the cardinal error. B and C invert or flatten the roles.",
+   "source_ref": "Sections C.3, F(4), I",
+   "tags": [
+    "watch/chat/act",
+    "channels",
+    "discipline"
+   ]
+  },
+  {
+   "qid": 4034,
+   "qref": "TT-004034",
+   "id": "tarmsmessaging-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the forwarded email only a 'convenience copy' rather than the authoritative document?",
+   "options": {
+    "A": "Because the in-portal Notification is the authoritative record, and the law's time-of-receipt (s 80I) attaches to the portal communication per the user agreement, not to the email's delivery time",
+    "B": "Because emails are never legally valid in Zimbabwe",
+    "C": "Because ZIMRA does not actually send any emails"
+   },
+   "correct": "A",
+   "explanation": "The forwarded email is a convenience copy; the authoritative record is the in-portal Notification, and s 80I fixes time of receipt by reference to the portal communication per the user agreement — so significant items should be verified in-portal. B and C overstate the position.",
+   "source_ref": "Sections C.1, C.4, F(2)",
+   "tags": [
+    "convenience copy",
+    "in-portal",
+    "s 80I"
+   ]
+  },
+  {
+   "qid": 4035,
+   "qref": "TT-004035",
+   "id": "tarmsmessaging-q17",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "During a deadline week the SSP is unavailable for two days and a taxpayer assumes the deadline is automatically extended. What is the correct advice?",
+   "options": {
+    "A": "The deadline is automatically extended by the downtime period",
+    "B": "Under s 80K the obligation continues — revert to the prescribed written communication to meet the deadline and keep proof; any indulgence is the Commissioner's discretion, not an automatic right",
+    "C": "The taxpayer can simply file late with no consequence"
+   },
+   "correct": "B",
+   "explanation": "s 80K provides that when the system is inoperative the parties communicate in writing in the prescribed manner; obligations continue and only the channel changes, so the taxpayer should use the written channel and keep proof, with any indulgence resting on the Commissioner's discretion. A and C wrongly assume automatic relief.",
+   "source_ref": "Sections B.3, H(4); ITA s 80K",
+   "tags": [
+    "scenario",
+    "downtime",
+    "s 80K"
+   ]
+  },
+  {
+   "qid": 4036,
+   "qref": "TT-004036",
+   "id": "tarmsmessaging-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A staff member typed and sent an E-Message under the company's registered-user login. The company later wants to disown it. Can it?",
+   "options": {
+    "A": "Yes — it can simply say an employee sent it",
+    "B": "No (presumptively) — under s 80I(1)(b) the message is attributed to the user and s 80J(3) presumes it was authorised; the company is bound unless it proves the contrary and had reported any compromise without delay",
+    "C": "Yes — portal messages are never binding on companies"
+   },
+   "correct": "B",
+   "explanation": "s 80I(1)(b) attributes a communication sent by an authorised person to the originator, and s 80J(3) presumes it was sent with the user's consent and authority; the company cannot disown it merely by saying an employee sent it — it must prove the contrary and have reported any compromise without delay. A and C ignore the attribution/presumption.",
+   "source_ref": "Sections B.2, C.2, H(3); ITA ss 80I(1)(b), 80J(3)",
+   "tags": [
+    "scenario",
+    "attribution",
+    "binding message"
+   ]
+  },
+  {
+   "qid": 4037,
+   "qref": "TT-004037",
+   "id": "tarmsmessaging-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which provision requires that a notice of assessment must itself announce the 30-day objection window?",
+   "options": {
+    "A": "Barclays Bank v ZIMRA 04-HH-162 (on the s 51 notice requirement)",
+    "B": "Mayor Logistics 14-CC-007",
+    "C": "Section 80L"
+   },
+   "correct": "A",
+   "explanation": "Barclays Bank v ZIMRA 04-HH-162 holds that the notice itself must announce the 30-day objection window — content delivered through Notifications is held to this standard (alongside Nestlé on the notice having to be given, s 51). Mayor Logistics (B) is pay-now-argue-later; s 80L (C) is the signature offence.",
+   "source_ref": "Sections B.5, E; Barclays 04-HH-162; ITA s 51",
+   "tags": [
+    "Barclays",
+    "notice content",
+    "30-day window"
+   ]
+  },
+  {
+   "qid": 4038,
+   "qref": "TT-004038",
+   "id": "tarmsmessaging-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A debt-management alert appears in Notifications warning an instalment is overdue. Citing Central African Road Services 17-HH-110, why must it be triaged immediately?",
+   "options": {
+    "A": "Because ZIMRA must give several further warnings before any enforcement",
+    "B": "Because ZIMRA need give no separate notice before garnishee enforcement, so the debt alert may be all the warning a taxpayer gets before collection",
+    "C": "Because the alert automatically cancels the debt"
+   },
+   "correct": "B",
+   "explanation": "CARS 17-HH-110 establishes that ZIMRA need give no separate notice before garnishee enforcement, so a debt-management alert in Notifications may be the only warning before collection — ignoring it has direct enforcement consequences. A and C misstate the law.",
+   "source_ref": "Sections A, E, F(9); CARS 17-HH-110",
+   "tags": [
+    "scenario",
+    "debt alert",
+    "garnishee"
+   ]
+  },
+  {
+   "qid": 4039,
+   "qref": "TT-004039",
+   "id": "tarmsmessaging-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 80I(1), to whom is an electronic communication attributed?",
+   "options": {
+    "A": "Only to the literal person who typed it",
+    "B": "To the originator — including where sent by a person authorised to act for the originator, or by a system programmed on the originator's behalf to operate automatically",
+    "C": "To ZIMRA, since it operates the system"
+   },
+   "correct": "B",
+   "explanation": "s 80I(1) attributes a communication to the originator where sent by the originator, by a person authorised to act on its behalf, or by a system programmed on its behalf — so a portal act is the registered user's communication. A is too narrow; C misassigns it.",
+   "source_ref": "Sections B.1, C.2; ITA s 80I(1)",
+   "tags": [
+    "s 80I(1)",
+    "attribution",
+    "originator"
+   ]
+  },
+  {
+   "qid": 4040,
+   "qref": "TT-004040",
+   "id": "tarmsmessaging-q22",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the guide warn about emails that appear to come from ZIMRA?",
+   "options": {
+    "A": "Always trust them and click any attachments",
+    "B": "Treat them with mild suspicion — phishing campaigns mimic ZIMRA; real notifications come through Notifications, not unsolicited emails with attachments; verify in-portal",
+    "C": "Forward them to all colleagues immediately"
+   },
+   "correct": "B",
+   "explanation": "The guide's §20 housekeeping says to treat ZIMRA emails with mild suspicion because phishing mimics ZIMRA; the authoritative channel is the in-portal Notification, so verify anything alarming by reading it in-portal and never act on a forwarded email's links/attachments. A and C invite credential theft.",
+   "source_ref": "Sections C.4, F(2); SSP guide §20",
+   "tags": [
+    "phishing",
+    "security",
+    "verify in-portal"
+   ]
+  },
+  {
+   "qid": 4041,
+   "qref": "TT-004041",
+   "id": "tarmsmessaging-q23",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "A taxpayer composes an E-Message but leaves it in Drafts. Has anything been communicated to ZIMRA?",
+   "options": {
+    "A": "Yes — drafts are automatically sent",
+    "B": "No — Drafts is not Sent; a drafted message has communicated nothing, so confirm it moved to the sent list",
+    "C": "Yes — ZIMRA can read drafts"
+   },
+   "correct": "B",
+   "explanation": "Drafts holds composed-but-unsent messages; a drafted message communicates nothing, so the user must confirm it moved from Drafts to the sent list. A and C are false.",
+   "source_ref": "Sections C.2, F(6)",
+   "tags": [
+    "Drafts",
+    "not sent",
+    "E-Messaging"
+   ]
+  },
+  {
+   "qid": 4042,
+   "qref": "TT-004042",
+   "id": "tarmsmessaging-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A taxpayer sends an E-Message stating it disagrees with an assessment, believing this lodges its objection. What is the consequence?",
+   "options": {
+    "A": "The objection is validly lodged and the clock stops",
+    "B": "It does NOT lodge an objection, does not stop the 30-day clock, and lets the assessment go final — objections must go through Case Management (s 62/s 32)",
+    "C": "ZIMRA converts the message into a formal objection automatically"
+   },
+   "correct": "B",
+   "explanation": "An objection is a s 62/s 32 statutory act with deadline, grounds and burden requirements; an E-Message expressing disagreement lodges nothing, stops no clock, and lets the assessment go final (Trek 17-SC-056) — formal objections go through Case Management. A and C are wrong.",
+   "source_ref": "Sections C.2, F(3); ITA s 62; VAT s 32",
+   "tags": [
+    "scenario",
+    "objection",
+    "Case Management"
+   ]
+  },
+  {
+   "qid": 4043,
+   "qref": "TT-004043",
+   "id": "tarmsmessaging-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Where in the SSP do Taxpayer Notifications become visible, given the user/taxpayer model?",
+   "options": {
+    "A": "In User mode before shifting to any taxpayer",
+    "B": "Only after shifting into the relevant taxpayer (Taxpayer mode)",
+    "C": "Only via the forwarded email, never in the portal"
+   },
+   "correct": "B",
+   "explanation": "Because TaRMS separates the user from the taxpayer, notices about a taxpayer's affairs appear in Taxpayer Notifications only after shifting into that taxpayer. User Notifications (account-level) appear in User mode (A describes those), and notifications are authoritative in-portal, not via email (C).",
+   "source_ref": "Sections C.1, F(5)",
+   "tags": [
+    "Taxpayer Notifications",
+    "shift",
+    "modes"
+   ]
+  },
+  {
+   "qid": 4044,
+   "qref": "TT-004044",
+   "id": "tarmsmessaging-q26",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A large corporate wants robust notification governance. Which set of practices fits the lesson's guidance?",
+   "options": {
+    "A": "Share one login and check Notifications at year-end",
+    "B": "Forward notifications to a monitored shared mailbox, run a daily rota to check Taxpayer Notifications, escalate any assessment/audit finding to counsel within 24 hours, and enforce s 80J/80L hygiene (one login per user, prompt de-provisioning, report compromise without delay)",
+    "C": "Rely solely on personal email and act on forwarded links"
+   },
+   "correct": "B",
+   "explanation": "The corporate governance model is a monitored shared mailbox, a daily Notifications rota, a 24-hour escalation SLA for assessments/audit findings (the 30-day clock is unforgiving), and strict s 80J/80L hygiene — one login per user, immediate de-provisioning of leavers, and reporting any compromise without delay. A and C breach the secrecy/attribution discipline.",
+   "source_ref": "Section D.3",
+   "tags": [
+    "scenario",
+    "governance",
+    "corporate"
+   ]
+  },
+  {
+   "qid": 4045,
+   "qref": "TT-004045",
+   "id": "tarmsmessaging-q27",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on the SSP Notifications or E-Messaging screens themselves?",
+   "options": {
+    "A": "Yes — several cases interpret the E-Messaging compose screen",
+    "B": "No — the lesson states honestly there is none; the relevant jurisprudence (Trek, Nestlé, Barclays, CARS) governs the delivery, timing and finality these modules implement",
+    "C": "Yes — Trek 17-SC-056 was decided on the Notifications page"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that no reported case concerns the SSP messaging screens themselves; the authorities (Trek on finality, Nestlé on notice being given, Barclays on the 30-day announcement, CARS on garnishee) police the delivery/timing/finality the modules perform. A and C overstate the case law.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "delivery/timing"
+   ]
+  },
+  {
+   "qid": 4046,
+   "qref": "TT-004046",
+   "id": "tarmsmessaging-q28",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The guide's §19.1 still lists the VAT 7 deadline as the 25th. What should a practitioner diarise, and why?",
+   "options": {
+    "A": "The 25th, because the guide is authoritative over the legislation",
+    "B": "The 15th, because s 28(1) was shortened from the 25th to the 15th by the Finance (No.2) Act 7/2024 (w.e.f. 1 Jan 2025) and the legislation prevails over the stale guide text",
+    "C": "The 10th, the same as PAYE"
+   },
+   "correct": "B",
+   "explanation": "The legislation prevails over the guide's outdated §19.1: s 28(1) now fixes the VAT 7 at the 15th (shortened from the 25th by FA(No.2) 7/2024). PAYE is the 10th (C), a different head. A wrongly elevates the stale guide over the Act.",
+   "source_ref": "Sections F(10), References; VAT Act s 28(1)",
+   "tags": [
+    "VAT 7",
+    "15th",
+    "legislation prevails"
+   ]
+  },
+  {
+   "qid": 4047,
+   "qref": "TT-004047",
+   "id": "tarmsmessaging-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Match the Notification to the correct next module: a refund approval and a certificate-availability notice.",
+   "options": {
+    "A": "Refund approval → Payments → Withdrawal; certificate availability → Taxpayer Certificates",
+    "B": "Refund approval → Case Management; certificate availability → E-Messaging",
+    "C": "Both → Debt Management"
+   },
+   "correct": "A",
+   "explanation": "A refund approval is the cue to draw the credit in Payments → Withdrawal; a certificate-availability notice points to Taxpayer Certificates to view/download the ITF 263. B and C send them to the wrong modules (objections/queries/debt).",
+   "source_ref": "Sections C.1, C.3, H(5)",
+   "tags": [
+    "refund approval",
+    "certificate availability",
+    "next module"
+   ]
+  },
+  {
+   "qid": 4048,
+   "qref": "TT-004048",
+   "id": "tarmsmessaging-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson treat governance of 'who can send in Taxpayer mode' as part of communications control?",
+   "options": {
+    "A": "Because Taxpayer-mode messages are never binding",
+    "B": "Because s 80I attributes portal communications to the originator and s 80J presumes authority, so an over-permissioned or departed user can bind the taxpayer by a message — role control is therefore a communications-risk control",
+    "C": "Because only ZIMRA decides who may send messages"
+   },
+   "correct": "B",
+   "explanation": "Since s 80I attributes communications to the originator and s 80J presumes authority, a Taxpayer-mode message from an over-permissioned or departed user binds the taxpayer — so governing who can send in Taxpayer mode (roles) is part of communications control, not a separate concern. A and C are incorrect.",
+   "source_ref": "Sections C.2, D.3; ITA ss 80I, 80J",
+   "tags": [
+    "roles",
+    "attribution risk",
+    "Taxpayer mode"
+   ]
+  }
+ ]
+}

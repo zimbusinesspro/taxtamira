@@ -1,0 +1,752 @@
+{
+ "lesson_slug": "debttoolkit",
+ "module": "Tax Debt Management",
+ "lesson_title": "The Tax Debt Practitioner's Toolkit",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3329,
+   "qref": "TT-003329",
+   "id": "debttoolkit-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the seven phases of the toolkit's engagement methodology, in order?",
+   "options": {
+    "A": "Intake, diagnosis, triage, stabilisation, resolution, verification, prevention",
+    "B": "Charge, assessment, due date, demand, garnishee, attachment, insolvency",
+    "C": "Objection, appeal, suspension, payment, refund, closure, review"
+   },
+   "correct": "A",
+   "explanation": "The toolkit's seven-phase methodology runs intake → diagnosis → triage → stabilisation → resolution → verification → prevention, each anchored in statute. B lists debt-lifecycle/enforcement stages, not the engagement phases; C lists dispute steps only.",
+   "source_ref": "Sections A and C; seven-phase methodology",
+   "tags": [
+    "methodology",
+    "seven-phases",
+    "engagement"
+   ]
+  },
+  {
+   "qid": 3330,
+   "qref": "TT-003330",
+   "id": "debttoolkit-q02",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the four lanes of the triage matrix?",
+   "options": {
+    "A": "Object, appeal, litigate, settle",
+    "B": "Dispute, disclose, negotiate, pay",
+    "C": "Assess, garnishee, attach, sequestrate"
+   },
+   "correct": "B",
+   "explanation": "Phase 3 routes each Debt Map item down exactly one of four lanes: dispute (objection + s 69 suspension), disclose (VDA01 while voluntariness survives), negotiate (instalments/remission/agreed instruments), or pay (sequenced oldest-first). A and C list dispute steps or enforcement actions, not the triage lanes.",
+   "source_ref": "Sections A and C.3; four-lane matrix",
+   "tags": [
+    "triage",
+    "four-lanes",
+    "dispute-disclose-negotiate-pay"
+   ]
+  },
+  {
+   "qid": 3331,
+   "qref": "TT-003331",
+   "id": "debttoolkit-q03",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why must a practitioner file a SEPARATE s 69 suspension application in addition to an objection?",
+   "options": {
+    "A": "Because the objection automatically suspends collection, so the suspension is a formality",
+    "B": "Because the dispute track and collection track run independently — under s 69 the obligation to pay is not suspended pending objection unless the Commissioner directs, so without it the garnishee power stays fully live",
+    "C": "Because the Commissioner requires two copies of the objection"
+   },
+   "correct": "B",
+   "explanation": "The dispute and collection tracks run independently: s 69 provides the obligation to pay 'shall not... be suspended' pending objection unless the Commissioner directs, so an objection alone leaves the garnishee power fully live — the practitioner must file a separate, reasoned suspension application. A is the very misconception the lesson warns against; C is trivially wrong.",
+   "source_ref": "Sections A, B.5 and H (Answer 1); s 69",
+   "tags": [
+    "pay-now-argue-later",
+    "section-69",
+    "suspension",
+    "two-tracks"
+   ]
+  },
+  {
+   "qid": 3332,
+   "qref": "TT-003332",
+   "id": "debttoolkit-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does the s 71(1) instalment arrangement waive, and what survives it?",
+   "options": {
+    "A": "It waives the principal; nothing survives",
+    "B": "It waives nothing (time pressure only); interest under s 71(2) survives unless the special-circumstances proviso is engaged, and all heads remain due — default collapses the plan",
+    "C": "It waives interest and penalties permanently"
+   },
+   "correct": "B",
+   "explanation": "A s 71(1) plan buys time only — it waives nothing; interest under s 71(2) continues on the unpaid balance unless the special-circumstances proviso is engaged, all heads remain due, and default collapses the plan (enforcement resumes). A and C wrongly assume the plan waives principal or interest.",
+   "source_ref": "Sections B.2 and C.5; s 71(1)-(2)",
+   "tags": [
+    "instalment-arrangement",
+    "section-71-1",
+    "interest-survives",
+    "waive-survive"
+   ]
+  },
+  {
+   "qid": 3333,
+   "qref": "TT-003333",
+   "id": "debttoolkit-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the VAT s 65 agreed fine waive, and what survives it?",
+   "options": {
+    "A": "It waives the tax, additional tax, penalty and interest",
+    "B": "It bars prosecution for that offence (not a conviction) but never settles the tax, additional tax, penalty or interest — these all survive (s 65(5))",
+    "C": "It waives prosecution and the principal tax, leaving only interest"
+   },
+   "correct": "B",
+   "explanation": "A VAT s 65 agreed fine compounds the offence — it is not a conviction (s 65(4)), bars prosecution for that offence, and requires the Prosecutor-General's approval once proceedings are instituted, but never settles the tax, additional tax, penalty or interest (s 65(5)), all of which survive. A and C wrongly assume the fine touches the tax.",
+   "source_ref": "Sections B.2 and C.5; VAT s 65",
+   "tags": [
+    "agreed-fine",
+    "section-65",
+    "prosecution-bar",
+    "tax-survives"
+   ]
+  },
+  {
+   "qid": 3334,
+   "qref": "TT-003334",
+   "id": "debttoolkit-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does a VDA01 voluntary disclosure waive, and what re-opens the relief?",
+   "options": {
+    "A": "It waives the principal; nothing re-opens it",
+    "B": "It waives penalties and prosecution, but the principal is always payable; a missed Part D instalment (a condition subsequent) or incomplete disclosure re-opens the relief",
+    "C": "It waives penalties permanently regardless of payment"
+   },
+   "correct": "B",
+   "explanation": "VDA01 waives penalties (typically 100%) and grants prosecution immunity, but the principal is always payable; the Part D payment plan is a condition subsequent whose breach (a missed instalment) — or an incomplete disclosure — invalidates the relief, reviving the waived penalties. A wrongly waives the principal; C ignores the condition subsequent.",
+   "source_ref": "Sections B.2 and C.5; VDA01",
+   "tags": [
+    "voluntary-disclosure",
+    "VDA01",
+    "condition-subsequent",
+    "penalty-waiver"
+   ]
+  },
+  {
+   "qid": 3335,
+   "qref": "TT-003335",
+   "id": "debttoolkit-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is special about a s 45(2) agreed assessment, per PPC v ZIMRA 19-HH-755?",
+   "options": {
+    "A": "It is objectionable and freely delegable",
+    "B": "It is non-objectionable and non-delegable (the agreeing officer's authority matters), re-openable only on the withheld-information proviso",
+    "C": "It can be reopened at any time by either party"
+   },
+   "correct": "B",
+   "explanation": "A s 45(2) agreed assessment ends quantification disputes by consent; it is non-objectionable and non-delegable — the agreeing officer's authority matters (PPC 19-HH-755) — and re-openable only on the withheld-information proviso. A and C misstate its finality and the delegation rule.",
+   "source_ref": "Sections B.2 and C.5; s 45(2); PPC 19-HH-755",
+   "tags": [
+    "agreed-assessment",
+    "section-45-2",
+    "non-delegable",
+    "PPC"
+   ]
+  },
+  {
+   "qid": 3336,
+   "qref": "TT-003336",
+   "id": "debttoolkit-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does a s 46(7) agreed additional tax do, and when can it be increased?",
+   "options": {
+    "A": "It is provisional and freely objectionable",
+    "B": "It fixes the penalty by consent, is final against objection and appeal, and is increasable if the taxpayer withheld information that would have changed the Commissioner's mind",
+    "C": "It waives the penalty entirely"
+   },
+   "correct": "B",
+   "explanation": "Section 46(7) fixes the additional tax by consent, making it final against objection and appeal, but it can be increased (subject to s 47) if the taxpayer withheld material information. A wrongly makes it objectionable; C wrongly treats it as a waiver rather than an agreed figure.",
+   "source_ref": "Sections B.2 and C.5; s 46(7)",
+   "tags": [
+    "agreed-additional-tax",
+    "section-46-7",
+    "final",
+    "withheld-information"
+   ]
+  },
+  {
+   "qid": 3337,
+   "qref": "TT-003337",
+   "id": "debttoolkit-q09",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 60B (Finance (No. 2) Act 7/2024, w.e.f. 1 January 2025), what credit restriction applies, and to whom?",
+   "options": {
+    "A": "No financial institution may advance any credit to anyone without clearance",
+    "B": "No financial institution may advance more than US$20,000 (or equivalent), in one sum or cumulatively, in any 12-month period to a corporate/juristic 'person' or trustee without a valid tax clearance certificate — natural persons are outside the definition",
+    "C": "Credit above US$5,000 is barred to all borrowers including individuals"
+   },
+   "correct": "B",
+   "explanation": "Section 60B bars a financial institution from advancing more than US$20,000 (or local-currency equivalent), in one sum or cumulatively, in any uninterrupted 12-month period to a 'person' (companies/corporate entities and trustees) without a valid clearance; natural persons are outside the s 60B definition. A overstates it; C states a wrong threshold and wrongly includes individuals.",
+   "source_ref": "Section B.3; s 60B",
+   "tags": [
+    "section-60B",
+    "credit-cap",
+    "20000",
+    "corporate"
+   ]
+  },
+  {
+   "qid": 3338,
+   "qref": "TT-003338",
+   "id": "debttoolkit-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What withholding does a failed ITF 263 trigger under s 80, and why is it called the largest cash-flow lever?",
+   "options": {
+    "A": "A 5% withholding on profits only",
+    "B": "A 30% withholding on contract payments from the State, statutory corporations and specified payers where the payee holds no valid clearance — often dwarfing the underlying debt",
+    "C": "A 10% withholding on imports"
+   },
+   "correct": "B",
+   "explanation": "Section 80 imposes a 30% withholding on payments under contracts with the State, statutory corporations and specified payers where the payee lacks a valid tax clearance — the single largest cash-flow lever, because the bleed from withheld contract receipts routinely exceeds the debt itself. A and C state wrong rates and bases.",
+   "source_ref": "Sections A and B.3; s 80",
+   "tags": [
+    "ITF-263",
+    "section-80",
+    "30-percent-withholding",
+    "bleed"
+   ]
+  },
+  {
+   "qid": 3339,
+   "qref": "TT-003339",
+   "id": "debttoolkit-q11",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 58, what notice must ZIMRA give before appointing a garnishee, per Central African Road Services 17-HH-110?",
+   "options": {
+    "A": "30 days' written notice to the debtor",
+    "B": "None — ZIMRA does not require to issue any notice before declaring an agent and requiring payment from bank accounts, salaries, pensions etc.",
+    "C": "7 days' notice to the bank only"
+   },
+   "correct": "B",
+   "explanation": "Section 58 lets the Commissioner declare any person the agent of another and require payment from current/deposit/savings accounts, pensions, salary or wages; CARS 17-HH-110 confirms ZIMRA does not require to issue any notice — so speed, not indignation, is the response. A and C invent notice requirements the case rejects.",
+   "source_ref": "Sections B.4 and H (Answer 4); s 58; CARS 17-HH-110",
+   "tags": [
+    "garnishee",
+    "section-58",
+    "no-notice",
+    "CARS"
+   ]
+  },
+  {
+   "qid": 3340,
+   "qref": "TT-003340",
+   "id": "debttoolkit-q12",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Which amounts are within the s 58 garnishee power, and which is excluded per Econet Wireless 19-SC-017?",
+   "options": {
+    "A": "All penalties under any Act are within the power",
+    "B": "Provisional tax, s 71(2) interest, employees' tax and additional tax/penalties under THIS Act are within it (Triangle 11-HB-012); but penalties under a different Act (the Customs Act) are excluded (Econet 19-SC-017)",
+    "C": "Only the principal tax is garnishable; interest and penalties are excluded"
+   },
+   "correct": "B",
+   "explanation": "The s 58(2) 'tax' definition covers provisional tax, s 71(2) interest, employees' tax and 'any additional tax or other penalty payable under this Act' (Triangle 11-HB-012 confirms penalties are garnishable); but a penalty under a different Act (the Customs Act) is not recoverable through this machinery (Econet 19-SC-017). A ignores the Econet limit; C wrongly excludes interest/penalties under the Act.",
+   "source_ref": "Sections B.4 and H (Answer 4); s 58(2); Triangle 11-HB-012; Econet 19-SC-017",
+   "tags": [
+    "garnishee",
+    "section-58-2",
+    "Econet",
+    "Triangle"
+   ]
+  },
+  {
+   "qid": 3341,
+   "qref": "TT-003341",
+   "id": "debttoolkit-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the \"bleed\" the toolkit insists on pricing first, and why?",
+   "options": {
+    "A": "The practitioner's hourly fee",
+    "B": "The statutory consequences that run while you work — s 71(2) interest, the s 80 30% withholding on a failed ITF 263, the s 60B credit freeze, VAT s 39 penalty — which usually dominate the underlying debt and dictate strategy",
+    "C": "The cost of filing fees at the Special Court"
+   },
+   "correct": "B",
+   "explanation": "The bleed is the running statutory cost while the engagement proceeds (s 71(2) interest, s 80 withholding, s 60B credit freeze, VAT s 39 penalty); it usually dominates the underlying debt and decides strategy — a client bleeding US$15,000/month through withheld receipts cannot afford a long dispute however meritorious. A and C are not the bleed.",
+   "source_ref": "Sections A.2 and C.2; bleed schedule",
+   "tags": [
+    "bleed",
+    "engagement-economics",
+    "strategy",
+    "section-80"
+   ]
+  },
+  {
+   "qid": 3342,
+   "qref": "TT-003342",
+   "id": "debttoolkit-q14",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A statutory corporation pays an SME client USD 50,000/month. The ITF 263 failed in March and is resolved by 30 June. How much s 80 cash was withheld over that period, and why does this set urgency?",
+   "options": {
+    "A": "USD 15,000; equal to the tax debt",
+    "B": "USD 60,000 (50,000 × 30% × 4 months) — over five times a USD 11,000 debt, so the bleed, not the debt, sets urgency",
+    "C": "USD 6,000; minor relative to the debt"
+   },
+   "correct": "B",
+   "explanation": "Withholding March-June ≈ 4 months × USD 50,000 × 30% = USD 60,000 withheld under s 80 — more than five times a USD 11,000 debt. Although creditable, the immediate cash-flow destruction is existential for a thin-margin SME, so the bleed (not the debt) sets the engagement's urgency. A and C understate the withholding.",
+   "source_ref": "Section H (Answer 3); s 80",
+   "tags": [
+    "calculation",
+    "scenario",
+    "section-80",
+    "bleed"
+   ]
+  },
+  {
+   "qid": 3343,
+   "qref": "TT-003343",
+   "id": "debttoolkit-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Tariro ignored 2024; ZIMRA issued a s 45(1) estimated assessment of USD 9,000 (no return); her true 2024 taxable income was USD 24,000. At 25% plus 3% AIDS levy, what is her true liability, and is the estimate displaced by quietly filing the return?",
+   "options": {
+    "A": "USD 9,000; yes — filing the return automatically replaces the estimate",
+    "B": "USD 6,180 (24,000 × 25% = 6,000 + 3% levy 180); the estimate is displaced only by objection with the true return as evidence, not by quiet filing",
+    "C": "USD 6,000; the estimate lapses after 30 days automatically"
+   },
+   "correct": "B",
+   "explanation": "True tax = 24,000 × 25% = 6,000; AIDS levy 3% of tax = 180; true liability USD 6,180 (less than the estimate). But a s 45(1) estimate stands until lawfully displaced by objection (with the true return as evidence) — never by quietly back-filing. A and C misstate both the figure and how the estimate is displaced.",
+   "source_ref": "Sections C.3 and D.1; s 45(1); s 62",
+   "tags": [
+    "scenario",
+    "estimated-assessment",
+    "calculation",
+    "never-back-file-blind"
+   ]
+  },
+  {
+   "qid": 3344,
+   "qref": "TT-003344",
+   "id": "debttoolkit-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the \"never back-file blind\" triage rule?",
+   "options": {
+    "A": "Always file the true return quietly to replace an estimate before objecting",
+    "B": "A s 45(1) estimated assessment is displaced by objection with the true return as evidence, not by quietly filing the return — the estimate stands until lawfully displaced",
+    "C": "Never file any return while an estimate is outstanding"
+   },
+   "correct": "B",
+   "explanation": "The rule: a s 45(1) estimate stands until lawfully displaced by an objection (with the true return as evidence under s 62); quietly filing the return does not displace it and wastes the condonation argument. A inverts the rule; C is too absolute (the return is filed WITH the objection as evidence).",
+   "source_ref": "Sections C.3 and F (pitfall 2); s 45(1); s 62",
+   "tags": [
+    "triage",
+    "back-file-blind",
+    "estimated-assessment",
+    "objection"
+   ]
+  },
+  {
+   "qid": 3345,
+   "qref": "TT-003345",
+   "id": "debttoolkit-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When is the disclose lane (VDA01) available, and what kills it?",
+   "options": {
+    "A": "Always available, even after an audit begins",
+    "B": "Available for undisclosed liabilities ZIMRA has not yet engaged, while all voluntariness conditions are true; killed by any commenced/notified audit or acted-upon third-party referral for that matter",
+    "C": "Available only after the Special Court rules"
+   },
+   "correct": "B",
+   "explanation": "VDA01 is available for undeclared liabilities ZIMRA has not yet engaged, while the four voluntariness conditions remain true; it is killed by any commenced or notified audit or an acted-upon third-party referral for that matter — voluntariness is a wasting asset tested matter-by-matter at lodgment. A and C misstate availability.",
+   "source_ref": "Sections C.3 and H (Answer 5); VDA01",
+   "tags": [
+    "disclose-lane",
+    "VDA01",
+    "voluntariness",
+    "wasting-asset"
+   ]
+  },
+  {
+   "qid": 3346,
+   "qref": "TT-003346",
+   "id": "debttoolkit-q18",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A client has: (a) a correct but unpayable VAT debt; (b) a wrong income-tax assessment two weeks old; (c) three years of undisclosed rental income ZIMRA knows nothing of; (d) an offence ZIMRA has charged. What is the right instrument for each?",
+   "options": {
+    "A": "(a) VDA01; (b) instalment plan; (c) agreed assessment; (d) write-off",
+    "B": "(a) s 71(1) instalment plan; (b) objection (s 62) + s 69 suspension; (c) VDA01 disclosure; (d) VAT s 65 agreed fine",
+    "C": "(a) objection; (b) VDA01; (c) instalment plan; (d) appeal"
+   },
+   "correct": "B",
+   "explanation": "(a) correct-but-unpayable → s 71(1) instalment plan (negotiate lane); (b) wrong assessment within window → objection (s 62) + separate s 69 suspension (dispute lane); (c) undisclosed income ZIMRA has not engaged → VDA01 disclosure; (d) charged offence → VAT s 65 agreed fine (bars prosecution, never the tax). A and C misroute the lanes/instruments.",
+   "source_ref": "Section H (Answer 2); ss 71(1), 62, 69; VDA01; VAT s 65",
+   "tags": [
+    "scenario",
+    "instrument-choice",
+    "four-lanes",
+    "triage"
+   ]
+  },
+  {
+   "qid": 3347,
+   "qref": "TT-003347",
+   "id": "debttoolkit-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the \"three questions\" the toolkit applies before signing any resolution instrument?",
+   "options": {
+    "A": "How much, when, and to whom",
+    "B": "What does this instrument waive; what survives it; what re-opens it?",
+    "C": "Who signs, who witnesses, and who files"
+   },
+   "correct": "B",
+   "explanation": "Before signing any instrument, the practitioner asks the three questions from the E-Agreements lesson: what does it waive; what survives it; what re-opens it? — because each instrument (s 71(1), s 45(2), s 46(7), VAT s 65, VDA01) has a distinct waive/survive/re-open profile. A and C are not the diagnostic questions.",
+   "source_ref": "Sections C.5 and F (pitfall 5); instrument table",
+   "tags": [
+    "three-questions",
+    "instrument-discipline",
+    "waive-survive-reopen"
+   ]
+  },
+  {
+   "qid": 3348,
+   "qref": "TT-003348",
+   "id": "debttoolkit-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the diagnosis phase reconciliation performed per currency?",
+   "options": {
+    "A": "Because the Commissioner prefers USD",
+    "B": "Because the TaRMS Single Account never nets USD against ZiG (s 37AA; VAT s 38(4)), so balances must be decomposed and reconciled per currency",
+    "C": "Because ZiG balances are always refunded first"
+   },
+   "correct": "B",
+   "explanation": "The Single Account keeps separate USD and ZiG ledgers that never net (s 37AA; VAT s 38(4)), so the Debt Map must decompose principal/interest/penalty per head AND per currency — never netting USD against ZiG. A and C misstate the no-netting rule.",
+   "source_ref": "Sections A.2 and C.2; s 37AA; VAT s 38(4)",
+   "tags": [
+    "diagnosis",
+    "per-currency",
+    "no-netting",
+    "single-account"
+   ]
+  },
+  {
+   "qid": 3349,
+   "qref": "TT-003349",
+   "id": "debttoolkit-q21",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What two documents does the diagnosis phase produce?",
+   "options": {
+    "A": "An objection and an appeal",
+    "B": "A one-page Debt Map (per head/currency: principal/interest/penalty/status/clock) and a Bleed Schedule (current monthly cost of non-resolution)",
+    "C": "A VDA01 and a TA01"
+   },
+   "correct": "B",
+   "explanation": "Diagnosis outputs a one-page Debt Map (per head, per currency: principal/interest/penalty/status/clock) and a Bleed Schedule quantifying the current monthly cost of non-resolution (interest accruals, s 80 withholding, s 60B consequences, refund freezes). A and C are instruments produced later, not diagnosis outputs.",
+   "source_ref": "Section C.2; diagnosis outputs",
+   "tags": [
+    "diagnosis",
+    "debt-map",
+    "bleed-schedule",
+    "outputs"
+   ]
+  },
+  {
+   "qid": 3350,
+   "qref": "TT-003350",
+   "id": "debttoolkit-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In the stabilisation phase, why must an instalment proposal be built on worst-month cash flow with current obligations inside the budget?",
+   "options": {
+    "A": "Because ZIMRA rejects any plan over three months",
+    "B": "Because a plan that ignores next month's PAYE and the QPDs is designed to default — current obligations must stay current or the plan collapses",
+    "C": "Because worst-month budgeting maximises the practitioner's fee"
+   },
+   "correct": "B",
+   "explanation": "An instalment schedule matched to worst-month cash flow with current obligations (next month's PAYE, the QPDs) inside the budget avoids designed-to-fail plans; a plan that ignores current obligations defaults by design and collapses, reviving enforcement. A and C are not the lesson's rationale.",
+   "source_ref": "Sections C.4 and F (pitfall 9); instalment proposal",
+   "tags": [
+    "stabilisation",
+    "instalment-proposal",
+    "worst-month",
+    "current-obligations"
+   ]
+  },
+  {
+   "qid": 3351,
+   "qref": "TT-003351",
+   "id": "debttoolkit-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the toolkit say strategy follows the bleed, not the debt?",
+   "options": {
+    "A": "Because the debt is always larger than the bleed",
+    "B": "Because s 80's 30% of turnover, s 60B's credit freeze and VAT s 44(7) refund blocks usually dwarf the principal, so the engagement is priced and sequenced off the bleed",
+    "C": "Because the bleed is tax-deductible"
+   },
+   "correct": "B",
+   "explanation": "The compliance levers — s 80's 30% of turnover withholding, s 60B's credit freeze, and VAT s 44(7) refund blocks — usually dwarf the principal, so the engagement's economics and sequencing follow the bleed (stabilise first, dispute second). A is often false (the bleed frequently exceeds the debt); C is irrelevant.",
+   "source_ref": "Sections C.9 and F (pitfall 4); s 80; s 60B; VAT s 44(7)",
+   "tags": [
+    "engagement-economics",
+    "bleed-vs-debt",
+    "compliance-levers"
+   ]
+  },
+  {
+   "qid": 3352,
+   "qref": "TT-003352",
+   "id": "debttoolkit-q24",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An assessed corporate debtor in a live dispute instructs treasury to move USD 1.5m to its lawyers' trust account \"for safety.\" Why should the practitioner refuse to facilitate this?",
+   "options": {
+    "A": "Because trust accounts pay no interest",
+    "B": "Because parking funds with a professional custodian is exactly what s 60A warrants reach, and s 77's anti-escape subsections and s 86 characterise such moves adversely — facilitating it leaves the toolkit for the dock",
+    "C": "Because the lawyers will charge a fee"
+   },
+   "correct": "B",
+   "explanation": "With an assessed debt and a dispute that could be dismissed, the client is one adverse step from 'tax debtor' status; parking funds with a professional custodian is precisely what s 60A warrants reach, and s 77's anti-escape subsections and s 86 characterise such moves adversely — the practitioner who facilitates it has left the toolkit for the dock. A and C miss the s 60A/s 77/s 86 exposure.",
+   "source_ref": "Sections D.3 and F (pitfall 8); s 60A; s 77; s 86",
+   "tags": [
+    "scenario",
+    "custodian-parking",
+    "section-60A",
+    "anti-escape"
+   ]
+  },
+  {
+   "qid": 3353,
+   "qref": "TT-003353",
+   "id": "debttoolkit-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On the consolidated deadline clock, by when must PAYE and VAT be paid respectively?",
+   "options": {
+    "A": "PAYE by the 15th; VAT by the 25th",
+    "B": "PAYE by the 10th of the following month (13th Sched); VAT by the 15th of the following month (s 28(1), per FA(No.2) 7/2024)",
+    "C": "Both by the last day of the month"
+   },
+   "correct": "B",
+   "explanation": "On the deadline clock, PAYE is due by the 10th of the following month (13th Schedule) and VAT by the 15th of the following month (s 28(1), shortened from the 25th by the Finance (No.2) Act 7/2024 w.e.f. 1 January 2025). A reverses/misstates the dates; C is wrong.",
+   "source_ref": "Sections B.1 and Table 3; 13th Sched; VAT s 28(1)",
+   "tags": [
+    "deadlines",
+    "PAYE-10th",
+    "VAT-15th",
+    "clock"
+   ]
+  },
+  {
+   "qid": 3354,
+   "qref": "TT-003354",
+   "id": "debttoolkit-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the disclosure-sequencing rule within the disclose lane (the IAB discipline)?",
+   "options": {
+    "A": "Disclose one period at a time as cash allows",
+    "B": "Quantify ALL affected periods once and disclose once — partial, period-by-period drip disclosure forfeits the relief's logic and aggravates",
+    "C": "Disclose only the most recent period"
+   },
+   "correct": "B",
+   "explanation": "The IAB discipline requires quantifying all affected periods once and disclosing once ('not split up into bits and pieces'); partial, period-by-period drip disclosure is the classic relief-destroyer and aggravates. A and C describe the splitting the rule forbids.",
+   "source_ref": "Sections C.3 and F (pitfall 6); IAB 22-HH-032",
+   "tags": [
+    "disclosure",
+    "IAB",
+    "all-periods-once",
+    "no-splitting"
+   ]
+  },
+  {
+   "qid": 3355,
+   "qref": "TT-003355",
+   "id": "debttoolkit-q27",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the cheapest objective test that an engagement actually worked, used in the verification phase?",
+   "options": {
+    "A": "Re-running the ITF 263 clearance check",
+    "B": "Asking the client if they feel better",
+    "C": "Counting the number of instruments signed"
+   },
+   "correct": "A",
+   "explanation": "Re-running the ITF 263 is the cheapest objective test that the engagement worked — a clear clearance panel confirms the arrears were resolved across all heads. B is subjective; C does not test resolution.",
+   "source_ref": "Section C.6; verification",
+   "tags": [
+    "verification",
+    "ITF-263",
+    "closure",
+    "objective-test"
+   ]
+  },
+  {
+   "qid": 3356,
+   "qref": "TT-003356",
+   "id": "debttoolkit-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 80FF/s 80L and the ethics rails, what credential discipline must the practitioner observe on the SSP?",
+   "options": {
+    "A": "Share the client's login for efficiency",
+    "B": "Use own credentials only (never shared credentials) — s 80L makes unauthorised use of another's signature punishable up to level 12 / 10 years",
+    "C": "Use the public officer's password to file"
+   },
+   "correct": "B",
+   "explanation": "The toolkit's ethics rails require own credentials only — never shared credentials — accessing the client's affairs through the assignee/role machinery; s 80L makes unauthorised use of another's digital signature punishable up to level 12 or 10 years. A and C describe the credential-sharing the rule forbids.",
+   "source_ref": "Sections B.6 and C.1; s 80L",
+   "tags": [
+    "ethics",
+    "credentials",
+    "section-80L",
+    "assignee"
+   ]
+  },
+  {
+   "qid": 3357,
+   "qref": "TT-003357",
+   "id": "debttoolkit-q29",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 98C, what conduct by a practitioner is referable, and what disciplines the dispute-lane strategy?",
+   "options": {
+    "A": "Any objection that fails on the merits",
+    "B": "Negligent facilitation of 'undue postponement' of a client's tax obligations — so manufactured objections to buy time are referable conduct with the practitioner's name on them",
+    "C": "Charging a fixed fee"
+   },
+   "correct": "B",
+   "explanation": "Section 98C makes negligent facilitation of 'avoidance or undue postponement' of a client's tax obligations referable conduct; this disciplines the dispute-lane strategy — an objection requires genuine grounds, and manufactured objections to buy time are 'undue postponement' attributable to the practitioner. A and C are not s 98C conduct.",
+   "source_ref": "Sections B.6, C.3 and D.4; s 98C",
+   "tags": [
+    "ethics",
+    "section-98C",
+    "undue-postponement",
+    "manufactured-objection"
+   ]
+  },
+  {
+   "qid": 3358,
+   "qref": "TT-003358",
+   "id": "debttoolkit-q30",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A company has unfiled returns, a live audit letter on VAT only, and arrears across PAYE and income tax. How does the audit letter affect the triage lanes?",
+   "options": {
+    "A": "It kills voluntariness for every head, so no disclosure is possible at all",
+    "B": "It bifurcates the file: VAT periods under audit can use only negotiate/pay lanes (disclosure unavailable), while unfiled non-VAT matters the audit does not cover remain eligible for VDA01 — voluntariness is tested matter-by-matter",
+    "C": "It has no effect; all matters can still be disclosed"
+   },
+   "correct": "B",
+   "explanation": "The audit letter bifurcates the file: voluntariness is tested matter-by-matter, so the VAT periods under audit lose the disclose lane (negotiate/pay only, though cooperation still feeds s 46(6)/s 39(5) remission), while unfiled non-VAT matters the audit does not cover remain VDA01-eligible if lodged before scope creep. A overstates the kill; C ignores it.",
+   "source_ref": "Section H (Answer 5); voluntariness matter-by-matter",
+   "tags": [
+    "scenario",
+    "audit-letter",
+    "voluntariness",
+    "bifurcation"
+   ]
+  },
+  {
+   "qid": 3359,
+   "qref": "TT-003359",
+   "id": "debttoolkit-q31",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the course's \"quiet thesis\" about the practitioner's toolkit and the practitioner's defence?",
+   "options": {
+    "A": "They are entirely separate concerns",
+    "B": "They are the same documents — written once, at the time, honestly; the templates that resolve client engagements also defend the firm under s 98C, s 85 and PI claims",
+    "C": "The defence requires a separate filing system"
+   },
+   "correct": "B",
+   "explanation": "The closing symmetry is that the practitioner's toolkit and the practitioner's defence are the same documents (engagement letter, s 43 certificate, working papers, written advice, closure memo) — written once, at the time, honestly; they resolve client engagements AND defend the firm under s 98C, s 85 and professional-indemnity claims, all decided on contemporaneous records. A and C miss the symmetry.",
+   "source_ref": "Section D.4; the practitioner's own file",
+   "tags": [
+    "ethics",
+    "contemporaneous-records",
+    "section-98C",
+    "defence"
+   ]
+  },
+  {
+   "qid": 3360,
+   "qref": "TT-003360",
+   "id": "debttoolkit-q32",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the toolkit's big-picture insight about how the State actually collects in Zimbabwe?",
+   "options": {
+    "A": "The courts are the fastest collection mechanism",
+    "B": "The State has compliance levers (s 80, the ITF 263, s 60B) stronger than its enforcement powers — they collect through the market faster than courts ever could, so restoring the clearance usually solves the engagement",
+    "C": "Garnishees are rarely used"
+   },
+   "correct": "B",
+   "explanation": "The insight: the State has armed itself with compliance levers (s 80 withholding, the ITF 263, s 60B credit bar) stronger than its enforcement powers — they collect through the market faster than the courts could, so the practitioner who lawfully restores the clearance has usually solved the engagement. A and C contradict the lesson.",
+   "source_ref": "Section I; key takeaways",
+   "tags": [
+    "compliance-levers",
+    "ITF-263",
+    "section-80",
+    "section-60B"
+   ]
+  },
+  {
+   "qid": 3361,
+   "qref": "TT-003361",
+   "id": "debttoolkit-q33",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tariro's filing default exposes her to s 46(1)(a) additional tax of the greater of 100% of the USD 6,180 tax or the s 81 fine. If s 46(6) remission representations (voluntary correction, no intent to evade) succeed in reducing it to 20%, what is the remitted additional tax?",
+   "options": {
+    "A": "USD 6,180",
+    "B": "USD 1,236",
+    "C": "USD 618"
+   },
+   "correct": "B",
+   "explanation": "The base additional tax under s 46(1)(a) is 100% of the tax chargeable = USD 6,180; remitting under s 46(6) to 20% gives 20% × 6,180 = USD 1,236. A is the unremitted 100% figure; C applies 10%, not the 20% stated.",
+   "source_ref": "Section D.1; s 46(1)(a), s 46(6)",
+   "tags": [
+    "calculation",
+    "additional-tax",
+    "remission",
+    "section-46"
+   ]
+  },
+  {
+   "qid": 3362,
+   "qref": "TT-003362",
+   "id": "debttoolkit-q34",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the toolkit treat a client's \"let's wait and see\" on voluntary disclosure as a decision requiring written advice?",
+   "options": {
+    "A": "Because waiting always increases the relief available",
+    "B": "Because voluntariness is binary and externally destructible (an unseen third-party referral); the expected relief today is the whole penalty layer plus prosecution risk, while the option value of waiting is essentially zero minus discovery risk — so the arithmetic almost always says 'now'",
+    "C": "Because ZIMRA charges a fee for late disclosure"
+   },
+   "correct": "B",
+   "explanation": "Voluntariness is binary and externally destructible — a third-party referral the client cannot see coming can end it — so the expected relief from disclosing today (the entire penalty layer plus prosecution immunity) versus the option value of waiting (essentially zero, minus discovery risk) almost always says 'now'; a 'wait and see' is therefore a decision requiring written advice (and, if persisted in over discovered falsity, the resign sequence). A is false; C is not the rationale.",
+   "source_ref": "Section C.9; disclosure timing computation",
+   "tags": [
+    "disclosure-timing",
+    "voluntariness",
+    "written-advice",
+    "engagement-economics"
+   ]
+  }
+ ]
+}

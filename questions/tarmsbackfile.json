@@ -1,0 +1,649 @@
+{
+ "lesson_slug": "tarmsbackfile",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Back-Filing Prior Returns",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 3637,
+   "qref": "TT-003637",
+   "id": "tarmsbackfile-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does 'back-filing' address, as distinct from amendment?",
+   "options": {
+    "A": "correcting a return that exists but is wrong",
+    "B": "bringing current the periods whose returns were NEVER filed at all",
+    "C": "migrating pre-SSP historical returns into the portal"
+   },
+   "correct": "B",
+   "explanation": "Back-filing brings never-filed periods current. Correcting an existing-but-wrong return (A) is amendment (previous lesson); pre-SSP historical returns (C) live under Old Period Documents. Identifying the lane before acting is the lesson's first discipline.",
+   "source_ref": "Executive Summary; Section A; Section B.6",
+   "tags": [
+    "back-filing",
+    "definition",
+    "lanes"
+   ]
+  },
+  {
+   "qid": 3638,
+   "qref": "TT-003638",
+   "id": "tarmsbackfile-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which SSP page lists every return ZIMRA expects you to submit, so an overdue return is simply a pending one whose deadline has passed?",
+   "options": {
+    "A": "Tax Return Management -> Pending Tax Returns",
+    "B": "Taxpayer Accounting -> Assessment Notices",
+    "C": "Audit Management -> Drafts"
+   },
+   "correct": "A",
+   "explanation": "Pending Tax Returns lists every return ZIMRA expects, each with its deadline - the overdue subset is the back-filing scope. Assessment Notices (B) shows raised assessments; Audit Management -> Drafts (C) holds taxpayer-initiated VDA01 documents.",
+   "source_ref": "Executive Summary; Section C.1 (inventory)",
+   "tags": [
+    "Pending-Tax-Returns",
+    "inventory",
+    "SSP"
+   ]
+  },
+  {
+   "qid": 3639,
+   "qref": "TT-003639",
+   "id": "tarmsbackfile-q03",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Under s 46(1)(a), the additional tax for default in rendering an income-tax return is:",
+   "options": {
+    "A": "always exactly the s 81(1) fine, regardless of the tax",
+    "B": "the GREATER of 100% of the tax chargeable or the maximum s 81(1) fine",
+    "C": "a flat 10% of the tax"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1)(a) charges, in addition to the tax, the greater of (i) an amount equal to the tax chargeable (100%) or (ii) the maximum s 81(1) fine - so where real tax was chargeable the addition is 100% of it, and the fine yardstick supplies a floor for nil/low years. It is not always the fine (A) or a flat 10% (C).",
+   "source_ref": "Section B.2 (s 46(1)(a))",
+   "tags": [
+    "s46(1)(a)",
+    "additional-tax",
+    "100%"
+   ]
+  },
+  {
+   "qid": 3640,
+   "qref": "TT-003640",
+   "id": "tarmsbackfile-q04",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is a NIL return required for a period in which no tax is payable?",
+   "options": {
+    "A": "no - if nothing is due, nothing need be filed",
+    "B": "yes - the return is due whether or not tax is payable (VAT s 28(2); s 37A(2); Packers International)",
+    "C": "yes, but only for VAT, never for income tax"
+   },
+   "correct": "B",
+   "explanation": "Nil is a return: VAT s 28(2) requires the return 'whether or not tax is payable or a refund is due', s 37A(2) is the income-tax twin, and Packers International 16-SC-028 is the foundational authority. So 'nothing due, nothing filed' (A) is wrong, and the duty is not VAT-only (C).",
+   "source_ref": "Section A; Section B.1; Packers International 16-SC-028",
+   "tags": [
+    "nil-return",
+    "s28(2)",
+    "Packers"
+   ]
+  },
+  {
+   "qid": 3641,
+   "qref": "TT-003641",
+   "id": "tarmsbackfile-q05",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "When a taxpayer defaults in furnishing a return, s 45(1) (and VAT s 31(3)(a)/(4)) lets the Commissioner:",
+   "options": {
+    "A": "estimate the taxable income/amount and assess it - the silent taxpayer forfeits authorship of the figures",
+    "B": "do nothing until the taxpayer files",
+    "C": "automatically waive the period"
+   },
+   "correct": "A",
+   "explanation": "Section 45(1) (and VAT s 31(3)(a) with the s 31(4) estimation power) lets ZIMRA estimate and assess on default - the silent taxpayer does not escape assessment, it forfeits authorship of it (figures built from bank inflows, customs data or sector norms). ZIMRA need not wait (B), and the period is not waived (C).",
+   "source_ref": "Section B.3 (s 45, VAT s 31)",
+   "tags": [
+    "s45",
+    "estimation",
+    "authorship"
+   ]
+  },
+  {
+   "qid": 3642,
+   "qref": "TT-003642",
+   "id": "tarmsbackfile-q06",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "From what date does interest on a back-filed period run?",
+   "options": {
+    "A": "from the date the back-filed return is finally submitted",
+    "B": "from each period's ORIGINAL due date - back-filing does not re-price it",
+    "C": "interest is waived on back-filed periods"
+   },
+   "correct": "B",
+   "explanation": "Interest runs from each period's original due date (s 71(2), SI 212/2022; VAT Fifth Schedule, SI 25/2025), period by period; back-filing does not re-price it. It does not start at submission (A), and is not waived (C).",
+   "source_ref": "Section B.4 (interest)",
+   "tags": [
+    "interest",
+    "s71",
+    "due-date"
+   ]
+  },
+  {
+   "qid": 3643,
+   "qref": "TT-003643",
+   "id": "tarmsbackfile-q07",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "In a back-filing campaign, what is the rule on aggregating missed periods?",
+   "options": {
+    "A": "roll all missed periods into one efficient catch-up return",
+    "B": "one period, one return, oldest first - never aggregated into a single catch-up return",
+    "C": "file only the most recent period and ignore the rest"
+   },
+   "correct": "B",
+   "explanation": "Each period is filed on its own return, oldest first; rolling missed periods into one catch-up return misstates every period it touches and converts lateness into misdeclaration (the period-integrity rule). Aggregation (A) and filing only the latest (C) are both wrong.",
+   "source_ref": "Section C.3; Section F pitfall 2",
+   "tags": [
+    "one-period-one-return",
+    "oldest-first",
+    "period-integrity"
+   ]
+  },
+  {
+   "qid": 3644,
+   "qref": "TT-003644",
+   "id": "tarmsbackfile-q08",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "On the VAT side, s 39(2)(a)(i) imposes what penalty for failure to pay within the s 28(1) period?",
+   "options": {
+    "A": "a penalty equal to the tax, with Fifth Schedule interest and the s 39(5) remission triad behind it",
+    "B": "no penalty, only interest",
+    "C": "a fixed USD 50 fee"
+   },
+   "correct": "A",
+   "explanation": "Section 39(2)(a)(i) imposes a penalty equal to the tax for failure to pay within the s 28(1) period, with Fifth Schedule interest (SI 25/2025: policy + 5% local; 10% foreign) and the s 39(5) remission triad (no loss/no benefit/no intent). It is not penalty-free (B) or a flat fee (C).",
+   "source_ref": "Executive Summary; Section B.4; Section H Answer 1 (s 39)",
+   "tags": [
+    "VAT",
+    "s39",
+    "penalty-equal-to-tax"
+   ]
+  },
+  {
+   "qid": 3645,
+   "qref": "TT-003645",
+   "id": "tarmsbackfile-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson call the compliance grid 'usually the biggest number in the cost stack' for a trading non-filer?",
+   "options": {
+    "A": "because the grid taxes turnover - unfiled returns fail the ITF 263 check, triggering 30% s 80 withholding on receipts and an s 44(7) refund freeze",
+    "B": "because the grid imposes a separate 50% penalty on profit",
+    "C": "because the grid charges interest at 100% per month"
+   },
+   "correct": "A",
+   "explanation": "Every unfiled expected return fails the ITF 263 real-time check, so receipts from registered payers bleed 30% under s 80, and VAT s 44(7) withholds any refund while any return is outstanding - the grid taxes turnover, not profit, which is why it usually dwarfs the penalty. There is no separate 50% profit penalty (B) or 100%/month interest (C).",
+   "source_ref": "Section B.4; Section F pitfall 6",
+   "tags": [
+    "compliance-grid",
+    "s80",
+    "s44(7)",
+    "turnover"
+   ]
+  },
+  {
+   "qid": 3646,
+   "qref": "TT-003646",
+   "id": "tarmsbackfile-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does an existing s 45 estimated assessment change the cure channel for that period?",
+   "options": {
+    "A": "it does not change anything - just back-file the return as usual",
+    "B": "the cure becomes a s 62/VAT s 32 objection within 30 days with the prepared return as evidence (s 63 burden; pay-now s 69/s 36 applies) - not a parallel back-filed return",
+    "C": "the period can no longer be cured at all"
+   },
+   "correct": "B",
+   "explanation": "Once ZIMRA has estimated, that period's cure is an objection within 30 days (Case Management) with the prepared return as the evidentiary core, the s 63 burden on the taxpayer and pay-now (s 69/VAT s 36) governing the cash. A bare back-filed return contests nothing and may conflict with the estimate (A), and the period is still curable (C).",
+   "source_ref": "Section B.3; Section C.2 Lane E; Section H Answer 2",
+   "tags": [
+    "estimated-assessment",
+    "objection",
+    "30-day",
+    "authorship"
+   ]
+  },
+  {
+   "qid": 3647,
+   "qref": "TT-003647",
+   "id": "tarmsbackfile-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The four triage lanes of a back-filing campaign are:",
+   "options": {
+    "A": "Lane N (nil periods), Lane L (liability, no assessment yet), Lane E (already estimated by ZIMRA), Lane V (VDA01 disclosure wrapper)",
+    "B": "small, medium, large, and disputed",
+    "C": "VAT, PAYE, income tax, and customs"
+   },
+   "correct": "A",
+   "explanation": "Triage sorts the gap register into Lane N (nil periods - file immediately), Lane L (real-figure liability periods, no assessment), Lane E (periods ZIMRA already estimated - objection within 30 days) and Lane V (long/multi-head/penalty-sensitive backlogs wrapped in a VDA01). The size bands (B) and tax heads (C) are not the lanes.",
+   "source_ref": "Section C.2 (triage)",
+   "tags": [
+    "triage",
+    "lanes",
+    "campaign"
+   ]
+  },
+  {
+   "qid": 3648,
+   "qref": "TT-003648",
+   "id": "tarmsbackfile-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 46(1a), additional tax for a REPEAT default within the specified period is:",
+   "options": {
+    "A": "remitted automatically",
+    "B": "doubled",
+    "C": "reduced by half"
+   },
+   "correct": "B",
+   "explanation": "Section 46(1a) doubles the additional tax for repeat defaults within specified periods. It is not automatically remitted (A) - s 46(6) remission is discretionary and depends on absence of intent to evade - nor halved (C).",
+   "source_ref": "Section B.2 (s 46(1a))",
+   "tags": [
+    "s46(1a)",
+    "repeat",
+    "double"
+   ]
+  },
+  {
+   "qid": 3649,
+   "qref": "TT-003649",
+   "id": "tarmsbackfile-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "A wrongly configured taxpayer profile makes the Pending list expect a return the taxpayer says it does not owe. The lesson's rule is:",
+   "options": {
+    "A": "ignore the line - the taxpayer's private view governs",
+    "B": "the expected return is owed until the profile is LAWFULLY changed (cure the profile by application AND file/engage meanwhile); the missing line is not absolution",
+    "C": "file an objection to the profile within 30 days"
+   },
+   "correct": "B",
+   "explanation": "An expected return is owed until the profile lawfully changes, not until the taxpayer privately disagrees: cure the profile by a Taxpayer Information application AND deal with the expected line meanwhile (file the nil or engage ZIMRA), because an unfiled expected return blocks the ITF 263 in real time. Ignoring it (A) confuses being right with being recorded as right; a profile is corrected by application, not a 30-day objection (C).",
+   "source_ref": "Section A (profile artefact); Section C.1; Section H Answer 3",
+   "tags": [
+    "profile",
+    "false-expectation",
+    "owed-until-changed"
+   ]
+  },
+  {
+   "qid": 3650,
+   "qref": "TT-003650",
+   "id": "tarmsbackfile-q14",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson urge lodging a Debt Management instalment-plan application BEFORE further due dates pass?",
+   "options": {
+    "A": "because the plan stops interest from running",
+    "B": "because ZIMRA is more receptive to instalment plans for tax not yet overdue, and a plan in good standing restores the ITF 263 (turning off the 30% s 80 bleed) - though the plan does not stop s 71(2) interest",
+    "C": "because lodging late doubles the principal"
+   },
+   "correct": "B",
+   "explanation": "ZIMRA is more receptive to instalment plans for tax that is not yet overdue than for arrears; a plan in good standing also restores the ITF 263 position - often the campaign's biggest economic win, switching off the 30% s 80 bleed. The plan does NOT stop s 71(2) interest (so A is wrong), and lateness does not double the principal (C).",
+   "source_ref": "Section C.4 (settle)",
+   "tags": [
+    "instalment-plan",
+    "Debt-Management",
+    "ITF263",
+    "interest"
+   ]
+  },
+  {
+   "qid": 3651,
+   "qref": "TT-003651",
+   "id": "tarmsbackfile-q15",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Prolonged silence about trading income earned is dangerous because it feeds which gateway?",
+   "options": {
+    "A": "the s 47 proviso (ii) fraud/misrepresentation/wilful-non-disclosure gate, which removes the 6-year prescription entirely",
+    "B": "an automatic doubling of the VAT rate",
+    "C": "a mandatory prison sentence",
+    "D": "nothing - time always protects the taxpayer after 6 years"
+   },
+   "correct": "A",
+   "explanation": "Silence ripens into the s 47 proviso (ii) gate (fraud, misrepresentation, wilful non-disclosure) that removes the 6-year prescription altogether (Bath; M Safaris; Zimplats), and the s 46(6) remission inquiry hardens with the gap (Man on wilfulness). It does not change the VAT rate (B) or impose mandatory prison (C), and time does not always protect after 6 years (D).",
+   "source_ref": "Section B.5 (aggravation curve)",
+   "tags": [
+    "s47",
+    "non-disclosure",
+    "prescription",
+    "aggravation"
+   ]
+  },
+  {
+   "qid": 3652,
+   "qref": "TT-003652",
+   "id": "tarmsbackfile-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The VDA01 voluntary-disclosure machinery is described as a 'wasting asset'. Why?",
+   "options": {
+    "A": "because the relief shrinks every month the tax is unpaid",
+    "B": "because its four voluntariness conditions die the moment ZIMRA moves first (enquiry commenced, notification, acted-upon third-party referral) - so the disclosure must LEAD the campaign",
+    "C": "because the principal is progressively waived over time"
+   },
+   "correct": "B",
+   "explanation": "Voluntariness survives only until ZIMRA moves first: the four cumulative conditions (no enquiry commenced, no notification, no acted-upon third-party referral, moving party) fail once ZIMRA acts, so a VDA01-led campaign must precede the audit letter. The relief is not a slowly shrinking percentage (A), and the principal is never waived (C).",
+   "source_ref": "Section B.5; Section F pitfall 7",
+   "tags": [
+    "VDA01",
+    "voluntariness",
+    "wasting-asset"
+   ]
+  },
+  {
+   "qid": 3653,
+   "qref": "TT-003653",
+   "id": "tarmsbackfile-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under s 45(2), an AGREED assessment (where a person cannot furnish an accurate return) is distinctive because it is:",
+   "options": {
+    "A": "non-objectionable, and the agreement power is the Commissioner's - non-delegable to junior officers (PPC)",
+    "B": "freely objectionable within 30 days",
+    "C": "available only to individuals, never companies"
+   },
+   "correct": "A",
+   "explanation": "An agreed assessment under s 45(2) is non-objectionable (subject to re-opening if information was withheld), and PPC v ZIMRA 19-HH-755 holds the agreement power is the Commissioner's, non-delegable to junior officers. It is not freely objectionable (B) or individual-only (C).",
+   "source_ref": "Section B.3 (s 45(2)); PPC 19-HH-755",
+   "tags": [
+    "s45(2)",
+    "agreed-assessment",
+    "PPC",
+    "non-delegable"
+   ]
+  },
+  {
+   "qid": 3654,
+   "qref": "TT-003654",
+   "id": "tarmsbackfile-q18",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "For a dual-currency trader, how does s 37AA affect a back-filing campaign?",
+   "options": {
+    "A": "it lets the trader convert all streams into one currency to simplify the catch-up",
+    "B": "separate returns are required per currency, so the backlog is effectively TWO backlogs - reconstruct each stream from records, never net them",
+    "C": "it exempts dual-currency traders from back-filing"
+   },
+   "correct": "B",
+   "explanation": "Section 37AA requires separate returns per currency (and VAT s 38(4) matching), so a dual-currency trader's backlog doubles - each stream is reconstructed from records and never converted into the other (the never-net doctrine; pitfall 5). The trader cannot collapse streams (A) and is not exempt (C).",
+   "source_ref": "Section B.1; Section F pitfall 5",
+   "tags": [
+    "s37AA",
+    "currency-streams",
+    "never-net"
+   ]
+  },
+  {
+   "qid": 3655,
+   "qref": "TT-003655",
+   "id": "tarmsbackfile-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Eight silent months across two registered heads counts, in the lesson's framing, as:",
+   "options": {
+    "A": "one 'backlog' breach",
+    "B": "sixteen breaches - each unfiled period is its own breach",
+    "C": "no breach until ZIMRA writes"
+   },
+   "correct": "B",
+   "explanation": "Each unfiled period is one breach, so eight months on two heads is sixteen breaches, not one 'backlog'. It is not a single breach (A), and the breaches accrue from the missed deadlines, not from ZIMRA's correspondence (C).",
+   "source_ref": "Section B.1 (furnishing duties)",
+   "tags": [
+    "breaches",
+    "per-period",
+    "backlog"
+   ]
+  },
+  {
+   "qid": 3656,
+   "qref": "TT-003656",
+   "id": "tarmsbackfile-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Which neighbouring topic is NOT cured by back-filing?",
+   "options": {
+    "A": "a return that was filed but is wrong (cured by amendment) and a pre-SSP historical return (Old Period Documents)",
+    "B": "an unfiled SSP-era VAT 7",
+    "C": "an unfiled SSP-era P2"
+   },
+   "correct": "A",
+   "explanation": "Back-filing cures never-filed SSP-era returns (B and C). A filed-but-wrong return is amended, and a pre-SSP historical migrated return lives under Old Period Documents - mixing the lanes produces classic errors like 'amending' a return that never existed. So A names the two topics back-filing does NOT cover.",
+   "source_ref": "Section B.6 (boundaries)",
+   "tags": [
+    "boundaries",
+    "amendment",
+    "old-periods"
+   ]
+  },
+  {
+   "qid": 3657,
+   "qref": "TT-003657",
+   "id": "tarmsbackfile-q21",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Tariro Distributors missed 8 monthly VAT 7s at an average net VAT payable of USD 2,400/month. The total back-filed principal is:",
+   "options": {
+    "A": "USD 2,400",
+    "B": "USD 19,200",
+    "C": "USD 28,800"
+   },
+   "correct": "B",
+   "explanation": "8 months x USD 2,400 = USD 19,200 principal. USD 2,400 (A) is one month; USD 28,800 (C) is twelve months. On top sit the s 39(2)(a)(i) penalty exposure (up to an equal USD 19,200), Fifth Schedule interest at 10% foreign-currency, and the ITF 263 grid cost.",
+   "source_ref": "Section D.2 (Tariro Distributors)",
+   "tags": [
+    "calculation",
+    "VAT",
+    "principal"
+   ]
+  },
+  {
+   "qid": 3658,
+   "qref": "TT-003658",
+   "id": "tarmsbackfile-q22",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "During its lapse Tariro received USD 60,000 from registered-payer customers while its ITF 263 was invalid. How much was withheld under s 80, and what is its character?",
+   "options": {
+    "A": "USD 18,000 - a provisional credit, but cash gone from working capital for months",
+    "B": "USD 6,000 - a permanent penalty",
+    "C": "USD 0 - withholding does not apply during a lapse"
+   },
+   "correct": "A",
+   "explanation": "With the ITF 263 invalid, registered payers withhold 30% of USD 60,000 = USD 18,000. It is a provisional credit (recoverable against eventual tax), but the cash is gone from working capital for months. USD 6,000 (B) is 10% and labelled wrongly; withholding plainly applies during a lapse (C).",
+   "source_ref": "Section D.2; Section B.4 (s 80 grid)",
+   "tags": [
+    "calculation",
+    "s80",
+    "30%",
+    "provisional-credit"
+   ]
+  },
+  {
+   "qid": 3659,
+   "qref": "TT-003659",
+   "id": "tarmsbackfile-q23",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For a back-filed year with tax chargeable of USD 9,000, the s 46(1)(a) additional-tax exposure (no repeat) is:",
+   "options": {
+    "A": "USD 9,000 (100% of the tax, being greater than the s 81(1) fine)",
+    "B": "USD 900 (10% of the tax)",
+    "C": "the s 81(1) level-7 fine only, regardless of the tax"
+   },
+   "correct": "A",
+   "explanation": "Section 46(1)(a) charges the greater of 100% of the tax (USD 9,000) or the maximum s 81(1) fine; here the tax-based figure is greater, so the additional tax is USD 9,000 - on top of the USD 9,000 principal and s 71 interest (doubled under s 46(1a) if a repeat). It is not 10% (B), and the fine yardstick only governs where it is the greater amount, e.g. a nil year (C).",
+   "source_ref": "Section G/H Question and Answer 4(a)",
+   "tags": [
+    "calculation",
+    "s46(1)(a)",
+    "100%"
+   ]
+  },
+  {
+   "qid": 3660,
+   "qref": "TT-003660",
+   "id": "tarmsbackfile-q24",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "For a back-filed NIL year (no tax chargeable), what supplies the s 46(1)(a) additional-tax figure?",
+   "options": {
+    "A": "100% of zero, so the exposure is the maximum s 81(1) (level-7) fine yardstick",
+    "B": "100% of turnover for the year",
+    "C": "there is no exposure at all on a nil year"
+   },
+   "correct": "A",
+   "explanation": "On a nil year, 100% of the (zero) tax is zero, so limb (ii) - the maximum s 81(1) level-7 fine - supplies the figure, ensuring default is never entirely free. It is not 100% of turnover (B), and there is some exposure plus the grid cost (C), though s 46(6) remission is the strong posture for a prompt, dormancy-minuted cure.",
+   "source_ref": "Section G/H Question and Answer 4(b); Section D.1",
+   "tags": [
+    "calculation",
+    "s46(1)(a)",
+    "nil-year",
+    "fine-yardstick"
+   ]
+  },
+  {
+   "qid": 3661,
+   "qref": "TT-003661",
+   "id": "tarmsbackfile-q25",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Moyo Fabrication ignored its YA2024 ITF 12C; in March 2026 ZIMRA raised a s 45 estimated assessment of USD 14,000, though true tax was USD 6,100. What is the correct cure?",
+   "options": {
+    "A": "quietly back-file the ITF 12C and ignore the assessment",
+    "B": "within 30 days of the assessment notice, lodge a s 62 objection (Case Management) attaching the prepared YA2024 return/accounts showing USD 6,100; the s 63 burden is Moyo's and pay-now (s 69) applies meanwhile",
+    "C": "wait for ZIMRA to discover its own error"
+   },
+   "correct": "B",
+   "explanation": "Once a s 45 estimate exists, the cure is a s 62 objection within 30 days of the notice, with the prepared return and accounts (true tax USD 6,100) as evidence - the s 63 burden is Moyo's, and pay-now (s 69) keeps the assessed amount recoverable meanwhile. Quietly back-filing (A) contests nothing and may conflict on the account; waiting (C) lets the estimate harden toward final-and-conclusive.",
+   "source_ref": "Section D.3 (Moyo Fabrication); Section B.3",
+   "tags": [
+    "scenario",
+    "estimated-assessment",
+    "objection",
+    "Lane-E"
+   ]
+  },
+  {
+   "qid": 3662,
+   "qref": "TT-003662",
+   "id": "tarmsbackfile-q26",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Kuvimba Holdings incorporated in January 2025, obtained a TIN, then traded and filed nothing for twelve months. What is its cheapest course, and the risk of delay?",
+   "options": {
+    "A": "do nothing, since dormancy excuses filing",
+    "B": "all periods are Lane N - file the twelve nils and the nil ITF 12C oldest-first now (with a dormancy minute for s 46(6) remission); delaying until it bids for a contract in 2027 means an ITF 263 refused when commercially needed and a 30% s 80 withhold on first receipts",
+    "C": "deregister retroactively to erase the periods"
+   },
+   "correct": "B",
+   "explanation": "Incorporation alone triggered registration (s 25A(1)(b)); the YA2025 ITF 12C was due by 30 April 2026 'whether or not tax is payable' (s 37A(2)). All periods are Lane N - file the nils and nil ITF 12C oldest-first in an afternoon, with a dormancy minute supporting s 46(6) remission. Dormancy does not excuse filing (A), and retroactive deregistration does not erase the duty (C); delay only makes the same nils expensive under time pressure.",
+   "source_ref": "Section D.1 (Kuvimba Holdings)",
+   "tags": [
+    "scenario",
+    "dormant-company",
+    "nil-backlog",
+    "Lane-N"
+   ]
+  },
+  {
+   "qid": 3663,
+   "qref": "TT-003663",
+   "id": "tarmsbackfile-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "How do VAT s 44(7) and ITA s 80 make an unfiled NIL return commercially expensive even though it carries no tax?",
+   "options": {
+    "A": "they impose a direct fine equal to the year's turnover",
+    "B": "s 44(7) lets ZIMRA withhold ANY refund while any return is outstanding (freezing even a genuine exporter's refund), and the unfiled return fails the ITF 263 check so registered payers withhold 30% of receipts under s 80 - both bite on turnover, not the nil's content",
+    "C": "they have no effect on a nil return"
+   },
+   "correct": "B",
+   "explanation": "The nil return's cost is in the grid, not the tax: s 44(7) withholds any refund while any return is outstanding (one nil can freeze a USD 40,000 exporter's refund), and s 80's ITF 263 check fails on any unfiled expected return, so registered payers withhold 30% of receipts - turnover-based bleeding disproportionate to the nil's content. There is no turnover-fine (A), and the effect is real, not nil (C).",
+   "source_ref": "Section G/H Question and Answer 5",
+   "tags": [
+    "scenario",
+    "s44(7)",
+    "s80",
+    "nil-return"
+   ]
+  },
+  {
+   "qid": 3664,
+   "qref": "TT-003664",
+   "id": "tarmsbackfile-q28",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A bakery registered for VAT in March, traded every month, and filed nothing for six months 'waiting until it could pay'. What was the owner's core error?",
+   "options": {
+    "A": "registering for VAT too early",
+    "B": "conflating filing and paying - filing was always free, only payment needed a plan; the unfiled returns added the s 39 penalty exposure, estimation risk and the ITF 263/s 80 block on top of a manageable payment problem",
+    "C": "failing to charge VAT to customers"
+   },
+   "correct": "B",
+   "explanation": "Filing and paying are separable defaults with separable consequences: filing the six VAT 7s was always free, while only payment needed an instalment plan. By not filing, the owner added s 39(2)(a)(i) penalty exposure, s 31(3)(a)/(4) estimation risk and the ITF 263/s 80 30% block to what was otherwise a manageable payment problem. The error was not the registration timing (A) or VAT charging (C).",
+   "source_ref": "Section G/H Question and Answer 1; Section A (cash-flow conflation)",
+   "tags": [
+    "scenario",
+    "filing-vs-paying",
+    "cash-flow-conflation"
+   ]
+  },
+  {
+   "qid": 3665,
+   "qref": "TT-003665",
+   "id": "tarmsbackfile-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the six-year retention duty (s 37B) to a back-filing campaign?",
+   "options": {
+    "A": "irrelevant once a period is overdue",
+    "B": "the raw material that makes the campaign possible - real figures for Lane L periods are reconstructed from the retained source records",
+    "C": "a reason to destroy records after filing"
+   },
+   "correct": "B",
+   "explanation": "Section 37B's six-year retention duty is what makes a back-filing campaign possible: Lane L liability periods are prepared from the retained source records. It is not irrelevant once overdue (A), and certainly not a licence to destroy records (C) - the documents underpin both the returns and the remission case.",
+   "source_ref": "Section C.2 Lane L; Section B.1",
+   "tags": [
+    "s37B",
+    "records",
+    "Lane-L"
+   ]
+  },
+  {
+   "qid": 3666,
+   "qref": "TT-003666",
+   "id": "tarmsbackfile-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "The lesson stresses that a back-filing campaign must end with a 'control change'. Why?",
+   "options": {
+    "A": "because ZIMRA requires a written apology",
+    "B": "because a campaign that ends without fixing the root cause (profile error, missing second submitter, absent filing calendar) has scheduled its own sequel",
+    "C": "because the certificate cannot issue without one"
+   },
+   "correct": "B",
+   "explanation": "Verify-and-immunise (step 5) requires fixing the root cause - the profile error, the missing second submitter (two-deep rule), the absent filing calendar - because a campaign that cures the symptom but keeps the cause is scheduled to repeat (pitfall 8). It is not about an apology (A), and the ITF 263 can issue once the grid is clean regardless (C).",
+   "source_ref": "Section C.5; Section F pitfall 8",
+   "tags": [
+    "root-cause",
+    "control",
+    "verify"
+   ]
+  }
+ ]
+}

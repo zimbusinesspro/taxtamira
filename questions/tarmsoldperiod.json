@@ -1,0 +1,638 @@
+{
+ "lesson_slug": "tarmsoldperiod",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Old-Period Returns: Historical Periods, Migrated Records and the Six-Year Lattice",
+ "generated": "2026-06-16",
+ "questions": [
+  {
+   "qid": 4079,
+   "qref": "TT-004079",
+   "id": "tarmsoldperiod-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What does the Old Period Documents page (in Tax Return Management) hold?",
+   "options": {
+    "A": "Draft returns for the current period",
+    "B": "Historical returns from periods predating the SSP, where ZIMRA has migrated them in",
+    "C": "Refund applications awaiting approval"
+   },
+   "correct": "B",
+   "explanation": "The guide describes Old Period Documents as 'historical returns from periods predating the SSP, where ZIMRA has migrated them in' — legacy-era declarations migrated by ZIMRA, not created by the user. A and C describe other modules/pages.",
+   "source_ref": "Executive Summary; Section A; SSP guide",
+   "tags": [
+    "Old Period Documents",
+    "migration",
+    "legacy"
+   ]
+  },
+  {
+   "qid": 4080,
+   "qref": "TT-004080",
+   "id": "tarmsoldperiod-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What is the lesson's core doctrine about how a system migration affects legal obligations?",
+   "options": {
+    "A": "A migration resets the clocks and forgives old obligations",
+    "B": "A migration does not reset a single legal obligation or right — the system is new but the periods are not",
+    "C": "Only VAT obligations survive a migration"
+   },
+   "correct": "B",
+   "explanation": "The core doctrine is that migration changed the platform, never the law: an assessment remains an assessment, a record-retention period keeps running, a refund window keeps closing. A and C wrongly suggest the migration resets or selectively preserves obligations.",
+   "source_ref": "Executive Summary; Sections A, B",
+   "tags": [
+    "migration",
+    "obligations survive",
+    "doctrine"
+   ]
+  },
+  {
+   "qid": 4081,
+   "qref": "TT-004081",
+   "id": "tarmsoldperiod-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 37B (ITA) / section 57(3) (VAT), for how long and from when must records be kept?",
+   "options": {
+    "A": "6 years from the date of the last entry in the book (or completion of the transaction for non-book VAT records)",
+    "B": "3 years from the filing date",
+    "C": "6 years from the year-end"
+   },
+   "correct": "A",
+   "explanation": "s 37B / s 57(3) require retention for 6 years from the date of the last entry in the book (or completion of the transaction for non-book VAT records) — not from the filing date or year-end. So a ledger whose last entry was 15 March 2024 is kept until 15 March 2030. B and C misstate length and anchor.",
+   "source_ref": "Section B.1; ITA s 37B; VAT s 57(3)",
+   "tags": [
+    "s 37B",
+    "records",
+    "last entry"
+   ]
+  },
+  {
+   "qid": 4082,
+   "qref": "TT-004082",
+   "id": "tarmsoldperiod-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the penalty under section 37B(2) for failing to keep records?",
+   "options": {
+    "A": "A fixed level 3 fine",
+    "B": "The greater of a level 7 fine or a fine equal to 10% of the person's taxable income, or imprisonment up to 3 months, or both",
+    "C": "Automatic deregistration"
+   },
+   "correct": "B",
+   "explanation": "s 37B(2) makes the offence punishable by the greater of a level 7 fine or 10% of taxable income, or up to 3 months' imprisonment, or both — the 10%-of-taxable-income alternative is the sting for a profitable company (NYS 19-HH-617). A and C misstate the penalty.",
+   "source_ref": "Section B.1; ITA s 37B(2); NYS 19-HH-617",
+   "tags": [
+    "s 37B(2)",
+    "penalty",
+    "10% of income"
+   ]
+  },
+  {
+   "qid": 4083,
+   "qref": "TT-004083",
+   "id": "tarmsoldperiod-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under section 47 of the Income Tax Act, how far back can the Commissioner reopen a year, and when is that limit lifted?",
+   "options": {
+    "A": "3 years, never lifted",
+    "B": "Within 6 years of the relevant assessment — and without any time limit at all where there is fraud, misrepresentation or wilful non-disclosure",
+    "C": "Only the current year of assessment"
+   },
+   "correct": "B",
+   "explanation": "s 47 proviso (ii) sets a 6-year bar running from the relevant assessment, lifted entirely where the under-assessment is due to fraud, misrepresentation or wilful non-disclosure — so a legacy year is reachable within six years, or forever on misconduct. A and C understate the reach.",
+   "source_ref": "Sections B.2, C.2; ITA s 47",
+   "tags": [
+    "s 47",
+    "reassessment",
+    "6 years"
+   ]
+  },
+  {
+   "qid": 4084,
+   "qref": "TT-004084",
+   "id": "tarmsoldperiod-q06",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does section 41 of the VAT Act bar, and what must the taxpayer prove for the bar to apply?",
+   "options": {
+    "A": "It bars the Commissioner from recovering unreturned VAT after 6 years from when the amount became payable, but only where the taxpayer proves the cumulative A-B-C good-faith conditions and no assessment issued within the window",
+    "B": "It automatically extinguishes all VAT debts after 3 years",
+    "C": "It bars the taxpayer from claiming any refund after 6 years"
+   },
+   "correct": "A",
+   "explanation": "s 41 bars recovery of unreturned VAT after 6 years from the date payable, but only if the taxpayer shows (A) no intent not to pay, (B) good faith on an assumption of exemption/zero-rating/non-taxability/deductibility, and (C) reasonable, non-negligent grounds — and only if no assessment issued in time (the proviso). B and C misstate the bar (which is on recovery, and is taxpayer-protective).",
+   "source_ref": "Section B.3; VAT Act s 41",
+   "tags": [
+    "s 41",
+    "recoverability bar",
+    "A-B-C triad"
+   ]
+  },
+  {
+   "qid": 4085,
+   "qref": "TT-004085",
+   "id": "tarmsoldperiod-q07",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What does the Triangle/Hippo Valley litigation (21-SC-082) teach about the section 41 bar?",
+   "options": {
+    "A": "The bar applies automatically without being raised",
+    "B": "The bar is a defence that must be raised — the appellants failed to take advantage of the point for assessments made outside the 6 years, so it protected no one",
+    "C": "The bar only applies to income tax, not VAT"
+   },
+   "correct": "B",
+   "explanation": "The Triangle/Hippo Valley annotation records that the appellants failed to take the s 41 point for assessments made outside the 6 years — a limitation defence never pleaded protects no one. A and C are wrong: the bar is not automatic and is a VAT provision.",
+   "source_ref": "Sections B.3, E, F(3); Triangle 21-SC-082",
+   "tags": [
+    "Triangle",
+    "must be raised",
+    "s 41"
+   ]
+  },
+  {
+   "qid": 4086,
+   "qref": "TT-004086",
+   "id": "tarmsoldperiod-q08",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the practical significance of the Single Account's oldest-first allocation for a disputed migrated balance?",
+   "options": {
+    "A": "None — migrated balances are ignored by the allocation engine",
+    "B": "If migration carried in an old legacy balance (right or wrong), today's payments feed it first, silently creating fresh arrears on current heads — so reconcile the migrated record promptly",
+    "C": "Migrated balances are always paid last"
+   },
+   "correct": "B",
+   "explanation": "Because payments allocate oldest-debt-first and are never directed, an unreconciled migrated balance silently consumes current payments, creating fresh arrears, ITF 263 failure and the s 80 bleed on current trading — the strongest practical reason to reconcile early. A and C misdescribe the allocation rule.",
+   "source_ref": "Sections C.3, F(5); Single Account",
+   "tags": [
+    "oldest-first",
+    "migrated balance",
+    "reconcile"
+   ]
+  },
+  {
+   "qid": 4087,
+   "qref": "TT-004087",
+   "id": "tarmsoldperiod-q09",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does section 42 of the VAT Act make a Commissioner-produced copy of a notice of assessment?",
+   "options": {
+    "A": "Mere hearsay with no evidential value",
+    "B": "Conclusive evidence of the assessment and of its amount and particulars — except in proceedings on appeal against the assessment",
+    "C": "Evidence only if the taxpayer agrees"
+   },
+   "correct": "B",
+   "explanation": "s 42 makes a document produced by the Commissioner purporting to be a copy of/extract from a notice of assessment conclusive evidence of the assessment and its particulars, except in appeal proceedings — which raises the stakes of checking the migrated record early. A and C understate its weight.",
+   "source_ref": "Sections B.5, H(5); VAT Act s 42",
+   "tags": [
+    "s 42",
+    "conclusive evidence",
+    "appeal"
+   ]
+  },
+  {
+   "qid": 4088,
+   "qref": "TT-004088",
+   "id": "tarmsoldperiod-q10",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "The lesson's 'six-year lattice' comprises four clocks. Which set of anchor dates is correct?",
+   "options": {
+    "A": "Records → last entry; reassessment → the relevant assessment; VAT recoverability → date the amount became payable; refunds → period-end / date of payment",
+    "B": "All four run from the same year-end date",
+    "C": "All four run from the date of discovery"
+   },
+   "correct": "A",
+   "explanation": "The four clocks have four different anchors: records (s 37B/s 57(3) — last entry), reassessment (s 47 — the relevant assessment), VAT recoverability (s 41 — date payable), refunds (s 48/s 44 — period-end or date of payment). Confusing the anchors is the classic old-period error, so B and C are wrong.",
+   "source_ref": "Sections C.2, F(4); Table (four clocks)",
+   "tags": [
+    "six-year lattice",
+    "anchors",
+    "four clocks"
+   ]
+  },
+  {
+   "qid": 4089,
+   "qref": "TT-004089",
+   "id": "tarmsoldperiod-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 48 (ITA) / section 44 (VAT), what is the time cap on the taxpayer's own refund claims, and the special shorter fuse?",
+   "options": {
+    "A": "6 years (period-end / date of payment), with a brutal 6-month fuse where the original payment followed the practice generally prevailing",
+    "B": "10 years with no shorter fuse",
+    "C": "No time limit on refund claims"
+   },
+   "correct": "A",
+   "explanation": "Refund claims are capped at 6 years (from period-end for input credits or date of payment for overpayments), with a 6-month fuse under VAT s 44(3)(a)'s proviso where the payment followed the practice generally prevailing (s 48 proviso (ii) bars the income-tax analogue altogether). B and C overstate the window.",
+   "source_ref": "Sections B.4, F(6); ITA s 48; VAT s 44",
+   "tags": [
+    "s 48",
+    "s 44",
+    "refund cap"
+   ]
+  },
+  {
+   "qid": 4090,
+   "qref": "TT-004090",
+   "id": "tarmsoldperiod-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three lanes of historical work, and which is 'old-period' work?",
+   "options": {
+    "A": "Wrongly filed SSP-era return (amendment); never filed SSP-era return (back-filing); pre-SSP period (old-period work)",
+    "B": "Income tax, VAT and CGT lanes",
+    "C": "Draft, submitted and approved lanes"
+   },
+   "correct": "A",
+   "explanation": "The three lanes are: wrongly filed in the SSP era (amendment), never filed in the SSP era (back-filing through Pending Tax Returns), and pre-SSP periods (old-period work, starting from the migrated record). Classify before acting. B and C are not the lanes.",
+   "source_ref": "Section C.1; H(4)",
+   "tags": [
+    "three lanes",
+    "classification",
+    "old-period"
+   ]
+  },
+  {
+   "qid": 4091,
+   "qref": "TT-004091",
+   "id": "tarmsoldperiod-q13",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi's 2019 ledger shows its last entry on 28 February 2020. In January 2027 ZIMRA demands the 2019 books, alleging wilful non-disclosure. Is Pamberi obliged to produce them, and what is the consequence of having destroyed them in March 2026?",
+   "options": {
+    "A": "No obligation, because the 6-year records period from the last entry expired on 28 February 2026, so destruction in March 2026 broke no offence — but the wilful-non-disclosure allegation lifts the s 47 bar entirely, leaving Pamberi facing s 45 estimation and s 46 additional tax with no evidential answer",
+    "B": "Yes — destroying them was a criminal offence and Pamberi must reconstruct them",
+    "C": "No — the 2019 year is permanently closed and ZIMRA cannot reopen it"
+   },
+   "correct": "A",
+   "explanation": "s 37B required retention to 28 February 2026 (6 years from the last entry), so destruction in March 2026 broke no offence (A is right on that), but s 47 proviso (ii)'s bar is lifted entirely by the wilful-non-disclosure allegation, exposing Pamberi to s 45 estimation and s 46 additional tax with no books to answer (NYS territory). B wrongly says destruction was an offence; C wrongly says the year is closed.",
+   "source_ref": "Sections D.2, H(1); ITA ss 37B, 47, 45, 46",
+   "tags": [
+    "scenario",
+    "records floor",
+    "s 47 misconduct"
+   ]
+  },
+  {
+   "qid": 4092,
+   "qref": "TT-004092",
+   "id": "tarmsoldperiod-q14",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "ZIMRA assesses an operator in 2026 for output tax on 2018 supplies that were openly declared as zero-rated; no assessment issued before 2026. On what does the operator's escape depend?",
+   "options": {
+    "A": "Section 41: the operator must show (A) no intent not to pay, (B) good faith on the zero-rating assumption, and (C) reasonable, non-negligent grounds — and must RAISE the bar (Triangle warning)",
+    "B": "Nothing — the tax is automatically irrecoverable after 6 years",
+    "C": "Filing a fresh 2018 return now"
+   },
+   "correct": "A",
+   "explanation": "The 2018 output tax became payable more than 6 years ago and was never assessed in time, so s 41 bars recovery if the operator proves the A-B-C triad AND raises the bar — Triangle/Hippo Valley lost exactly this point by silence. B wrongly treats the bar as automatic; C does not engage s 41.",
+   "source_ref": "Sections D.2, H(2); VAT Act s 41; Triangle 21-SC-082",
+   "tags": [
+    "scenario",
+    "s 41",
+    "raise the bar"
+   ]
+  },
+  {
+   "qid": 4093,
+   "qref": "TT-004093",
+   "id": "tarmsoldperiod-q15",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A taxpayer overpaid VAT in May 2021 in accordance with the practice generally prevailing, which ZIMRA reversed in 2024. She claims a refund of the 2021 overpayment in 2026. What is the result?",
+   "options": {
+    "A": "The refund succeeds because the general 6-year window (to May 2027) is still open",
+    "B": "The refund is refused — under VAT s 44(3)(a)'s proviso, a payment made in accordance with the practice generally prevailing had to be claimed within 6 MONTHS of payment (by November 2021); the fuse, not the window, governs",
+    "C": "The refund succeeds with interest because ZIMRA changed its practice"
+   },
+   "correct": "B",
+   "explanation": "Although the general 6-year window runs to May 2027, the s 44(3)(a) proviso collapses the window to 6 months for payments made per the practice generally prevailing — by November 2021 — so the 2026 claim fails. Practice-based overpayments are nearly always unrecoverable by the time noticed. A and C ignore the fuse.",
+   "source_ref": "Sections B.4, D.1, H(3), F(6); VAT Act s 44(3)(a)",
+   "tags": [
+    "scenario",
+    "6-month fuse",
+    "practice prevailing"
+   ]
+  },
+  {
+   "qid": 4094,
+   "qref": "TT-004094",
+   "id": "tarmsoldperiod-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why does the lesson warn against destroying records on the sixth anniversary?",
+   "options": {
+    "A": "Because the records period is actually 10 years",
+    "B": "Because s 37B's six years is a criminal floor, not a destruction schedule — since s 47's bar lifts entirely on alleged fraud/misrepresentation/wilful non-disclosure, the only defence to a deep reassessment is evidence you chose to keep (s 80H makes electronic retention cheap)",
+    "C": "Because ZIMRA must approve every destruction"
+   },
+   "correct": "B",
+   "explanation": "The six years is a minimum backed by criminal sanction, not a destruction schedule; because s 47's bar lifts on alleged misconduct, the rational practice is to retain beyond six years (using s 80H electronic retention), since evidence is the only defence to a deep reopening. A misstates the period; C overstates the authorisation rule (only earlier disposal needs authorisation).",
+   "source_ref": "Sections C.2, F(2); ITA ss 37B, 47, 80H",
+   "tags": [
+    "records floor",
+    "retention",
+    "s 80H"
+   ]
+  },
+  {
+   "qid": 4095,
+   "qref": "TT-004095",
+   "id": "tarmsoldperiod-q17",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How should the migrated record in Old Period Documents be treated, epistemically?",
+   "options": {
+    "A": "As ZIMRA's agreement that all balances are settled",
+    "B": "As ZIMRA's system of record for the legacy era (what the Commissioner works from) — but migration is data transfer, not a settlement, so disputed balances must still be challenged and missing credits still claimed",
+    "C": "As irrelevant to any audit"
+   },
+   "correct": "B",
+   "explanation": "The migrated archive is ZIMRA's system of record for the legacy era (what an auditor starts from), but migration is data transfer, not a settlement — a migrated legacy debt remains recoverable (subject to the lattice) and a legacy credit that failed to migrate is misplaced, not forgiven. A and C misjudge its status.",
+   "source_ref": "Sections C.3, F(1)",
+   "tags": [
+    "system of record",
+    "not agreement",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 4096,
+   "qref": "TT-004096",
+   "id": "tarmsoldperiod-q18",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "On first opening Old Period Documents, what does the lesson recommend doing rather than merely browsing?",
+   "options": {
+    "A": "A deliberate reconciliation: inventory the migrated archive, inventory your own s 37B record, three-way match per period, classify every mismatch, route each correctly, and minute the exercise",
+    "B": "Deleting any migrated returns that look wrong",
+    "C": "Paying off whatever balance appears, immediately"
+   },
+   "correct": "A",
+   "explanation": "The first-access routine is a deliberate reconciliation: list migrated returns; pull your own s 37B/s 57(3) archive; three-way match (your return ↔ migrated return ↔ account balance trail); classify each mismatch (migration gap, balance error, under-declaration, over-payment); route correctly (E-Messaging/Case Management/written refund/VDA01); and minute it. B and C are reckless.",
+   "source_ref": "Section C.4",
+   "tags": [
+    "reconciliation routine",
+    "three-way match",
+    "minute"
+   ]
+  },
+  {
+   "qid": 4097,
+   "qref": "TT-004097",
+   "id": "tarmsoldperiod-q19",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How do the four clocks' protections differ in their treatment of misconduct (asymmetry)?",
+   "options": {
+    "A": "The taxpayer's refund clock is hard (6 years, sometimes 6 months, no misconduct extension in the taxpayer's favour), while the Commissioner's reassessment clock is soft (uncapped on misconduct) — doubt is resolved in the fisc's favour",
+    "B": "All clocks are extended equally by misconduct",
+    "C": "The refund clock is uncapped and the reassessment clock is hard"
+   },
+   "correct": "A",
+   "explanation": "The clocks are deliberately asymmetric: the refund clock is hard (no misconduct extension helps the taxpayer), while the reassessment clock is soft (uncapped on fraud/misrepresentation/wilful non-disclosure) — Parliament resolved doubt in the fisc's favour. B and C invert the asymmetry.",
+   "source_ref": "Section C.2 (structural observations)",
+   "tags": [
+    "asymmetry",
+    "fisc favour",
+    "clocks"
+   ]
+  },
+  {
+   "qid": 4098,
+   "qref": "TT-004098",
+   "id": "tarmsoldperiod-q20",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "Tariro's migrated 2020 return shows tax paid of USD 4,800, but her file shows the assessment was reduced on objection to USD 3,900, with the USD 900 never refunded or migrated as a credit. She paid on 30 April 2020. When does her refund window close?",
+   "options": {
+    "A": "It never closes — credits do not expire",
+    "B": "Around 30 April 2026 (6 years from the date of payment under the s 48 proviso (iii) cap) — discovered in June 2026 it is dead by lapse; in March 2026 it survives if lodged in writing now with the objection outcome attached",
+    "C": "30 days after she discovers it"
+   },
+   "correct": "B",
+   "explanation": "The overcharge claim under s 48 is capped at 6 years from the date of payment (30 April 2020 → 30 April 2026); discovered in June 2026 it is dead by lapse, but in March 2026 it survives if lodged immediately in writing with the objection outcome. The migrated archive did not destroy her right; her diary nearly did. A and C misstate the timing.",
+   "source_ref": "Section D.1; ITA s 48",
+   "tags": [
+    "scenario",
+    "refund window",
+    "date of payment"
+   ]
+  },
+  {
+   "qid": 4099,
+   "qref": "TT-004099",
+   "id": "tarmsoldperiod-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How does Part VIIIA support the evidential life of both ZIMRA's migrated record and the taxpayer's scanned archive?",
+   "options": {
+    "A": "Section 80C makes electronic data admissible with due weight (PIL 17-HH-213), and s 80H allows electronic retention to satisfy s 37B",
+    "B": "It bans all electronic records",
+    "C": "It requires every record to be kept only on paper"
+   },
+   "correct": "A",
+   "explanation": "s 80C makes electronic data admissible with due weight (PIL 17-HH-213) and s 80H lets electronic retention satisfy s 37B — so a well-indexed scanned legacy archive is legally as good as paper and practically better. B and C contradict the platform.",
+   "source_ref": "Sections B.1, B.5; ITA ss 80C, 80H; PIL 17-HH-213",
+   "tags": [
+    "s 80C",
+    "s 80H",
+    "electronic records"
+   ]
+  },
+  {
+   "qid": 4100,
+   "qref": "TT-004100",
+   "id": "tarmsoldperiod-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Across the cutover, what happens to the taxpayer's legal identity, given the TIN replaced the BPN?",
+   "options": {
+    "A": "Legacy obligations are wiped because the identifier changed",
+    "B": "The legal identity is continuous across the rename — legacy-era obligations attach to the same person now keyed by TIN (consistent with s 25D ITA / s 26 VAT making liability independent of registration)",
+    "C": "Each taxpayer becomes two separate legal persons"
+   },
+   "correct": "B",
+   "explanation": "The TIN replaces the legacy BPN but the taxpayer's legal identity is continuous: legacy-era obligations attach to the same person now keyed by TIN, consistent with s 25D (ITA) and s 26 (VAT) making liability independent of registration status. A and C misunderstand the rename.",
+   "source_ref": "Section B.5; ITA s 25D; VAT s 26",
+   "tags": [
+    "TIN",
+    "BPN",
+    "identity continuity"
+   ]
+  },
+  {
+   "qid": 4101,
+   "qref": "TT-004101",
+   "id": "tarmsoldperiod-q23",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "An unfiled pre-SSP (legacy) period is discovered. Is the obligation to file and the exposure simply gone because the platform was retired?",
+   "options": {
+    "A": "Yes — retiring the platform extinguishes the filing duty",
+    "B": "No — s 37's duty to render returns, s 45's estimation power and s 46's additional tax do not expire with the platform; only the limitation lattice (s 47's six years absent misconduct; VAT s 41's recoverability bar) closes old exposure, conditionally",
+    "C": "Yes — only SSP-era periods carry any exposure"
+   },
+   "correct": "B",
+   "explanation": "An unfiled legacy period is still an unfiled period: s 37 (render returns), s 45 (estimation) and s 46 (additional tax) survive the platform's retirement; only the limitation rules (s 47's six years absent misconduct; VAT s 41's conditional recoverability bar) close old exposure. A and C wrongly treat the duty as extinguished.",
+   "source_ref": "Section C.1 (the lane-3 trap)",
+   "tags": [
+    "unfiled legacy period",
+    "duty survives",
+    "limitation"
+   ]
+  },
+  {
+   "qid": 4102,
+   "qref": "TT-004102",
+   "id": "tarmsoldperiod-q24",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "An unfiled legacy period already carries a section 45 estimated assessment migrated into the ledger. How is that estimate properly displaced?",
+   "options": {
+    "A": "By filing over it as if the estimate did not exist",
+    "B": "By objection (within 30 days, using the return as evidence) — an estimated assessment is displaced by objection, never by filing over it",
+    "C": "By ignoring it until it expires"
+   },
+   "correct": "B",
+   "explanation": "As the back-filing lesson taught, an estimated assessment (s 45 / VAT s 31) is displaced by objection within 30 days, with the return as evidence — not by filing over it as if the estimate were not there. A and C leave the estimate standing and accruing.",
+   "source_ref": "Section F(7)",
+   "tags": [
+    "estimated assessment",
+    "objection",
+    "displace"
+   ]
+  },
+  {
+   "qid": 4103,
+   "qref": "TT-004103",
+   "id": "tarmsoldperiod-q25",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "How should old-period computations handle Zimbabwe's currency eras?",
+   "options": {
+    "A": "Convert everything to today's ZiG at the current rate",
+    "B": "Currencies never net (a USD credit cannot settle a ZWL-era debt), and the law of the period governs the period — assess under the rates, currency rules and thresholds in force then, fixing the legal frame before touching any number",
+    "C": "Net USD and ZWL freely to simplify"
+   },
+   "correct": "B",
+   "explanation": "Two rules keep old periods navigable: currencies never net (a USD credit cannot settle a ZWL-era debt), and the law of the period governs the period (assess under the rates/currency rules/thresholds in force then). Fix the legal frame first; flag rather than reconstruct uncertain figures. A and C breach the never-net and law-of-the-period rules.",
+   "source_ref": "Section C.5",
+   "tags": [
+    "currency eras",
+    "never net",
+    "law of the period"
+   ]
+  },
+  {
+   "qid": 4104,
+   "qref": "TT-004104",
+   "id": "tarmsoldperiod-q26",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Is there reported Zimbabwean case law on the Old Period Documents page or the TaRMS migration as such?",
+   "options": {
+    "A": "Yes — several cases interpret the migration screens directly",
+    "B": "No — the lesson states honestly there is none; the authorities (Triangle on s 41, NYS on s 37B, PIL on records/admissibility, the s 47 line) attach to the underlying statutory provisions",
+    "C": "Yes — PIL was decided on the Old Period Documents page"
+   },
+   "correct": "B",
+   "explanation": "The lesson is candid that no reported case deals with the Old Period Documents page or the migration as such; the relevant authorities (Triangle 21-SC-082 on s 41, NYS 19-HH-617 on s 37B, PIL 17-HH-213 on records/s 80C, the s 47 line) attach to the underlying provisions. A and C overstate the case law.",
+   "source_ref": "Section E (case law integration)",
+   "tags": [
+    "case law",
+    "candour",
+    "statutory authorities"
+   ]
+  },
+  {
+   "qid": 4105,
+   "qref": "TT-004105",
+   "id": "tarmsoldperiod-q27",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "A buyer's advisers reviewing Mukonde Holdings find a stale 2017 VAT exposure where the section 41 bar plausibly holds. How is this best handled in the deal?",
+   "options": {
+    "A": "Price it at full tax plus 100% plus interest, like a live exposure",
+    "B": "Price it near zero, with a warranty that the s 41 recoverability bar will be pleaded — since the exposure is plausibly legally dead if the bar is raised and no in-time assessment issued",
+    "C": "Ignore old periods entirely in due diligence"
+   },
+   "correct": "B",
+   "explanation": "Where s 41's bar plausibly holds (payable more than six years ago, never assessed in time, A-B-C triad provable), the exposure is plausibly legally dead — priced near zero, with a warranty that the bar will be pleaded (Triangle's lesson that the point must be raised). A overprices a likely-dead exposure; C ignores the very history due diligence targets.",
+   "source_ref": "Section D.3; VAT Act s 41",
+   "tags": [
+    "scenario",
+    "due diligence",
+    "s 41 pricing"
+   ]
+  },
+  {
+   "qid": 4106,
+   "qref": "TT-004106",
+   "id": "tarmsoldperiod-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under section 44(7) of the VAT Act, how is old-period refund work coupled to back-filing?",
+   "options": {
+    "A": "Refunds are paid first, then returns filed",
+    "B": "Any refund is withheld while any return remains unfiled — so an unfiled legacy or current period blocks a refund until cured",
+    "C": "s 44(7) has nothing to do with unfiled returns"
+   },
+   "correct": "B",
+   "explanation": "s 44(7) withholds any refund while any return remains unfiled, coupling old-period refund work directly to the back-filing lesson — a refund cannot be drawn until every outstanding return is cured. A reverses the order; C ignores the link.",
+   "source_ref": "Section B.4; VAT Act s 44(7)",
+   "tags": [
+    "s 44(7)",
+    "refund withheld",
+    "unfiled returns"
+   ]
+  },
+  {
+   "qid": 4107,
+   "qref": "TT-004107",
+   "id": "tarmsoldperiod-q29",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A migrated record shows a 'gap' where a legacy return was in fact filed but did not migrate, making it look like non-filing. What is the cure?",
+   "options": {
+    "A": "Re-file the period as if never filed",
+    "B": "Evidence — the s 37B archive, filing acknowledgments from the legacy platform, and bank proof of payment — raised through the appropriate ZIMRA channel (Case Management for assessment disputes, E-Messaging for queries)",
+    "C": "Nothing can be done about migration gaps"
+   },
+   "correct": "B",
+   "explanation": "The cure for a false migration gap is evidence: the s 37B archive, legacy filing acknowledgments and bank proof of payment, raised through the right channel (Case Management for assessment disputes, E-Messaging for queries). Re-filing (A) wrongly treats a filed period as unfiled; C is defeatist.",
+   "source_ref": "Sections C.3, C.4; ITA s 37B",
+   "tags": [
+    "scenario",
+    "migration gap",
+    "evidence"
+   ]
+  },
+  {
+   "qid": 4108,
+   "qref": "TT-004108",
+   "id": "tarmsoldperiod-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why is the reassessment clock counted from the relevant assessment for a self-assessed year, and where is that assessment found?",
+   "options": {
+    "A": "It runs from the year-end, regardless of assessment",
+    "B": "It runs from the relevant assessment — and for a self-assessed year the deemed assessment is the return itself under s 37A(10)-(11)",
+    "C": "It runs from the date of discovery by ZIMRA"
+   },
+   "correct": "B",
+   "explanation": "The s 47 reassessment clock runs from the relevant assessment, and for a self-assessed year the deemed assessment is the return itself (s 37A(10)-(11)) — so the anchor is the assessment, not the year-end (A) or the date of discovery (C).",
+   "source_ref": "Section C.2 (four clocks table); ITA ss 47, 37A(10)-(11)",
+   "tags": [
+    "reassessment clock",
+    "deemed assessment",
+    "s 37A"
+   ]
+  }
+ ]
+}

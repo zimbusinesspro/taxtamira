@@ -1,0 +1,646 @@
+{
+ "lesson_slug": "tarmswithdrawal",
+ "module": "TaRMS Essentials",
+ "lesson_title": "Withdrawals and Refund Requests in TaRMS",
+ "generated": "2026-06-18",
+ "questions": [
+  {
+   "qid": 4737,
+   "qref": "TT-004737",
+   "id": "tarmswithdrawal-q01",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "What are the two distinct stages by which money flows from ZIMRA to the taxpayer in TaRMS?",
+   "options": {
+    "A": "A refund application (Refund Management) that gets the credit approved, then a withdrawal (Payments → Withdrawal) that moves it to the bank account",
+    "B": "A single self-service transfer that pays the credit instantly",
+    "C": "An objection followed by a court order"
+   },
+   "correct": "A",
+   "explanation": "The journey has two stages: a refund application that converts a credit into an approved refundable amount, then a withdrawal that moves the approved refund to the pre-loaded bank account. It is not a single instant transfer (B) or a litigation route (C).",
+   "source_ref": "Executive Summary; Section A; Key takeaways",
+   "tags": [
+    "two-stages",
+    "application",
+    "withdrawal"
+   ]
+  },
+  {
+   "qid": 4738,
+   "qref": "TT-004738",
+   "id": "tarmswithdrawal-q02",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "How does the SSP glossary define a “withdrawal”?",
+   "options": {
+    "A": "The movement of an approved refund from the Single Account to the taxpayer's bank account",
+    "B": "The cancellation of a submitted return",
+    "C": "The deregistration of a tax type"
+   },
+   "correct": "A",
+   "explanation": "The glossary defines a withdrawal as the movement of an approved refund from the Single Account to the taxpayer's bank account. It is not a return cancellation (B) or a deregistration (C).",
+   "source_ref": "Executive Summary; Section B (portal layer)",
+   "tags": [
+    "withdrawal-definition",
+    "single-account",
+    "bank"
+   ]
+  },
+  {
+   "qid": 4739,
+   "qref": "TT-004739",
+   "id": "tarmswithdrawal-q03",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under ITA s 48(1), once an overcharge is proved to the Commissioner's satisfaction, what must the Commissioner do?",
+   "options": {
+    "A": "Issue an amended assessment reducing the tax and, if necessary, authorise a refund — “shall”, a duty",
+    "B": "Exercise a discretion whether or not to refund",
+    "C": "Refer the matter to the Special Court for a refund order"
+   },
+   "correct": "A",
+   "explanation": "Section 48(1) uses “shall” — once the overcharge is proved, reducing the tax and authorising a refund is a duty, not a favour (though the onus is on the taxpayer to prove it). It is not discretionary (B) and needs no court order (C).",
+   "source_ref": "Section B (s 48(1)); Key takeaways",
+   "tags": [
+    "section-48",
+    "shall",
+    "reduced-assessment"
+   ]
+  },
+  {
+   "qid": 4740,
+   "qref": "TT-004740",
+   "id": "tarmswithdrawal-q04",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three provisos confining the s 48 refund duty?",
+   "options": {
+    "A": "The amended assessment is non-objectionable; practice-prevailing tax is deemed properly chargeable; and the claim must be made within 6 years of the notice of assessment",
+    "B": "The taxpayer must be solvent; the refund must exceed US$1,000; and a director must sign",
+    "C": "The refund is paid only in ZiG; within 30 days; and only once per year"
+   },
+   "correct": "A",
+   "explanation": "The s 48 provisos: (i) the amended assessment is non-objectionable, (ii) tax paid under the practice generally prevailing is deemed properly chargeable, and (iii) the claim must be within 6 years of the notice of assessment. B and C invent conditions.",
+   "source_ref": "Section B (s 48(1) provisos)",
+   "tags": [
+    "section-48",
+    "provisos",
+    "6-years"
+   ]
+  },
+  {
+   "qid": 4741,
+   "qref": "TT-004741",
+   "id": "tarmswithdrawal-q05",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Under s 48(3), when does mandatory refund interest begin to run?",
+   "options": {
+    "A": "From day 61 after the later of the claim date and the completion of the assessment, unless the overpayment was due to the taxpayer's own defective return",
+    "B": "From the day of payment of the original tax, with no carve-out",
+    "C": "From the date the taxpayer first considered claiming"
+   },
+   "correct": "A",
+   "explanation": "Section 48(3) gives a 60-day fuse running from the later of the claim and assessment-completion; interest runs thereafter unless the overpayment was due to the taxpayer's incomplete/defective return (the carve-out). B and C misstate the start point.",
+   "source_ref": "Section B (s 48(3)); Section C (interest asymmetry)",
+   "tags": [
+    "section-48-3",
+    "60-days",
+    "later-of",
+    "carve-out"
+   ]
+  },
+  {
+   "qid": 4742,
+   "qref": "TT-004742",
+   "id": "tarmswithdrawal-q06",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What disqualifies a taxpayer from s 48(3) refund interest entirely?",
+   "options": {
+    "A": "Where the overpayment was due to an incomplete or defective return or other error of the taxpayer, not of the Commissioner",
+    "B": "Where the refund exceeds US$10,000",
+    "C": "Where the taxpayer is VAT-registered"
+   },
+   "correct": "A",
+   "explanation": "The s 48(3) carve-out denies interest where the overpayment traces to the taxpayer's own defective return or error (Delta Beverages 16-HH-378) — the refund still stands, but the interest claim does not. Refund size (B) and VAT registration (C) are irrelevant.",
+   "source_ref": "Section B (s 48(3)); Section C; Pitfall 5",
+   "tags": [
+    "carve-out",
+    "taxpayer-error",
+    "delta-beverages"
+   ]
+  },
+  {
+   "qid": 4743,
+   "qref": "TT-004743",
+   "id": "tarmswithdrawal-q07",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Under VAT s 44(1)(b), what happens to an input-tax refund of US$60 (or the local-currency floor) or less?",
+   "options": {
+    "A": "It is not refunded but carried forward to the next succeeding tax period",
+    "B": "It is paid out immediately in cash",
+    "C": "It is forfeited to ZIMRA permanently"
+   },
+   "correct": "A",
+   "explanation": "Section 44(1)(b) carries de minimis refundable amounts (US$60 or less) forward to the next period rather than paying them — they cost more to process than they are worth. It is neither cash-paid (B) nor forfeited (C).",
+   "source_ref": "Section B (s 44(1)(b)); Section C (four dams)",
+   "tags": [
+    "de-minimis",
+    "section-44-1-b",
+    "carry-forward"
+   ]
+  },
+  {
+   "qid": 4744,
+   "qref": "TT-004744",
+   "id": "tarmswithdrawal-q08",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How long is the overpayment-refund claim window under s 44(3)(a), and what shortens it?",
+   "options": {
+    "A": "6 years from the date of payment, collapsing to 6 months where payment followed the practice generally prevailing",
+    "B": "6 months always, with no longer window available",
+    "C": "12 years from the end of the tax period"
+   },
+   "correct": "A",
+   "explanation": "Section 44(3)(a) allows 6 years from payment, but only 6 months where the payment was made in accordance with the practice generally prevailing. It is not a flat 6 months (B) or 12 years (C).",
+   "source_ref": "Section B (s 44(3)(a)); Section H Answer 2; Pitfall 3",
+   "tags": [
+    "section-44-3-a",
+    "6-years",
+    "6-months",
+    "prevailing-practice"
+   ]
+  },
+  {
+   "qid": 4745,
+   "qref": "TT-004745",
+   "id": "tarmswithdrawal-q09",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "An operator paid VAT in March 2023 under the practice generally prevailing; in May 2026 a court holds the practice wrong, and it applies for a refund in June 2026. Result under s 44(3)(a)?",
+   "options": {
+    "A": "Out of time — the practice-prevailing proviso required the claim within 6 months of payment (by September 2023), so the 2026 application fails",
+    "B": "In time — the 6-year window runs from the 2026 ruling",
+    "C": "In time — there is no time-bar once a court overturns the practice"
+   },
+   "correct": "A",
+   "explanation": "Because payment followed prevailing practice, the window is 6 months from payment (by September 2023); a June 2026 claim is years late regardless of the 2026 ruling. The window runs from payment, not the ruling (B), and the time-bar still applies (C).",
+   "source_ref": "Section H Answer 2; Section B (s 44(3)(a))",
+   "tags": [
+    "prevailing-practice",
+    "6-months",
+    "time-bar",
+    "scenario"
+   ]
+  },
+  {
+   "qid": 4746,
+   "qref": "TT-004746",
+   "id": "tarmswithdrawal-q10",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 44(5) provide for the final tax period on cancellation of registration?",
+   "options": {
+    "A": "Any amount determined refundable for the final period is refundable in full, notwithstanding the de minimis carry-forward rules",
+    "B": "All final-period credits are forfeited on deregistration",
+    "C": "Only credits above US$1,000 are refundable on deregistration"
+   },
+   "correct": "A",
+   "explanation": "Section 44(5) pays the final-period credit in full on cancellation, overriding the de minimis carry-forward (there is no next period to carry to). Credits are not forfeited (B), and there is no US$1,000 floor (C).",
+   "source_ref": "Section B (s 44(5)); Section D (Mukonde); Pitfall 4",
+   "tags": [
+    "section-44-5",
+    "deregistration",
+    "full-refund"
+   ]
+  },
+  {
+   "qid": 4747,
+   "qref": "TT-004747",
+   "id": "tarmswithdrawal-q11",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 44(6) authorise, and how far does it reach?",
+   "options": {
+    "A": "Set-off of a refundable amount against unpaid tax — including debts under any Act the Commissioner administers for the Minister of Finance — across revenue heads and Acts",
+    "B": "Set-off only within the same VAT period",
+    "C": "Set-off only against future VAT liabilities, never income tax"
+   },
+   "correct": "A",
+   "explanation": "Section 44(6) lets the Commissioner set a refundable amount off against unpaid amounts under any Act administered for the Minister — across heads and Acts (e.g. a VAT refund eaten by an income-tax arrear). It is not confined to one period (B) or to VAT (C).",
+   "source_ref": "Section B (s 44(6)); Section C (four dams)",
+   "tags": [
+    "set-off",
+    "section-44-6",
+    "across-acts"
+   ]
+  },
+  {
+   "qid": 4748,
+   "qref": "TT-004748",
+   "id": "tarmswithdrawal-q12",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 44(7) allow the Commissioner to do when any return is outstanding?",
+   "options": {
+    "A": "Withhold payment of any refundable amount until the operator furnishes the missing return — one unfiled return, any head, dams the whole pipe",
+    "B": "Refund anyway, ignoring the missing return",
+    "C": "Refund only half the amount until the return is filed"
+   },
+   "correct": "A",
+   "explanation": "Section 44(7) lets the Commissioner withhold any refund while any return (any head, any period — even a nil) is unfiled; filing the nil is the cheapest unblock. B and C contradict the freeze.",
+   "source_ref": "Section B (s 44(7)); Section C (four dams); Pitfall 2",
+   "tags": [
+    "freeze",
+    "section-44-7",
+    "unfiled-return"
+   ]
+  },
+  {
+   "qid": 4749,
+   "qref": "TT-004749",
+   "id": "tarmswithdrawal-q13",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the significance of s 44(8) when ZIMRA refuses a refund?",
+   "options": {
+    "A": "On request, the Commissioner must give written notice of the refusal — the dated instrument an objection is built on",
+    "B": "The refusal is final and cannot be challenged",
+    "C": "ZIMRA must automatically pay interest on the refused amount"
+   },
+   "correct": "A",
+   "explanation": "Section 44(8) entitles the operator, on request, to a written notice of refusal — the dated instrument that defines what (and when) to object to via Case Management. The refusal is challengeable (B is wrong), and refusal does not trigger interest (C).",
+   "source_ref": "Section B (s 44(8)); Section D (Mukonde); Pitfall 7",
+   "tags": [
+    "section-44-8",
+    "written-refusal",
+    "objection-anchor"
+   ]
+  },
+  {
+   "qid": 4750,
+   "qref": "TT-004750",
+   "id": "tarmswithdrawal-q14",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "What is the s 44(3)(c) “unjust-enrichment guard” on a refund of output tax?",
+   "options": {
+    "A": "Where the output tax was borne by another person, the Commissioner may condition the refund on the operator passing it back to that person",
+    "B": "It bars all output-tax refunds outright",
+    "C": "It requires the customer, not the operator, to apply for the refund"
+   },
+   "correct": "A",
+   "explanation": "Section 44(3)(c) lets the Commissioner insist that a refund of output tax borne by another person be passed on to that person — preventing the operator's unjust enrichment. It does not bar refunds (B) or shift the application to the customer (C).",
+   "source_ref": "Section B (s 44(3)(c)); Section D (Pamberi)",
+   "tags": [
+    "section-44-3-c",
+    "unjust-enrichment",
+    "pass-through"
+   ]
+  },
+  {
+   "qid": 4751,
+   "qref": "TT-004751",
+   "id": "tarmswithdrawal-q15",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "How does VAT refund interest (s 45) differ in character from income-tax refund interest (s 48(3))?",
+   "options": {
+    "A": "VAT s 45 is discretionary — the Minister “may direct” interest; ITA s 48(3) is mandatory — the Commissioner “shall pay” interest after 60 days",
+    "B": "Both are mandatory after 60 days",
+    "C": "VAT is mandatory; income tax is discretionary"
+   },
+   "correct": "A",
+   "explanation": "VAT s 45 interest is discretionary at ministerial level (“may direct”), while ITA s 48(3) is mandatory (“shall pay”) after 60 days. B and C invert or conflate the two regimes.",
+   "source_ref": "Section B (s 45); Section C (interest asymmetry table)",
+   "tags": [
+    "interest-asymmetry",
+    "section-45",
+    "discretionary",
+    "section-48-3"
+   ]
+  },
+  {
+   "qid": 4752,
+   "qref": "TT-004752",
+   "id": "tarmswithdrawal-q16",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "In what currency is a refund paid (s 38(9))?",
+   "options": {
+    "A": "In the currency of the overpayment — so bank records should be loaded in both currencies",
+    "B": "Always in USD, regardless of the overpayment currency",
+    "C": "Always in ZiG, converted at the official rate"
+   },
+   "correct": "A",
+   "explanation": "Section 38(9) pays refunds in the currency of the overpayment, so a USD credit needs a USD account and a ZiG credit a ZiG account — keep both loaded to avoid the stranded-refund trap. It is not always USD (B) or ZiG (C).",
+   "source_ref": "Section B; Section D (Mukonde); Key takeaways",
+   "tags": [
+    "currency",
+    "section-38-9",
+    "both-currencies"
+   ]
+  },
+  {
+   "qid": 4753,
+   "qref": "TT-004753",
+   "id": "tarmswithdrawal-q17",
+   "difficulty": "hard",
+   "type": "scenario",
+   "stem": "Pamberi's January VAT 7 lands in a USD 4,200 refund position but stalls. The checklist finds a nil REV 5 unfiled and a USD 380 PAYE arrear. After the cure, what is withdrawn?",
+   "options": {
+    "A": "USD 3,820 — file the nil (lifts the s 44(7) freeze), let s 44(6) set-off absorb the 380 arrear, leaving 4,200 − 380",
+    "B": "USD 4,200 — the arrear is ignored",
+    "C": "USD 0 — the unfiled return forfeits the whole refund"
+   },
+   "correct": "A",
+   "explanation": "Filing the nil lifts the s 44(7) freeze; the s 44(6) set-off feeds the USD 380 PAYE arrear first, so 4,200 − 380 = USD 3,820 is approved and withdrawn. The arrear is not ignored (B), and the freeze is curable, not a forfeiture (C).",
+   "source_ref": "Section D (Pamberi)",
+   "tags": [
+    "scenario",
+    "freeze",
+    "set-off",
+    "calculation"
+   ]
+  },
+  {
+   "qid": 4754,
+   "qref": "TT-004754",
+   "id": "tarmswithdrawal-q18",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo's QPDs paid USD 9,200; final tax per her ITF 12C is USD 7,850. What is her refundable credit?",
+   "options": {
+    "A": "USD 1,350",
+    "B": "USD 7,850",
+    "C": "USD 17,050"
+   },
+   "correct": "A",
+   "explanation": "Credit = QPDs paid − final tax = 9,200 − 7,850 = USD 1,350. USD 7,850 (B) is the final tax itself; USD 17,050 (C) adds the figures.",
+   "source_ref": "Section D (Rudo worked table)",
+   "tags": [
+    "calculation",
+    "QPD",
+    "overpaid-provisional"
+   ]
+  },
+  {
+   "qid": 4755,
+   "qref": "TT-004755",
+   "id": "tarmswithdrawal-q19",
+   "difficulty": "hard",
+   "type": "calculation",
+   "stem": "Rudo claimed her refund on 28 March; the amended assessment was completed 10 April; payment arrived 4 July. Over how many days does s 48(3) interest run?",
+   "options": {
+    "A": "25 days (clock starts at the later-of date 10 April; 60-day fuse expires 9 June; 10 June–4 July = 25 days)",
+    "B": "60 days, counted from 28 March",
+    "C": "0 days — interest never runs on income-tax refunds"
+   },
+   "correct": "A",
+   "explanation": "The later-of date is 10 April (assessment completion); 60 days later is 9 June; payment on 4 July is 25 days into interest territory (10 June–4 July). B miscounts from the claim date; C ignores the mandatory s 48(3) interest.",
+   "source_ref": "Section H Answer 3 (worked table)",
+   "tags": [
+    "calculation",
+    "section-48-3",
+    "day-count",
+    "later-of"
+   ]
+  },
+  {
+   "qid": 4756,
+   "qref": "TT-004756",
+   "id": "tarmswithdrawal-q20",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What are the three legal states of outbound money, in order?",
+   "options": {
+    "A": "Credit balance → refundable amount → withdrawn money",
+    "B": "Withdrawn money → refundable amount → credit balance",
+    "C": "Assessment → objection → appeal"
+   },
+   "correct": "A",
+   "explanation": "Money travels credit balance (an accounting entry) → refundable amount (return filed, application approved, conditions met) → withdrawn money (moved to the bank in the overpayment currency). The order is fixed, so B is reversed; C is the dispute pathway, not the refund states.",
+   "source_ref": "Section C (three states); Section H Answer 1",
+   "tags": [
+    "three-states",
+    "credit",
+    "refundable",
+    "withdrawn"
+   ]
+  },
+  {
+   "qid": 4757,
+   "qref": "TT-004757",
+   "id": "tarmswithdrawal-q21",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "When a refund stalls, in what order should the four statutory dams be checked?",
+   "options": {
+    "A": "Freeze (s 44(7)) → set-off (s 44(6)) → time-bars → de minimis",
+    "B": "De minimis → time-bars → set-off → freeze",
+    "C": "Set-off → de minimis → freeze → time-bars"
+   },
+   "correct": "A",
+   "explanation": "The checklist is: unfiled return freeze (s 44(7)), then set-off (s 44(6)), then time-bars (6y/6m/6y), then de minimis — most stalls die at dam one. B and C reorder the diagnostic.",
+   "source_ref": "Section C (four dams); Key takeaways",
+   "tags": [
+    "four-dams",
+    "diagnostic",
+    "order"
+   ]
+  },
+  {
+   "qid": 4758,
+   "qref": "TT-004758",
+   "id": "tarmswithdrawal-q22",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "To what destination can a withdrawal be paid?",
+   "options": {
+    "A": "Only the bank account pre-loaded under Taxpayer Information, in the currency of the credit",
+    "B": "Any bank account the taxpayer types in at the withdrawal screen",
+    "C": "A ZIMRA cash office for collection"
+   },
+   "correct": "A",
+   "explanation": "A withdrawal pays only to the pre-loaded Taxpayer Information bank account, in the credit's currency — the rigidity is the security feature. The destination cannot be typed in ad hoc (B), and it is a bank transfer, not cash collection (C).",
+   "source_ref": "Section B (portal layer); Section C (withdrawal gate); Pitfall 6",
+   "tags": [
+    "withdrawal-destination",
+    "pre-loaded",
+    "security"
+   ]
+  },
+  {
+   "qid": 4759,
+   "qref": "TT-004759",
+   "id": "tarmswithdrawal-q23",
+   "difficulty": "hard",
+   "type": "conceptual",
+   "stem": "Why is the withdrawal gate the “last gate in the refund-fraud kill chain”?",
+   "options": {
+    "A": "Hard-wiring the destination to the pre-loaded profile forces an attacker upstream into the slower, notified, auditable profile-amendment process — so verify the bank record before each withdrawal",
+    "B": "Because withdrawals can be reversed at any time",
+    "C": "Because ZIMRA manually telephones the taxpayer before every payout"
+   },
+   "correct": "A",
+   "explanation": "Because a withdrawal can only reach the pre-loaded account, an attacker cannot redirect a refund at the withdrawal screen — they must first compromise the profile, which is slower and notified; hence the §20 rule to verify the bank record first. B and C are not the mechanism.",
+   "source_ref": "Section C (withdrawal gate); Section H Answer 5",
+   "tags": [
+    "fraud-kill-chain",
+    "profile",
+    "security-rule"
+   ]
+  },
+  {
+   "qid": 4760,
+   "qref": "TT-004760",
+   "id": "tarmswithdrawal-q24",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What two-person control does the withdrawal design assume on the taxpayer's side?",
+   "options": {
+    "A": "Splitting profile-amendment rights (who can change the bank record) from withdrawal-initiation rights (who can request the payout) — a maker-checker split",
+    "B": "Two directors must both physically sign at a ZIMRA branch",
+    "C": "A single super-user holding all permissions"
+   },
+   "correct": "A",
+   "explanation": "The design assumes a maker-checker split: profile-amendment rights and withdrawal-initiation rights held by different people, so one compromised session cannot both redirect and release a refund. One person holding both collapses the control (C); branch signing (B) is not the mechanism.",
+   "source_ref": "Section C; Section H Answer 5; Key takeaways",
+   "tags": [
+    "maker-checker",
+    "segregation",
+    "permissions"
+   ]
+  },
+  {
+   "qid": 4761,
+   "qref": "TT-004761",
+   "id": "tarmswithdrawal-q25",
+   "difficulty": "easy",
+   "type": "conceptual",
+   "stem": "Which taxpayers most often find themselves in a refund position?",
+   "options": {
+    "A": "Exporters (zero-rated outputs with full input credits), QPD payers whose instalments exceed final tax, objection winners, and deregistering operators",
+    "B": "Only companies with no employees",
+    "C": "Only first-time registrants in their first month"
+   },
+   "correct": "A",
+   "explanation": "Exporters live in refund positions, QPD payers meet them when the year beats the estimate, objection winners get s 48 reductions, and deregistering operators meet s 44(5). B and C are not the groups the lesson identifies.",
+   "source_ref": "Section A",
+   "tags": [
+    "who-meets-refunds",
+    "exporters",
+    "QPD"
+   ]
+  },
+  {
+   "qid": 4762,
+   "qref": "TT-004762",
+   "id": "tarmswithdrawal-q26",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Does approval of a refund compel the taxpayer to withdraw it immediately?",
+   "options": {
+    "A": "No — leaving an approved credit in the Single Account can be rational (buffers next period, feeds set-off), but it earns nothing and is exposed to set-off and (in ZiG) inflation",
+    "B": "Yes — an approved refund must be withdrawn within 24 hours",
+    "C": "Yes — failing to withdraw forfeits the credit"
+   },
+   "correct": "A",
+   "explanation": "Approval does not compel withdrawal; leaving the credit buffers next period's liabilities and feeds set-off, but it earns no interest and is exposed to s 44(6) set-off and (in ZiG) inflation. There is no 24-hour rule (B) or forfeiture (C).",
+   "source_ref": "Section C (withdraw or leave it)",
+   "tags": [
+    "treasury-decision",
+    "leave-credit",
+    "set-off-exposure"
+   ]
+  },
+  {
+   "qid": 4763,
+   "qref": "TT-004763",
+   "id": "tarmswithdrawal-q27",
+   "difficulty": "medium",
+   "type": "scenario",
+   "stem": "A liquidator's final VAT period shows a USD 41 credit, but two final returns are unfiled and the company owes USD 200 PAYE. What is the lawful route, and the cash result?",
+   "options": {
+    "A": "File the two returns first (lifts s 44(7)); s 44(6) set-off feeds the USD 200 PAYE arrear, which exceeds the 41 credit — so set-off consumes the credit and leaves a smaller debt, not cash",
+    "B": "Withdraw the USD 41 immediately, ignoring the arrear and the unfiled returns",
+    "C": "Forfeit the credit because the company is deregistering"
+   },
+   "correct": "A",
+   "explanation": "The returns must be filed first (s 44(7) freeze); then s 44(6) set-off applies the credit to the USD 200 PAYE arrear, which is larger, so no cash flows — the route to cash is really a route to a smaller debt. (s 44(5) would pay in full only if the credit exceeded the arrear.) B and C ignore the freeze and set-off.",
+   "source_ref": "Section H Answer 4",
+   "tags": [
+    "scenario",
+    "liquidation",
+    "set-off",
+    "section-44-5"
+   ]
+  },
+  {
+   "qid": 4764,
+   "qref": "TT-004764",
+   "id": "tarmswithdrawal-q28",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What is the confirmed five-step refund-to-cash workflow in the SSP?",
+   "options": {
+    "A": "File the return showing the credit → Refund Management → Applications → New → await approval (Notifications) → Payments → Withdrawal to the pre-loaded account → track in Withdrawal Application History",
+    "B": "Email ZIMRA → wait for a cheque → bank it",
+    "C": "Submit an objection → attend the Special Court → collect cash"
+   },
+   "correct": "A",
+   "explanation": "The confirmed workflow: file the underlying return, lodge a New application in Refund Management, await approval (notified), then withdraw via Payments → Withdrawal to the pre-loaded bank account, tracking in Withdrawal Application History. B and C are not the SSP process.",
+   "source_ref": "Section B (portal layer, guide §19.4); Executive Summary",
+   "tags": [
+    "five-step-workflow",
+    "refund-management",
+    "withdrawal-history"
+   ]
+  },
+  {
+   "qid": 4765,
+   "qref": "TT-004765",
+   "id": "tarmswithdrawal-q29",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "Why should a deregistering operator keep the destination bank account open until the withdrawal lands?",
+   "options": {
+    "A": "Because a refund can only travel to the pre-loaded account; closing it before the refund arrives strands the money (the classic estate error)",
+    "B": "Because ZIMRA charges a fee to reopen closed accounts",
+    "C": "Because the account must stay open for six years after deregistration"
+   },
+   "correct": "A",
+   "explanation": "The withdrawal pays only to the pre-loaded account in the credit's currency, so closing it before the refund arrives strands the money — a classic liquidator/estate error. It is not about reopening fees (B) or a six-year account rule (C).",
+   "source_ref": "Section D (Mukonde); Pitfall 6",
+   "tags": [
+    "bank-account",
+    "stranded-refund",
+    "deregistration"
+   ]
+  },
+  {
+   "qid": 4766,
+   "qref": "TT-004766",
+   "id": "tarmswithdrawal-q30",
+   "difficulty": "medium",
+   "type": "conceptual",
+   "stem": "What does s 49 of the Income Tax Act mirror, and does cash move?",
+   "options": {
+    "A": "It amends an assessment to increase an understated assessed loss; no cash moves — the “refund” is a larger loss to carry forward",
+    "B": "It pays a cash refund of the understated loss immediately",
+    "C": "It cancels the taxpayer's registration"
+   },
+   "correct": "A",
+   "explanation": "Section 49 mirrors the s 48 machinery for understated assessed losses: the Commissioner increases the loss (on identical provisos), but no cash moves — the benefit is a larger carried-forward loss. It is not a cash refund (B) or a deregistration (C).",
+   "source_ref": "Section B (s 49)",
+   "tags": [
+    "section-49",
+    "assessed-loss",
+    "no-cash"
+   ]
+  }
+ ]
+}
